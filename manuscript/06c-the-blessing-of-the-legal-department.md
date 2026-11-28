@@ -152,8 +152,6 @@ That is more steps than the old plan.
 
 The old order was model, consensus, adoption, law. The new order puts the law beside the model from the start.
 
-In practice that means some of the work planned for later moves to the start: a fresh test agreed before it is run, a second jurisdiction, the edges reported with every middle, and an honest note of what each test cannot show. The method that keeps all of this checkable is set out in the AI edition.
-
-None of it makes the model more accurate. All of it makes the model's accuracy something a legal department can point to.
+None of this makes the model more accurate. All of it makes the model's accuracy something a legal department can point to.
 
 The deck builder can keep his chatbot. The legal department needs a witness.
