@@ -74,8 +74,6 @@
 
 **PDF zombie.** The tender document that died as a technology but kept walking as a protocol, because it carries the seal and the signatures the law still asks for (chapters 1, 5 and 15).
 
-**Pinned and published.** Two kinds of specification: pinned parts are the must-have and critical systems, fixed in detail; published parts set a baseline to guide bidders without fixing how the work is done (chapter 17).
-
 **Prequalification.** Checking that a bidder has the capacity and record for the work before it may bid (chapters 1 and 7).
 
 **Published check.** One of the four answers to a flood of requests: checking every request against rules that everyone can read. It is the answer this book builds on (chapter 1).
