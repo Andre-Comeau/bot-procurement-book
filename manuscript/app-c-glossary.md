@@ -30,8 +30,6 @@
 
 **Change order.** A signed change to the work after the contract is let, with its price. Every change is a purchase from a supplier of one, because only the builder already on site can do it (chapter 16).
 
-**Checking the estimator.** The estimator learned from Texas contracts let before May 2026 and was checked, version by version, on contracts let after, which it had not learned from. Because each version was chosen knowing how the last one scored, those scores probably flatter it a little. A check on newer contracts, left alone so far, will be run once there is a product and someone who wants the answer (chapter 16).
-
 **Construction Manager.** A builder hired early, for its qualifications, to advise on the design and then manage the building of it, usually at a price agreed with open books (chapter 4).
 
 **Cost plus.** A contract that pays the builder what the work costs plus a fee, instead of a price fixed in advance (chapter 4).
