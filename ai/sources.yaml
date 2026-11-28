@@ -1,0 +1,125 @@
+# Sources of the AI-first edition, and the claims that rest on them.
+#
+# `sources`: one record per source.
+#   title    the source's full name, as a reader would look it up
+#   short    the name a sentence uses for it; the paragraph above a source note must contain it
+#   also     other wordings a sentence may use instead of `short`
+#   by, year who published it, and when
+#   url      where it can be read (the publisher's own page where there is one)
+#   kind     how much of it may be quoted; the kinds and their limits are in tools/build_ai.py
+#   licence  for openly licensed sources
+#
+# `cites`: one record per claim. A module points at it with a line `{{cite: <id>}}` placed
+# straight after the paragraph that makes the claim.
+#   source   the source's id
+#   pin      the place in the source: page, paragraph, section or clause
+#   quote    the source's own words, copied exactly, within the limit for its kind
+#   says     the point in our words (instead of a quote, or after one)
+#   read     the day the source was opened and the words checked
+#   reading  true where the module's sentence is the project's own reading of the source
+
+sources:
+  may-v-ferndale:
+    title: "May v. Ferndale Institution, 2005 SCC 82"
+    short: "May v Ferndale"
+    also: ["May v. Ferndale"]
+    by: Supreme Court of Canada
+    year: 2005
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2265/index.do
+    kind: ca-federal
+  haghshenas:
+    title: "Haghshenas v. Canada (Citizenship and Immigration), 2023 FC 464"
+    short: "Haghshenas"
+    by: Federal Court of Canada
+    year: 2023
+    url: https://decisions.fct-cf.gc.ca/fc-cf/decisions/en/item/523219/index.do
+    kind: ca-federal
+  ryan-v-victoria:
+    title: "Ryan v. Victoria (City), [1999] 1 S.C.R. 201"
+    short: "Ryan v Victoria"
+    also: ["Ryan v. Victoria"]
+    by: Supreme Court of Canada
+    year: 1999
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/1679/index.do
+    kind: ca-federal
+  ron-engineering:
+    title: "The Queen (Ontario) v. Ron Engineering & Construction (Eastern) Ltd., [1981] 1 S.C.R. 111"
+    short: "Ron Engineering"
+    by: Supreme Court of Canada
+    year: 1981
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2504/index.do
+    kind: ca-federal
+  canada-evidence-act:
+    title: "Canada Evidence Act, R.S.C. 1985, c. C-5"
+    short: "Canada Evidence Act"
+    by: Government of Canada
+    url: https://laws-lois.justice.gc.ca/eng/acts/C-5/section-31.2.html
+    kind: ca-federal
+  vermont-blockchain:
+    title: "Vermont Statutes, Title 12, section 1913, 'Blockchain enabling'"
+    short: "Vermont"
+    by: Vermont General Assembly
+    url: https://legislature.vermont.gov/statutes/section/12/081/01913
+    kind: us-law
+  usda-margin-protection:
+    title: "Margin Protection: frequently asked questions"
+    short: "Margin Protection"
+    by: US Department of Agriculture, Risk Management Agency
+    year: 2023
+    url: https://www.rma.usda.gov/about-crop-insurance/frequently-asked-questions/margin-protection
+    kind: us-federal
+  moffatt-v-air-canada:
+    title: "Moffatt v. Air Canada, 2024 BCCRT 149"
+    short: "Moffatt v Air Canada"
+    also: ["Moffatt v. Air Canada", "Air Canada"]
+    by: British Columbia Civil Resolution Tribunal
+    year: 2024
+    url: https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do
+    kind: reserved
+
+cites:
+  lawyers-officer-decided:
+    source: haghshenas
+    pin: "paragraph 24"
+    quote: "Whether a decision is reasonable or unreasonable will determine if it is upheld or set aside, whether or not artificial intelligence was used."
+    says: "The court found that a visa officer, not the software, made the decision, and judged the decision by its reasons."
+    read: 2026-11-28
+  lawyers-hidden-method:
+    source: may-v-ferndale
+    pin: "paragraph 117"
+    quote: "The appellants knew what the factors were, but did not know how values were assigned to them or how those values factored into the generation of the final score."
+    says: "The court declared the transfers null and void (paragraph 120)."
+    read: 2026-11-28
+  lawyers-authentic-not-true-vermont:
+    source: vermont-blockchain
+    pin: "subsection (b)(4)"
+    quote: "A presumption does not extend to the truthfulness, validity, or legal status of the contents of the fact or record."
+    read: 2026-11-28
+  lawyers-authentic-not-true-canada:
+    source: canada-evidence-act
+    pin: "section 31.2(1)(a)"
+    quote: "on proof of the integrity of the electronic documents system by or in which the electronic document was recorded or stored"
+    says: "This is one of the two ways the Act says the best evidence rule is met for an electronic document. It tests the system that kept the record, not whether the record is right."
+    read: 2026-11-28
+  liability-standard-not-a-defence:
+    source: ryan-v-victoria
+    pin: "paragraph 29"
+    quote: "By the same token, mere compliance with a statute does not, in and of itself, preclude a finding of civil liability."
+    read: 2026-11-28
+  liability-bid-binds:
+    source: ron-engineering
+    pin: "pages 121 to 122"
+    quote: "If the tenderer has committed an error in the calculation leading to the tender submitted with the tender deposit, and at least in those circumstances where at that moment the tender is capable of acceptance in law, the rights of the parties under contract A have thereupon crystallized."
+    says: "\"Contract A\" is the court's name for the contract that arises when a tender is submitted. The bidder had told the owner of its error soon after the tenders were opened, and still lost its deposit."
+    read: 2026-11-28
+  insurance-area-margin:
+    source: usda-margin-protection
+    pin: "answer to 'What is Margin Protection (MP)?'"
+    quote: "Because MP is area-based (average for a county), an individual farm may have a decrease in its margin but not receive an indemnity or vice-versa."
+    read: 2026-11-28
+  liability-chatbot-not-separate:
+    source: moffatt-v-air-canada
+    pin: "paragraph 27"
+    quote: "the chatbot is a separate legal entity that is responsible for its own actions"
+    says: "These are the tribunal's words for what Air Canada's argument amounted to. The tribunal called it a remarkable submission and held the airline responsible for everything on its website, chatbot included."
+    read: 2026-11-28

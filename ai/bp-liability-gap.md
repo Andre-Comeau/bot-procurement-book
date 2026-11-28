@@ -8,13 +8,15 @@ summary: >
   terms cap their liability and make checking the user's job, insurers are adding exclusions for
   generative AI, and the bot holds no assets. Without a measure of what a reasonable bot would have read,
   courts and insurers have nothing to compare a bot's reading with.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [lawyers, buyers, bidders, insurers, vendors]
 questions:
   - Who is liable when an AI estimate for a construction bid is wrong?
   - Do construction software vendors accept liability for AI errors?
   - Does insurance cover AI pricing errors in construction?
   - Can a bidder rely on tender documents prepared by the buyer's engineer?
+  - Can an AI bot be sued or made a legal person?
+  - Is a contractor bound by a bid its AI priced too low?
 related:
   - {id: bp-overview, relation: part-of}
   - {id: bp-reference-bot, relation: answers}
@@ -24,12 +26,14 @@ related:
   - {id: bp-stakeholder-insurers, relation: see-also}
   - {id: bp-trax-case, relation: see-also}
   - {id: bp-sign-off, relation: see-also}
+  - {id: bp-margin-insurance, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 11, 'The vendors: players, not referees'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02d-the-vendors/"}
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
-  - {title: "Ryan v Victoria (City), [1999] 1 SCR 201, headnote", url: "https://ca.vlex.com/vid/ryan-v-victoria-680588037"}
+  - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
   - {title: "Legal 500, 'Focus on construction: liability of consultants in tendering process' (quoting Cardinal Construction v Brockville, 1984)", url: "https://www.legal500.com/intelligence/canada/real-estate-and-construction/focus-on-construction-liability-of-consultants-in-tendering-process"}
-book: [02d-the-vendors.md, 06e-the-underwriters-chapter.md, 06b-the-bot-in-the-witness-box.md, 06c-the-blessing-of-the-legal-department.md]
+book: [02d-the-vendors.md, 06e-the-underwriters-chapter.md, 06b-the-bot-in-the-witness-box.md, 06c-the-blessing-of-the-legal-department.md, 09b-the-monsters-we-kept.md]
 terms: [Reasonable bot, Patent and latent errors]
 allow_words: [certified]
 ---
@@ -42,8 +46,8 @@ allow_words: [certified]
 
 - **The vendor:** contract terms for construction software's AI features cap liability (one major vendor at a year's fees or US$1,000), call the outputs recommendations, and make checking them the user's job. "Today the user pays, and the vendor sells the shovel."
 - **The insurer:** Verisk's ISO form CG 40 47 (edition 01 26, available from January 2026) lets insurers exclude injury and damage arising from generative AI from general liability policies. General liability never covered a pure pricing loss, so the exclusion shows the direction of travel. The project found no insurer offering cover for a bot's construction pricing errors.
-- **The bot:** holds no assets and cannot be sued in any useful sense.
-- **The bidder:** answers for its own reading of the tender, including the reading its bot made.
+- **The bot:** holds no assets and cannot be sued in any useful sense. Making it a legal person would change who gets sued, not what has to be proved.
+- **The bidder:** answers for its own reading of the tender, including the reading its bot made, and in Canada is bound by the bid even when the price was a mistake.
 - **The buyer and designer:** answer for the documents they issued (in Canada, an engineering firm that prepares tender documents can owe a duty of care to bidders known to rely on them).
 - **What is missing:** a measure of what a reasonable bot would have read, so that "the bot got it wrong" can be told apart from "the bidder priced it badly" or "the documents were wrong".
 
@@ -61,13 +65,23 @@ Verisk's CG 40 47 excludes bodily injury, property damage and personal and adver
 
 In common-law tendering, a bidder answers for its reading of the documents. A bot does not change that: the bidder that bids on its bot's number answers for the number. A bidder's bot that sees an error in the tender raises a second question, whether to tell the buyer; the book gives the case for and against ([worked case: the quantity everyone saw](bp-cases.md#the-quantity-everyone-saw)).
 
+In Canada the bid also binds. In *Ron Engineering* (1981), the Supreme Court of Canada held that submitting a tender creates a contract of its own, and that a bidder who had made an error in its calculation could not take the bid back without losing its deposit, even though it told the owner of the error soon after the tenders were opened.
+
+{{cite: liability-bid-binds}}
+
+A bidder that loses money this way has few routes to recover it from the bot's maker. Some legal scholars argue that the developer of an AI agent should pay for the harm it causes, with insurance alongside; Maarten Herbosch makes that case in a 2025 law review article. The book's reading is that the argument is built for injury and damaged property, and a price that is too low causes neither. It causes pure economic loss, which products liability does not cover and negligence rarely reaches. So the realistic routes are contract terms and insurance ([margin insurance](bp-margin-insurance.md)).
+
 ### Buyers and designers (Canada)
 
 The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associates* ([1993] 3 SCR 206) that the engineering firm that prepared tender documents could be liable to a bidder who relied on them. An Ontario court put it as: a bidder "is entitled and expected to rely on the tender documents as conveying the best information the engineer can give" (*Cardinal Construction v Brockville*, 1984). The law also separates errors a careful bidder should have seen (patent) from those it could not reasonably find (latent).
 
 ### Following a standard (Canada)
 
-Meeting a published standard is evidence of reasonable care, not automatically a complete defence: the Supreme Court held in *Ryan v Victoria (City)* ([1999] 1 SCR 201) that compliance with a statutory standard does not displace the common-law duty, though in some circumstances it fully satisfies it. A standard alone does not limit liability; contracts, insurance or legislation do.
+Meeting a published standard is evidence of reasonable care, not automatically a complete defence. The Supreme Court of Canada held in *Ryan v Victoria (City)* (1999) that following a statutory standard does not displace the common-law duty to act reasonably, though in some circumstances it fully satisfies it.
+
+{{cite: liability-standard-not-a-defence}}
+
+So a standard alone does not limit liability; contracts, insurance or legislation do.
 
 ## Why this blocks the productivity gain
 
@@ -76,6 +90,16 @@ If the user carries every loss, the rational user checks every number the bot pr
 ## Aside: the reasonable person, and why bots lack one
 
 Common-law systems resolve most disputes about conduct by asking what a reasonable person would have done. The fiction works because everyone has a rough idea of a reasonable person. Nobody has an idea of a reasonable bot: two models given the same tender can read it differently, and the same model can read it differently twice. The project's proposal is to give the fiction a concrete, rerunnable form, so a judge can ask what the reference bot read and compare.
+
+## Aside: why not make the bot a legal person
+
+If a bot could be sued as itself, nobody else would have to answer for it. The book sets the idea aside, for now, for one reason: the empty wallet. A judgment against a person who owns nothing is a piece of paper, and a bot would need assets, an insurer and an address where a claim can be served. That is a company with a bot inside it.
+
+The idea has been tried in argument. In 2017 the European Parliament invited the European Commission to consider a status of "electronic persons" for the most autonomous robots; experts answered with an open letter against it, and the idea went no further. In *Moffatt v Air Canada* (2024), a British Columbia tribunal dealt with an airline whose website chatbot had given a customer wrong information. The tribunal said the airline was in effect treating the chatbot as a separate legal entity, and held the airline responsible.
+
+{{cite: liability-chatbot-not-separate}}
+
+Personhood would change who gets sued. It would not change what has to be proved, and the measure of a wrong price would still be the standard.
 
 ## Aside: the court record has already started
 

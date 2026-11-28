@@ -153,9 +153,9 @@ The same ideas are written twice: once as a book for people to read from start t
 
     ---
 
-    Thirty-five short modules, each answering its own questions, with the sources and asides the book leaves out. Point your assistant here.
+    Short modules, each answering its own questions, with the sources beside each claim and the asides the book leaves out. Point your assistant here.
 
-    [AI edition](ai/README.md) · [Index](ai/INDEX.md) · [llms.txt](ai/llms.txt)
+    [AI edition](ai/README.md) · [Index](ai/INDEX.md) · [Sources](ai/SOURCES.md) · [llms.txt](ai/llms.txt)
 
 </div>
 
@@ -374,6 +374,9 @@ AI_PAGES = {
     "INDEX.md": ("Index of the AI-first edition",
                  "Every module of the AI-first edition of Bot Procurement, by type, with a one-line summary: "
                 "AI construction bid pricing, tender evaluation, margin insurance, liability and the proposed standard."),
+    "SOURCES.md": ("Sources of the AI-first edition",
+                   "Every source behind the AI-first edition of Bot Procurement, with the claims that rest on it, "
+                  "the place in the source and the words quoted: court decisions, regulations, research and industry reports."),
     "FAQ.md": ("Questions and answers on AI construction procurement",
                "Questions and short answers on AI construction procurement: AI bid generation and estimating, "
               "AI bid and tender evaluation, margin insurance for construction bids, and who is liable when an AI price is wrong."),
@@ -385,8 +388,10 @@ def build_ai(docs):
     from publication (publish: hold) are left out, and any link to one fails the build."""
     shutil.copytree(ROOT / "ai", docs / "ai")
     subprocess.run([sys.executable, str(ROOT / "tools" / "build_ai.py"), str(docs / "ai"),
-                    "--public", "--strict"], check=True)
-    # The sources sit in each module's front matter, which the page hides: list them on the page too.
+                    "--public", "--strict", "--pages"], check=True)
+    # --pages has written each source note out under its claim and completed each module's sources
+    # list (book chapters, cited sources, others). The list sits in the front matter, which the page
+    # hides, so it is repeated at the end of the page as a convenience. Nothing may live only there.
     import yaml
     for p in sorted((docs / "ai").glob("bp-*.md")):
         text = p.read_text(encoding="utf-8")
@@ -461,7 +466,7 @@ def main():
     (work / "index.md").write_text(WORKING_HOME.format(toc="\n".join(wtoc), **labels), encoding="utf-8")
     nav.append('  - "Working copy":\n' + "\n".join(wnav))
     build_ai(docs)
-    nav.append('  - "AI edition":\n      - "About": ai/README.md\n      - "Index": ai/INDEX.md\n      - "Questions": ai/FAQ.md')
+    nav.append('  - "AI edition":\n      - "About": ai/README.md\n      - "Index": ai/INDEX.md\n      - "Questions": ai/FAQ.md\n      - "Sources": ai/SOURCES.md')
     (OUT / "hooks.py").write_text(HOOKS, encoding="utf-8")
     shutil.copytree(ROOT / "images", docs / "images", ignore=shutil.ignore_patterns("README.md", "*.py", "*.js", "*.html"))
     (docs / "stylesheets").mkdir()

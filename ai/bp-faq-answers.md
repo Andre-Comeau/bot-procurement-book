@@ -1,13 +1,13 @@
 ---
 id: bp-faq-answers
-title: "AI construction procurement in short answers: twenty-four questions"
+title: "AI construction procurement in short answers"
 type: reference
 status: draft
 summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-11-25
+updated: 2026-11-28
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -18,10 +18,14 @@ questions:
   - Does the evaluator only cut prices?
   - What is margin insurance for bidders?
   - Does Bot Procurement want to replace estimators or reviewers?
+  - Can AI bid on a construction tender on its own?
+  - Who would buy margin insurance for construction bids?
   - Where do the book's facts come from?
 related:
   - {id: bp-overview, relation: see-also}
   - {id: bp-glossary, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-margin-insurance, relation: see-also}
 sources:
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, 15 February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
   - {title: "NPR, 'A sci-fi magazine has cut off submissions after a flood of AI-generated stories', 24 February 2023", url: "https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories"}
@@ -43,7 +47,7 @@ book: [00b-prologue.md, 02-the-tender-is-the-api.md, 06e-the-underwriters-chapte
 terms: [Bot Procurement, Estimator (the project's), Fair and Reasonable Evaluator, Keyholder, Margin insurance, Buyer as its own insurer]
 ---
 
-# AI construction procurement in short answers: twenty-four questions
+# AI construction procurement in short answers
 
 > Bot Procurement is a proposal, made in 2026 by a public project. Its test has not been run and no standards body has adopted it. Each answer below is a summary; the linked module has the detail and the sources.
 
@@ -90,7 +94,13 @@ Most of it is built for bidders, to check they have not bid too low, and it need
 ## People and risk
 
 **Does Bot Procurement want to replace estimators or reviewers?**
-No. Every design in the book ends with a named person who decides and signs, and the bot's job is to draft and cite. Korea's and Brazil's tender-screening machines sat nearly unused because no one was obliged to act on their flags. See [procurement machines](bp-procurement-machines.md).
+It wants to end the line-by-line check, not the person. Today every design in the book ends with a named person who decides and signs, and the bot's job is to draft and cite. The long-term goal is a bot whose test, record and insurance answer for the draft, so that the person may still sign but does not have to. Deciding what to bid on, changing a price and appealing a decision stay with people. See [autonomous bidding](bp-autonomous-bidding.md).
+
+**Can AI bid on a construction tender on its own?**
+Not yet. Today a named person signs every bid a bot drafts. The book names four things that have to exist first: a published test of the bot, a public reference price, cover for the bot's errors, and tenders a bot can read without guessing. It gives no date. See [autonomous bidding](bp-autonomous-bidding.md).
+
+**Does a bot's flag change anything if nobody has to act on it?**
+No. Korea's and Brazil's tender-screening machines sat nearly unused because no one was obliged to act on their flags. A flag needs a named person whose job is to answer it. See [procurement machines](bp-procurement-machines.md).
 
 **What happens when an AI misreads a tender?**
 Today the bidder carries it. The book sorts AI failures into four kinds, by whether words or deeds went wrong and whether anyone meant it, and gives each a remedy; a published reading of the tender narrows all four. See [AI failure modes](bp-ai-failure-modes.md).
@@ -100,6 +110,9 @@ In the base case the buyer runs the published bot, publishes its number, and car
 
 **What is margin insurance for bidders?**
 A proposed policy that would pay part of the shortfall when the average margin across a bidder's covered contracts falls below its target, so one losing job does not trigger it. No insurer offers it yet. See [margin insurance](bp-margin-insurance.md).
+
+**Who would buy margin insurance for construction bids?**
+On the project's own model, firms with thin capital, and most firms if the software vendor sells the cover with its bot. The model's lowest workable prices are about 0.15 percent of the contract sold on its own ($12,000 on an $8 million contract) and about 0.11 percent sold by the vendor ($8,800). A firm with deep pockets rarely buys it on its own. These are model figures, not quotes. See [margin insurance](bp-margin-insurance.md).
 
 **Has any court looked at AI in a public tender?**
 Yes, once so far. In Trax v. United States (2026) a losing bidder challenged a US Army award; the court ordered the agency's AI evaluations into the record and let the award stand. See [the Trax case](bp-trax-case.md).
@@ -125,4 +138,4 @@ The book commits to a test: if by 2035 no public owner anywhere runs a tender wh
 Past the standard lie documents written for machines, bots that keep track of the work rather than the people, and robots on site set up by the trades who use them. See [the future](bp-future.md).
 
 **Where do the book's facts come from?**
-Each module lists its sources in its front matter, with a link where one exists, and the book's sources are in its bibliography (Appendix D). Claims that rest on the author's experience or on the project's own data are labelled that way in the text. See [the overview](bp-overview.md).
+Each module names its sources. Where the project has opened a source and checked the words, a note sits directly under the claim with the passage, a link, the place in the source and the day it was read. [SOURCES.md](SOURCES.md) lists every source once. Not every claim has its note yet. Claims that rest on the author's experience or on the project's own data are labelled that way in the text, and the book's own sources are in its bibliography (Appendix D).

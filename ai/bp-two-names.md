@@ -7,7 +7,7 @@ summary: >
   Bot Construction is the wider field: construction arranged, priced, administered and eventually built
   with bots. Bot Procurement is the first part of it, kept small enough to test: the price on a tender
   and who is liable when a bot gets it wrong. Bot Procurement is a proposal; its test has not been run.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [everyone, researchers, field builders]
 questions:
   - What is Bot Construction?
@@ -18,6 +18,7 @@ related:
   - {id: bp-future, relation: next}
   - {id: bp-glossary, relation: see-also}
   - {id: bp-stakeholder-trades, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
 sources:
   - {title: "Bot Procurement (book in draft), prologue, closing paragraph", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
   - {title: "Jan de Vries, 'The Industrial Revolution and the Industrious Revolution', Journal of Economic History 54(2), 1994, pp. 252-254 (the 'Revolt of the Medievalists')"}
@@ -46,7 +47,7 @@ The rule in the book is to state the pair once, near the opening, and to keep th
 
 The book sketches the road from one to the other as a series of worlds, each with its own standard to build:
 
-1. **Bot Procurement**: pricing and checking tenders, with a reference bot and a record ([the reference bot](bp-reference-bot.md)).
+1. **Bot Procurement**: pricing and checking tenders, with a reference bot and a record ([the reference bot](bp-reference-bot.md)). A named person signs every bid at first; the goal is a bot that bids on its own ([autonomous bidding](bp-autonomous-bidding.md)).
 2. **Documents written for machines** ("BIM for bots"): tenders and models a bot can read without guessing ([the tender template](bp-tender-template.md)).
 3. **Bot administration**: the paperwork of running a job (changes, payments, records) handled by bots, with people deciding. The project prefers "administration" to "monitoring", because workers will not welcome more surveillance.
 4. **Robots on site**: once the documents and the administration are machine-readable, the robots that build can be directed by other programs ([where this ends up](bp-future.md)).

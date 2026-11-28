@@ -9,12 +9,13 @@ summary: >
   before a tribunal: a person must decide and be seen to decide, the reasons must stand without the
   tool, and what the tool contributed must be disclosed. Bot Procurement, a proposal, is built around
   that.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [lawyers, buyers, public owners]
 questions:
   - What does a legal department need before approving AI in procurement?
   - Can a bot's number stand alone in a public procurement decision?
   - Is an authentic AI record enough to show a decision was reasonable?
+  - Can a bidder recover its loss when its own AI prices a bid too low?
 related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-reading-record, relation: see-also}
@@ -22,9 +23,9 @@ related:
   - {id: bp-reference-bot, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-sign-off, relation: see-also}
+  - {id: bp-margin-insurance, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 12, 'The blessing of the legal department'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06c-the-blessing-of-the-legal-department/"}
-  - {title: "May v Ferndale Institution, 2005 SCC 82"}
+  - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
 book: [06c-the-blessing-of-the-legal-department.md]
 terms: [Keyholder]
 allow_words: [conforming]
@@ -42,14 +43,38 @@ allow_words: [conforming]
 
 ## What the courts have taught so far (Canada and the US)
 
-- **A person decided, so the tool did not matter:** in 2023 a Federal Court judge reviewing an immigration refusal made with a software tool held that an officer had decided and the reasons were the officer's. A later refusal was set aside because its reasons conflicted with the applicant's evidence, not because of the tool. The tool was never the problem; thin reasons were.
-- **Hidden method, void decision:** the Supreme Court of Canada set aside prison transfers made after a reclassification with an undisclosed scoring matrix, because those affected could not see how they were scored (*May v Ferndale Institution*, 2005 SCC 82).
-- **AI output goes on the record:** in 2026 a US court ordered an agency's AI evaluations into the record of an army contract protest because officials had looked at them ([the Trax case](bp-trax-case.md)).
+**A person decided, so the tool did not matter.** In *Haghshenas v Canada* (2023), a Federal Court judge reviewed an immigration refusal made with the help of a software tool called Chinook. The applicant argued that a machine had decided his case. The court held that an officer had decided, and that the decision stands or falls on its reasons. A later refusal was set aside because its reasons conflicted with the applicant's evidence, not because of the tool. The tool was never the problem; thin reasons were.
+
+{{cite: lawyers-officer-decided}}
+
+**Hidden method, void decision.** In *May v Ferndale Institution* (2005), the Supreme Court of Canada set aside prison transfers made after inmates were reclassified with a computer scoring tool whose scoring matrix was never disclosed. The transfers fell because the people affected could not see how they had been scored, not because the scores were wrong.
+
+{{cite: lawyers-hidden-method}}
+
+**AI output goes on the record.** In 2026 a US court ordered an agency's AI evaluations into the record of an army contract protest because officials had looked at them ([the Trax case](bp-trax-case.md)).
 
 ## Admissible is not the same as reliable
 
 A legal department asks two questions. First, would the record survive a challenge: kept at the time, by whom, unchanged since? That has good, cheap answers ([the reading record](bp-reading-record.md)). Second, was the method reasonable to rely on at all? An authentic signature proves a named person approved a number, not that a careful person should have. If the tool can be wrong by an amount nobody has measured, the signature shows that someone signed something they could not quantify. That is why the project insists on a stated error.
 
+The law already separates the two questions. Vermont has a statute that presumes a record verified on a blockchain is authentic and dated, and the same statute stops the presumption short of whether the record's contents are true.
+
+{{cite: lawyers-authentic-not-true-vermont}}
+
+The Canada Evidence Act makes the same split in different words. For an electronic document, it asks whether the system that kept the record had integrity, not whether the record is right.
+
+{{cite: lawyers-authentic-not-true-canada}}
+
+## The bidder's own loss
+
+Under today's law, a bidder whose bot prices a job too low carries its own loss. Three points in the book's legal chapter lead there.
+
+- **The loss is the wrong kind for a lawsuit.** Some legal scholars argue that the developer of an AI agent should pay for the harm it causes, with insurance alongside; Maarten Herbosch makes that case in a 2025 law review article. That argument is built for injury and damaged property. A price that is too low causes neither. It causes pure economic loss, which products liability does not cover and negligence rarely reaches.
+- **The bid binds.** In Canada a bidder is held to a price it did not mean, even when it tells the owner about the error before the contract is awarded ([the liability gap](bp-liability-gap.md)).
+- **A well-informed user carries more.** The better a user knows a tool's risks, the more of the loss it is expected to carry, and a published test with known error rates makes a bidder very well informed. That is the project's own reading, and it is the reason a bidder would buy cover, not an argument against the test.
+
+So the realistic routes are contract terms and insurance, not a claim against the vendor. The vendor knows its own bot's error record better than anyone, which makes it the natural seller of the cover even when the bidder carries the loss ([margin insurance](bp-margin-insurance.md)). The book does not ask for the cover to be made mandatory: most of the benefit goes to the bidder and the buyer, and they can price it between themselves.
+
 ## What this means for the design
 
-The keyholder, the named person who signs with a reason, is the part a legal department will look for first. A bot's number will not stand alone for this audience until a standard exists that a court already trusts. The bot's job is to make the person's reasons better and faster and leave a trail.
+The keyholder, the named person who signs with a reason, is the part a legal department will look for first. A bot's number will not stand alone for this audience until a standard exists that a court already trusts. Until then, the bot's job is to make the person's reasons better and faster and leave a trail. The project's long-term goal is a bot that can bid on its own, and the signature is today's step toward it ([autonomous bidding](bp-autonomous-bidding.md)).
