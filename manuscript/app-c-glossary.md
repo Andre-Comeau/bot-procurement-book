@@ -52,7 +52,7 @@
 
 **Flag.** A mark the estimator or the evaluator will put on a line it has seen too rarely to price with confidence, so that a person prices it instead. A flag only works if someone has to act on it (chapter 16).
 
-**Floor.** The lowest of the model's four prices: what the work would cost if every item came from an owner-operator at the lowest cost, with no payroll, coordination, overhead or profit. A winning bid below it gets a close look, but the model is taken to be wrong first (chapter 17).
+**Floor.** The lowest of the Model's four prices: what the work would cost if every item came from an owner-operator at the lowest cost, with no payroll, coordination, overhead or profit. A winning bid below it gets a close look, but the Model is taken to be wrong first (chapter 17).
 
 **General Contractor.** The builder that holds the contract with the owner and hires the trade contractors who do most of the work (chapter 4).
 
