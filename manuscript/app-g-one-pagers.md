@@ -19,7 +19,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **The problem.** AI makes bids cheap to write, so more of them arrive, they look alike, and every small difference in scoring becomes a protest. You cannot hire your way out, and the law will not let you shut the door.
 
-**What the standard gives you.** A published check that gives the same answer to the same bid, with a measured miss rate, so the person who signs the award signs a rule applied, not a judgment made. A second opinion on every change order after award. Tenders written as data, so every bidder's bot reads the same thing.
+**What the standard gives you.** A published check that sets a reasonable baseline for every bid, with a measured miss rate, so the person who signs the award signs a rule applied, not a judgment made. A second opinion on every change order after award. Tenders written as data, so every bidder's bot reads the same thing.
 
 **What it asks of you.** Publish your bid tabulations under an open licence: they are the market's memory the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder.
 
