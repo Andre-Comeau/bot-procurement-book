@@ -30,8 +30,6 @@
 
 **Change order.** A signed change to the work after the contract is let, with its price. Every change is a purchase from a supplier of one, because only the builder already on site can do it (chapter 16).
 
-**Checking the estimator.** The estimator learned from Texas contracts let before May 2026 and was checked, version by version, on contracts let after, which it had not learned from. Because each version was chosen knowing how the last one scored, those scores probably flatter it a little. A check on newer contracts, left alone so far, will be run once there is a product and someone who wants the answer (chapter 16).
-
 **Construction Manager.** A builder hired early, for its qualifications, to advise on the design and then manage the building of it, usually at a price agreed with open books (chapter 4).
 
 **Cost plus.** A contract that pays the builder what the work costs plus a fee, instead of a price fixed in advance (chapter 4).
@@ -75,8 +73,6 @@
 **Patent and latent errors.** A patent error is one a careful bidder should have spotted in the tender; a latent one could not have been seen. A bidder who should have seen a patent error and did not ask usually cannot charge for it later (chapter 17a).
 
 **PDF zombie.** The tender document that died as a technology but kept walking as a protocol, because it carries the seal and the signatures the law still asks for (chapters 1, 5 and 15).
-
-**Pinned and published.** Two kinds of specification: pinned parts are the must-have and critical systems, fixed in detail; published parts set a baseline to guide bidders without fixing how the work is done (chapter 17).
 
 **Prequalification.** Checking that a bidder has the capacity and record for the work before it may bid (chapters 1 and 7).
 
