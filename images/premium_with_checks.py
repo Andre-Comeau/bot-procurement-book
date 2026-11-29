@@ -1,4 +1,4 @@
-"""Checking the bid first: the chapter 3 figure (data from the project's insurance model).
+"""Checking the bid first: the chapter 3 figure (data from the project's insurance business analysis).
 Reads images/premium-with-checks-data.json (smoothed curves of the bids a typical bot sends in,
 alone and checked against the range edge 15% below the standard).
 Usage: python images/premium_with_checks.py images/premium-with-checks  (writes .svg and .html)
@@ -55,7 +55,7 @@ def panel(ytop, key, head, sub, big, dollars, lines):
         o.append(t(1150, ytop + 250 + 28 * i, s, "note", C["ink"]))
     return o
 o = [f'<rect width="{W}" height="{H}" fill="{C["canvas"]}"/>',
-     t(80, 70, "THE PROJECT'S INSURANCE MODEL", "eyebrow"),
+     t(80, 70, "THE INSURANCE BUSINESS ANALYSIS", "eyebrow"),
      t(80, 135, "Checking the bid first cuts off the costly tail", "title"),
      t(80, 180, "Bids a typical bot sends in, compared with the true cost of the job. The bidder keeps the first 5%", "dek"),
      t(80, 210, "of a miss and the cover pays 80% of the rest. Dashed: the low tail drawn ten times taller.", "dek")]
@@ -68,7 +68,7 @@ o += panel(740, "checked", "The same bot, checked before the bid goes in",
            [f"Bids more than 15% low:", f"{one_in(D['checked_beyond15'])}", f"1 bid in {round(1/D['repriced'])} re-priced by hand"])
 for v, s in ((-0.2, "20% low"), (-0.1, "10% low"), (0, "True cost"), (0.1, "10% high"), (0.2, "20% high")):
     o.append(t(px(v), 1135, s, "note", C["ink2"], "middle"))
-o.append(t(80, H - 40, "Model figures on stated assumptions: one bidder on a bot, 1 gross miss in 100 bids, a 15% return for the insurer, before tax.", "foot", C["ink2"]))
+o.append(t(80, H - 40, "Figures from the analysis, on stated assumptions: one bidder on a bot, 1 gross miss in 100 bids, a 15% return for the insurer, before tax.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}
 .title{{font:700 50px Georgia,"Times New Roman",serif;fill:{C["ink"]}}}
