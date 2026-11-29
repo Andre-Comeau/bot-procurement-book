@@ -6,14 +6,15 @@ status: draft
 summary: >
   The book redescribes construction procurement as software: the design, the tender as the interface
   (API), and construction as the compilation. One interface means one builder answers for everything
-  behind it, usually with a surety behind the builder. But the interface is a stack of PDFs, called once
+  behind it, usually with a bonding company behind the builder. But the interface is a stack of PDFs, called once
   by each bidder, and AI is about to flood it with cheap bids.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [everyone, buyers, bidders, AI vendors, researchers]
 questions:
   - How is a construction tender like a software API?
   - Why does a single point of responsibility matter in construction?
   - What happens to public tenders when AI makes bidding cheap?
+  - Are construction tenders already machine-readable?
 related:
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: has-part}
@@ -21,6 +22,8 @@ related:
   - {id: bp-stakeholder-vendors, relation: has-part}
   - {id: bp-tender-template, relation: see-also}
   - {id: bp-future, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
 sources:
   - {title: "Bot Procurement (book in draft), chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02-the-tender-is-the-api/"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
@@ -51,6 +54,10 @@ Every other interface in the world is called thousands of times before anyone de
 ## The flood
 
 In February 2023 the science-fiction magazine Clarkesworld closed submissions. It had taken stories from anyone since 2006; when chatbots made a passable story free, people following "easy money" advice sent them in. By the twentieth of the month it had received about five hundred machine-written stories and about seven hundred real ones, and its editor could no longer sort the piles fast enough. The real writers lost their door with the fakes. A public tender is a bigger door, and the same crowd is on its way. How each party meets it: [buyers](bp-stakeholder-buyers.md), [bidders](bp-stakeholder-bidders.md), [vendors](bp-stakeholder-vendors.md).
+
+## How much of a tender a machine can already read
+
+A bot that bids on its own needs a tender it can read without guessing ([autonomous bidding](bp-autonomous-bidding.md)). The book argues that most of that work is done. A public road tender in North America already comes with a schedule of items: a standard item number for each line, tied to the owner's standard specifications, with the quantities set by the buyer. Germany, Austria and Switzerland exchange bills of quantities as standard files. What is still loose is the edge of the tender: special provisions, addenda and drawings sent as PDFs. Bringing that edge into the same structure is the step the standard asks of buyers ([the tender template](bp-tender-template.md)).
 
 ## Aside: four ways software handles a flooded interface
 

@@ -1,0 +1,82 @@
+---
+id: bp-tool-test
+title: "A test for AI construction estimating tools: measuring how far a pricing bot misses"
+type: proposal
+status: draft
+summary: >
+  The tool test is a proposal, the second of Bot Procurement's three standards: a public set of tenders a
+  pricing bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a
+  published miss rate with a tolerance around it. It has not been run. Its tolerance waits for evidence
+  from the project's own estimator, which would be only the first tool to sit it.
+updated: 2026-11-28
+audience: [AI vendors, bidders, buyers, insurers, standard writers]
+questions:
+  - Is there a standard test for how accurate AI construction estimating software is?
+  - How would you measure the accuracy of an AI bid pricing tool?
+  - Why can no estimate match the winning construction bid to within two or three percent?
+  - What are the four prices in the project's pricing model?
+related:
+  - {id: bp-reference-bot, relation: part-of}
+  - {id: bp-sign-off, relation: next}
+  - {id: bp-tender-template, relation: depends-on}
+  - {id: bp-estimate-accuracy, relation: see-also}
+  - {id: bp-existing-standards, relation: see-also}
+  - {id: bp-model, relation: see-also}
+  - {id: bp-margin-insurance, relation: supports}
+  - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-overview, relation: see-also}
+sources:
+  - {title: "AACE International, Recommended Practice 18R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
+  - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
+book: [09-the-protocol-that-follows.md, 07-building-an-estimator-in-public.md]
+terms: [Tool test, Reference bot, Estimator (the project's), Bid spread]
+---
+
+# A test for AI construction estimating tools: measuring how far a pricing bot misses
+
+> A proposal. The test has not been run, and no tool has sat it.
+
+## In short
+
+- **What it is:** the second of the book's three proposed standards. A public set of tenders the bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a published miss rate with a tolerance around it.
+- **Why it is needed:** software vendors publish no comparable accuracy figures, so a contractor, a buyer or an insurer has nothing to compare one pricing tool with another.
+- **Who sits it:** any vendor's bot. The project's own estimator would be only the first.
+- **What it does not have yet:** a tolerance. The book says that a tolerance written today would be a guess with a version number, so the standard is drafted now and its number is fixed when there is evidence.
+- **Who uses the result:** the person who signs for a bot's reading ([the sign-off](bp-sign-off.md)), and an insurer pricing cover for the bot's misses ([margin insurance](bp-margin-insurance.md)).
+
+## Why not "within two or three percent of the winning bid"
+
+No estimate can match the winning bid that closely, because bidders pricing the same drawings typically differ from each other by 5 to 8 percent. A test that asked a bot to hit the winning number would be asking it to predict which bidder happened to be hungriest that month.
+
+So the proposed test measures something a bot can be held to. The project's pricing model gives four prices for a job, not one:
+
+| Price | What it includes |
+|---|---|
+| Owner-operator floor | Every item at its lowest cost, with no payroll costs, coordination, overhead or profit |
+| Small-firm band | The floor plus the costs a small firm carries |
+| Middling-firm band | The costs a middling firm carries |
+| Large-firm band | The costs a large, integrated firm carries |
+
+A winning bid should sit above the band for a firm its size by about that firm's profit, which is a few percent. The test reports the share of contracts where it does.
+
+A winning bid below the floor gets a close look, but it counts against the model first. Unless the bid proves unsound or a deliberate loss, the model is taken to be wrong, and the contract becomes a lesson for the next version. The book calls the bands a rough proxy, since the gap between a band and a bid mixes margin with bidders reading the job differently. A true cost check waits for records from finished jobs.
+
+## A working cousin: how property assessors score their models
+
+Property assessors price every house in a district with a model, and their international association publishes how to score such a model against the sales that follow. It asks three questions, each with a published threshold: is the model right on the whole, how widely do its prices scatter, and does it price the expensive houses low? The book borrows the third question directly, because it would catch a bot that underprices the largest contracts.
+
+## Where the test would live
+
+The book does not propose a new institution. It names three existing homes ([existing standards](bp-existing-standards.md)):
+
+- **Cost engineering practice.** AACE International's estimate classes say how accurate an estimate can be expected to be at each stage of design. A new class beside them would measure a bot against the bids it is meant to check.
+- **Buying AI.** IEEE 3119, a standard on how a buyer procures AI, could gain a construction profile requiring that any bot a buyer relies on has passed the test.
+- **Construction procurement.** A new part of ISO 10845 would hold the public test set and the tolerance, reached through a national standards body.
+
+## What the test needs from the other two standards
+
+A test can only be rerun if someone recorded which version of the bot read which version of the documents, with what settings. So [a record of each reading](bp-reading-record.md) is a clause in the test. And a test means little if the documents can be read two ways, which is the case for [tenders written for machines](bp-tender-template.md).
+
+## Aside: why the test comes last of the three
+
+A court can work with the other two standards long before anyone agrees on a tolerance. The documents show what was asked, and the sign-off shows who relied on the answer and what they checked. The test, when it comes, adds the known error rate. The book's order is therefore the documents now, the sign-off as soon as anyone relies on a bot, and the test when there is evidence to set its number.

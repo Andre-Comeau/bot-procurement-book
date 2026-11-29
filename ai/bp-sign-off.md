@@ -23,6 +23,8 @@ related:
   - {id: bp-liability-gap, relation: answers}
   - {id: bp-stakeholder-lawyers, relation: see-also}
   - {id: bp-existing-standards, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-tool-test, relation: see-also}
 sources:
   - {title: "Bot Procurement (book in draft), chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement (book in draft), chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}

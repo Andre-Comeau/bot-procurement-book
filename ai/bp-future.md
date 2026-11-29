@@ -10,18 +10,21 @@ summary: >
   work once machines can read the documents. The end state is the jigbot, a robot a tradesperson sets
   up and teaches for the task at hand, which serves two goals at once: more autonomy for workers and more
   human attention for imagining what to build.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [everyone, researchers, field builders, trades]
 questions:
   - Where does Bot Procurement lead?
   - Will robots build from bot-readable construction documents?
   - What happens to construction workers if bots do the paperwork?
   - Who is liable when a robot builds a model's error?
+  - What is the long-term goal of Bot Procurement?
   - What is a jigbot?
 related:
   - {id: bp-two-names, relation: part-of}
   - {id: bp-stakeholder-trades, relation: see-also}
   - {id: bp-tender-as-interface, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement (book in draft), chapter 19, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/working/10-the-meta-goal/"}
   - {title: "Bot Procurement (book in draft), chapter 9, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09a-the-trades-who-holds-the-jig/"}
@@ -36,13 +39,14 @@ terms: [Bot Construction, Bot Procurement]
 ## In short
 
 - **The destination:** Bot Construction, the field. At its far end, robots on site take direction from other programs, from other robots and fleet agents as well as from a person with a controller.
+- **The nearer goal:** a bot that bids on its own, backed by a published test, a public reference price and cover for its errors. Today a named person signs every bid ([autonomous bidding](bp-autonomous-bidding.md)).
 - **The road:** pricing and checking tenders (Bot Procurement), then documents written for machines, then bot administration of changes, payments and records, then robots on site ([the field and the standard](bp-two-names.md)).
 - **The idea behind it:** building models are underused by people and ripe for bots as purely digital models; robot control can be an extension of the model. Both would spread faster if bots were common in construction and the information had common standards.
 - **Growing out of the trades:** the destination is written as growing out of the trades' own work, not against it ([stakeholders: the trades](bp-stakeholder-trades.md)).
 
 ## The open question: one door or many
 
-The project takes one interface, the tender, as given ([the tender as the interface](bp-tender-as-interface.md)). A general contractor already prices the work from trades' quotes. Once machines can read the documents, could a buyer reach the trades directly, and who would stand behind each piece and behind how the pieces fit? The book asks this as a question about the field, not as a plan to split anyone's margin. The evidence is mixed: New York has required separate trade contracts on public buildings for most of a century (the Wicks Law), and studies of its cost disagree.
+The project takes one interface, the tender, as given ([the tender as the interface](bp-tender-as-interface.md)). A general contractor already prices the work from trades' quotes. Once machines can read the documents, could a buyer reach the trades directly, and who would stand behind each piece and behind how the pieces fit? The book asks this as a question about the field, not as a plan to split anyone's margin. The evidence is mixed: New York has required separate trade contracts on many public buildings for more than a century (the Wicks Law), and studies of its cost disagree. It is one of six bigger ideas the book sets aside for now ([the ideas the project set aside](bp-set-aside-ideas.md)).
 
 ## The end state: the jigbot, and what it gives people
 

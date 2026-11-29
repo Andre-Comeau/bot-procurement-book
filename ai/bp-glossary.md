@@ -6,7 +6,7 @@ status: draft
 summary: >
   The terms used across the Bot Procurement modules, each with one meaning. Where a module uses one of
   these terms, it means what this glossary says. Bot Procurement itself is a proposal; its test has not been run.
-updated: 2026-11-25
+updated: 2026-11-28
 audience: [everyone]
 questions:
   - What does a term used in Bot Procurement mean?
@@ -57,7 +57,7 @@ The test a public buyer applies to a price it cannot get from competition, such 
 The price a buyer's own engineers put on the work before the tender, used to judge the bids.
 
 ### Estimator (the project's) {#estimator}
-A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. It is in development. Its early versions were checked on public Texas highway bids (see BP-CLAIM-005).
+A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. It is in development. Its early versions were checked on public Texas highway bids, and the prototype leans low by design.
 
 ### Fair and Reasonable Evaluator {#evaluator}
 A checking bot the project plans to build on the estimator, which will price each line of a change, compare it with what the market has paid, flag lines that are unusually high or low, and draft the fair-and-reasonable memo for a named person to decide and sign.
@@ -66,7 +66,7 @@ A checking bot the project plans to build on the estimator, which will price eac
 What a pricing bot's number is until its error is small enough and well enough known to stand on its own: a check beside the engineer's estimate and the reviewer's judgment, not a replacement for them.
 
 ### Keyholder {#keyholder}
-The named person who reviews a bot's draft, adjusts the flagged lines, decides and signs, with a reason. A flag is sent to a keyholder; a bot does not sign.
+The named person who reviews a bot's draft, adjusts the flagged lines, decides and signs, with a reason. A flag is sent to a keyholder; a bot does not sign. The book treats the signature as today's step: the long-term goal is a bot that can bid on its own, with the keyholder free to sign but not obliged to check every line.
 
 ### Flag {#flag}
 A written note from a bot that a price, an item or a document needs a person's decision, sent to someone whose job it is to act on it. The book's rule of thumb: a flag without an owner is a flag nobody reads.
@@ -110,7 +110,7 @@ A proposed buyer-side bot that collects bidders' questions during a tender, whet
 The book's base case for who carries the risk of relying on a reference bot: the buyer stands behind the reference price itself, under a rule fixed before the bids open, with third-party insurance for the smaller buyers and bidders it would not cover. A proposal.
 
 ### Margin insurance {#margin-insurance}
-A proposed insurance product for bidders who rely on an estimating bot: it pays when the bot's bids keep falling short of a target margin across many tenders, measured against costs the bidder declared on bid day, not when one job loses money. No insurer offers it.
+A proposed insurance product for bidders who rely on an estimating bot: it pays when the bot's bids keep falling short of a target margin across many tenders, measured against costs the bidder declared on bid day, not when one job loses money. In full, margin insurance for construction bids; it is modelled on the US crop program Margin Protection. No insurer offers it.
 
 ### Patent and latent errors {#patent-latent}
 Errors in tender documents that a careful bidder should see (patent) and those it could not reasonably find (latent). Tender law treats them differently, and a reference bot would sharpen the line between them.

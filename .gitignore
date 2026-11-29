@@ -40,3 +40,12 @@ private/
 
 # Intermediate page written when rebuilding the hex map figure
 images/*.html
+
+# AI edition: files written by tools/build_ai.py (the site build makes them in its own copy)
+ai/INDEX.md
+ai/INDEX.json
+ai/FAQ.md
+ai/SOURCES.md
+ai/llms.txt
+ai/llms-full.txt
+ai/modules.jsonl

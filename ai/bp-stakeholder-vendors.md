@@ -7,9 +7,9 @@ summary: >
   Construction software vendors are building AI that reads drawings, counts quantities and drafts
   estimates, but none publishes how far its prices miss, and their terms leave AI errors with the
   user. A published check, a proposal, would give them a target to build to, a source of demand from
-  users who must show a surety or owner their numbers were checked, and protection from general-
+  users who must show a bonding company or owner their numbers were checked, and protection from general-
   purpose models.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [AI vendors, software vendors, bidders]
 questions:
   - Do construction software vendors publish how accurate their AI estimates are?
@@ -20,6 +20,7 @@ related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
 sources:
   - {title: "Bot Procurement (book in draft), chapter 11, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02d-the-vendors/"}
 book: [02d-the-vendors.md]
@@ -43,6 +44,11 @@ allow_words: [certified]
 1. **A target to build to.** A strict, public format lets a new tool compete on equal terms; a published check does the same for a bot.
 2. **Demand.** Each tool sold creates a user who relies on numbers under terms that leave the risk with them, and who will want a check they can show a bonding company or owner. Email authentication is the precedent: when the big mail providers required it, about two million domains adopted the standard in a year.
 3. **Protection from general models.** Insurance on outputs, and the ability to use numbers without being solely responsible for them, would favour tools that pass a published check ([margin insurance](bp-margin-insurance.md)).
+4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. On the project's model the cover costs less sold this way: about 0.11 percent of the contract against about 0.15 percent through a broker, which is $8,800 against $12,000 on an $8 million contract.
+
+## The objection vendors raise
+
+Some vendors hold that a tool right nine times in ten is good enough, as long as a person checks the tenth, and that a bot bidding on its own is hype. The book answers that the person's check is the estimating cost the bot was meant to cut ([autonomous bidding](bp-autonomous-bidding.md)).
 
 ## Aside: the data was the moat
 

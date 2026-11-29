@@ -20,6 +20,7 @@ related:
   - {id: bp-change-pricing-problem, relation: see-also}
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-tender-template, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement (book in draft), chapter 4, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/working/03-how-a-price-is-judged-today/"}
   - {title: "Bolotnyy and Vasserman, Econometrica, 2023 (model of 440 Massachusetts bridge projects, 1998 to 2015)"}

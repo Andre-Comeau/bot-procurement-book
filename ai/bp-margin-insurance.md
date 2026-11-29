@@ -8,13 +8,15 @@ summary: >
   bot's bids keep falling short of a target margin across many completed contracts, measured against
   costs the bidder declared on bid day, not when one job loses money. It is a proposal; no insurer
   offers it, and a draft term sheet exists for an underwriter to mark up.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [insurers, AI vendors, bidders, sureties]
 questions:
   - Can you insure an AI construction estimating tool?
   - Why not insure a low bid directly?
   - What is the insurable event for a pricing bot?
   - How would margin insurance stop a bidder inflating costs?
+  - What would insurance against AI bid pricing errors cost a contractor?
+  - Which contractors would buy insurance against AI pricing errors?
 related:
   - {id: bp-buyer-as-insurer, relation: contrasts}
   - {id: bp-stakeholder-insurers, relation: part-of}
@@ -24,10 +26,19 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-stakeholder-vendors, relation: see-also}
   - {id: bp-sureties, relation: contrasts}
+  - {id: bp-liability-gap, relation: see-also}
+  - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-tool-test, relation: see-also}
+  - {id: bp-faq-answers, relation: see-also}
+  - {id: bp-overview, relation: see-also}
 sources:
-  - {title: "USDA Risk Management Agency, Margin Protection insurance", url: "https://www.rma.usda.gov/en/Policy-and-Procedure/Insurance-Plans/Margin-Protection"}
-  - {title: "Bot Procurement (book in draft), chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
-  - {title: "Bot Procurement (book in draft), appendix E, 'A draft term sheet for a pilot policy'", url: "https://books.andrecomeau.xyz/bot-procurement/working/app-e-pilot-term-sheet/"}
+  - {title: "Kenneth J. Arrow, 'Uncertainty and the Welfare Economics of Medical Care', American Economic Review 53, no. 5 (1963): 941-973"}
+  - {title: "Jan Mossin, 'Aspects of Rational Insurance Purchasing', Journal of Political Economy 76, no. 4 (1968): 553-568"}
+  - {title: "David Mayers and Clifford W. Smith, Jr., 'On the Corporate Demand for Insurance', Journal of Business 55, no. 2 (1982): 281-296"}
+  - {title: "Isaac Ehrlich and Gary S. Becker, 'Market Insurance, Self-Insurance, and Self-Protection', Journal of Political Economy 80, no. 4 (1972): 623-648"}
+  - {title: "E. C. Capen, R. V. Clapp and W. M. Campbell, 'Competitive Bidding in High-Risk Situations', Journal of Petroleum Technology 23, no. 6 (1971): 641-653"}
+  - {title: "Douglas Dyer and John H. Kagel, 'Bidding in Common Value Auctions: How the Commercial Construction Industry Corrects for the Winner's Curse', Management Science 42, no. 10 (1996): 1463-1475", url: "https://doi.org/10.1287/mnsc.42.10.1463"}
 book: [06e-the-underwriters-chapter.md, app-e-pilot-term-sheet.md]
 terms: [Margin insurance]
 ---
@@ -38,11 +49,60 @@ terms: [Margin insurance]
 
 ## In short
 
-- **The model it follows:** crop margin insurance, such as the US Department of Agriculture's Margin Protection plan. It pays when an area's average margin (revenue less set input costs) falls below a trigger, so one farmer's own costs cannot drive a claim. This design does the same for construction bids: an average across contracts, measured against costs declared on bid day.
+- **The model it follows:** crop margin insurance, such as the Margin Protection plan of the US Department of Agriculture. It pays when an area's average margin (revenue less set input costs) falls below a trigger, so one farmer's own costs cannot drive a claim. This design does the same for construction bids: an average across contracts, measured against costs declared on bid day.
 - **Why not insure the low bid:** the bidder controls costs and could make every line pay out; a clever bot may bid low on purpose when the firm can still profit; and every winning low bid makes the bidder's finances worse before data arrives.
 - **The insurable event:** a shortfall in margin, measured against a cost model built from costs the bidder declared in the estimate file on bid day (owned equipment, crew rates, a nearby yard).
 - **The trigger:** the average margin across the covered, completed contracts falls more than a set number of points below the target. One losing job does not trigger anything.
-- **Guards:** costs on site never enter the claim, so inflating them gains nothing; a false declaration voids cover; the insurer keeps a right to audit, as bonding companies do; the bidder carries a share of any shortfall.
+- **The bidder keeps the small misses.** In the project's model the bidder carries the first 5 percent of any miss and the cover pays 80 percent of the rest.
+- **What it might cost:** in the project's model, about 0.15 percent of the contract when sold on its own ($12,000 on an $8 million job) and about 0.11 percent when sold by the software vendor with its bot ($8,800 on the same job). These are the model's figures, not an insurer's quote.
+- **Guards:** costs on site never enter the claim, so inflating them gains nothing; a false declaration voids cover; the insurer keeps a right to audit, as bonding companies do; a bid sent in below the reference standard's range is not covered.
+
+## The model it follows: crop margin insurance
+
+The US Department of Agriculture's Margin Protection plan insures a farm's operating margin, which is revenue less input costs, and it measures that margin across a county, not on the one farm. A farm can lose money and receive nothing, and the reverse. That is the feature this proposal borrows: the claim turns on an average that no single insured party controls.
+
+{{cite: insurance-area-margin}}
+
+The proposal is not crop insurance. It is called margin insurance for construction bids because it works the same way: a margin, an average, and costs fixed in advance.
+
+## Who would buy it
+
+The project's model tries the cover on two Texas highway bidders. Both price with a bot that typically misses by 6 percent, both check every price before it goes out, and both keep the first 5 percent of any miss, with the cover paying 80 percent of the rest.
+
+| Bidder | Bids a year | Typical job | Wins a year | Earns a year |
+|---|---|---|---|---|
+| Medium | 31 | About $8 million | About 5 | About $2 million |
+| Small | 12 | About $1.5 million | About 2 | About $125,000 |
+
+The model gives two prices, each the lowest an insurer could charge and still earn a fair return.
+
+| How the cover is sold | Price, as a share of the contract | On an $8 million job | On a $1.5 million job |
+|---|---|---|---|
+| On its own, through a broker | About 0.15 percent | $12,000 | $2,250 |
+| By the software vendor with its bot, with claims handled automatically and a yearly cap on what the insurer pays | About 0.11 percent | $8,800 | $1,650 |
+
+What the cover is worth to a bidder depends on how much a bad year would hurt it, which comes down mostly to its capital.
+
+| Bidder's capital | Cover sold on its own | Cover sold by the software vendor |
+|---|---|---|
+| Thin | Buys | Buys |
+| Typical | The small bidder buys; the medium bidder does not | Buys |
+| Deep | Does not buy | Only just |
+
+So the cover sells to any firm with thin capital, and through the vendor to most firms. It rarely sells on its own to a firm with deep pockets. These are the project's own model figures, on assumptions that a real bidder's books would replace. The 6 percent miss is an assumption for the pilot, not a measured result.
+
+## What economists already know about buying insurance
+
+Insurance against a bad price is new. The economics of buying insurance is not, and the book carries four old results over.
+
+- **Keep the small losses.** A policy always costs more than the losses it expects to pay, because the insurer has staff, brokers and capital to pay for. In the 1960s Kenneth Arrow and Jan Mossin showed that a sensible buyer therefore keeps the small losses and insures only the large ones. For a bidder, that means a policy that pays only once a miss is large.
+- **Large firms need it less.** In 1982 David Mayers and Clifford Smith found that large, diversified companies gain less from insurance, because they can absorb a loss that would sink a smaller firm. The cover is most useful to small bidders, and to whoever has the most jobs to spread it over, which is the software vendor.
+- **Prevention is often worth more.** In 1972 Isaac Ehrlich and Gary Becker separated insurance, which moves a loss to someone else, from self-protection, which makes the loss less likely. Checking a bot's price against the lowest prices paid in recent years, and against the standard, before the bid goes in, is self-protection. In the project's model those checks do more for a bidder than any policy, and leave a remainder small enough to insure cheaply.
+- **The winner's curse.** In 1971 Ed Capen and two colleagues at Atlantic Richfield worked out why the oil leases their company won kept disappointing: the winning bid tended to be the one whose estimate was most wrong. Douglas Dyer and John Kagel later showed how construction firms learn to live with it. A bot that errs the same way for every client brings the curse back, because its mistakes no longer cancel out across the bidders.
+
+## "Right nine times in ten is good enough"
+
+A common view in the software market is that nobody needs this cover: a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut, so the hours saved are spent again on checking. And checkers miss things too, more so when every firm runs similar models and the misses line up across bids. Those two costs are what insurance prices. Paying for them is what lets the person stop checking every line.
 
 ## The draft term sheet (Appendix E, placeholders in brackets)
 
@@ -53,8 +113,7 @@ terms: [Margin insurance]
 | Trigger | Average margin on completed covered contracts more than [x] points below target |
 | Measurement | Contracts followed to completion, up to [n] months after the policy period |
 | Payment | [y] percent of the shortfall below the trigger; the bidder carries the rest |
-| Premium | [p] percent of the contract price on each contract won, paid at award like a bond premium; the book's model puts the lowest fair price at about 0.11 to 0.15 percent ($8,800 to $12,000 on an $8 million contract) |
-| Limits | [$] per contract; total no more than [n] times the premiums paid in the policy period |
+| Limits | [$] per contract; total no more than [n] times the premium |
 | Key conditions | Bid and estimate file fixed and time-stamped before close; the bot's price within the range set by the reference standard, the range in force on bid day governing; a bid sent in below the range is not covered, because the bidder could run the public standard and see the gap before closing |
 
 The project does not sell insurance and has no stake in the terms an insurer chooses.
@@ -66,6 +125,10 @@ The project does not sell insurance and has no stake in the terms an insurer cho
 3. How should the tails be covered: capped, leaving vendor and client exposed, or priced in, making deals harder to close?
 4. Would a shared reference standard lower premiums, by giving every product the same baseline to be measured against?
 
-## Aside: the winner's curse
+## Aside: why margin across many jobs is the unit
 
 In a reverse auction the winning bid is often the one that most underestimated the cost. A bot that is right on average still wins disproportionately the jobs it got wrong. Unlike poker, the loss can exceed the stake. This is why margin, measured across many jobs, is the right unit, and why a bidder's market-tracking score alone does not tell an insurer what it needs.
+
+## Aside: why a bid below the standard's range is not covered
+
+The reference standard is public, so a bidder can run it before the tender closes and see a claim coming. Without the rule, a bidder could bid below the standard on purpose to win the job and leave the insurer to pay for the gap. A bidder who prices below the range is free to do so, but that bid is not covered. The range in force on bid day governs, even if the standard changes later.
