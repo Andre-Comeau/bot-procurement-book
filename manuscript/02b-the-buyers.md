@@ -16,7 +16,7 @@ The fifth buyer is the one from chapter 4 who buys on someone else's behalf. The
 
 ## What they need
 
-The public buyers need to handle volume without hiring. In the public sector, the need to prevent nepotism and bid-fixing, while offering the opportunity to bid to the widest possible array of the population, is served by the increased number of bidders. But increasing staffing for human review may prove to be politically sensitive, and chapter 1 gave the question the public would rightfully ask.
+The public buyers need to handle volume without hiring. Chapter 1 gave the reason: more bidders are what the public wants, and more staff to read their bids is a hard thing to ask for.
 
 They need decisions that survive a challenge, and the law of protests shows why the flood makes that harder. In the United States, a protester that shows two proposals were substantively indistinguishable but scored differently can win, and a single inconsistency between two evaluations has been enough to sustain a protest. The more alike the proposals, the more every small difference in scoring matters, and AI makes proposals alike. A need to validate the claims made by polished language would need a standard approach, or else bidders would argue that the wording of their submission should have given them the same technical scores as the winner's. AI may be even more essential as a back-checker of claims than as a writer of them.
 
