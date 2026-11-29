@@ -1,5 +1,5 @@
-"""What a premium pays for: the chapter 3 figure (figures from the project's insurance model,
-research files combined-check, 24 Nov 2026: medium bidder, typical bot checked at a 15% range edge,
+"""What a premium pays for: the chapter 3 figure (figures from the project's insurance business analysis:
+medium bidder, typical bot checked at a 15% range edge,
 bidder keeps 5%, cover pays 80%; sold on its own about $12,000 of which about $6,600 is expected
 payouts; through the vendor about $8,800, with a yearly cap that trims payouts by about 1.5%).
 Usage: python images/premium_build_up.py images/premium-build-up  (writes .svg and .html)

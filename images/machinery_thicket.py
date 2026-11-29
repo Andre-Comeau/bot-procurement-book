@@ -1,13 +1,13 @@
-"""The machinery as a thicket (home page figure), redrawn in the book's palette on 18 November 2026.
+"""The machinery as a thicket (home page figure), redrawn in the book's palette.
 
-images/machinery-thicket.svg is the drawing (the thicket from the October pitch page, badges removed,
+images/machinery-thicket.svg is the drawing (the thicket from the earlier pitch page, badges removed,
 bot monitoring renamed bot admin). This script restyles it to match the book's other figures
-(delivery_methods_2x2.py, project_hex_map.py): canvas ground, Instrument Serif names, Outfit tags,
+(such as delivery_methods_2x2.py): canvas ground, Instrument Serif names, Outfit tags,
 solid fills darkened toward the lead colour, hatched fog for the far worlds, and a title block.
 
 Usage: python images/machinery_thicket.py images/machinery-thicket
   writes images/machinery-thicket-book.svg and an .html beside it; then
-  node images/project_hex_map_render.js "$PWD/images/machinery-thicket-book.html" images/machinery-thicket.png 1400 1360
+  node images/render_html.js "$PWD/images/machinery-thicket-book.html" images/machinery-thicket.png 1400 1360
 """
 import re
 import sys

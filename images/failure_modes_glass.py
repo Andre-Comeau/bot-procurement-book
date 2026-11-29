@@ -1,7 +1,7 @@
 """Failure-modes 2x2 as a stained-glass window (PI brand kit colours, no PI marks).
 
 Usage: python images/failure_modes_glass.py images/failure-modes-glass
-Then: node images/project_hex_map_render.js "$PWD/images/failure-modes-glass.html" images/failure-modes-glass.png 1600 1940
+Then: node images/render_html.js "$PWD/images/failure-modes-glass.html" images/failure-modes-glass.png 1600 1940
 """
 import sys, html, random, math
 

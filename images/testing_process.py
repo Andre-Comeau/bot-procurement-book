@@ -8,7 +8,7 @@ loop, a padlock) and a pale panel with the stage's name, its contracts, what hap
 researchers' term (training, validation, test data). All wording is a draft.
 
 Usage: python images/testing_process.py images/testing-process
-Then: node images/project_hex_map_render.js "$PWD/images/testing-process.html" images/testing-process.png 1700 1250
+Then: node images/render_html.js "$PWD/images/testing-process.html" images/testing-process.png 1700 1250
 """
 import sys, html, random, math
 
