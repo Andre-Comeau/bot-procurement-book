@@ -8,7 +8,7 @@ summary: >
   terms cap their liability and make checking the user's job, insurers are adding exclusions for
   generative AI, and the bot holds no assets. Without a measure of what a reasonable bot would have read,
   courts and insurers have nothing to compare a bot's reading with.
-updated: 2026-11-28
+updated: 2026-11-29
 audience: [lawyers, buyers, bidders, insurers, vendors]
 questions:
   - Who is liable when an AI estimate for a construction bid is wrong?
@@ -75,6 +75,8 @@ A bidder that loses money this way has few routes to recover it from the bot's m
 
 The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associates* ([1993] 3 SCR 206) that the engineering firm that prepared tender documents could be liable to a bidder who relied on them. An Ontario court put it as: a bidder "is entitled and expected to rely on the tender documents as conveying the best information the engineer can give" (*Cardinal Construction v Brockville*, 1984). The law also separates errors a careful bidder should have seen (patent) from those it could not reasonably find (latent).
 
+{{cite: liability-designer-answers-to-bidder}}
+
 ### Following a standard (Canada)
 
 Meeting a published standard is evidence of reasonable care, not automatically a complete defence. The Supreme Court of Canada held in *Ryan v Victoria (City)* (1999) that following a statutory standard does not displace the common-law duty to act reasonably, though in some circumstances it fully satisfies it.
@@ -95,7 +97,11 @@ Common-law systems resolve most disputes about conduct by asking what a reasonab
 
 If a bot could be sued as itself, nobody else would have to answer for it. The book sets the idea aside, for now, for one reason: the empty wallet. A judgment against a person who owns nothing is a piece of paper, and a bot would need assets, an insurer and an address where a claim can be served. That is a company with a bot inside it.
 
-The idea has been tried in argument. In 2017 the European Parliament invited the European Commission to consider a status of "electronic persons" for the most autonomous robots; experts answered with an open letter against it, and the idea went no further. In *Moffatt v Air Canada* (2024), a British Columbia tribunal dealt with an airline whose website chatbot had given a customer wrong information. The tribunal said the airline was in effect treating the chatbot as a separate legal entity, and held the airline responsible.
+The idea has been tried in argument. In 2017 the European Parliament invited the European Commission to consider a status of "electronic persons" for the most autonomous robots; experts answered with an open letter against it, and the idea went no further.
+
+{{cite: liability-electronic-persons}}
+
+In *Moffatt v Air Canada* (2024), a British Columbia tribunal dealt with an airline whose website chatbot had given a customer wrong information. The tribunal said the airline was in effect treating the chatbot as a separate legal entity, and held the airline responsible.
 
 {{cite: liability-chatbot-not-separate}}
 

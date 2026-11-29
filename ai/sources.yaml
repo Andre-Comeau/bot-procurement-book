@@ -76,6 +76,40 @@ sources:
     year: 2024
     url: https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do
     kind: reserved
+  far-52-211-18:
+    title: "Federal Acquisition Regulation 52.211-18, Variation in Estimated Quantity (April 1984)"
+    short: "FAR 52.211-18"
+    by: United States government
+    url: https://www.acquisition.gov/far/52.211-18
+    kind: us-federal
+  edgeworth:
+    title: "Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd., [1993] 3 S.C.R. 206"
+    short: "Edgeworth"
+    by: Supreme Court of Canada
+    year: 1993
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/1046/index.do
+    kind: ca-federal
+  ep-robotics-2017:
+    title: "European Parliament resolution of 16 February 2017 with recommendations to the Commission on Civil Law Rules on Robotics (2015/2103(INL))"
+    short: "European Parliament"
+    by: European Parliament
+    year: 2017
+    url: https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html
+    kind: reserved
+  crs-sba-surety:
+    title: "SBA Surety Bond Guarantee Program, report R42037, updated 18 July 2025"
+    short: "Congressional Research Service"
+    by: Congressional Research Service
+    year: 2025
+    url: https://www.everycrsreport.com/reports/R42037.html
+    kind: us-federal
+  sba-surety-fy2025:
+    title: "Growth in Demand for Manufacturing Drives Record Surety Bond Guarantees in FY25, news release 26-20"
+    short: "Small Business Administration"
+    by: US Small Business Administration
+    year: 2026
+    url: https://legacy.sba.gov/article/2026/01/13/growth-demand-manufacturing-drives-record-surety-bond-guarantees-fy25
+    kind: us-federal
 
 cites:
   lawyers-officer-decided:
@@ -123,3 +157,33 @@ cites:
     quote: "the chatbot is a separate legal entity that is responsible for its own actions"
     says: "These are the tribunal's words for what Air Canada's argument amounted to. The tribunal called it a remarkable submission and held the airline responsible for everything on its website, chatbot included."
     read: 2026-11-28
+  buyer-quantity-reset:
+    source: far-52-211-18
+    pin: "the clause, first sentence"
+    quote: "If the quantity of a unit-priced item in this contract is an estimated quantity and the actual quantity of the unit-priced item varies more than 15 percent above or below the estimated quantity, an equitable adjustment in the contract price shall be made upon demand of either party."
+    says: "The next sentence of the clause bases the adjustment on the change in costs caused by the variation beyond 15 percent, which is why the reset is settled from costs."
+    read: 2026-11-29
+  liability-designer-answers-to-bidder:
+    source: edgeworth
+    pin: "reasons of McLachlin J. for the majority"
+    quote: "In the scheme of things, it makes good practical and economic sense to place the responsibility for the adequacy of the design on the shoulders of the designing engineering firm, assuming reasonable reliance and barring disclaimers."
+    says: "The court let the contractor's claim go ahead against the engineering firm, and dismissed it against the individual engineers who had sealed the drawings."
+    read: 2026-11-29
+  liability-electronic-persons:
+    source: ep-robotics-2017
+    pin: "paragraph 59(f)"
+    quote: "the status of electronic persons responsible for making good any damage they may cause"
+    says: "This is one of six options the Parliament asked the Commission to explore. The first on the same list, at paragraph 59(a), is compulsory insurance for some kinds of robot."
+    read: 2026-11-29
+  sureties-sba-terms:
+    source: crs-sba-surety
+    pin: "Summary"
+    quote: "The program guarantees individual contracts of up to $9 million, and up to $14 million for federal contracts if a federal contracting officer certifies that such a guarantee is necessary. The SBA's guarantee currently ranges from 80% to 90% of the surety's loss if a default occurs."
+    says: "The same report gives fiscal 2024 as 11,092 bid and final bonds with a total contract value of $9.21 billion."
+    read: 2026-11-29
+  sureties-sba-fy2025:
+    source: sba-surety-fy2025
+    pin: "first paragraph"
+    quote: "Today, the U.S. Small Business Administration (SBA) announced that its Surety Bond Guarantee (SBG) Program delivered record results in fiscal year (FY) 2025 with $10.6 billion in guarantees, marking the strongest year in the program’s history."
+    says: "The release goes on to say the program supported more than 2,200 small businesses in that year."
+    read: 2026-11-29
