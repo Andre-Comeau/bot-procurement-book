@@ -77,6 +77,8 @@ The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associa
 
 {{cite: liability-designer-answers-to-bidder}}
 
+{{cite: liability-bidder-relies-on-documents}}
+
 ### Following a standard (Canada)
 
 Meeting a published standard is evidence of reasonable care, not automatically a complete defence. The Supreme Court of Canada held in *Ryan v Victoria (City)* (1999) that following a statutory standard does not displace the common-law duty to act reasonably, though in some circumstances it fully satisfies it.
