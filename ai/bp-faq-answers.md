@@ -112,7 +112,7 @@ In the base case the buyer runs the published bot, publishes its number, and car
 A proposed policy that would pay part of the shortfall when the average margin across a bidder's covered contracts falls below its target, so one losing job does not trigger it. No insurer offers it yet. See [margin insurance](bp-margin-insurance.md).
 
 **Who would buy margin insurance for construction bids?**
-On the project's own model, firms with thin capital, and most firms if the software vendor sells the cover with its bot. The model's lowest workable prices are about 0.15 percent of the contract sold on its own ($12,000 on an $8 million contract) and about 0.11 percent sold by the vendor ($8,800). A firm with deep pockets rarely buys it on its own. These are model figures, not quotes. See [margin insurance](bp-margin-insurance.md).
+In the project's insurance business analysis, firms with thin capital, and most firms if the software vendor sells the cover with its bot. The analysis's lowest workable prices are about 0.15 percent of the contract sold on its own ($12,000 on an $8 million contract) and about 0.11 percent sold by the vendor ($8,800). A firm with deep pockets rarely buys it on its own. These are the analysis's figures, not quotes. See [margin insurance](bp-margin-insurance.md).
 
 **Has any court looked at AI in a public tender?**
 Yes, once so far. In Trax v. United States (2026) a losing bidder challenged a US Army award; the court ordered the agency's AI evaluations into the record and let the award stand. See [the Trax case](bp-trax-case.md).

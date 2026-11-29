@@ -59,7 +59,7 @@ So the proposed test measures something a bot can be held to. The project's pric
 
 A winning bid should sit above the band for a firm its size by about that firm's profit, which is a few percent. The test reports the share of contracts where it does.
 
-A winning bid below the floor gets a close look, but it counts against the model first. Unless the bid proves unsound or a deliberate loss, the model is taken to be wrong, and the contract becomes a lesson for the next version. The book calls the bands a rough proxy, since the gap between a band and a bid mixes margin with bidders reading the job differently. A true cost check waits for records from finished jobs.
+A winning bid below the floor gets a close look, but it counts against the Model first. Unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong, and the contract becomes a lesson for the next version. The book calls the bands a rough proxy, since the gap between a band and a bid mixes margin with bidders reading the job differently. A true cost check waits for records from finished jobs.
 
 ## A working cousin: how property assessors score their models
 

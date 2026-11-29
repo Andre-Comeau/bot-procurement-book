@@ -44,7 +44,7 @@ allow_words: [certified]
 1. **A target to build to.** A strict, public format lets a new tool compete on equal terms; a published check does the same for a bot.
 2. **Demand.** Each tool sold creates a user who relies on numbers under terms that leave the risk with them, and who will want a check they can show a bonding company or owner. Email authentication is the precedent: when the big mail providers required it, about two million domains adopted the standard in a year.
 3. **Protection from general models.** Insurance on outputs, and the ability to use numbers without being solely responsible for them, would favour tools that pass a published check ([margin insurance](bp-margin-insurance.md)).
-4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. On the project's model the cover costs less sold this way: about 0.11 percent of the contract against about 0.15 percent through a broker, which is $8,800 against $12,000 on an $8 million contract.
+4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. In the project's insurance business analysis the cover costs less sold this way: about 0.11 percent of the contract against about 0.15 percent through a broker, which is $8,800 against $12,000 on an $8 million contract.
 
 ## The objection vendors raise
 

@@ -104,7 +104,7 @@
 
 **Three standards.** The book's proposal for the documents a bot reads (the template), the test a pricing bot sits (the tool test) and the person who signs for what it found (the sign-off) (chapter 17).
 
-**Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. It scores a bot against the model's four prices, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
+**Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. It scores a bot against the Model's four prices, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
 
 **Winner's curse.** In a tender the winning bid tends to be the one whose estimate was most wrong, so a bidder that is right on average still loses on the jobs it wins (chapters 3 and 8).
 

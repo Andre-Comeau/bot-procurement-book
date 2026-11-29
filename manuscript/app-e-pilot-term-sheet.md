@@ -14,7 +14,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 
 **Payment:** [y] percent of the shortfall below the trigger. The bidder carries the rest of the shortfall.
 
-**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's model puts the lowest fair price at about 0.11 to 0.15 percent: $8,800 to $12,000 on an $8 million contract (chapter 3).
+**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's insurance business analysis puts the lowest fair price at about 0.11 to 0.15 percent: $8,800 to $12,000 on an $8 million contract (chapter 3).
 
 **Limits:** [$] per contract, and a total of no more than [number] times the premiums paid in the policy period.
 
@@ -32,7 +32,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 
 **Exclusions:** [to be set by the insurer, for example changes in scope after award, events covered by other insurance, and bids altered after the bot prepared them].
 
-**Suggested starting values.** These are the project's suggestions, not terms, taken from its insurance model (chapter 3). The model measured each job's miss on its own, while this sheet pays on an average across jobs, so an underwriter would need to convert them.
+**Suggested starting values.** These are the project's suggestions, not terms, taken from its insurance business analysis (chapter 3). The analysis measured each job's miss on its own, while this sheet pays on an average across jobs, so an underwriter would need to convert them.
 
 | Blank | Suggested value | Where it comes from |
 |---|---|---|
