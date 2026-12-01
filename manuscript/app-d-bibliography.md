@@ -246,6 +246,8 @@ Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, wide
 
 *Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993). Supreme Court of the United States. (Reliability of expert evidence, including a known error rate; chapters 17 and 17a.)
 
+*Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd.*, [1993] 3 S.C.R. 206. Supreme Court of Canada. (The engineering firm behind a tender's documents can answer to a bidder who relied on them; chapter 10.)
+
 *Everalbum, Inc., In the Matter of*. US Federal Trade Commission, File No. 192-3172, decision and order, 2021. (Deletion of models built on improperly collected data; chapter 19.)
 
 *Kurbo, Inc. and WW International, Inc., United States v.* US District Court, Northern District of California, stipulated order, 2022. (The same remedy; chapter 19.)
@@ -260,7 +262,7 @@ Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, wide
 
 *R. v. Mohan*, [1994] 2 S.C.R. 9. Supreme Court of Canada. (Admissibility of expert evidence; chapters 17 and 17a.)
 
-*R. v. Ron Engineering & Construction (Eastern) Ltd.*, [1981] 1 S.C.R. 111. Supreme Court of Canada. (A bid, once opened, binds the bidder; chapters 12, 15 and 18.)
+*R. v. Ron Engineering & Construction (Eastern) Ltd.*, [1981] 1 S.C.R. 111. Supreme Court of Canada. (A bid, once opened, binds the bidder; chapter 12.)
 
 *Ryan v. Victoria (City)*, [1999] 1 S.C.R. 201. Supreme Court of Canada. (Following a standard is evidence of reasonable care, not a complete defence; chapter 12.)
 
