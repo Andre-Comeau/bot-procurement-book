@@ -252,6 +252,8 @@ Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, wide
 
 *M.J.B. Enterprises Ltd. v. Defence Construction (1951) Ltd.*, [1999] 1 S.C.R. 619. Supreme Court of Canada. (The tender contract, Contract A; chapter 15.)
 
+*Moffatt v. Air Canada*, 2024 BCCRT 149. British Columbia Civil Resolution Tribunal, paragraph 27. https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do. (A company answers for its chatbot; chapter 6.)
+
 *Office Design Group v. United States*, 951 F.3d 1366 (Fed. Cir. 2020). US Court of Appeals for the Federal Circuit. (Unequal scoring of indistinguishable proposals; chapter 7.)
 
 *Quoine Pte Ltd v. B2C2 Ltd*, [2020] SGCA(I) 2. Court of Appeal of Singapore. (Trades made by algorithms stand despite a glitch; knowledge judged by the programmer's mind; chapter 12.)
