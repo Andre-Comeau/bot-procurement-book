@@ -73,9 +73,11 @@ A bidder that loses money this way has few routes to recover it from the bot's m
 
 ### Buyers and designers (Canada)
 
-The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associates* ([1993] 3 SCR 206) that the engineering firm that prepared tender documents could be liable to a bidder who relied on them. An Ontario court put it as: a bidder "is entitled and expected to rely on the tender documents as conveying the best information the engineer can give" (*Cardinal Construction v Brockville*, 1984). The law also separates errors a careful bidder should have seen (patent) from those it could not reasonably find (latent).
+The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associates* ([1993] 3 SCR 206) that the engineering firm that prepared tender documents could be liable to a bidder who relied on them. An Ontario court put it as: a bidder "is entitled and expected to rely on the tender documents", as the best information the engineer can give (*Cardinal Construction v Brockville*, 1984). The law also separates errors a careful bidder should have seen (patent) from those it could not reasonably find (latent).
 
 {{cite: liability-designer-answers-to-bidder}}
+
+{{cite: liability-bidder-relies-on-documents}}
 
 ### Following a standard (Canada)
 

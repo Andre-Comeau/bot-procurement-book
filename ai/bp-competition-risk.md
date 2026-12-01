@@ -50,6 +50,8 @@ From the project's working draft (not public): no release of any output to bidde
 
 The Oklahoma result is easy to overstate. Average bids fell and tightened; the winning bid did not move significantly. A later experiment (Oo, 2017) found lower, tighter bids but no clearly lower winning bid. The honest reading is that public information disciplines the field without obviously changing the price the buyer pays.
 
+{{cite: competition-oklahoma-disclosure}}
+
 ## Aside: the smaller ambitious firm
 
 The case for a shared check is strongest for a smaller firm stretching to a bigger job. It cannot ask competitors what they think; a check is the respectable way to confirm its own hand calculation. The case against is strongest for the largest jobs, with few bidders, where a focal point matters most.

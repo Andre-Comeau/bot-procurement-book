@@ -53,7 +53,11 @@ Every other interface in the world is called thousands of times before anyone de
 
 ## The flood
 
-In February 2023 the science-fiction magazine Clarkesworld closed submissions. It had taken stories from anyone since 2006; when chatbots made a passable story free, people following "easy money" advice sent them in. By the twentieth of the month it had received about five hundred machine-written stories and about seven hundred real ones, and its editor could no longer sort the piles fast enough. The real writers lost their door with the fakes. A public tender is a bigger door, and the same crowd is on its way. How each party meets it: [buyers](bp-stakeholder-buyers.md), [bidders](bp-stakeholder-bidders.md), [vendors](bp-stakeholder-vendors.md).
+In February 2023 the science-fiction magazine Clarkesworld closed submissions. It had taken stories from anyone since 2006; when chatbots made a passable story free, people following "write for money" schemes sent them in. By the twentieth of the month it had received about five hundred machine-written stories and about seven hundred real ones, and its editor could no longer sort the piles fast enough. The real writers lost their door with the fakes. A public tender is a bigger door, and the same crowd is on its way. How each party meets it: [buyers](bp-stakeholder-buyers.md), [bidders](bp-stakeholder-bidders.md), [vendors](bp-stakeholder-vendors.md).
+
+{{cite: flood-clarkesworld-counts}}
+
+{{cite: flood-clarkesworld-why}}
 
 ## How much of a tender a machine can already read
 
