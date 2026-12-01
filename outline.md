@@ -75,3 +75,11 @@ A map of the book in reading order, one short paragraph per chapter.
 **D. Bibliography.** The works the text draws on.
 
 **E. A draft term sheet for a pilot policy.** What a first insurance pilot could look like.
+
+**F. Who to talk to first.** The people and bodies to approach first, in order, and what to bring.
+
+**G. One page for each stakeholder.** The book's case, one page per reader.
+
+**H. AI insurance: an overview.** How insurance works, what crop insurance teaches, and what an insurer needs to see before it covers an AI product.
+
+**I. AI insurance: the full primer.** The same ideas worked through one example, an AI estimator pricing an $8 million bid, from the test record to the premium.

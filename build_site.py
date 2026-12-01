@@ -65,6 +65,7 @@ DRAFTED = {
     "06b-the-bot-in-the-witness-box.md", "04-two-centuries-of-one-loop.md", "10-the-meta-goal.md",
     "app-a-the-cards.md", "app-b-reading-list.md", "app-c-glossary.md",
     "app-f-who-to-talk-to-first.md", "app-g-one-pagers.md",
+    "app-h-ai-insurance-overview.md", "app-i-ai-insurance-full-primer.md",
 }
 
 # The labels, in plain words, and the line at the top of each working-copy page.
@@ -125,7 +126,9 @@ PARTS = [
         ("app-d-bibliography.md", "D. Bibliography"),
         ("app-e-pilot-term-sheet.md", "E. A draft term sheet for a pilot policy"),
         ("app-f-who-to-talk-to-first.md", "F. Who to talk to first"),
-        ("app-g-one-pagers.md", "G. One page for each stakeholder")]),
+        ("app-g-one-pagers.md", "G. One page for each stakeholder"),
+        ("app-h-ai-insurance-overview.md", "H. AI insurance: an overview"),
+        ("app-i-ai-insurance-full-primer.md", "I. AI insurance: the full primer")]),
 ]
 
 HOME = """# Bot Procurement Book
