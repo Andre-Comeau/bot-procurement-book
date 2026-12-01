@@ -54,6 +54,8 @@ The third is about prevention. In 1972 Isaac Ehrlich and Gary Becker separated i
 
 The fourth is the oldest warning in bidding. In 1971 Ed Capen and two colleagues at Atlantic Richfield worked out why the oil leases their company won kept disappointing. The winning bid tended to be the one whose estimate was most wrong. They called it the winner's curse. Douglas Dyer and John Kagel later showed how construction firms learn to live with it. A bot that errs the same way for every client brings the curse back in a new form, because its mistakes no longer cancel out across the bidders.
 
+One working program already does most of what this proposal needs. Crop insurance in the United States insures a business result that the farmer partly controls, a farm's revenue or its margin, and it works by three habits. It fixes what is expected before planting. It pays on published numbers, such as county yields and market prices, that neither side can move. And it leaves the first part of any loss with the farmer, so it still pays to farm well. From 2014 to 2023 farmers paid about $46 billion in premiums and were paid about $99 billion in claims, with the government paying part of the premium. The price of paying on published numbers is basis risk: a farm can lose money in a year when its county does not, and get nothing. Farmers seem to accept that for the top slice of a loss and not for the bulk of it. The cover in this chapter borrows all three habits, and the basis risk comes with them.
+
 None of this is news to an underwriter. It may be news to an estimator.
 
 ## Who would buy it
@@ -82,11 +84,13 @@ The answer also changes with the bot's accuracy. On the insurer's own capital th
 
 The check matters as much as the cover. The range caps what the insurer can pay on any one contract at about 10 percent of the contract, $810,000 on the $8 million job, and it catches the bot's wildest misses before they become bids, which protects the bidder better than any payment would. Most of the bidder's gain does not come from the insurance at all. It comes from cheaper estimating: about 1.6 percent of the work it wins, against pricing everything by hand.
 
-These are the model's figures, on assumptions that a real bidder's books would replace. Appendix I works them through in full.
+These are the model's figures, on assumptions that a real bidder's books would replace. Appendix H works them through in full.
 
 ## How the numbers would be checked
 
-Every figure above assumes a bot that typically misses by about 4.5 percent. The project's own estimator is not there yet, and the analysis says so plainly. Run on the rebuilt estimator's measured misses on Texas lettings (contracts of $5 million or more, let from March 2025 to April 2026), the same checks would send about one bid in four back to be priced by hand, and the cover on a checked bid would cost about 1.7 percent of the contract, about $135,000 on an $8 million job. That is where the Model can price the whole job, which today it does for about one large contract in eight. Elsewhere only the floor of past prices checks the bid, and the cover would cost about 4.4 percent, about $349,000. Appendix I, which prices the prototype by its typical miss alone, lands between the two at about 2.3 percent, about $188,000. The prototype should not be bid from yet, with or without cover.
+An insurer prices a test record, not a promise. It wants five things from the record: which way the bot leans, how far it misses on an ordinary job, how often it misses by a lot, whether the same tender gives the same price, and a version that stays put, so the bot tested is the bot insured. A short record gets only partial weight. A hundred clean tests cannot rule out a failure one time in 34, so the rare, large misses take thousands of bids to count.
+
+Every figure above assumes a bot that typically misses by about 4.5 percent. The project's own estimator is not there yet, and the analysis says so plainly. Run on the rebuilt estimator's measured misses on Texas lettings (contracts of $5 million or more, let from March 2025 to April 2026), the same checks would send about one bid in four back to be priced by hand, and the cover on a checked bid would cost about 1.7 percent of the contract, about $135,000 on an $8 million job. That is where the Model can price the whole job, which today it does for about one large contract in eight. Elsewhere only the floor of past prices checks the bid, and the cover would cost about 4.4 percent, about $349,000. Appendix H, which prices the prototype by its typical miss alone, lands between the two at about 2.3 percent, about $188,000. The prototype should not be bid from yet, with or without cover.
 
 | | The estimator today | A realistic target | The limit |
 |---|---|---|---|
