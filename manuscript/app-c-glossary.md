@@ -70,6 +70,8 @@
 
 **Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall when the average margin on a bidder's covered contracts falls below its target. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendix E).
 
+**Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test scores a bot against it, and a sound bid below the floor counts against the model first (chapters 17 and 19).
+
 **Patent and latent errors.** A patent error is one a careful bidder should have spotted in the tender; a latent one could not have been seen. A bidder who should have seen a patent error and did not ask usually cannot charge for it later (chapter 17a).
 
 **PDF zombie.** The tender document that died as a technology but kept walking as a protocol, because it carries the seal and the signatures the law still asks for (chapters 1, 5 and 15).
@@ -106,6 +108,8 @@
 
 **Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. It scores a bot against the Model's four prices, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
 
+**Unit price.** A price for one unit of a line in a bill of quantities, such as a tonne of asphalt. The buyer pays the unit price times the quantity actually built, so a wrong quantity changes the bill but not the price (chapters 1 and 5).
+
 **Winner's curse.** In a tender the winning bid tends to be the one whose estimate was most wrong, so a bidder that is right on average still loses on the jobs it wins (chapters 3 and 8).
 
 **Witness and Oracle.** A pair of bots inside any buyer-side system: the Witness reads the full records, and the Oracle checks what leaves, so the bot that faces outward never touches the files (chapter 16).
@@ -114,6 +118,9 @@
 
 - **AACE.** AACE International, which publishes the estimate classes used to say how accurate an estimate can be at each stage of design.
 - **AI.** Artificial intelligence; in this book, mostly the language models that read and write text.
+- **AIUC-1.** A standard for AI agents written by a venture-funded firm, with about fifty requirements; it sets no price-accuracy test.
+- **API.** Application programming interface: the agreed way one program asks another for something.
+- **ASOP 56.** The American actuaries' standard of practice on relying on models, including models someone else built.
 - **BIM.** Building information modelling: a shared digital model of a building or structure.
 - **CCDC.** Canadian Construction Documents Committee, which publishes Canada's standard construction contracts.
 - **FAR.** The US Federal Acquisition Regulation.
@@ -121,5 +128,10 @@
 - **IDS.** Information Delivery Specification, a buildingSMART format that says what information a model must contain.
 - **IFC, IFCX.** Industry Foundation Classes, the open format for building models; IFCX is the next version, being written as small JSON records.
 - **ISO 10845.** The international standard for construction procurement procedure.
+- **JSON.** A plain-text format for structured data that both people and programs can read.
+- **NIST AI RMF.** The US National Institute of Standards and Technology's AI Risk Management Framework.
 - **OCDS, OC4IDS.** The Open Contracting Data Standard, for publishing public contracts as data, and its version for infrastructure projects.
+- **OSI.** Open Systems Interconnection, a complete plan for computer networking begun in 1977 that lost to the simpler Internet protocols.
+- **PDF.** Portable Document Format, the fixed-page file most tenders are issued in.
 - **RFI.** Request for information: a question from the builder about the drawings or specifications.
+- **RICS.** The Royal Institution of Chartered Surveyors, whose professional standard on the responsible use of AI in surveying became mandatory in March 2026.
