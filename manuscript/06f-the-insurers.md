@@ -20,7 +20,7 @@ Munich Re's strength is that it already pays claims on performance alone, with n
 
 So the project is not a competitor to either firm. It does not sell insurance and has no financial interest in doing so. What it can offer is the common point of comparison that their processes have to rebuild for every client. A public way to measure the misses, a public test, and an agreed range for construction pricing would make each evaluation cheaper and each quote comparable, and it would give any insurer, not only one, something to write a policy against.
 
-Many market issues are still open. There is no loss history yet that links a low bid to real losses. Many bidders using the same standard could all fail at once. The bidders keenest to buy coverage may be the riskiest ones, and an open range can be gamed. The market may also be too small for an insurer to build a product alone. The project is not meant to solve these. It exists to show that the conversation is worth having.
+Many market issues are still open, and chapter 3 and Appendix H set them out: no loss history yet, a bad year shared by every bidder on the same bot, the keenest buyers being the riskiest, and a range that can be gamed. The market may also be too small for an insurer to build a product alone. The project is not meant to solve these. It exists to show that the conversation is worth having.
 
 Not every bidder needs this, as chapter 8 explains: the small firm that holds its whole picture in one head is better left alone. For medium and large firms, whose estimating departments span regions and bid the largest jobs, insured bot procurement is a way to standardize estimates and raise productivity while keeping risk under control. These are the bidders a pilot should start with.
 
