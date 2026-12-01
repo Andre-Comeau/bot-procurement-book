@@ -30,7 +30,7 @@ related:
 sources:
   - {title: "Bot Procurement (book in draft), chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
   - {title: "Bot Procurement (book in draft), chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
-book: [07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md, 06b-the-bot-in-the-witness-box.md]
+book: [07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md]
 terms: [Record, Keyholder, Witness and Oracle]
 ---
 

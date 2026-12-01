@@ -44,17 +44,13 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part V. How are we going to get there?
 
-**14. How AI fails, and a remedy for each.** How AI fails in procurement: four kinds of failure, deliberate or accidental, in words or in deeds, each with a remedy.
-
-**14a. A bot should show what it does not know.** The outside should tell you what is going on inside: why bots should admit their uncertainty, with consequences for the price.
+**14. How AI fails, and a remedy for each.** How AI fails in procurement: four kinds of failure, deliberate or accidental, in words or in deeds, each with a remedy, and why a bot should show what it does not know.
 
 **15. What AI gets right.** The PDF tender as a protocol that will not die, and what AI makes possible once it is read properly.
 
 **16. The estimator and the evaluator: a second opinion on every price.** The project's estimator and the fair and reasonable evaluator: one engine pointed in two directions, built and tested in public.
 
-**17. Three standards, and how they could stick.** How standards are made by small groups of people, the three standards the book proposes (the documents, the tool test and the sign-off), and how they could stick.
-
-**17a. One bot failure, from tender to court.** One failure told from start to finish, from a quantity error in a tender to the claim in court.
+**17. Three standards, and how they could stick.** How standards are made by small groups of people, the three standards the book proposes (the documents, the tool test and the sign-off), one failure followed from a tender to court, and how the standards could stick.
 
 ## Part VI. How have things changed in the past?
 
