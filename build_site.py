@@ -47,6 +47,18 @@ PREVIEWS = {
         "A draft term sheet for a pilot policy insuring an estimating bot's margin, for an underwriter to mark up"),
 }
 
+# Descriptions for pages whose first paragraph does not say what they are.
+DESCRIPTIONS = {
+    "app-c-glossary.md": "Glossary of Bot Procurement: the terms used for AI that prices and checks construction "
+                         "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
+    "app-d-bibliography.md": "Bibliography of Bot Procurement: every work the book draws on, on construction tendering, "
+                             "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
+    "app-h-ai-insurance-overview.md": "Can an AI product be insured? A short guide to how insurance could cover an AI "
+                                      "that prices construction bids: what an insurer needs to measure, and who pays.",
+    "app-i-ai-insurance-full-primer.md": "How insurance works and how it could cover an AI product: a primer for "
+                                         "builders of AI construction estimating tools and the bidders who use them.",
+}
+
 # Chapters that go on the public site. Add a file here when it is ready to read.
 PUBLISHED = {"00b-prologue.md"}
 
@@ -268,7 +280,10 @@ def with_meta(text, **meta):
     drafted chapters stay findable; people can read every page)."""
     lines = "".join(f"{k}: {json.dumps(v, ensure_ascii=False)}\n" for k, v in meta.items())
     if text.startswith("---\n"):
-        return "---\n" + lines + text[4:]
+        front, rest = text[4:].split("---\n", 1)
+        # A key given here replaces the same key already in the front matter.
+        front = "".join(l for l in front.splitlines(True) if l.split(":", 1)[0] not in meta)
+        return "---\n" + lines + front + "---\n" + rest
     return f"---\n{lines}---\n\n" + text
 
 
@@ -331,12 +346,31 @@ Sitemap: https://books.andrecomeau.xyz/{SLUG}/sitemap.xml
 """
 
 
+def headers(docs):
+    """Response headers (Cloudflare's _headers file). The machine files are served as UTF-8 so
+    their dashes and quotes read right. Each Markdown twin names its HTML page as canonical, so
+    search engines index the page and still let agents read the Markdown."""
+    base = f"https://books.andrecomeau.xyz/{SLUG}/"
+    lines = ["/*", "  X-Content-Type-Options: nosniff", "  Referrer-Policy: strict-origin-when-cross-origin", ""]
+    for path in ["/llms.txt", f"/{SLUG}/llms.txt", f"/{SLUG}/llms-full.txt", f"/{SLUG}/ai/llms.txt",
+                 f"/{SLUG}/ai/llms-full.txt"]:
+        lines += [path, "  Content-Type: text/plain; charset=utf-8", ""]
+    for p in sorted((docs / "ai").glob("*.md")):
+        page = "ai/" if p.stem == "README" else f"ai/{p.stem}/"
+        lines += [f"/{SLUG}/ai/{p.name}", "  Content-Type: text/markdown; charset=utf-8",
+                  f'  Link: <{base}{page}>; rel="canonical"', ""]
+    return "\n".join(lines)
+
+
 # The AI edition (ai/) is built by tools/build_ai.py into docs/ai, where mkdocs renders each
 # module as a page. The hook then copies the Markdown itself next to the pages, so agents can
 # read /ai/<module>.md, the address its llms.txt gives.
 HOOKS = """import gzip, pathlib, re
 
 BUILD_KEYS = re.compile(r"^(?:title|description|defined_terms): .*\\n", flags=re.M)
+# Modules have a title of their own; only the routing pages had one added by the build.
+MODULE_KEYS = re.compile(r"^(?:description|defined_terms): .*\\n", flags=re.M)
+ROUTING = {"README", "INDEX", "FAQ"}
 
 
 def on_post_build(config):
@@ -348,7 +382,7 @@ def on_post_build(config):
         # The Markdown twin keeps the module's own front matter, not the keys the build added.
         if text.startswith("---\\n"):
             front, body = text[4:].split("---\\n", 1)
-            front = BUILD_KEYS.sub("", front)
+            front = BUILD_KEYS.sub("", front) if p.stem in ROUTING else MODULE_KEYS.sub("", front)
             text = ("---\\n" + front + "---\\n" + body) if front.strip() else body.lstrip()
             m = re.search(r"^updated: *['\\"]?([0-9-]{10})", front, flags=re.M)
             if m:
@@ -362,6 +396,12 @@ def on_post_build(config):
         stem = m.group(2)
         return m.group(1) + (f"<lastmod>{updated[stem]}</lastmod>" if stem in updated else m.group(3))
     xml = re.sub(r"(<loc>[^<]*/ai/([\\w-]+)/</loc>\\s*)(<lastmod>[^<]*</lastmod>)", fix, xml)
+    # A page marked noindex does not belong in the sitemap (Search Console reports it as an error).
+    site, base = pathlib.Path(config["site_dir"]), config["site_url"]
+    def keep(m):
+        page = site / m.group(1)[len(base):] / "index.html"
+        return "" if page.exists() and 'name="robots" content="noindex' in page.read_text(encoding="utf-8") else m.group(0)
+    xml = re.sub(r"\\s*<url>\\s*<loc>([^<]*)</loc>.*?</url>", keep, xml, flags=re.S)
     sm.write_text(xml, encoding="utf-8")
     with gzip.open(str(sm) + ".gz", "wb") as gz:
         gz.write(xml.encode("utf-8"))
@@ -429,7 +469,7 @@ def main():
     docs.mkdir(parents=True)
     toc, nav = [], []
     for part, chapters in PARTS:
-        toc.append(f'??? book-part "{part}"\n')
+        toc.append(f'???+ book-part "{part}"\n')
         items = []
         for name, title in chapters:
             if name in PUBLISHED:
@@ -450,16 +490,22 @@ def main():
     outline = strip_notes((ROOT / "outline.md").read_text(encoding="utf-8"))
     (work / "outline.md").write_text(WORKING_BANNER + outline, encoding="utf-8")
     for part, chapters in PARTS:
-        wtoc.append(f'??? book-part "{part}"\n')
+        wtoc.append(f'???+ book-part "{part}"\n')
         wnav.append(f'      - "{part}":')
         for name, title in chapters:
             text = strip_notes((SRC / name).read_text(encoding="utf-8"))
             line = STATUS[status(name)][1]
             prefix = WORKING_BANNER + f'<p class="book-status-line">{badge(name)} {line}</p>\n\n'
-            # Stubs open with editorial notes, so only worked chapters get their own preview.
-            text = with_description(text, name, prefix) if name in PREVIEWS else prefix + text
+            # Every chapter gets its own description (its first paragraph of prose), so search
+            # results and link previews show what the chapter is about, not the site's blurb.
+            text = with_description(text, name, prefix)
+            if name in DESCRIPTIONS:
+                text = with_meta(text, description=DESCRIPTIONS[name])
             if status(name) == "outline":
                 text = with_meta(text, robots="noindex")
+            elif name in PUBLISHED:
+                # The published copy is the one to index; this copy would compete with it.
+                text = with_meta(text, robots="noindex, follow")
             (work / name).write_text(text, encoding="utf-8")
             wtoc.append(f"    - [{title}]({name}) {badge(name)}")
             wnav.append(f'          - "{title}": working/{name}')
@@ -484,6 +530,7 @@ def main():
         f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06e-the-underwriters-chapter/#who-answers-for-the-reading 301\n",
         encoding="utf-8")
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
+    (site / "_headers").write_text(headers(docs), encoding="utf-8")
     write_llms(site, docs)
     (OUT / "mkdocs.yml").write_text(CONFIG.format(slug=SLUG, description=json.dumps(DESCRIPTION), nav="\n".join(nav) + "\n"), encoding="utf-8")
 
