@@ -14,7 +14,7 @@ Arrow, Kenneth J. "Uncertainty and the Welfare Economics of Medical Care." *Amer
 
 Artificial Intelligence Underwriting Company. *AIUC-1*, a standard for AI agents; requirements E004 ("Assign accountability") and E015 ("Log AI system activity") in its evidence index, read 19 November 2026. https://standard.aiuc-1.com/. Terms of use, 15 July 2025, https://standard.aiuc-1.com/legal/terms.md.
 
-ASTM International. "The History of ASTM International." https://about.astm.org/ABOUT/history_book.html.
+ASTM International. "The History of ASTM International." https://about.astm.org/ABOUT/history_book.html (page retired; archived copy: https://webarchive.library.unt.edu/web/20170125133247/https://www.astm.org/ABOUT/history_book.html).
 
 Auditor General of Ontario. *Annual Report 2024*, chapter "Procurement and Delivery of Selected Infrastructure Projects". Toronto: Office of the Auditor General of Ontario, 2024. https://www.auditor.on.ca/en/content/annualreports/arreports/en24/pa_infrastructureON_en24.pdf.
 
@@ -72,7 +72,7 @@ European Court of Auditors. *Public Procurement in the EU: Less Competition for 
 
 European Union. Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), Article 15, "Accuracy, robustness and cybersecurity." *Official Journal of the European Union*, 12 July 2024. https://eur-lex.europa.eu/eli/reg/2024/1689/oj. (Declared accuracy and its metrics; chapter 3.)
 
-Federal Highway Administration. *Alternative Contracting Method Performance in U.S. Highway Construction.* TechBrief FHWA-HRT-17-100. McLean, VA: FHWA, April 2018. https://www.fhwa.dot.gov/publications/research/infrastructure/17100/index.cfm
+Federal Highway Administration. *Alternative Contracting Method Performance in U.S. Highway Construction.* TechBrief FHWA-HRT-17-100. McLean, VA: FHWA, April 2018. https://www.fhwa.dot.gov/publications/research/infrastructure/17100/17100.pdf
 
 Federal Highway Administration. *National Review of State Cost Estimation Practice.* Washington, DC: FHWA, February 2015. https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf.
 
@@ -124,7 +124,7 @@ Kolt, Noam. "Governing AI Agents." *Notre Dame Law Review* 101 (2026): 335. Prep
 
 Lamport, Leslie. "Proving the Correctness of Multiprocess Programs." *IEEE Transactions on Software Engineering* SE-3, no. 2 (1977): 125–143.
 
-Lang, David. "Standards Make the World." Summer of Protocols, Ethereum Foundation, December 2023. https://summerofprotocols.com/standards-make-the-world-web. Also in *The Protocol Reader*.
+Lang, David. "Standards Make the World." Summer of Protocols, Ethereum Foundation, December 2023. https://summerofprotocols.com/standards-make-the-world-web (page retired; archived copy: https://web.archive.org/web/20251115202328/https://summerofprotocols.com/standards-make-the-world-web). Also in *The Protocol Reader*.
 
 Lang, David. Opening talk and roundtable on field building, with Timber Stinson-Schroff and Venkatesh Rao. Protocol Symposium 2026, 23 September 2026. https://www.youtube.com/watch?v=nx-3L5Apbgw.
 
@@ -172,7 +172,7 @@ Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March
 
 Royal Institution of Chartered Surveyors. *Cost Prediction.* RICS professional standard, 1st ed. London: RICS, 2020; effective 1 July 2021. https://www.rics.org/.
 
-Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/content/dam/ricsglobal/documents/standards/Responsible-use-of-artificial-intelligence-in-surveying-practice_September-2025.pdf. (Chapters 3 and 17.)
+Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapters 3 and 17.)
 
 Royal Institution of Chartered Surveyors. *RICS Data Standard* (v3.3.3, MIT licence). https://www.isurv.com/homepage/945/rics_data_standards_and_schema.
 
