@@ -181,7 +181,7 @@ CONFIG = """site_name: Bot Procurement Book
 site_url: https://books.andrecomeau.xyz/{slug}/
 site_description: {description}
 site_author: Andre Comeau
-copyright: Text by Andre Comeau, CC BY 4.0
+copyright: Text by Andre Comeau, CC BY 4.0. Passages quoted from other people's work belong to their owners and are not covered by this licence.
 repo_url: https://github.com/Andre-Comeau/bot-procurement-book
 docs_dir: docs
 hooks: [hooks.py]
