@@ -10,7 +10,7 @@ The drawing helpers come from second_opinion.py (chapter 10's Bot Procurement Wo
 the two worlds share one style. All proposals on the map are drafts.
 
     python images/world_2_standards.py images/world-2-standards
-    node images/project_hex_map_render.js "$PWD/images/world-2-standards.html" images/world-2-standards.png 1800 1160
+    node images/render_html.js "$PWD/images/world-2-standards.html" images/world-2-standards.png 1800 1160
 """
 import pathlib, random, sys
 

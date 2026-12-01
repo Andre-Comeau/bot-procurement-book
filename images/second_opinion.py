@@ -11,7 +11,7 @@ characters or sprites. The first version (the book level and the Standard as
 World 1's castle) is kept in the project files as bot-procurement-world-v1.
 
     python images/second_opinion.py images/second-opinion
-    node images/project_hex_map_render.js "$PWD/images/second-opinion.html" images/second-opinion.png 1800 1160
+    node images/render_html.js "$PWD/images/second-opinion.html" images/second-opinion.png 1800 1160
 """
 import random, sys
 

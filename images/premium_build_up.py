@@ -1,5 +1,5 @@
-"""What a premium pays for: the chapter 3 figure (figures from the project's insurance model,
-research files combined-check, 24 Nov 2026: medium bidder, typical bot checked at a 15% range edge,
+"""What a premium pays for: the chapter 3 figure (figures from the project's insurance business analysis:
+medium bidder, typical bot checked at a 15% range edge,
 bidder keeps 5%, cover pays 80%; sold on its own about $12,000 of which about $6,600 is expected
 payouts; through the vendor about $8,800, with a yearly cap that trims payouts by about 1.5%).
 Usage: python images/premium_build_up.py images/premium-build-up  (writes .svg and .html)
@@ -16,7 +16,7 @@ ROWS = [("Sold on its own", "through a broker", 6600, 5400, "$12,000", "0.15% of
         ("Sold by the vendor", "with the bot", 6500, 2300, "$8,800", "0.11% of the contract",
          "Smaller commission, claims handled automatically, a yearly cap")]
 o = [f'<rect width="{W}" height="{H}" fill="{C["canvas"]}"/>',
-     t(80, 70, "THE PROJECT'S INSURANCE MODEL", "eyebrow"),
+     t(80, 70, "THE INSURANCE BUSINESS ANALYSIS", "eyebrow"),
      t(80, 135, "What the premium pays for", "title"),
      t(80, 180, "The insurer's lowest price on one $8 million job won, for a typical bot whose bids are checked.", "dek")]
 for i, (a, b, pay, cost, tot, pct, note) in enumerate(ROWS):
@@ -30,7 +30,7 @@ for i, (a, b, pay, cost, tot, pct, note) in enumerate(ROWS):
     o.append(t(X0 + w1 + w2 + 24, y + 36, tot, "big", C["ink"]))
     o.append(t(X0 + w1 + w2 + 24, y + 70, pct, "note", C["ink2"]))
     o.append(t(X0 + w1 + 4, y + 118, note, "note", C["acc"]))
-o.append(t(80, H - 40, "Model figures on stated assumptions; a real policy would be priced from a bidder's own books.", "foot", C["ink2"]))
+o.append(t(80, H - 40, "Figures from the analysis, on stated assumptions; a real policy would be priced from a bidder's own books.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}
 .title{{font:700 50px Georgia,"Times New Roman",serif;fill:{C["ink"]}}}
