@@ -40,7 +40,7 @@ PREVIEWS = {
     "06e-the-underwriters-chapter.md": ("social-card-one-losing-job.png",
         "Insuring the bidder's margin. One losing job is not a claim: completed jobs as mugs filled to their margin, and a policy that pays only when the average across many tenders falls short"),
     "02-the-tender-is-the-api.md": ("social-card-oak-falls.png",
-        "The oak falls: the cost of bidding stood as an oak over the market for a century; where it stood, a thicket races for the light"),
+        "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
     "02b-the-buyers.md": ("social-card-three-parties.png",
         "Three parties at the door: the buyers with more bids than eyes, the bidders racing for the light, the vendors selling shovels; what each needs, what a published check gives them, and the standard and the insurer beneath them"),
     "app-e-pilot-term-sheet.md": ("social-card-one-losing-job.png",

@@ -57,7 +57,7 @@ The test a public buyer applies to a price it cannot get from competition, such 
 The price a buyer's own engineers put on the work before the tender, used to judge the bids.
 
 ### Estimator (the project's) {#estimator}
-A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. It is in development. Its early versions were checked on public Texas highway bids, and the prototype leans low by design.
+A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. It is in development. Its early versions were checked on public Texas highway bids, The prototype leaned low by design; the version rebuilt in November 2026 leans high, about 8 percent above the winning bid.
 
 ### Fair and Reasonable Evaluator {#evaluator}
 A checking bot the project plans to build on the estimator, which will price each line of a change, compare it with what the market has paid, flag lines that are unusually high or low, and draft the fair-and-reasonable memo for a named person to decide and sign.
@@ -132,7 +132,7 @@ Time, money and cushion kept between the parts of a system so that nobody has to
 The four ways software handles a flood of requests, used in the book for a flood of AI-written bids: a cap limits how many anyone may send (construction's shortlist), a key decides who may send (prequalification), a fee makes each sender pay (the bid bond and the cost of bidding), and a published check tests every request against rules everyone can read. Bot Procurement builds on the published check.
 
 ### Thicket {#thicket}
-The crowd of new bids that springs up once preparing a bid becomes nearly free, as a thicket fills the clearing where an old oak fell. The oak is the old cost of bidding, which kept the stack of bids small enough for a committee to read.
+The crowd of new bids that springs up once preparing a bid becomes nearly free, as a thicket fills the gap where an old oak's heaviest limb was cut. The limb is the old cost of bidding, which kept the stack of bids small enough for a committee to read.
 
 ### Stipend {#stipend}
 A payment from the buyer to losing bidders on a large job, to cover part of what their bids cost to prepare. United States design-build rules allow it.

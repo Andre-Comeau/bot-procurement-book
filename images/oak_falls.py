@@ -1,4 +1,4 @@
-"""The oak falls: the cost of bidding, before and after (chapter 1, schematic).
+"""The oak is pruned: the cost of bidding, before and after (chapter 1, schematic).
 Usage: python images/oak_falls.py images/oak-falls   (writes the .svg and an .html; render at 1600 1000, see images/README.md)
 """
 import sys, html, random, math
@@ -17,8 +17,8 @@ def t(x, y, s, cls, fill=None, anchor="start"):
     f = f' fill="{fill}"' if fill else ""
     return f'<text x="{x}" y="{y}" class="{cls}" text-anchor="{anchor}"{f}>{html.escape(s)}</text>'
 o = [f'<rect width="{W}" height="{H}" fill="{C["canvas"]}"/>']
-o.append(t(80, 86, "CHAPTER 1 · THE OAK FALLS", "eyebrow"))
-o.append(t(80, 148, "The oak falls", "title"))
+o.append(t(80, 86, "CHAPTER 1 · THE OAK IS PRUNED", "eyebrow"))
+o.append(t(80, 148, "The oak is pruned", "title"))
 o.append(t(80, 190, "For a century the cost of bidding stood over the market and shaded out everyone who could not afford to grow under it.", "dek"))
 o.append(t(80, 218, "Then AI made the call nearly free.", "dek"))
 PY0, PY1, GY = 270, 900, 800
@@ -61,42 +61,56 @@ o.append(t(633, GY-80, "the plan room", "tiny", C["ink2"], "middle"))
 o.append(t(420, GY+38, "A few large bidders grew in its shade.", "note", C["ink"], "middle"))
 o.append(t(420, GY+64, "The rest were shaded out.", "note", C["ink"], "middle"))
 o.append(t(420, GY+90, "The buyer's systems grew in the shade too, built for a few bids and time to read them.", "tiny", C["ink2"], "middle"))
-# ---- right: the clearing and the thicket
+# ---- right: the oak still stands, its heaviest limb cut, and a thicket in the gap
 rx0, rx1 = 840, 1520
 o.append(f'<clipPath id="rp"><rect x="{rx0}" y="{PY0}" width="{rx1-rx0}" height="{GY-PY0}"/></clipPath>')
 o.append('<g clip-path="url(#rp)">')
-for (ax, bx) in ((900, 1080), (1120, 1250), (1300, 1400), (1430, 1520)):
-    o.append(f'<path d="M1480,{PY0} L{ax},{GY} L{bx},{GY} Z" fill="{GOLD}" opacity="0.14"/>')
+for (ax, bx) in ((1130, 1230), (1250, 1340), (1360, 1440), (1450, 1520)):
+    o.append(f'<path d="M1500,{PY0} L{ax},{GY} L{bx},{GY} Z" fill="{GOLD}" opacity="0.14"/>')
 o.append('</g>')
-# the stump and the fallen trunk
-sx = 1000
-o.append(f'<path d="M{sx-40},{GY} v-44 h80 v44 z" fill="{BARK}"/>')
-for (rx, ry) in ((40, 12), (26, 8), (13, 4)):
-    o.append(f'<ellipse cx="{sx}" cy="{GY-44}" rx="{rx}" ry="{ry}" fill="{C["acc_t"] if rx == 40 else "none"}" stroke="{C["ink2"]}" stroke-width="1.5"/>')
-o.append(f'<g transform="rotate(-2 {sx+70} {GY-18})"><rect x="{sx+70}" y="{GY-40}" width="{rx1-sx-90}" height="40" rx="6" fill="{BARK}" opacity="0.92"/><ellipse cx="{sx+70}" cy="{GY-20}" rx="9" ry="20" fill="{C["acc_t"]}" stroke="{C["ink2"]}" stroke-width="1.5"/><ellipse cx="{sx+70}" cy="{GY-20}" rx="5" ry="11" fill="none" stroke="{C["ink2"]}" stroke-width="1"/></g>')
-# the thicket
+sx = 1040
+# the shade that is left, under the crown that is left
+o.append(f'<rect x="890" y="640" width="240" height="{GY-640}" fill="{C["ink"]}" opacity="0.07"/>')
+o.append(f'<path d="M{sx-26},{GY} q-6,-120 -14,-250 h80 q-8,130 -14,250 z" fill="{BARK}"/>')
+o.append(f'<path d="M{sx-30},540 q-60,-40 -120,-30 M{sx},520 q10,-60 40,-90" fill="none" stroke="{BARK}" stroke-width="14" stroke-linecap="round"/>')
+rnd3 = random.Random(3)
+for (dx, dy, r) in ((-30, -110, 130), (-110, -60, 95), (-60, -180, 90), (10, -190, 75), (-20, -30, 80)):
+    col = mix(C["sec"], C["ink"], rnd3.uniform(0.25, 0.45))
+    o.append(f'<circle cx="{sx+dx}" cy="{590+dy}" r="{r}" fill="{col}"/>')
+# the stub of the cut limb, with its cut face, outside the crown that is left
+o.append(f'<path d="M{sx+28},640 q50,-30 105,-40" fill="none" stroke="{BARK}" stroke-width="16" stroke-linecap="round"/>')
+o.append(f'<ellipse cx="{sx+135}" cy="600" rx="6" ry="10" fill="{C["acc_t"]}" stroke="{C["ink2"]}" stroke-width="1.5"/>')
+o.append(t(sx-40, 470, "THE TENDER", "canopy", C["canvas"], "middle"))
+o.append(t(sx-40, 502, "the lump sum, the bond,", "canopynote", mix(C["canvas"], C["sec"], 0.15), "middle"))
+o.append(t(sx-40, 528, "the pressure of competition", "canopynote", mix(C["canvas"], C["sec"], 0.15), "middle"))
+# the cut limb on the ground
+lx = 1100
+o.append(f'<g transform="rotate(-2 {lx} {GY-16})"><rect x="{lx}" y="{GY-32}" width="165" height="32" rx="6" fill="{BARK}" opacity="0.92"/><ellipse cx="{lx}" cy="{GY-16}" rx="7" ry="16" fill="{C["acc_t"]}" stroke="{C["ink2"]}" stroke-width="1.5"/></g>')
+o.append(t(lx+82, GY-46, "the cost of a bid, cut", "tiny", C["ink2"], "middle"))
+# the thicket, in the light where the limb was
 rnd2 = random.Random(11)
 plants = []
-for i in range(90):
-    px = rnd0 = rnd2.uniform(rx0 + 30, rx1 - 30)
-    if abs(px - sx) < 60:
-        continue
-    hgt = rnd2.choice((40, 60, 80, 100, 120, 140, 170, 200, 240, 290, 340))
+for i in range(75):
+    px = rnd2.uniform(1290, rx1 - 30)
+    if False:
+        pass
+    else:
+        hgt = rnd2.choice((40, 60, 80, 100, 120, 140, 170, 200, 240, 290))
     plants.append((px, hgt, rnd2.uniform(-18, 18), rnd2.random()))
 plants.sort(key=lambda p: -p[1])
 for (px, hgt, bend, r) in plants:
     col = mix(C["sec"], "#ffffff", 0.05 + 0.35 * r) if hgt < 200 else mix(C["sec"], C["ink"], 0.15 * r)
     o.append(f'<path d="M{px:.1f},{GY} q{bend*0.5:.1f},-{hgt*0.5:.1f} {bend:.1f},-{hgt:.1f}" fill="none" stroke="{col}" stroke-width="{2.5 + hgt/90:.1f}" stroke-linecap="round"/>')
     for k in (0.45, 0.7, 0.92):
-        ly = GY - hgt * k; lx = px + bend * k * 0.9
+        ly = GY - hgt * k; lxx = px + bend * k * 0.9
         side = 1 if (k * 10) % 2 < 1 else -1
-        o.append(f'<ellipse cx="{lx + side*9:.1f}" cy="{ly:.1f}" rx="10" ry="4.5" fill="{col}" transform="rotate({-25*side} {lx + side*9:.1f} {ly:.1f})"/>')
-o.append(t(1180, GY+38, "The clearing fills with a thicket racing for the new sunlight.", "note", C["ink"], "middle"))
+        o.append(f'<ellipse cx="{lxx + side*9:.1f}" cy="{ly:.1f}" rx="10" ry="4.5" fill="{col}" transform="rotate({-25*side} {lxx + side*9:.1f} {ly:.1f})"/>')
+o.append(t(1180, GY+38, "The gap fills with a thicket racing for the new sunlight.", "note", C["ink"], "middle"))
 o.append(t(1180, GY+64, "Every seedling looks much like the next.", "note", C["ink"], "middle"))
 for yy in (GY+70, GY+76):
     o.append(f'<path d="M{rx0+20},{yy} h{rx1-rx0-40}" stroke="{C["ink2"]}" stroke-width="1" stroke-dasharray="6 5" opacity="0.45"/>')
 o.append(t(1180, GY+92, "the forest floor: what this work has cost before, which no bid-writing bot can polish", "tiny", C["ink2"], "middle"))
-o.append(t(80, H-40, "The oak will not grow back. The question is who gets the light.", "foot", C["ink2"]))
+o.append(t(80, H-40, "The oak still stands, and the limb will not grow back. The question is who gets the light.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}
 .title{{font:700 54px Georgia,"Times New Roman",serif;fill:{C["ink"]}}}

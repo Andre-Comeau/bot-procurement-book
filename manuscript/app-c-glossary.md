@@ -102,7 +102,7 @@
 
 **Tender.** The package a buyer issues to invite priced offers for construction work, and the competition that follows until the bids are opened. The book's first chapter treats it as an interface between the buyer and everyone who bids (chapter 1).
 
-**Thicket.** The crowd of new bids that springs up once bidding becomes nearly free, the way a thicket fills the clearing where an old oak fell (chapters 1 and 15).
+**Thicket.** The crowd of new bids that springs up once bidding becomes nearly free, the way a thicket fills the gap where an old oak's heaviest limb was cut (chapters 1 and 15).
 
 **Three standards.** The book's proposal for the documents a bot reads (the template), the test a pricing bot sits (the tool test) and the person who signs for what it found (the sign-off) (chapter 17).
 
