@@ -4,7 +4,13 @@
 
 *Each term names the chapter where it is used most.*
 
+**Adverse selection.** The firms keenest to buy a policy tend to be the ones most likely to claim; cover sold with the bot, for every bid it prices, leaves none to pick (chapter 3, Appendix H).
+
+**Aggregate limit.** The most an insurer will pay in a year across every customer of one bot; with it, a shared bad year cuts every claim in proportion (chapter 3, Appendix H).
+
 **Autonomous bidding.** A bot that prices and sends a bid with nobody checking each line. It is the book's long-term goal; the person who signs today is a step on the way (chapters 12 and 19).
+
+**Basis risk.** The gap between what a policy that pays on published numbers pays and what the customer actually lost (chapter 3, Appendix H).
 
 **Bid bond.** A guarantee, usually from a bonding company, that a bidder who wins will sign the contract at the price it bid. It is one of the four answers highway construction already has to a flood of bids (chapter 1).
 
@@ -33,6 +39,8 @@
 **Construction Manager.** A builder hired early, for its qualifications, to advise on the design and then manage the building of it, usually at a price agreed with open books (chapter 4).
 
 **Cost plus.** A contract that pays the builder what the work costs plus a fee, instead of a price fixed in advance (chapter 4).
+
+**Deductible.** The first part of a loss, which the customer pays; in the book's design, the first 5% of the contract price (chapter 3, Appendix H).
 
 **Design-Bid-Build.** The traditional order: the owner's designers finish the drawings, builders bid on them, and the winner builds what was drawn (chapter 4).
 
@@ -72,6 +80,8 @@
 
 **Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test scores a bot against it, and a sound bid below the floor counts against the model first (chapters 17 and 19).
 
+**Moral hazard.** Being insured can make a customer less careful; a deductible, and a share of the rest kept by the customer, are the usual repair (Appendix H).
+
 **Patent and latent errors.** A patent error is one a careful bidder should have spotted in the tender; a latent one could not have been seen. A bidder who should have seen a patent error and did not ask usually cannot charge for it later (chapter 17).
 
 **PDF zombie.** The tender document that died as a technology but kept walking as a protocol, because it carries the seal and the signatures the law still asks for (chapters 1, 5 and 15).
@@ -85,6 +95,12 @@
 **Reasonable bot.** The bot a judge would compare others against when asking what a careful reader should have understood from a tender, the way the law already asks what a reasonable bidder would have understood (prologue and chapters 14 and 17).
 
 **Record.** What is kept each time a bot's reading is relied on: the tender, the version of the standard it was read against, and the reading, so a court can check it later. It is a clause in the tool test and the sign-off rather than a standard of its own (chapters 12 and 17).
+
+**Reference price.** A published price for a job, worked out from dated public prices, that a claim is settled against (Appendix H).
+
+**Reinsurer.** An insurer's insurer, which takes on the worst years in return for part of the premium (chapter 3, Appendix H).
+
+**Risk tolerance.** How large a swing in profit a firm can carry without real harm; the less it can carry, the more a policy is worth to it (Appendix H).
 
 **Second opinion.** What the estimator and the evaluator will offer: a price drawn from past tenders, beside the price the buyer is being asked to pay, for a person to weigh (chapter 16).
 
@@ -107,6 +123,8 @@
 **Three standards.** The book's proposal for the documents a bot reads (the template), the test a pricing bot sits (the tool test) and the person who signs for what it found (the sign-off) (chapter 17).
 
 **Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. It scores a bot against the Model's four prices, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
+
+**Typical miss.** How far a bot's prices usually land from the price it is checked against; the realistic target is 4.5%, against the bidder's own cost (chapter 3, Appendix H).
 
 **Unit price.** A price for one unit of a line in a bill of quantities, such as a tonne of asphalt. The buyer pays the unit price times the quantity actually built, so a wrong quantity changes the bill but not the price (chapters 1 and 5).
 
