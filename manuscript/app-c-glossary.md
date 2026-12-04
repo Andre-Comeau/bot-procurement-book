@@ -12,7 +12,7 @@
 
 **Bid depository.** An office that receives trade contractors' sealed prices on bid day, stamps them with its own clock and passes them to the general contractors bidding the job (chapter 9).
 
-**Bid spread.** The gap between the lowest bid and the next one. Bonding companies read it first: one large bonding company asks for a letter of explanation when the next bid is more than 10 percent higher (chapters 3 and 13).
+**Bid spread.** The gap between the lowest bid and the next one. Bonding companies read it first: one large bonding company asks for a letter of explanation when the next bid is more than 10% higher (chapters 3 and 13).
 
 **Bill of quantities.** A list of every item of work in a tender with its measured quantity, so that each bidder prices the same list. Highway agencies call the items pay items (chapters 1, 5 and 17).
 

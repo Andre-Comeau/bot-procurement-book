@@ -16,7 +16,7 @@ The testers. This is every firm paid to check someone else's work: materials tes
 
 ## Where the hours go
 
-Administration after issue is where a design fee runs short. The fee guide of the Royal Architectural Institute of Canada gives a typical split of 2.5 percent of the architect's fee for bidding and 22.5 percent for contract administration. A practice note from the American Institute of Architects warns that the American rule of thumb of 20 percent will almost always lose money in that phase. In its example, the budget allows under ten hours a week for site visits, submittals, questions, payment requests and changes, all together.
+Administration after issue is where a design fee runs short. The fee guide of the Royal Architectural Institute of Canada gives a typical split of 2.5% of the architect's fee for bidding and 22.5% for contract administration. A practice note from the American Institute of Architects warns that the American rule of thumb of 20% will almost always lose money in that phase. In its example, the budget allows under ten hours a week for site visits, submittals, questions, payment requests and changes, all together.
 
 The questions come in the hundreds. A 2013 study of 1,362 projects, most of them in Australia and New Zealand, found an average of 796 requests for information per project, about ten for every million dollars of construction. Each took about a working day to review and answer. The median reply took almost ten days. A study cited there classed about one request in eight as unnecessary, such as a question the documents already answered.
 
