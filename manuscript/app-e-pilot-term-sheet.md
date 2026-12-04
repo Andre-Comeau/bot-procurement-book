@@ -8,7 +8,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 
 **Insured event:** A shortfall in margin on a contract won with a bid the bot prepared. The margin is measured against a cost model built from the costs the bidder declared in the estimate file on bid day, such as owned equipment, crew rates or a nearby yard. Costs on site never enter the claim.
 
-**Trigger:** The policy pays when the average margin across the vendor's covered contracts falls more than [x] percentage points below the target margin. Only completed contracts count toward the average. One losing job does not trigger a payment.
+**Trigger:** The policy pays when the average margin across the vendor's covered contracts falls more than [x] percentage points below the target margin. Only completed contracts count toward the average. One losing job does not trigger a payment. *Alternative:* a trigger for each job, set against a published reference price on award day so that the policy pays only the bot's share of a shortfall. Appendix H, Part 4, works it through on an $8 million contract.
 
 **Measurement period:** Contracts won during the policy period are followed to completion, for up to [number] months after the policy period ends. Claims are settled once that period closes.
 
