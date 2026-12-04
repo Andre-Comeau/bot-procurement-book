@@ -215,7 +215,7 @@ That may be the most useful thing the insurance view offers. An insurer is a par
 
 ## Sources
 
-Each source carries a mark. **Read in full** means the whole text was read. **Read in part** means an abstract, a section or an extract. **Not read** means the source is known only through another source named beside it. Most of the reading was done by research agents and then checked. The project's research notes hold the long lists, with a link for every source; they are not published with the book.
+Each source carries a mark. **Read in full** means the whole text was read. **Read in part** means an abstract, a section or an extract. **Not read** means the source is known only through another source named beside it. Most of the reading was done by research agents and then checked.
 
 **The worked example**
 
