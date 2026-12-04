@@ -105,10 +105,13 @@ def main():
     ap.add_argument("--out", default="dist")
     ap.add_argument("--companion", action="store_true", help="append the companion primer")
     ap.add_argument("--only", choices=["companion"], help="build the companion primer on its own")
+    ap.add_argument("--large-print", action="store_true", help="a 14-point PDF for large print")
     a = ap.parse_args()
     out = ROOT / a.out
     out.mkdir(exist_ok=True)
     stem = f"bot-procurement-{a.version}" if not a.only else f"ai-insurance-primer-{a.version}"
+    if a.large_print:
+        stem += "-large-print"
     title, subtitle = (TITLE, SUBTITLE) if not a.only else (PRIMER_TITLE, PRIMER_SUBTITLE)
 
     parts, last = [], None
@@ -138,7 +141,8 @@ def main():
     add_a11y(out / f"{stem}.epub")
     print("wrote", out / f"{stem}.epub")
     html = out / f"{stem}.html"
-    css = ("body{font:11pt/1.5 Georgia,serif;max-width:none;margin:0}h1{page-break-before:always;font-size:22pt}"
+    size = "14pt/1.6" if a.large_print else "11pt/1.5"
+    css = ("body{font:" + size + " Georgia,serif;max-width:none;margin:0}h1{page-break-before:always;font-size:22pt}"
            "h2{page-break-before:always;font-size:17pt}h3{font-size:13pt;page-break-after:avoid}"
            "img{max-width:100%;page-break-inside:avoid}table{border-collapse:collapse;font-size:9pt;page-break-inside:avoid}"
            "td,th{border:1px solid #999;padding:3px 5px}figure{page-break-inside:avoid;margin:1em 0}"
