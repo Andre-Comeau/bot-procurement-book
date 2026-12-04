@@ -9,8 +9,9 @@ Checks, each printed as OK or FAIL:
   3. keep-out   no private material in any file git would publish: hidden notes,
                 local paths, an email address, dated working remarks, or names
                 kept out of the public repo
-  4. sitemap    the sitemap lists the home page and every chapter page
-  5. numbers    the AI edition and the site carry the book's one set of insurance
+  4. built      the same scan over the site's text files and any whole-book files in dist/
+  5. sitemap    the sitemap lists the home page and every chapter page
+  6. numbers    the AI edition and the site carry the book's one set of insurance
                 numbers, and none of the retired ones
 Exits non-zero if any check fails.
 """
@@ -95,6 +96,24 @@ def check_keep_out():
     report("keep-out", problems)
 
 
+def check_built():
+    """The same keep-out list over what the build produces: the site's text files and,
+    if present, the whole-book files in dist/. Hidden-note markers are skipped here,
+    since the generated llms-full.txt uses them as section separators."""
+    problems = []
+    files = [f for f in (ROOT / "_site").rglob("*") if f.suffix in {".txt", ".md", ".xml", ".json"}]
+    files += [f for f in (ROOT / "dist").glob("*") if f.suffix in {".txt", ".md"}]
+    for f in files:
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        for pat, what in KEEP_OUT:
+            if what == "hidden note":
+                continue
+            for m in re.finditer(pat, text, flags=re.M):
+                line = text.count("\n", 0, m.start()) + 1
+                problems.append(f"{f.relative_to(ROOT)}:{line} {what}: {text[m.start():m.start()+50]!r}")
+    report("built files", problems)
+
+
 def check_sitemap():
     problems = []
     sm = SITE / "sitemap.xml"
@@ -140,6 +159,7 @@ if __name__ == "__main__":
         check_build()
     check_links()
     check_keep_out()
+    check_built()
     check_sitemap()
     check_numbers()
     print("\nAll checks passed." if not fails else f"\n{len(fails)} check(s) failed: {', '.join(fails)}")

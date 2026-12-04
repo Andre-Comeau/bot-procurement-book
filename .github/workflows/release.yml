@@ -29,6 +29,7 @@ jobs:
       - run: python tools/release_check.py
       - run: python tools/build_book.py --version "$VERSION"
       - run: python tools/build_book.py --only companion --version "$VERSION"
+      - run: python tools/release_check.py --no-build
       - run: epubcheck "dist/bot-procurement-$VERSION.epub"
       - run: epubcheck "dist/ai-insurance-primer-$VERSION.epub"
       - run: cd dist && sha256sum * > SHA256SUMS.txt
