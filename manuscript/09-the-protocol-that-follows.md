@@ -99,7 +99,7 @@ The case separates two things this book has sometimes run together. Accuracy is 
 
 Liability then lands where the earlier chapters said it should. The design sits with the designer, the reading with each bidder's bot, and the addendum with whoever issued it. That holds only if each of the four exists. Without them, the court is left with three bidders' word against each other and a bot nobody can call back.
 
-The last witness is the keyholder: the person who chose to rely on the reading and signed. The Army case in chapter 1 shows the gap. The court ordered the AI tool's output into the record, but it could not tell what the tool had done, and the account of who had seen it changed in the middle of the case. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
+The last witness is the keyholder: the person who chose to rely on the reading and signed. The Army case in chapter 1 shows the gap: the court could not tell what the tool had done, or who had relied on it. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
 
 ## Getting the standards to stick
 
