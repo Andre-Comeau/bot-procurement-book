@@ -18,7 +18,7 @@ Dudley's answer was not a louder specification. A good one, he came to think, ne
 
 That is this project's story, more than a century early. A buyer measured what it was being sold, published the result, met the sellers' resistance, and then built a place where both sides write the test. Rails came first. The project would like prices to follow.
 
-David Lang came to standards the way Dudley did, by needing one. His open-source underwater robot, OpenROV, taught its team that the bottleneck in ocean technology was the connector, not the robot. His essay for the Summer of Protocols, the programme that became the Protocol Institute, "Standards Make the World", is the history he went looking for.
+David Lang came to standards the way Dudley did, by needing one. His open-source underwater robot, OpenROV, taught its team that the bottleneck in ocean technology was the connector, not the robot. His essay for the Summer of Protocols, the program that became the Protocol Institute, "Standards Make the World", is the history he went looking for.
 
 A standard that makes the world, rather than ruling it, had to be made first, by somebody. Lang's answer to who that somebody is: standards "are made and remade by (usually small) groups of people", and "standards-making is something that anyone can engage in, even though almost no one thinks to do it."
 
