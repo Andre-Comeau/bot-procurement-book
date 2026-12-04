@@ -48,7 +48,7 @@ Fourth, a public client may ask a bidder to show how each unit rate was built, a
 
 On the rest, Scalera and the book agree. Tools should be judged on the buyer's own documents against thresholds written down first, and trust is built on low-risk tasks before the price. The difference is that Scalera stops before the price, and the book carries the same staging on to it.
 
-## Hammurabi for bots
+## Who pays when a bot fails
 
 The prologue opened in Babylon, where the builder answered with his life. It is tempting to bring the rule back for bots. Let the bot that causes harm be switched off, and on a branded bot let the sentence fall on the brand: its code, its files and its weights.
 

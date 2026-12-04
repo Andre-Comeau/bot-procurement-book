@@ -74,7 +74,7 @@ Highway construction, as it happens, already has all four answers in rough form:
 
 The check has one more rule to obey. Paul Graham's spam filter of 2002 worked because spam had to say spammy things. To beat it, he wrote, spammers would have to make their mail indistinguishable from yours. AI-written bids already are. So the check cannot be a check of the prose. It has to look at what the prose cannot change, the price read against the market's record and the claims pointed at evidence.
 
-## What thins the thicket
+## What cuts the number of bids
 
 A thicket does not stay a thicket. Something thins it. In a forest it is the first plants to reach the canopy, which shade out the rest until the forest is mature again, with new trees in it. In the tender it will be one of three things. Noise, where the buyer reads a sample and the award becomes a lottery with better prose. Capture, where one vendor's bot reads for the buyer and writes for the bidders, and the market's record becomes its property. Or a published check, which gives the same answer to the same bid under a test anyone can read, with its miss rate measured and public and kept by nobody who sells bids. The first wastes the light, the second fences it, and only the third lets the forest grow back as a forest.
 

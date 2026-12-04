@@ -115,7 +115,7 @@ The way out of the stadium is the move Lang describes, into a consortium or stan
 
 It is also a reason not to build the castle alone. The neighbouring bodies on the map already meet, and joining them may be faster than founding a new one, and three standards can go to three different neighbours. This book goes alone only because a problem has to be described before it can be shared. Owners can help before then, as Kelly Roegies's guide to open protocols suggests, by rewarding suppliers who contribute upstream.
 
-## The campaign for World 2
+## From version 1.0 to 3.0
 
 The versions in chapter 16 now line up with the three standards.
 

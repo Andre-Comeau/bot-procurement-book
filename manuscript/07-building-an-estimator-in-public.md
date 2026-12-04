@@ -10,7 +10,7 @@ The map below draws that afternoon, and everything after it, as the first world 
 
 ![Retro video-game overworld map titled "Bot Procurement World", World 1, from tender to change order. A path runs from Start through numbered levels: 1-1 Tender, 1-2 Bid and 1-3 Contract, then north to 1-4 RFI, 1-5 Contemplated change and 1-6 Quote. From the quote, three roads lead west to the Change Order castle. The long road across the top passes three haunted fortresses with bats circling them: consultant, sub-consultant, and consultant again. The two shorter roads below it each pass a hut, the Estimator's and the Evaluator's, and a dotted secret path, marked with a question-mark block, joins the two huts. Ghosts and a lake dot the grass. Down the right side, four more worlds wait, each with a field-building level and a castle: World 2, the Standard; World 3, BIM for bots; World 4, bot admin; and World 5, robotic construction. The caption reads "The treasure is in another castle, but this is the path there."](../images/second-opinion.png)
 
-## The slow road
+## Why it takes time
 
 When the market leaves, someone has to take its place. A public buyer cannot simply accept the builder's price for a change. It has to show, in writing, that the price is fair and reasonable, and private owners who answer to a board or a lender end up playing the same level under another name. The justification is a short essay on what the work should have cost, built from old tenders, price books and judgment.
 
@@ -58,7 +58,7 @@ So the evaluator is designed around the person who signs. It prices each line of
 
 When an AI reads the data or outsiders see the results, the design keeps two bots apart: a Witness that reads the records and an Oracle that checks what leaves, so the bot that faces outward never touches the files. A buyer running a plain program on its own computer, on its own records, needs a simpler safeguard: the AI builds the tool, and it does not read the data. Claude writes and tests the program on public data, and only the code, which carries no data, moves onto the owner's computer to read the owner's records where they sit. The Witness and the Oracle wait in the design for the day the evaluator reaches beyond one owner.
 
-## The flywheel
+## How each tender improves the next
 
 The standards were always going to be the end-boss. Early in the journey it was too soon to know whether that fight would be worth it, so the plan treated it as a side quest. If the doors opened easily, early work with the standards organizations could give the project a lot of energy. If it was hard, or the project fizzled, there would still be an artifact: the estimator, as a souvenir.
 

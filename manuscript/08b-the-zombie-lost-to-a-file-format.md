@@ -55,7 +55,7 @@ What does travel is a design. In 2012 the EU's Court of Justice held that the fo
 
 The trade agreements do add one thing, and it's the rule the German case turned on. When a public tender runs electronically, the WTO's procurement agreement, which binds Canada, the United States and the European Union, requires the buyer to use systems and software that are generally available. German tender law carries the same rule, by way of the EU's procurement directive. The Cologne court found that the buyer could insist on its file because the format and the programs to fill it in were generally available, and because it offered bidders a free program to send their bids. A free, open format is the safest ground a buyer can stand on. A paid one needs a free road beside it.
 
-## The next zombie
+## The next document to turn into data
 
 The design side is moving too. buildingSMART, the body that keeps IFC, the open format for building models, is writing the next version as small records in plain JSON, a text format for data that both people and programs can read, stacked in layers that each party writes for itself. It began as IFC 5 and is now called IFCX. Its core is planned to become an ISO standard at the end of 2029, and its project plan puts "contractual" guides out of scope. Nothing in it covers cost, quantities or the steps of a tender. Nobody is writing the tender layer. The project could.
 

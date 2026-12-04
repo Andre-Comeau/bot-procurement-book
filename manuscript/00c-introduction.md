@@ -34,17 +34,17 @@ Speed and breadth do not make a reading accountable. A bot cannot sign a memo, a
 
 That is why, for now, the project's design keeps a named person on every decision and treats the bot's price as a second opinion. The bot brings the averages, the speed and the reading. The person brings the signature. The signature is a starting point, not the end state. The aim is a bot whose record, test and insurance answer for the draft, so that the person may still sign but no longer has to.
 
-## The treasure
+## What AI gives
 
 The treasure is improved productivity in construction, lowering costs and expanding the options. The greatest part of it is the release of human capital from the cognitive serfdom of documentation and administration: the takeoffs counted by hand, the quantities retyped from one document into another, the hunt through three addenda for the one that changed a detail. Freed from it, people can turn to exploration, creation, and community building.
 
 The practical treasure begins with sealed alternates. Standardized documents read by a standard bot would bring certainty to the review of a bidder's alternate, and that certainty would unleash the untapped capacity of the bidders to improve the product, with the benefits shared with the buyers. Then there is the industry's transition to digital tools. BIM modelling has existed for long enough that its absence from the tender and the contract, if not from the design office, should be considered structural, and standards for bots could grow to encompass it as well. Finally, programming construction robots currently requires translating data between formats. The checks on each translation ensure a high degree of accuracy, but better base documentation could remove the translation altogether and accelerate adoption. On a standardized, digital-first stack, the robots could program themselves from the same documents the bidders priced, and that ability would let a tradesperson teach a better jigbot, the robot set up for the task at hand that chapter 9 describes. Automated bidding could carry a project from conception to completion.
 
-## The danger
+## What can go wrong
 
 The danger is anachronistic technology crushing innovation, as maintaining the system becomes a rent-seeking enterprise. The impulse to innovate becomes buried under the desire to slow the velocity and raise the margins. Meanwhile, the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort does not vanish: it comes back as overhead in the next bid, and the buyers pay for it in the end.
 
-## The campaign
+## The plan
 
 The operational plan? To prepare an expedition to the heart of the procurement process, the documentation of requirements, to slay the PDF zombies and free the villagers from their evil reign.
 
