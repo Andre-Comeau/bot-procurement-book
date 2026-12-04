@@ -100,11 +100,7 @@ So the validation scaffold is not paperwork around the evidence. It is the evide
 
 A legal department will not ask whether the bot is good. It will ask what the bot was compared against, how often it was badly wrong, and in which direction.
 
-The comparison comes first. A bot's price means little on its own. Set beside the bids that came in, and beside the buyer's own estimate on the same lines, it becomes a claim that can be checked: closer than what the buyer already had, or not.
-
-Then the ends. A typical miss is only the middle, and a cross-examiner will ask about the edges. The project's early versions showed why. One of them was closer than the engineer's estimate on single lines and level with it on whole contracts, which sounds like a draw, until the edges are read. The engineer's estimate leaned high. The bot leaned low, and its worst misses were all underpricing. For a buyer, low is the costlier way to be wrong: a low estimate makes a fair bid look overpriced, and it sets a budget the work will not fit. Two numbers can share a middle and still fail in opposite directions.
-
-Then the honesty of the test itself. A test is spent once. Scoring the same contracts again with each new version, and choosing the next version after seeing the scores, turns a test into practice. The results are still useful, but they are a rehearsal, and they flatter. A test the law can lean on is run on contracts nobody has looked at, under rules published before the first one is opened, in more than one place.
+The answers come from a test record. Chapter 3 lists what an insurer needs from one, which is what a legal department needs too, including whether the test was run on contracts nobody had looked at. Chapter 16 shows the estimator's own record, and why its scores so far are a rehearsal.
 
 None of that is a reason to hide the numbers when they come. It is the reason every version of the bot should report its middle, its ends and its lean together, and say plainly which kind of test produced them. The details of how that is done are in the AI edition that accompanies this book.
 
