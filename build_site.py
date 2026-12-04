@@ -39,7 +39,7 @@ PREVIEWS = {
         "The Standard, World 2 of the overworld map: existing standards as levels, each with the change the book would ask of it, leading to a castle and a courthouse"),
     "06e-the-underwriters-chapter.md": ("social-card-one-losing-job.png",
         "Insuring the bidder's margin. One losing job is not a claim: completed jobs as mugs filled to their margin, and a policy that pays only when the average across many tenders falls short"),
-    "02-the-tender-is-the-api.md": ("social-card-oak-falls.png",
+    "02-the-tender-is-the-api.md": ("social-card-oak-pruned.png",
         "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
     "02b-the-buyers.md": ("social-card-three-parties.png",
         "Three parties at the door: the buyers with more bids than eyes, the bidders racing for the light, the vendors selling shovels; what each needs, what a published check gives them, and the standard and the insurer beneath them"),
@@ -527,6 +527,9 @@ def main():
         f"/ /{SLUG}/ 302\n"
         # Chapter 3a was folded into chapter 3.
         f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06e-the-underwriters-chapter/#who-answers-for-the-reading 301\n"
+        # The oak figure was renamed when its title became "The oak is pruned".
+        f"/{SLUG}/images/oak-falls.png /{SLUG}/images/oak-pruned.png 301\n"
+        f"/{SLUG}/images/social-card-oak-falls.png /{SLUG}/images/social-card-oak-pruned.png 301\n"
         # Chapters 14a and 17a were folded into chapters 14 and 17.
         f"/{SLUG}/working/06-the-banana-peel/ /{SLUG}/working/03b-what-do-we-do-with-a-drunken-sailor/#the-banana-peel 301\n"
         f"/{SLUG}/working/06b-the-bot-in-the-witness-box/ /{SLUG}/working/09-the-protocol-that-follows/#the-bot-in-the-witness-box 301\n"
