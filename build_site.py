@@ -43,6 +43,10 @@ PREVIEWS = {
         "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
     "02b-the-buyers.md": ("social-card-three-parties.png",
         "Three parties at the door: the buyers with more bids than eyes, the bidders racing for the light, the vendors selling shovels; what each needs, what a published check gives them, and the standard and the insurer beneath them"),
+    "app-h-ai-insurance-primer.md": ("social-card-trigger-split.png",
+        "Insuring an AI estimator, worked on one $8 million bid: the bot's error is split from price rises, the contractor keeps the first 5%, and the policy pays 80% of the rest"),
+    "companion-ai-insurance-primer.md": ("social-card-pooling.png",
+        "AI insurance, a primer: why pooling makes a risk insurable, and what it takes for an AI product's mistakes to be insured"),
     "app-e-pilot-term-sheet.md": ("social-card-one-losing-job.png",
         "A draft term sheet for a pilot policy insuring an estimating bot's margin, for an underwriter to mark up"),
 }

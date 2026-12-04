@@ -20,6 +20,8 @@ CARDS = [  # (figure, card)
     ("one-losing-job.png", "social-card-one-losing-job.png"),
     ("oak-pruned.png", "social-card-oak-pruned.png"),
     ("three-parties.png", "social-card-three-parties.png"),
+    ("ai-insurance/trigger-split.png", "social-card-trigger-split.png"),
+    ("ai-insurance/pooling.png", "social-card-pooling.png"),
 ]
 
 for figure, card_name in CARDS:
