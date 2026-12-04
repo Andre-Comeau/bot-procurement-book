@@ -53,10 +53,8 @@ DESCRIPTIONS = {
                          "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
     "app-d-bibliography.md": "Bibliography of Bot Procurement: every work the book draws on, on construction tendering, "
                              "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
-    "app-h-ai-insurance-overview.md": "Can an AI product be insured? A short guide to how insurance could cover an AI "
-                                      "that prices construction bids: what an insurer needs to measure, and who pays.",
-    "app-i-ai-insurance-full-primer.md": "How insurance works and how it could cover an AI product: a primer for "
-                                         "builders of AI construction estimating tools and the bidders who use them.",
+    "app-h-ai-insurance-primer.md": "How insurance works and how it could cover an AI product: a primer for "
+                                    "builders of AI construction estimating tools and the bidders who use them.",
 }
 
 # Chapters that go on the public site. Add a file here when it is ready to read.
