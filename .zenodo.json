@@ -1,0 +1,13 @@
+{
+  "title": "Bot Procurement: AI that prices construction bids, a public test of how far it misses, and margin insurance for construction bids",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "creators": [{"name": "Comeau, Andre"}],
+  "description": "A book about pricing construction tenders with AI, and what has to exist before a bidder can rely on a bot's price. It proposes three public standards (tenders issued as data, a test any estimating bot can sit, and a sign-off record) and margin insurance for construction bids.",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": ["construction procurement", "AI estimating", "tendering", "insurance", "standards"],
+  "related_identifiers": [
+    {"identifier": "https://books.andrecomeau.xyz/bot-procurement/", "relation": "isAlternateIdentifier", "scheme": "url"}
+  ]
+}
