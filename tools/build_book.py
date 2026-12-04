@@ -121,6 +121,10 @@ def main():
             last = part
         body = clean((ROOT / "manuscript" / name).read_text(encoding="utf-8"))
         body = re.sub(r"^# .*\n", f"## {label}\n", body, count=1)  # chapter title one level under the part
+        if a.only:
+            # A book of one chapter: the title page carries its title, and its sections are the top level.
+            parts.append(body.split("\n", 1)[1])
+            continue
         body = re.sub(r"^(#{2,5}) ", lambda m: "#" + m.group(1) + " ", body.split("\n", 1)[1], flags=re.M)
         parts.append(f"## {label}\n\n{body}")
     md = (f"---\ntitle: \"{title}\"\nsubtitle: \"{subtitle}\"\nauthor: \"{AUTHOR}\"\n"
