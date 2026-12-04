@@ -6,7 +6,7 @@ status: draft
 summary: >
   The terms used across the Bot Procurement modules, each with one meaning. Where a module uses one of
   these terms, it means what this glossary says. Bot Procurement itself is a proposal; its test has not been run.
-updated: 2026-11-28
+updated: 2026-12-04
 audience: [everyone]
 questions:
   - What does a term used in Bot Procurement mean?
@@ -15,6 +15,7 @@ questions:
   - What is the difference between Bot Procurement and Bot Construction?
   - What is a bid spread?
   - What is a construction surety?
+  - What do deductible, basis risk and aggregate limit mean for AI insurance?
 related:
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-overview, relation: see-also}
@@ -110,7 +111,34 @@ A proposed buyer-side bot that collects bidders' questions during a tender, whet
 The book's base case for who carries the risk of relying on a reference bot: the buyer stands behind the reference price itself, under a rule fixed before the bids open, with third-party insurance for the smaller buyers and bidders it would not cover. A proposal.
 
 ### Margin insurance {#margin-insurance}
-A proposed insurance product for bidders who rely on an estimating bot: it pays when the bot's bids keep falling short of a target margin across many tenders, measured against costs the bidder declared on bid day, not when one job loses money. In full, margin insurance for construction bids; it is modelled on the US crop program Margin Protection. No insurer offers it.
+A proposed insurance product for bidders who rely on an estimating bot. The book drafts two triggers: one pays when the bot's bids keep falling short of a target margin across many tenders, measured against costs the bidder declared on bid day; the other reprices each job at award against a published reference price and pays only the gap the bot caused, not market moves. Neither pays because one job lost money. In full, margin insurance for construction bids; the average trigger is modelled on the US crop program Margin Protection. No insurer offers it.
+
+### Adverse selection {#adverse-selection}
+The firms keenest to buy a policy tend to be the ones most likely to claim. Cover sold with the bot, for every bid it prices, leaves none to pick.
+
+### Aggregate limit {#aggregate-limit}
+The most an insurer will pay in a year across every customer of one bot. With it, a shared bad year cuts every claim in proportion.
+
+### Basis risk {#basis-risk}
+The gap between what a policy that pays on published numbers pays and what the customer actually lost.
+
+### Deductible {#deductible}
+The first part of a loss, which the customer pays. In the book's design, the first 5% of the contract price.
+
+### Moral hazard {#moral-hazard}
+Being insured can make a customer less careful. A deductible, and a share of the rest kept by the customer, are the usual repair.
+
+### Reference price {#reference-price}
+A published price for a job, worked out from dated public prices, that a claim is settled against.
+
+### Reinsurer {#reinsurer}
+An insurer's insurer, which takes on the worst years in return for part of the premium.
+
+### Risk tolerance {#risk-tolerance}
+How large a swing in profit a firm can carry without real harm. The less it can carry, the more a policy is worth to it.
+
+### Typical miss {#typical-miss}
+How far a bot's prices usually land from the price it is checked against. The book's realistic target is 4.5%, against the bidder's own cost.
 
 ### Patent and latent errors {#patent-latent}
 Errors in tender documents that a careful bidder should see (patent) and those it could not reasonably find (latent). Tender law treats them differently, and a reference bot would sharpen the line between them.
