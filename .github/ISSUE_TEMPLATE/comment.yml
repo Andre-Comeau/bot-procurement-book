@@ -1,0 +1,15 @@
+name: Comment or question
+description: A question, an argument, or something the book should cover.
+labels: [comment]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Chapter or appendix, if it is about one.
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+    validations:
+      required: true
