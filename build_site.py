@@ -443,6 +443,9 @@ def build_ai(docs):
     import yaml
     for p in sorted((docs / "ai").glob("bp-*.md")):
         text = p.read_text(encoding="utf-8")
+        # Modules cite chapters by their working-copy address; a published chapter has its own.
+        text = re.sub(rf"/{SLUG}/working/([\w-]+)/",
+                      lambda m: f"/{SLUG}/{m.group(1)}/" if m.group(1) + ".md" in PUBLISHED else m.group(0), text)
         meta = yaml.safe_load(text.split("---", 2)[1]) or {}
         items = []
         for s in meta.get("sources") or []:
