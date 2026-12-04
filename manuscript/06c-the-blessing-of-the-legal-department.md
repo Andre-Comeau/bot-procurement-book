@@ -100,13 +100,21 @@ So the validation scaffold is not paperwork around the evidence. It is the evide
 
 A legal department will not ask whether the bot is good. It will ask what the bot was compared against, how often it was badly wrong, and in which direction.
 
-The comparison comes first. A bot's price means little on its own. Set beside the bids that came in, and beside the buyer's own estimate on the same lines, it becomes a claim that can be checked: closer than what the buyer already had, or not.
-
-Then the ends. A typical miss is only the middle, and a cross-examiner will ask about the edges. The project's early versions showed why. One of them was closer than the engineer's estimate on single lines and level with it on whole contracts, which sounds like a draw, until the edges are read. The engineer's estimate leaned high. The bot leaned low, and its worst misses were all underpricing. For a buyer, low is the costlier way to be wrong: a low estimate makes a fair bid look overpriced, and it sets a budget the work will not fit. Two numbers can share a middle and still fail in opposite directions.
-
-Then the honesty of the test itself. A test is spent once. Scoring the same contracts again with each new version, and choosing the next version after seeing the scores, turns a test into practice. The results are still useful, but they are a rehearsal, and they flatter. A test the law can lean on is run on contracts nobody has looked at, under rules published before the first one is opened, in more than one place.
+The answers come from a test record. Chapter 3 lists what an insurer needs from one, which is what a legal department needs too, including whether the test was run on contracts nobody had looked at. Chapter 16 shows the estimator's own record, and why its scores so far are a rehearsal.
 
 None of that is a reason to hide the numbers when they come. It is the reason every version of the bot should report its middle, its ends and its lean together, and say plainly which kind of test produced them. The details of how that is done are in the AI edition that accompanies this book.
+
+## Who answers for the reading
+
+Liability for what a bot reads will likely sit with the user's bot, not with the bot that supplied the information. That matches how contract law already works. An AI vendor can tell its own customer to use the tool at their own risk. A company whose bot answers strangers cannot so easily, because a bot's answer can bind its owner when someone reasonably relies on it. Drawings and specifications already work this way for human estimators: the buyer answers for the documents, and each bidder answers for its own reading of them.
+
+Two statements are true at once. The bidder's bot's reading of the requirements is the bidder's responsibility, and when the reading is wrong, the bidder eats the cost. The buyer and its designers are still responsible for documents free of errors. Those documents are written for people today, and that is why a move to documents written for bots needs a standard. Until one limits what a designer answers for, few designers will write for machines.
+
+It also explains why the buyer should not run a bot that answers bidders' questions. Bidders would each ask differently, a bot answers from probabilities, and the answers would differ from one bidder to the next. In Canada the buyer has to treat bidders equally, and a bidder who lost could say it relied on what it was told. A shared bot would turn every answer into a liability.
+
+So each bidder brings its own bot, and the bidder decides whether to raise what the bot finds. Compelling it to report would not work, for five reasons. Bidders are not the designers, and a duty to find errors hands them a licensed professional's liability. Nobody pays them for the review, and paying for it invites bidders who bid for the fee. A flood of minor issues would hide the major one and push tenders into the building season. Anyone can be made to ask a question, but nobody can be made to ask a useful one. And designers would have less reason to get the drawings right if the bidders were made to check them.
+
+Critics call this a guild protecting its habits, and the point is fair: the honest bidder who asks can lose to the strategic one who stays quiet. The best reason to raise an error is to stop a rival from exploiting it, and that works for a firm that would rather win on its location, its crew or its capital than on the buyer's mistakes. A bot does not create that motive. As chapter 2 put it, the bot makes acting on it cheap.
 
 ## Who is liable when the standard is wrong
 
