@@ -191,11 +191,14 @@ By Andre Comeau. Text licensed [CC BY 4.0](https://creativecommons.org/licenses/
 
 SITE_NAME = "Bot Procurement Book"
 
+# The edition named in every page's footer. Change it here when a version is tagged.
+VERSION = "Working draft for version 1.0"
+
 CONFIG = """site_name: Bot Procurement Book
 site_url: https://books.andrecomeau.xyz/{slug}/
 site_description: {description}
 site_author: Andre Comeau
-copyright: Text by Andre Comeau, CC BY 4.0. Passages quoted from other people's work belong to their owners and are not covered by this licence.
+copyright: {version}. Text by Andre Comeau, CC BY 4.0. Passages quoted from other people's work belong to their owners and are not covered by this licence.
 repo_url: https://github.com/Andre-Comeau/bot-procurement-book
 docs_dir: docs
 hooks: [hooks.py]
@@ -544,7 +547,7 @@ def main():
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (site / "_headers").write_text(headers(docs), encoding="utf-8")
     write_llms(site, docs)
-    (OUT / "mkdocs.yml").write_text(CONFIG.format(slug=SLUG, description=json.dumps(DESCRIPTION), nav="\n".join(nav) + "\n"), encoding="utf-8")
+    (OUT / "mkdocs.yml").write_text(CONFIG.format(slug=SLUG, version=VERSION, description=json.dumps(DESCRIPTION), nav="\n".join(nav) + "\n"), encoding="utf-8")
 
 
 if __name__ == "__main__":
