@@ -27,9 +27,13 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y pandoc epubcheck
       - run: pip install -r requirements.txt playwright && python -m playwright install --with-deps chromium
       - run: python tools/release_check.py
+        env:
+          KEEP_OUT_EXTRA: ${{ secrets.KEEP_OUT_EXTRA }}
       - run: python tools/build_book.py --version "$VERSION"
       - run: python tools/build_book.py --only companion --version "$VERSION"
       - run: python tools/release_check.py --no-build
+        env:
+          KEEP_OUT_EXTRA: ${{ secrets.KEEP_OUT_EXTRA }}
       - run: epubcheck "dist/bot-procurement-$VERSION.epub"
       - run: epubcheck "dist/ai-insurance-primer-$VERSION.epub"
       - run: cd dist && sha256sum * > SHA256SUMS.txt

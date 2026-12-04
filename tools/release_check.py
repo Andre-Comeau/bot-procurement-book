@@ -64,12 +64,18 @@ KEEP_OUT = [
     (r"(?<![\w\\])[A-Za-z]:\\\\?[A-Za-z]", "Windows path"),
     (r"(?<![\w/.])(/mnt/|/home/\w|/Users/\w|/tmp/\w)", "local path"),
     (r"[\w.+-]+@(?!anthropic\.com)[\w-]+\.(com|ca|org|net|xyz)\b", "email address"),
-    (r"(?i)hex[_ ]?ai|hex map", "private folder or figure name"),
-    (r"(?i)bot[- ]council|transcripts?\\", "council records"),
-    (r"(?i)\bREVIEW\.local\b|\bchat log\b|\bproject thread\b", "working notes"),
+    (r"(?i)\bchat log\b|\bproject thread\b", "working notes"),
     (r"(?i)\bAndre (said|asked|wrote|wants|told|thinks)\b", "dated or personal remark"),
     (r"(?i)^## Source passages", "source passages"),
 ]
+# Names that must stay private are not written here, since this file is public. They are
+# read, one regular expression per line, from tools/keep-out.local.md (ignored by git) and
+# from the KEEP_OUT_EXTRA environment variable (a repository secret in GitHub Actions).
+_extra = os.environ.get("KEEP_OUT_EXTRA", "")
+_local = ROOT / "tools" / "keep-out.local.md"
+if _local.exists():
+    _extra += "\n" + _local.read_text(encoding="utf-8")
+KEEP_OUT += [(l.strip(), "private name") for l in _extra.splitlines() if l.strip() and not l.startswith("#")]
 SKIP = {"release_check.py"}
 
 
