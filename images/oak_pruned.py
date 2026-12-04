@@ -1,5 +1,5 @@
 """The oak is pruned: the cost of bidding, before and after (chapter 1, schematic).
-Usage: python images/oak_falls.py images/oak-falls   (writes the .svg and an .html; render at 1600 1000, see images/README.md)
+Usage: python images/oak_pruned.py images/oak-pruned   (writes the .svg and an .html; render at 1600 1000, see images/README.md)
 """
 import sys, html, random, math
 C = dict(action="#0064ff", action_t="#e6efff", sec="#0f6e56", sec_t="#e1f5ee",
@@ -123,7 +123,7 @@ css = f'''<style>
 .foot{{font:italic 400 19px "IBM Plex Sans",Arial,sans-serif}}
 </style>'''
 svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">{css}' + "".join(o) + "</svg>"
-stem = sys.argv[1] if len(sys.argv) > 1 else "oak-falls"
+stem = sys.argv[1] if len(sys.argv) > 1 else "oak-pruned"
 open(stem + ".svg", "w").write(svg)
 open(stem + ".html", "w").write('<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#f9f8f5}</style></head><body>' + svg + "</body></html>")
 print("wrote", stem, len(plants), "plants")

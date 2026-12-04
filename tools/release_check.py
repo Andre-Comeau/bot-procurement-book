@@ -6,10 +6,12 @@
 Checks, each printed as OK or FAIL:
   1. build      build_site.py and mkdocs build run without a warning
   2. links      every relative link and image in the manuscript resolves
-  3. keep-out   no private material: hidden notes, local paths, an email address,
-                dated working remarks, or names kept out of the public repo
-  4. sitemap    the sitemap lists the home page and every chapter page
-  5. numbers    the AI edition and the site carry the book's one set of insurance
+  3. keep-out   no private material in any file git would publish: hidden notes,
+                local paths, an email address, dated working remarks, or names
+                kept out of the public repo
+  4. built      the same scan over the site's text files and any whole-book files in dist/
+  5. sitemap    the sitemap lists the home page and every chapter page
+  6. numbers    the AI edition and the site carry the book's one set of insurance
                 numbers, and none of the retired ones
 Exits non-zero if any check fails.
 """
@@ -62,22 +64,32 @@ KEEP_OUT = [
     (r"(?<![\w\\])[A-Za-z]:\\\\?[A-Za-z]", "Windows path"),
     (r"(?<![\w/.])(/mnt/|/home/\w|/Users/\w|/tmp/\w)", "local path"),
     (r"[\w.+-]+@(?!anthropic\.com)[\w-]+\.(com|ca|org|net|xyz)\b", "email address"),
-    (r"(?i)hex[_ ]?ai|hex map", "private folder or figure name"),
-    (r"(?i)bot[- ]council|transcripts?\\", "council records"),
-    (r"(?i)\bREVIEW\.local\b|\bchat log\b|\bproject thread\b", "working notes"),
+    (r"(?i)\bchat log\b|\bproject thread\b", "working notes"),
     (r"(?i)\bAndre (said|asked|wrote|wants|told|thinks)\b", "dated or personal remark"),
     (r"(?i)^## Source passages", "source passages"),
 ]
-PUBLIC = ["manuscript", "ai", "images", "tools", "theme", "README.md", "build_site.py", "outline.md"]
+# Names that must stay private are not written here, since this file is public. They are
+# read, one regular expression per line, from tools/keep-out.local.md (ignored by git) and
+# from the KEEP_OUT_EXTRA environment variable (a repository secret in GitHub Actions).
+_extra = os.environ.get("KEEP_OUT_EXTRA", "")
+_local = ROOT / "tools" / "keep-out.local.md"
+if _local.exists():
+    _extra += "\n" + _local.read_text(encoding="utf-8")
+KEEP_OUT += [(l.strip(), "private name") for l in _extra.splitlines() if l.strip() and not l.startswith("#")]
 SKIP = {"release_check.py"}
+
+
+def public_files():
+    """Every file git would publish: tracked or new, not ignored."""
+    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+                         cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return [ROOT / l for l in out.splitlines() if (ROOT / l).is_file()]
 
 
 def check_keep_out():
     problems = []
-    for p in PUBLIC:
-        base = ROOT / p
-        files = [base] if base.is_file() else [x for x in base.rglob("*") if x.is_file()]
-        for f in files:
+    if True:
+        for f in public_files():
             if f.name in SKIP or f.suffix.lower() not in {".md", ".py", ".js", ".json", ".jsonl", ".txt", ".yaml", ".yml", ".html", ".css", ".svg"}:
                 continue
             text = f.read_text(encoding="utf-8", errors="ignore")
@@ -88,6 +100,24 @@ def check_keep_out():
                     line = text.count("\n", 0, m.start()) + 1
                     problems.append(f"{f.relative_to(ROOT)}:{line} {what}: {text[m.start():m.start()+50]!r}")
     report("keep-out", problems)
+
+
+def check_built():
+    """The same keep-out list over what the build produces: the site's text files and,
+    if present, the whole-book files in dist/. Hidden-note markers are skipped here,
+    since the generated llms-full.txt uses them as section separators."""
+    problems = []
+    files = [f for f in (ROOT / "_site").rglob("*") if f.suffix in {".txt", ".md", ".xml", ".json"}]
+    files += [f for f in (ROOT / "dist").glob("*") if f.suffix in {".txt", ".md"}]
+    for f in files:
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        for pat, what in KEEP_OUT:
+            if what == "hidden note":
+                continue
+            for m in re.finditer(pat, text, flags=re.M):
+                line = text.count("\n", 0, m.start()) + 1
+                problems.append(f"{f.relative_to(ROOT)}:{line} {what}: {text[m.start():m.start()+50]!r}")
+    report("built files", problems)
 
 
 def check_sitemap():
@@ -135,6 +165,7 @@ if __name__ == "__main__":
         check_build()
     check_links()
     check_keep_out()
+    check_built()
     check_sitemap()
     check_numbers()
     print("\nAll checks passed." if not fails else f"\n{len(fails)} check(s) failed: {', '.join(fails)}")

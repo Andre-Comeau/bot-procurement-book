@@ -8,12 +8,13 @@ summary: >
   the same mistakes at the same time. The evidence on publishing a buyer's estimate cuts both ways. The
   project's draft standard therefore releases nothing to bidders before bids close and treats the
   reference as a check, never a price. The question is open and belongs with competition lawyers.
-updated: 2026-11-19
+updated: 2026-12-04
 audience: [lawyers, bidders, buyers, standard writers, researchers]
 questions:
   - Could a shared AI reference price help bidders collude?
   - What happened when a highway agency published its engineer's estimate?
   - Why does the project say "check and record, never set"?
+  - Is one dominant pricing bot a danger, and what is the answer?
 related:
   - {id: bp-reference-bot, relation: contrasts}
   - {id: bp-buyer-as-insurer, relation: see-also}
@@ -37,6 +38,10 @@ allow_words: [tested]
 - **The evidence the other way:** when Oklahoma began releasing its engineer's estimate to bidders (from 1999 to 2000), average bids fell about 5 percent relative to Texas and their spread narrowed; winning bids did not move significantly (De Silva et al., 2008).
 - **The correlated-error worry:** the winner's curse works because each bidder's estimate has its own error. If every bidder uses the same bot, errors stop being independent, and the same mistake lands in every bid in the same week.
 - **The project's position:** the reference is a check that flags lines for each firm's own review; nothing it produces is released to bidders before close; the firm sets its own spread.
+
+## The answer the book gives: more bots, not fewer
+
+The book's answer to one reference pulling the whole market one way is many references, not none. Prices made common by a shared check are a public good, the way standard steel sections and bolt sizes are. The best defence against a market pulled one way by one program is several independent programs scored against the same public baseline, and that baseline is what lets a second and a third program enter. Each firm chooses its own lean as a setting of its risk appetite, with margin insurance as the backstop for the tool's error. If one program comes to dominate anyway, that is a problem to deal with when it appears, as competition law already does.
 
 ## Where the line is in competition law
 

@@ -39,7 +39,7 @@ PREVIEWS = {
         "The Standard, World 2 of the overworld map: existing standards as levels, each with the change the book would ask of it, leading to a castle and a courthouse"),
     "06e-the-underwriters-chapter.md": ("social-card-one-losing-job.png",
         "Insuring the bidder's margin. One losing job is not a claim: completed jobs as mugs filled to their margin, and a policy that pays only when the average across many tenders falls short"),
-    "02-the-tender-is-the-api.md": ("social-card-oak-falls.png",
+    "02-the-tender-is-the-api.md": ("social-card-oak-pruned.png",
         "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
     "02b-the-buyers.md": ("social-card-three-parties.png",
         "Three parties at the door: the buyers with more bids than eyes, the bidders racing for the light, the vendors selling shovels; what each needs, what a published check gives them, and the standard and the insurer beneath them"),
@@ -194,11 +194,14 @@ By Andre Comeau. Text licensed [CC BY 4.0](https://creativecommons.org/licenses/
 
 SITE_NAME = "Bot Procurement Book"
 
+# The edition named in every page's footer. Change it here when a version is tagged.
+VERSION = "Version 1.0, December 2026"
+
 CONFIG = """site_name: Bot Procurement Book
 site_url: https://books.andrecomeau.xyz/{slug}/
 site_description: {description}
 site_author: Andre Comeau
-copyright: Text by Andre Comeau, CC BY 4.0. Passages quoted from other people's work belong to their owners and are not covered by this licence.
+copyright: {version}. Text by Andre Comeau, CC BY 4.0. Passages quoted from other people's work belong to their owners and are not covered by this licence.
 repo_url: https://github.com/Andre-Comeau/bot-procurement-book
 docs_dir: docs
 hooks: [hooks.py]
@@ -353,7 +356,11 @@ def headers(docs):
     their dashes and quotes read right. Each Markdown twin names its HTML page as canonical, so
     search engines index the page and still let agents read the Markdown."""
     base = f"https://books.andrecomeau.xyz/{SLUG}/"
-    lines = ["/*", "  X-Content-Type-Options: nosniff", "  Referrer-Policy: strict-origin-when-cross-origin", ""]
+    lines = ["/*", "  X-Content-Type-Options: nosniff", "  Referrer-Policy: strict-origin-when-cross-origin",
+             # Browsers keep to https for a year once they have seen the site over https.
+             "  Strict-Transport-Security: max-age=31536000",
+             "  X-Frame-Options: SAMEORIGIN",
+             "  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()", ""]
     for path in ["/llms.txt", f"/{SLUG}/llms.txt", f"/{SLUG}/llms-full.txt", f"/{SLUG}/ai/llms.txt",
                  f"/{SLUG}/ai/llms-full.txt"]:
         lines += [path, "  Content-Type: text/plain; charset=utf-8", ""]
@@ -439,6 +446,9 @@ def build_ai(docs):
     import yaml
     for p in sorted((docs / "ai").glob("bp-*.md")):
         text = p.read_text(encoding="utf-8")
+        # Modules cite chapters by their working-copy address; a published chapter has its own.
+        text = re.sub(rf"/{SLUG}/working/([\w-]+)/",
+                      lambda m: f"/{SLUG}/{m.group(1)}/" if m.group(1) + ".md" in PUBLISHED else m.group(0), text)
         meta = yaml.safe_load(text.split("---", 2)[1]) or {}
         items = []
         for s in meta.get("sources") or []:
@@ -536,6 +546,9 @@ def main():
         f"/ /{SLUG}/ 302\n"
         # Chapter 3a was folded into chapter 3.
         f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/06e-the-underwriters-chapter/#who-answers-for-the-reading 301\n"
+        # The oak figure was renamed when its title became "The oak is pruned".
+        f"/{SLUG}/images/oak-falls.png /{SLUG}/images/oak-pruned.png 301\n"
+        f"/{SLUG}/images/social-card-oak-falls.png /{SLUG}/images/social-card-oak-pruned.png 301\n"
         # Chapters 14a and 17a were folded into chapters 14 and 17.
         f"/{SLUG}/working/06-the-banana-peel/ /{SLUG}/03b-what-do-we-do-with-a-drunken-sailor/#the-banana-peel 301\n"
         f"/{SLUG}/working/06b-the-bot-in-the-witness-box/ /{SLUG}/09-the-protocol-that-follows/#the-bot-in-the-witness-box 301\n"
@@ -546,7 +559,7 @@ def main():
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (site / "_headers").write_text(headers(docs), encoding="utf-8")
     write_llms(site, docs)
-    (OUT / "mkdocs.yml").write_text(CONFIG.format(slug=SLUG, description=json.dumps(DESCRIPTION), nav="\n".join(nav) + "\n"), encoding="utf-8")
+    (OUT / "mkdocs.yml").write_text(CONFIG.format(slug=SLUG, version=VERSION, description=json.dumps(DESCRIPTION), nav="\n".join(nav) + "\n"), encoding="utf-8")
 
 
 if __name__ == "__main__":

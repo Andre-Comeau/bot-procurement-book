@@ -10,7 +10,7 @@ summary: >
   work once machines can read the documents. The end state is the jigbot, a robot a tradesperson sets
   up and teaches for the task at hand, which serves two goals at once: more autonomy for workers and more
   human attention for imagining what to build.
-updated: 2026-11-28
+updated: 2026-12-04
 audience: [everyone, researchers, field builders, trades]
 questions:
   - Where does Bot Procurement lead?
@@ -28,7 +28,7 @@ related:
 sources:
   - {title: "Bot Procurement (book in draft), chapter 19, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/working/10-the-meta-goal/"}
   - {title: "Bot Procurement (book in draft), chapter 9, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09a-the-trades-who-holds-the-jig/"}
-book: [10-the-meta-goal.md, 09a-the-trades-who-holds-the-jig.md]
+book: [10-the-meta-goal.md, 09a-the-trades-who-holds-the-jig.md, 02b-the-buyers.md]
 terms: [Bot Construction, Bot Procurement]
 ---
 
@@ -43,6 +43,10 @@ terms: [Bot Construction, Bot Procurement]
 - **The road:** pricing and checking tenders (Bot Procurement), then documents written for machines, then bot administration of changes, payments and records, then robots on site ([the field and the standard](bp-two-names.md)).
 - **The idea behind it:** building models are underused by people and ripe for bots as purely digital models; robot control can be an extension of the model. Both would spread faster if bots were common in construction and the information had common standards.
 - **Growing out of the trades:** the destination is written as growing out of the trades' own work, not against it ([stakeholders: the trades](bp-stakeholder-trades.md)).
+
+## How high automation goes: the economic height
+
+The book borrows a term from skyscraper economics. A tower stops paying at its economic height, the floor where the next storey costs more than it earns, and the limit was the elevator, not the steel. Automated procurement has floors too: how much of a bid a bot prices and sends without a person checking it, from a line to a trade, a whole bid and a whole tender. Six parties set the ceilings. The buyer must save more than trusting the bot costs; the bidder must earn more than it risks; the insurer must be able to price the fall; the vendor's bot must carry the load; designers must issue documents a machine can read; and courts and legislatures write the zoning. Automation rises only as high as the lowest ceiling. The book's three standards and margin insurance are the cheaper shafts that raise every ceiling at once. Which party sets the lowest ceiling today is an open question.
 
 ## The open question: one door or many
 

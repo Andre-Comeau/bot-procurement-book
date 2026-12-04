@@ -4,11 +4,21 @@ name: release
 on:
   push:
     tags: ["v*"]
+  # Dry runs build and check everything and publish nothing: from the Actions tab,
+  # and on any pull request that changes the book build or this workflow.
+  workflow_dispatch:
+  pull_request:
+    paths: ["tools/build_book.py", ".github/workflows/release.yml"]
 permissions:
   contents: write
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   release:
     runs-on: ubuntu-24.04
+    env:
+      VERSION: ${{ github.ref_type == 'tag' && github.ref_name || 'dry-run' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,10 +27,25 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y pandoc epubcheck
       - run: pip install -r requirements.txt playwright && python -m playwright install --with-deps chromium
       - run: python tools/release_check.py
-      - run: python tools/build_book.py --version "$GITHUB_REF_NAME"
-      - run: epubcheck "dist/bot-procurement-$GITHUB_REF_NAME.epub"
-      - env:
+        env:
+          KEEP_OUT_EXTRA: ${{ secrets.KEEP_OUT_EXTRA }}
+      - run: python tools/build_book.py --version "$VERSION"
+      - run: python tools/build_book.py --only companion --version "$VERSION"
+      - run: python tools/release_check.py --no-build
+        env:
+          KEEP_OUT_EXTRA: ${{ secrets.KEEP_OUT_EXTRA }}
+      - run: epubcheck "dist/bot-procurement-$VERSION.epub"
+      - run: epubcheck "dist/ai-insurance-primer-$VERSION.epub"
+      - run: cd dist && sha256sum * > SHA256SUMS.txt
+      # A dry run stops here and keeps the files as a build artifact.
+      - if: github.event_name != 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: book-files
+          path: dist/
+      - if: github.event_name == 'push'
+        env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/bot-procurement-"$GITHUB_REF_NAME".* \
-            --title "Bot Procurement $GITHUB_REF_NAME" --notes-file RELEASE_NOTES.md --draft
+          gh release create "$VERSION" dist/*-"$VERSION".* dist/SHA256SUMS.txt \
+            --title "Bot Procurement $VERSION" --notes-file RELEASE_NOTES.md --draft
