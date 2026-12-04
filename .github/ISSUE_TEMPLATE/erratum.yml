@@ -1,0 +1,30 @@
+name: Erratum
+description: Something in the book is wrong, a typo or a fact.
+labels: [erratum]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Chapter or appendix, and the section if you know it.
+      placeholder: "Chapter 3, Who would buy it"
+    validations:
+      required: true
+  - type: textarea
+    id: printed
+    attributes:
+      label: What it says
+      description: Paste the sentence as it reads now.
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: For a fact, a link or reference that shows the right version.
