@@ -71,11 +71,7 @@ The range does two jobs. It caps the insurer's worst case on any one contract. A
 
 The premium is charged on each job won, as a share of the contract price, in the way a contractor's bond is priced. For an estimator with a typical miss of 4.5%, the model puts it at about $3,000 on an $8 million job, which is 0.037% of the contract.
 
-![Two bars showing where each $100 of premium goes. For United States property and casualty insurers in 2025: $58 claims, $9 settling claims, $26 sales and running costs, $7 left over. For the bid policy in the worked example: $52 expected claims, $3 settling claims, $12 sales and running costs, and $33 for the owners' capital. The whole premium for the bid policy is about $3,000 on an $8 million job.](../images/ai-insurance/bid-premium.png)
-
-*This project's pricing model of 28 November 2026, beside the industry figures from the full primer's Part 1.*
-
-Of each $100 of that premium, $52 pays expected claims, $3 settles them, $12 covers selling and running the policy, and $33 pays the owners of the insurer's capital. Compare the industry bar above it. This policy spends less on selling and far more on capital, because its bad year is a shared one.
+Of each $100 of that premium, $52 pays expected claims, $3 settles them, $12 covers selling and running the policy, and $33 pays the owners of the insurer's capital. Chapter 3 sets it beside the industry's in a figure. This policy spends less on selling and far more on capital, because its bad year is a shared one.
 
 **How the model gets there.** The pricing model is a simulation. It reaches the price in four moves.
 

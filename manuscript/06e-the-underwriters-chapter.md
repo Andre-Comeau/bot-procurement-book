@@ -8,6 +8,8 @@ It may be possible to insure against insufficient margins instead. Lost margin i
 
 ![Schematic, not data, titled "One losing job is not a claim". Each mug is a completed job, filled to the margin it made against the costs declared on bid day. Two lines run across the mugs: the target margin and, a little lower, the trigger. Top row, a normal year: eight mugs, six full and steaming and two short. Poured together into one large mug, the average sits above the trigger, so there is no payment, and the losses on single jobs stay with the bidder. Bottom row, a bad year: seven of the eight mugs fall short and only one is full. The average sinks below the trigger, and the policy pays: in the large mug, the gap below the trigger is filled in blue for the insurer's share, with a thin grey band for the bidder's own share. The policy only looks at the average across a broad spectrum of tenders.](../images/one-losing-job.png)
 
+*One of two trigger designs, the average across jobs that Appendix E drafts. Appendix H works the other, a trigger for each job set against a published reference price.*
+
 ## The buyer stands behind its number
 
 Margin insurance is the bidder's cover, and it needs an insurer that does not exist yet. The base case needs no insurer at all. The buyer runs the standard bot, publishes its number, and stands behind it. If the number was wrong, the buyer carries the loss, not the bidder.
