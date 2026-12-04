@@ -350,7 +350,11 @@ def headers(docs):
     their dashes and quotes read right. Each Markdown twin names its HTML page as canonical, so
     search engines index the page and still let agents read the Markdown."""
     base = f"https://books.andrecomeau.xyz/{SLUG}/"
-    lines = ["/*", "  X-Content-Type-Options: nosniff", "  Referrer-Policy: strict-origin-when-cross-origin", ""]
+    lines = ["/*", "  X-Content-Type-Options: nosniff", "  Referrer-Policy: strict-origin-when-cross-origin",
+             # Browsers keep to https for a year once they have seen the site over https.
+             "  Strict-Transport-Security: max-age=31536000",
+             "  X-Frame-Options: SAMEORIGIN",
+             "  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()", ""]
     for path in ["/llms.txt", f"/{SLUG}/llms.txt", f"/{SLUG}/llms-full.txt", f"/{SLUG}/ai/llms.txt",
                  f"/{SLUG}/ai/llms-full.txt"]:
         lines += [path, "  Content-Type: text/plain; charset=utf-8", ""]
