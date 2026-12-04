@@ -244,7 +244,7 @@ Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, wide
 
 *Calgary (City) v. Northern Construction Co.*, [1987] 2 S.C.R. 757, affirming [1986] 2 W.W.R. 426 (Alta. C.A.). Supreme Court of Canada. (A bidder held to a mistaken price it disclosed before award; chapter 12.)
 
-*Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993). Supreme Court of the United States. (Reliability of expert evidence, including a known error rate; chapters 17 and 17a.)
+*Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993). Supreme Court of the United States. (Reliability of expert evidence, including a known error rate; chapter 17.)
 
 *Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd.*, [1993] 3 S.C.R. 206. Supreme Court of Canada. (The engineering firm behind a tender's documents can answer to a bidder who relied on them; chapter 10.)
 
@@ -260,7 +260,7 @@ Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, wide
 
 *Quoine Pte Ltd v. B2C2 Ltd*, [2020] SGCA(I) 2. Court of Appeal of Singapore. (Trades made by algorithms stand despite a glitch; knowledge judged by the programmer's mind; chapter 12.)
 
-*R. v. Mohan*, [1994] 2 S.C.R. 9. Supreme Court of Canada. (Admissibility of expert evidence; chapters 17 and 17a.)
+*R. v. Mohan*, [1994] 2 S.C.R. 9. Supreme Court of Canada. (Admissibility of expert evidence; chapter 17.)
 
 *R. v. Ron Engineering & Construction (Eastern) Ltd.*, [1981] 1 S.C.R. 111. Supreme Court of Canada. (A bid, once opened, binds the bidder; chapter 12.)
 
@@ -268,4 +268,4 @@ Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, wide
 
 *Tercon Contractors Ltd. v. British Columbia (Transportation and Highways)*, 2010 SCC 4, [2010] 1 S.C.R. 69. Supreme Court of Canada. (Exclusion clauses in a tender; chapter 15.)
 
-*Trax v. United States*, No. 26-796. US Court of Federal Claims, Judge Carolyn N. Lerner; opinion filed under seal 3 September 2026, public 22 September 2026. (An agency's AI evaluations ordered into the record; chapters 1, 12, 15 and 17a.)
+*Trax v. United States*, No. 26-796. US Court of Federal Claims, Judge Carolyn N. Lerner; opinion filed under seal 3 September 2026, public 22 September 2026. (An agency's AI evaluations ordered into the record; chapters 1, 12, 15 and 17.)

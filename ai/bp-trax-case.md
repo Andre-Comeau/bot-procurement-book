@@ -20,8 +20,8 @@ related:
   - {id: bp-stakeholder-lawyers, relation: see-also}
 sources:
   - {title: "Washington Technology, 'Trax loses White Sands protest, but judge hits government over AI disclosures' (2026)"}
-  - {title: "Bot Procurement (book in draft), chapter 17a, 'One bot failure, from tender to court'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06b-the-bot-in-the-witness-box/"}
-book: [06b-the-bot-in-the-witness-box.md, 02-the-tender-is-the-api.md]
+  - {title: "Bot Procurement (book in draft), chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/#the-bot-in-the-witness-box"}
+book: [09-the-protocol-that-follows.md, 02-the-tender-is-the-api.md]
 ---
 
 # TRAX v United States (2026): an agency's AI evaluation goes on the record

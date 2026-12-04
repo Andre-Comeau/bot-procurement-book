@@ -4,7 +4,9 @@ Chapter 3 asked what an insurer would need to measure before it could cover an e
 
 ## The players on the field
 
-Two organizations are already insuring AI, and both are a few years ahead of this project. Neither is working on construction pricing.
+As of late 2026 the market for insuring AI comes in four kinds. Guarantees pay when an AI's measured error rate passes an agreed level; Munich Re and Armilla sell them. Liability policies pay when an outsider makes a claim against the AI's user; Armilla, Testudo, Relm and HSB, among others, sell those. Clauses are added to ordinary policies, and standards such as AIUC-1 set what a product must show before it is covered. And ordinary policies are starting to leave AI out. Outside the guarantees, little covers a customer's own loss from a wrong answer, which is the loss this book is about. Most of the market is less than two years old.
+
+Two organizations are closest to this project, and both are a few years ahead of it. Neither is working on construction pricing.
 
 AIUC. The Artificial Intelligence Underwriting Company is a venture-funded firm founded in 2025. It wrote AIUC-1, a standard for AI agents with about fifty requirements across six areas: data, security, safety, reliability, accountability and society. Products are audited against it, certified for a year and retested every quarter, and the firm arranges insurance for certified products. Two of its accountability requirements come close to the estimate file: a named lead who approves each material change to the system, and a log of the system's inputs and outputs, which the standard suggests, but does not require, making tamper-evident.
 
@@ -18,7 +20,7 @@ Munich Re's strength is that it already pays claims on performance alone, with n
 
 So the project is not a competitor to either firm. It does not sell insurance and has no financial interest in doing so. What it can offer is the common point of comparison that their processes have to rebuild for every client. A public way to measure the misses, a public test, and an agreed range for construction pricing would make each evaluation cheaper and each quote comparable, and it would give any insurer, not only one, something to write a policy against.
 
-Many market issues are still open. There is no loss history yet that links a low bid to real losses. Many bidders using the same standard could all fail at once. The bidders keenest to buy coverage may be the riskiest ones, and an open range can be gamed. The market may also be too small for an insurer to build a product alone. The project is not meant to solve these. It exists to show that the conversation is worth having.
+Many market issues are still open, and chapter 3 and Appendix H set them out: no loss history yet, a bad year shared by every bidder on the same bot, the keenest buyers being the riskiest, and a range that can be gamed. The market may also be too small for an insurer to build a product alone. The project is not meant to solve these. It exists to show that the conversation is worth having.
 
 Not every bidder needs this, as chapter 8 explains: the small firm that holds its whole picture in one head is better left alone. For medium and large firms, whose estimating departments span regions and bid the largest jobs, insured bot procurement is a way to standardize estimates and raise productivity while keeping risk under control. These are the bidders a pilot should start with.
 

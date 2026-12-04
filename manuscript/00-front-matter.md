@@ -13,7 +13,7 @@ Each part answers one question. The prologue and Parts I and II give the argumen
 - **Trades:** [chapter 9](09a-the-trades-who-holds-the-jig.md), then [chapter 19](10-the-meta-goal.md).
 - **Designers and consultants:** [chapter 10](02e-the-designers.md), then [chapter 5](08b-the-zombie-lost-to-a-file-format.md) on tenders as data.
 - **Software vendors:** [chapter 11](02d-the-vendors.md), then [chapter 17](09-the-protocol-that-follows.md) on the tool test and [chapter 3](06e-the-underwriters-chapter.md) on selling the cover with the bot.
-- **Lawyers and legal departments:** [chapter 12](06c-the-blessing-of-the-legal-department.md), then [chapter 17a](06b-the-bot-in-the-witness-box.md), one failure followed to court.
+- **Lawyers and legal departments:** [chapter 12](06c-the-blessing-of-the-legal-department.md), then [chapter 17](09-the-protocol-that-follows.md#the-bot-in-the-witness-box), one failure followed to court.
 - **Insurers, bonding companies and brokers:** [chapter 13](06f-the-insurers.md), then [chapter 3](06e-the-underwriters-chapter.md) and the term sheet in [Appendix E](app-e-pilot-term-sheet.md).
 - **Standards people and researchers:** [chapter 17](09-the-protocol-that-follows.md), then [chapter 18](04-two-centuries-of-one-loop.md) and [chapter 6](09b-the-monsters-we-kept.md).
 - **Short of time:** the prologue, chapters [1](02-the-tender-is-the-api.md) and [3](06e-the-underwriters-chapter.md), and [chapter 19](10-the-meta-goal.md).

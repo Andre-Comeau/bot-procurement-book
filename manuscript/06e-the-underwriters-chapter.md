@@ -14,7 +14,7 @@ Margin insurance is the bidder's cover, and it needs an insurer that does not ex
 
 That sounds generous, but it is arithmetic. A buyer who lets many tenders a year sees what a reverse auction, where sellers compete the price down, does to a reliable reference. The bids gather closer to the number, and the cheaper bids across the year outweigh the occasional payout when the bot missed. The buyer already controls its own cost through the auction, so it is the party best placed to carry the error of the tool it chose. Buyers already carry this kind of risk on their own quantities: when the real quantity strays far enough from the estimate, many contracts reset the price, and differing site condition clauses do the same for the ground. Standing behind a price is a step further, and it is the step this book proposes.
 
-The promise starts a new argument. After every loss, someone has to decide whether the number was wrong or the work was done badly, and each side has a reason to tell it differently. The bidder will be tempted to bid low on the strength of the number and claim high when the job goes wrong. Only the record can settle it, which is why the standard keeps one, and why the rule for deciding is something to fix before the bids open, not after. The witness box in chapter 17a is where that argument ends up.
+The promise starts a new argument. After every loss, someone has to decide whether the number was wrong or the work was done badly, and each side has a reason to tell it differently. The bidder will be tempted to bid low on the strength of the number and claim high when the job goes wrong. Only the record can settle it, which is why the standard keeps one, and why the rule for deciding is something to fix before the bids open, not after. The witness box in chapter 17 is where that argument ends up.
 
 Self-insurance only works for a buyer with enough tenders to average out a bad year. A small town that lets two jobs a year cannot carry the promise alone, so it insures it. Third-party cover also matters for marginal bidders, the thin firms a self-insuring buyer would rather not sponsor but cannot shut out of an open competition. The insurer sits beside the buyer for them, and above the buyer for the rare year when every bot misses together. The rest of this chapter is about what that insurer would need to measure.
 
@@ -54,46 +54,54 @@ The third is about prevention. In 1972 Isaac Ehrlich and Gary Becker separated i
 
 The fourth is the oldest warning in bidding. In 1971 Ed Capen and two colleagues at Atlantic Richfield worked out why the oil leases their company won kept disappointing. The winning bid tended to be the one whose estimate was most wrong. They called it the winner's curse. Douglas Dyer and John Kagel later showed how construction firms learn to live with it. A bot that errs the same way for every client brings the curse back in a new form, because its mistakes no longer cancel out across the bidders.
 
+One working program already does most of what this proposal needs. Crop insurance in the United States insures a business result that the farmer partly controls, a farm's revenue or its margin, and it works by three habits. It fixes what is expected before planting. It pays on published numbers, such as county yields and market prices, that neither side can move. And it leaves the first part of any loss with the farmer, so it still pays to farm well. From 2014 to 2023 farmers paid about $46 billion in premiums and were paid about $99 billion in claims, with the government paying part of the premium. The price of paying on published numbers is basis risk: a farm can lose money in a year when its county does not, and get nothing. Farmers seem to accept that for the top slice of a loss and not for the bulk of it. The cover in this chapter borrows all three habits, and the basis risk comes with them.
+
 None of this is news to an underwriter. It may be news to an estimator.
 
 ## Who would buy it
 
-The project's model puts these ideas to work on two Texas highway bidders. The medium bidder sends 31 bids a year on jobs of about $8 million, wins about five, and earns about $2 million a year. The small bidder sends 12 bids a year on jobs of about $1.5 million, wins about two, and earns about $125,000. Both price with a bot that typically misses by 6 percent, both check every price before it goes out, and both keep the first 5 percent of any miss, with the cover paying 80 percent of the rest. On the medium bidder's typical job, that first 5 percent is $400,000; on the small bidder's, $75,000.
+The project's pricing model puts these ideas to work on a Texas highway bidder of middling size. It sends 31 bids a year on jobs of about $8 million and wins about one in six. It prices with a bot that typically misses by 4.5 percent, the realistic target, and it checks every price before it goes out: a price more than 15 percent below the standard goes back to be priced by hand, and about 2 bids in 100 do. The bidder keeps the first 5 percent of any miss, $400,000 on a typical job, and the cover pays 80 percent of the rest.
 
-What the cover is worth depends on how much a bad year would hurt the firm, which comes down mostly to its capital.
+The premium is paid on each job won, as a share of the contract, the way a bond premium is. Sold by the software vendor with its bot, the lowest price at which an insurer still earns 15 percent a year on its capital is about $3,000 on an $8 million job, 0.037 percent of the contract. Sold through an ordinary broker, it is about $4,000 (0.050 percent). Selling with the software saves about a quarter.
 
-| Bidder's capital | Cover sold on its own, at about 0.15 percent of the contract ($12,000 on an $8 million job) | Cover sold by the software vendor, at about 0.11 percent ($8,800) |
+![Two bars showing where each $100 of premium goes. For United States property and casualty insurers in 2025: $58 claims, $9 settling claims, $26 sales and running costs, $7 left over. For the bid policy in the worked example: $52 expected claims, $3 settling claims, $12 sales and running costs, and $33 for the owners' capital. The whole premium for the bid policy is about $3,000 on an $8 million job.](../images/ai-insurance/bid-premium.png)
+
+*The project's pricing model of 28 November 2026, beside the figures for United States property and casualty insurers in 2025.*
+
+Of each $100 of the vendor's premium, about $52 pays expected claims, $3 settles them, $12 sells and runs the policy, and $33 pays for the capital the insurer holds against a bad year. That last share is large because the bad year is shared: when one bot is wrong, it is wrong for every customer at once. About a third of the price is there for that reason alone.
+
+Whether the cover is worth buying depends on how much a bad year would hurt the firm, and on who carries the shared bad year.
+
+| How the cover is sold and carried | Premium on an $8 million job | Worth to the bidder |
 |---|---|---|
-| Thin | Buys | Buys |
-| Typical | The small bidder buys; the medium bidder does not | Buys |
-| Deep | Does not buy | Only just |
+| By the vendor; the insurer carries the bad year on its own capital | about $3,000 (0.037 percent) | about $3,100 (0.038 percent) |
+| By the vendor, with a yearly cap on what the insurer pays | about $2,000 (0.025 percent) | about $2,700 (0.034 percent) |
+| Through a broker | about $4,000 (0.050 percent) | about $3,100 (0.038 percent) |
 
-The two prices are the lowest an insurer could charge and still earn a fair return. Both are paid on each job won, as a share of the contract, the way a bond premium is. Sold on its own through a broker, the cover needs about 0.15 percent of the contract: about $12,000 on the medium bidder's $8 million job and $2,250 on the small bidder's $1.5 million job. Sold by the software vendor with its bot, with claims handled automatically and a yearly cap on what the insurer pays, it needs about 0.11 percent: about $8,800 and $1,650.
+On the insurer's own capital the cover is worth only a little more than it costs, and the margin is thin. With a yearly cap, or a reinsurer that carries the worst years at a fair price, it is worth about a third more than it costs. Through a broker it is not worth buying, and nor is it for a firm with deep pockets: a firm that can carry twice the risk gains nothing from the cover until its bot misses by about 7 percent. Arrow, Mossin, Mayers and Smith would have predicted all three results.
 
-Of the $12,000, about $6,600 is what the insurer expects to pay out on an average job. The rest pays the broker's commission, the cost of running the business and handling claims, and a 15 percent return on the money the insurer must hold back for a very bad year. Sold by the vendor, most of that falls away, and the payouts stay about the same.
+The answer also changes with the bot's accuracy. On the insurer's own capital the cover costs more than it is worth below a typical miss of about 4 percent, because most of its price is then the capital held for the shared bad year. Above about 8 percent the bot no longer beats a careful estimator working by hand, with cover or without. Insurance earns its place in the band between.
 
-![Two bars from the project's insurance business analysis, titled "What the premium pays for", for one $8 million job won with a typical bot whose bids are checked. Sold on its own through a broker, the premium is $12,000, 0.15 percent of the contract: about $6,600 in expected payouts and $5,400 for commission, running costs and capital for a bad year. Sold by the vendor with the bot, it is $8,800, 0.11 percent: about $6,500 in expected payouts and $2,300 for the rest, thanks to a smaller commission, claims handled automatically and a yearly cap.](../images/premium-build-up.png)
+The check matters as much as the cover. The range caps what the insurer can pay on any one contract at about 10 percent of the contract, $810,000 on the $8 million job, and it catches the bot's wildest misses before they become bids, which protects the bidder better than any payment would. Most of the bidder's gain does not come from the insurance at all. It comes from cheaper estimating: about 1.6 percent of the work it wins, against pricing everything by hand.
 
-The check matters more than the cover. A bot sent out on its own would need a premium of about 1.1 percent of the contract, about $86,000 on the $8 million job. Checking each price before it goes in, and sending a price more than 15 percent below the standard back to be priced by hand, cuts the premium to about 0.15 percent. About one bid in forty goes back.
-
-![Two curves from the project's insurance business analysis, titled "Checking the bid first cuts off the costly tail". Each shows the bids a typical bot sends in, compared with the true cost of the job. The bidder keeps the first 5 percent of a miss and the cover pays 80 percent of the rest. A dashed line draws the low tail ten times taller so it can be seen. Top, the bot on its own: about 1 bid in 120 lands more than 15 percent low, and the cover costs about 1.1 percent of the contract price, $86,000 on an $8 million job. Bottom, the same bot checked before the bid goes in, with any bid more than 15 percent below the standard sent back to be priced by hand: about 1 bid in 1,100 lands more than 15 percent low, 1 bid in 40 is re-priced, and the cover costs about 0.15 percent, $12,000 on an $8 million job.](../images/premium-with-checks.png)
-
-The cover sells to any firm with thin capital, and through the vendor to most firms. It rarely sells on its own to a firm with deep pockets, as Arrow, Mossin, Mayers and Smith would have predicted. These are the analysis's figures, on assumptions that a real bidder's books would replace.
+These are the model's figures, on assumptions that a real bidder's books would replace. Appendix H works them through in full.
 
 ## How the numbers would be checked
 
-Every figure above assumes a typical bot that misses by about 6 percent. The project's own estimator is not there yet, and the analysis says so plainly. Run on the rebuilt estimator's measured misses on Texas lettings (contracts of $5 million or more, let from March 2025 to April 2026), the same checks would send about one bid in four back to be priced by hand, and the cover on a checked bid would cost about 1.7 percent of the contract, about $135,000 on an $8 million job. That is where the Model can price the whole job, which today it does for about one large contract in eight. Elsewhere only the floor of past prices checks the bid, and the cover would cost about 4.4 percent, about $349,000. The prototype should not be bid from yet, with or without cover.
+An insurer prices a test record, not a promise. It wants five things from the record: which way the bot leans, how far it misses on an ordinary job, how often it misses by a lot, whether the same tender gives the same price, and a version that stays put, so the bot tested is the bot insured. A short record gets only partial weight. A hundred clean tests cannot rule out a failure one time in 34, so the rare, large misses take thousands of bids to count.
+
+Every figure above assumes a bot that typically misses by about 4.5 percent. The project's own estimator is not there yet, and the analysis says so plainly. Run on the rebuilt estimator's measured misses on Texas lettings (contracts of $5 million or more, let from March 2025 to April 2026), the same checks would send about one bid in four back to be priced by hand, and the cover on a checked bid would cost about 1.7 percent of the contract, about $135,000 on an $8 million job. That is where the Model can price the whole job, which today it does for about one large contract in eight. Elsewhere only the floor of past prices checks the bid, and the cover would cost about 4.4 percent, about $349,000. Appendix H, which prices the prototype by its typical miss alone, lands between the two at about 2.3 percent, about $188,000. The prototype should not be bid from yet, with or without cover.
 
 | | The estimator today | A realistic target | The limit |
 |---|---|---|---|
 | Spread of its misses | about 15 percent, leaning 8 percent high | about 4.5 percent | about 2.5 percent |
-| Bids sent back to be priced by hand | about 1 in 4 | about 1 in 45 | about 1 in 100 |
-| Cover on a checked bid, $8 million job | 1.7 percent, about $135,000 | 0.06 percent, about $5,000 | 0.01 percent, about $1,100 |
+| Bids sent back to be priced by hand | about 1 in 4 | about 2 in 100 | about 1 in 100 |
+| Cover on a checked bid, $8 million job | 1.7 percent, about $135,000 | 0.037 percent, about $3,000 | 0.009 percent, about $750 |
 
-The spread is a wider measure than chapter 16's median miss of about 10 percent, because it counts the far misses: today one bid in five would come in more than 10 percent low. The gap between the columns is the work still to do, and checking it takes four steps, each of which can prove the model wrong.
+The spread is a wider measure than chapter 16's median miss of about 10 percent, because it counts the far misses: today one bid in five would come in more than 10 percent low. The columns are also measured against different things. Today's spread is against the winning bids, the only prices made public; the target is against the bidder's own cost, which only a firm's records of finished jobs can show. The gap between the columns is the work still to do, and checking it takes four steps, each of which can prove the model wrong.
 
 1. **A record.** The frozen bot prices tenders it has never seen, before the bids open, and the prices are stored where nobody can change them. Compared with the bids, they show how far the bot misses and which way it leans.
-2. **The yardstick.** The reference standard that settles claims is built, published with its version and date, and measured the same way. The test also measures how often the standard and the bot are wrong on the same job, because a check that shares the bot's blind spots catches less. If they share them often, the premium on a checked bid rises from about 0.15 percent toward 0.4 percent.
+2. **The yardstick.** The reference standard that settles claims is built, published with its version and date, and measured the same way. The test also measures how far the standard sits from a given firm's own costs. In the model, firms' costs differ by about 11 percent; a standard that knew nothing about the bidder would send about 10 bids in 100 back to be priced by hand instead of 2, and the bidder, not the insurer, would carry that error.
 3. **The books.** A margin can only be checked against a bidder's books from finished jobs, against the costs it declared on bid day. Those books are private, and a pilot is the way to see them.
 4. **The pilot.** A small policy on a few bidders, as chapter 13 proposes and Appendix E drafts, reports its claims, its near misses and the spread of margins against the target, and the results go into the open standard.
 
@@ -113,7 +121,7 @@ A common view in the software market is that nobody needs this. A tool that is r
 
 ### 3. How should the tails be covered?
 
-With careful measurements and validation, it should be possible to insure a product based on its own characteristics, but the coverage of the tails would be tricky. Should the risk be capped leaving the vendor and their client exposed in the case of a major failure? Should the insurance premium be increased making deals less likely to close?
+With careful measurements and validation, it should be possible to insure a product based on its own characteristics, but the coverage of the tails would be tricky. The model's answer is earlier in this chapter: a yearly cap, or a reinsurer that carries the worst years, makes the cover worth buying, where carrying the shared bad year on the insurer's own capital only just does. A cap hands part of a major failure back to the vendor and its clients. A reinsurer earns its place only if it charges well under five times what it expects to pay, and no reinsurer has yet been asked. Which of the two would an underwriter choose, and at what price?
 
 ### 4. Would a shared standard lower insurance premiums?
 

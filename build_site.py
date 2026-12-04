@@ -73,11 +73,11 @@ DRAFTED = {
     "02-the-tender-is-the-api.md", "02b-the-buyers.md", "02c-the-bidders.md", "02d-the-vendors.md", "02e-the-designers.md", "06f-the-insurers.md",
     "06c-the-blessing-of-the-legal-department.md", "08b-the-zombie-lost-to-a-file-format.md",
     "09a-the-trades-who-holds-the-jig.md", "09b-the-monsters-we-kept.md",
-    "00-front-matter.md", "01-expecting-a-divorce.md", "06-the-banana-peel.md",
-    "06b-the-bot-in-the-witness-box.md", "04-two-centuries-of-one-loop.md", "10-the-meta-goal.md",
+    "00-front-matter.md", "01-expecting-a-divorce.md",
+    "04-two-centuries-of-one-loop.md", "10-the-meta-goal.md",
     "app-a-the-cards.md", "app-b-reading-list.md", "app-c-glossary.md",
     "app-f-who-to-talk-to-first.md", "app-g-one-pagers.md",
-    "app-h-ai-insurance-overview.md", "app-i-ai-insurance-full-primer.md",
+    "app-h-ai-insurance-primer.md",
 }
 
 # The labels, in plain words, and the line at the top of each working-copy page.
@@ -122,11 +122,9 @@ PARTS = [
         ("06f-the-insurers.md", "13. The insurers: a pilot, then a standard")]),
     ("Part V. How are we going to get there?", [
         ("03b-what-do-we-do-with-a-drunken-sailor.md", "14. How AI fails, and a remedy for each"),
-        ("06-the-banana-peel.md", "14a. A bot should show what it does not know (to fold into chapter 14)"),
         ("00c-introduction.md", "15. What AI gets right"),
         ("07-building-an-estimator-in-public.md", "16. The estimator and the evaluator: a second opinion on every price"),
-        ("09-the-protocol-that-follows.md", "17. Three standards, and how they could stick"),
-        ("06b-the-bot-in-the-witness-box.md", "17a. One bot failure, from tender to court (to fold into chapter 17)")]),
+        ("09-the-protocol-that-follows.md", "17. Three standards, and how they could stick")]),
     ("Part VI. How have things changed in the past?", [
         ("04-two-centuries-of-one-loop.md", "18. Two centuries of tendering")]),
     ("Part VII. Where does this end up?", [
@@ -139,8 +137,7 @@ PARTS = [
         ("app-e-pilot-term-sheet.md", "E. A draft term sheet for a pilot policy"),
         ("app-f-who-to-talk-to-first.md", "F. Who to talk to first"),
         ("app-g-one-pagers.md", "G. One page for each stakeholder"),
-        ("app-h-ai-insurance-overview.md", "H. AI insurance: an overview"),
-        ("app-i-ai-insurance-full-primer.md", "I. AI insurance: the full primer")]),
+        ("app-h-ai-insurance-primer.md", "H. AI insurance: a primer")]),
 ]
 
 HOME = """# Bot Procurement Book
