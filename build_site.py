@@ -526,7 +526,13 @@ def main():
     (site / "_redirects").write_text(
         f"/ /{SLUG}/ 302\n"
         # Chapter 3a was folded into chapter 3.
-        f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06e-the-underwriters-chapter/#who-answers-for-the-reading 301\n",
+        f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06e-the-underwriters-chapter/#who-answers-for-the-reading 301\n"
+        # Chapters 14a and 17a were folded into chapters 14 and 17.
+        f"/{SLUG}/working/06-the-banana-peel/ /{SLUG}/working/03b-what-do-we-do-with-a-drunken-sailor/#the-banana-peel 301\n"
+        f"/{SLUG}/working/06b-the-bot-in-the-witness-box/ /{SLUG}/working/09-the-protocol-that-follows/#the-bot-in-the-witness-box 301\n"
+        # The insurance overview became Appendix H's worked example; the full primer became the companion.
+        f"/{SLUG}/working/app-f-ai-insurance-overview/ /{SLUG}/working/app-h-ai-insurance-primer/ 301\n"
+        f"/{SLUG}/working/app-g-ai-insurance-full-primer/ /{SLUG}/working/companion-ai-insurance-primer/ 301\n",
         encoding="utf-8")
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (site / "_headers").write_text(headers(docs), encoding="utf-8")
