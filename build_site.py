@@ -375,7 +375,7 @@ def headers(docs):
 # The AI edition (ai/) is built by tools/build_ai.py into docs/ai, where mkdocs renders each
 # module as a page. The hook then copies the Markdown itself next to the pages, so agents can
 # read /ai/<module>.md, the address its llms.txt gives.
-HOOKS = """import gzip, pathlib, re
+HOOKS = """import gzip, json, pathlib, re
 
 BUILD_KEYS = re.compile(r"^(?:title|description|defined_terms): .*\\n", flags=re.M)
 # Modules have a title of their own; only the routing pages had one added by the build.
@@ -406,6 +406,13 @@ def on_post_build(config):
         stem = m.group(2)
         return m.group(1) + (f"<lastmod>{updated[stem]}</lastmod>" if stem in updated else m.group(3))
     xml = re.sub(r"(<loc>[^<]*/ai/([\\w-]+)/</loc>\\s*)(<lastmod>[^<]*</lastmod>)", fix, xml)
+    # A chapter's lastmod is the date of the last commit that touched its source file.
+    dates = pathlib.Path(config["config_file_path"]).parent / "lastmod.json"
+    chapters = json.loads(dates.read_text(encoding="utf-8")) if dates.exists() else {}
+    def fix_chapter(m):
+        stem = m.group(2)
+        return m.group(1) + (f"<lastmod>{chapters[stem]}</lastmod>" if stem in chapters else m.group(3))
+    xml = re.sub(r"(<loc>[^<]*/([\\w-]+)/</loc>\\s*)(<lastmod>[^<]*</lastmod>)", fix_chapter, xml)
     # A page marked noindex does not belong in the sitemap (Search Console reports it as an error).
     site, base = pathlib.Path(config["site_dir"]), config["site_url"]
     def keep(m):
@@ -476,6 +483,22 @@ def build_ai(docs):
         p.write_text(with_meta(p.read_text(encoding="utf-8"), title=title, description=desc), encoding="utf-8")
 
 
+def chapter_dates():
+    """The date of the last commit to each chapter's source, for the sitemap. A shallow clone
+    gives every chapter the same date, which is still better than the build time."""
+    dates = {}
+    for _, chapters in PARTS:
+        for name, _ in chapters:
+            try:
+                out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(SRC / name)],
+                                     cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+            except (OSError, subprocess.CalledProcessError):
+                out = ""
+            if out:
+                dates[name[:-3]] = out
+    return dates
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     docs = OUT / "docs"
@@ -529,6 +552,7 @@ def main():
     build_ai(docs)
     nav.append('  - "AI edition":\n      - "About": ai/README.md\n      - "Index": ai/INDEX.md\n      - "Questions": ai/FAQ.md\n      - "Sources": ai/SOURCES.md')
     (OUT / "hooks.py").write_text(HOOKS, encoding="utf-8")
+    (OUT / "lastmod.json").write_text(json.dumps(chapter_dates()), encoding="utf-8")
     shutil.copytree(ROOT / "images", docs / "images", ignore=shutil.ignore_patterns("README.md", "*.py", "*.js", "*.html"))
     (docs / "stylesheets").mkdir()
     shutil.copy(ROOT / "theme" / "book.css", docs / "stylesheets" / "book.css")
