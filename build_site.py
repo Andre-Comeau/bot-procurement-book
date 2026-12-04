@@ -540,7 +540,7 @@ def main():
     (site / "_redirects").write_text(
         f"/ /{SLUG}/ 302\n"
         # Chapter 3a was folded into chapter 3.
-        f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06e-the-underwriters-chapter/#who-answers-for-the-reading 301\n"
+        f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06c-the-blessing-of-the-legal-department/#who-answers-for-the-reading 301\n"
         # The oak figure was renamed when its title became "The oak is pruned".
         f"/{SLUG}/images/oak-falls.png /{SLUG}/images/oak-pruned.png 301\n"
         f"/{SLUG}/images/social-card-oak-falls.png /{SLUG}/images/social-card-oak-pruned.png 301\n"
