@@ -19,9 +19,9 @@ ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "manuscript", ROOT / "_site_src"
 SLUG = "bot-procurement"  # the book's path on books.andrecomeau.xyz
 # Shown in link previews (Discord and the like) for pages without prose of their own.
-DESCRIPTION = ("A free, open guide to AI that prices and checks construction bids, tenders and change "
-               "orders in public procurement: how accurate it is, who can rely on it, and a proposed open "
-               "test of how far its prices miss.")
+DESCRIPTION = ("A free, open book on AI that prices construction bids: a public test of how far a bot's "
+               "prices miss, margin insurance for construction bids, and what bidders, buyers, lawyers and "
+               "insurers need before relying on one.")
 
 # Link previews for chapters that have been worked on: their own figure (a card
 # made by images/social_card.py) and their opening line as the description, in the
