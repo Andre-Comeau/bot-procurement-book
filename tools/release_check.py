@@ -6,8 +6,9 @@
 Checks, each printed as OK or FAIL:
   1. build      build_site.py and mkdocs build run without a warning
   2. links      every relative link and image in the manuscript resolves
-  3. keep-out   no private material: hidden notes, local paths, an email address,
-                dated working remarks, or names kept out of the public repo
+  3. keep-out   no private material in any file git would publish: hidden notes,
+                local paths, an email address, dated working remarks, or names
+                kept out of the public repo
   4. sitemap    the sitemap lists the home page and every chapter page
   5. numbers    the AI edition and the site carry the book's one set of insurance
                 numbers, and none of the retired ones
@@ -68,16 +69,20 @@ KEEP_OUT = [
     (r"(?i)\bAndre (said|asked|wrote|wants|told|thinks)\b", "dated or personal remark"),
     (r"(?i)^## Source passages", "source passages"),
 ]
-PUBLIC = ["manuscript", "ai", "images", "tools", "theme", "README.md", "build_site.py", "outline.md"]
 SKIP = {"release_check.py"}
+
+
+def public_files():
+    """Every file git would publish: tracked or new, not ignored."""
+    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+                         cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return [ROOT / l for l in out.splitlines() if (ROOT / l).is_file()]
 
 
 def check_keep_out():
     problems = []
-    for p in PUBLIC:
-        base = ROOT / p
-        files = [base] if base.is_file() else [x for x in base.rglob("*") if x.is_file()]
-        for f in files:
+    if True:
+        for f in public_files():
             if f.name in SKIP or f.suffix.lower() not in {".md", ".py", ".js", ".json", ".jsonl", ".txt", ".yaml", ".yml", ".html", ".css", ".svg"}:
                 continue
             text = f.read_text(encoding="utf-8", errors="ignore")
