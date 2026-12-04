@@ -111,6 +111,24 @@ At the 4.5% target the policy is worth about $3,060 on an $8 million job (0.038%
 
 The margin is also thin beside the model's own luck. The model is a simulation, and every run draws fresh random numbers. The figures in this part come from one run. For this primer the same case was run eleven more times. Over the twelve runs the premium came out between about $2,870 and $3,190 on an $8 million job (0.036% to 0.040%), and the policy's worth between about $2,860 and $3,600 (0.036% to 0.045%). The worth was above the premium in eleven runs of the twelve, by about $170 on average. So the policy is probably worth a little more than it costs. And at the target, a premium taken from one run is good to within about 5%, and a figure for what the policy is worth to within about 10%.
 
+| Run | Premium | Worth to the contractor | Worth less premium | What $1 of premium is worth |
+|---|---|---|---|---|
+| 1 (the run used in this part) | $2,963 (0.037%) | $3,055 (0.038%) | +$92 | $1.03 |
+| 2 | $2,988 (0.037%) | $3,298 (0.041%) | +$310 | $1.10 |
+| 3 | $3,021 (0.038%) | $3,117 (0.039%) | +$96 | $1.03 |
+| 4 | $3,103 (0.039%) | $3,189 (0.040%) | +$86 | $1.03 |
+| 5 | $3,050 (0.038%) | $3,078 (0.038%) | +$28 | $1.01 |
+| 6 | $3,135 (0.039%) | $3,391 (0.042%) | +$257 | $1.08 |
+| 7 | $3,187 (0.040%) | $3,604 (0.045%) | +$417 | $1.13 |
+| 8 | $3,108 (0.039%) | $3,169 (0.040%) | +$61 | $1.02 |
+| 9 | $2,993 (0.037%) | $3,150 (0.039%) | +$157 | $1.05 |
+| 10 | $2,944 (0.037%) | $3,139 (0.039%) | +$195 | $1.07 |
+| 11 | $2,868 (0.036%) | $2,862 (0.036%) | -$6 | $1.00 |
+| 12 | $3,013 (0.038%) | $3,306 (0.041%) | +$292 | $1.10 |
+| Average | $3,031 (0.038%) | $3,196 (0.040%) | +$165 | $1.05 |
+
+*The twelve runs at the 4.5% target, on an $8 million job. Each run uses the same model and assumptions with its own random numbers. The first is the run behind every other figure in this part.*
+
 The shared bad year is part of why the margin is thin. It adds about $1,000 to the price of the policy and only about $600 to what the policy is worth to the contractor. In the model's case with no shared bad year, the policy is worth about $2,430 on an $8 million job (0.030%) against a premium of about $1,940 (0.024%).
 
 So it matters who carries that year. In the case priced above, the insurer carries it on its own capital. The full primer's Part 1 described a second way, reinsurance. The full primer's Part 3 described a third, a cap on the total. For this primer the model was run with each. It was also run with every customer on one version of the estimator, where the case above has five.

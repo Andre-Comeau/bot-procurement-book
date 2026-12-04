@@ -148,8 +148,8 @@ def main():
     size = "14pt/1.6" if a.large_print else "11pt/1.5"
     css = ("body{font:" + size + " Georgia,serif;max-width:none;margin:0}h1{page-break-before:always;font-size:22pt}"
            "h2{page-break-before:always;font-size:17pt}h3{font-size:13pt;page-break-after:avoid}"
-           "img{max-width:100%;page-break-inside:avoid}table{border-collapse:collapse;font-size:9pt;page-break-inside:avoid}"
-           "td,th{border:1px solid #999;padding:3px 5px}figure{page-break-inside:avoid;margin:1em 0}"
+           "img{max-width:100%;max-height:19cm;width:auto;height:auto;page-break-inside:avoid}figure+p{page-break-before:avoid;break-before:avoid}table{border-collapse:collapse;font-size:9pt;page-break-inside:avoid}"
+           "td,th{border:1px solid #999;padding:3px 5px}figure{page-break-inside:avoid;break-inside:avoid;margin:1em 0;text-align:center}"
            "figcaption{display:none}#title-block-header{page-break-after:always;padding-top:30%}"
            "#title-block-header .title{font-size:30pt;page-break-before:avoid}.subtitle{font-size:14pt}"
            ".colophon{page-break-after:always;padding-top:60%;font-size:9pt}")
