@@ -42,7 +42,7 @@ A published check turns the probabilistic objection of chapter 1 around. A tool 
 
 It keeps the door open without a cap, a key or a fee. The buyer that can check a thousand bids the same way does not need to limit who may send one, which is the only answer the law was going to allow anyway.
 
-It checks claims against evidence rather than prose. A statement of experience points at a contract that exists; a price points at the market's record of what the work has cost. Polish stops mattering, which is the point.
+It checks claims against evidence rather than prose. A statement of experience points at a contract that exists; a price points at the market's record of what the work has cost. Polish stops mattering, which is the point. The book works out the price half of that check. It does not yet say how a written claim would be traced to its evidence.
 
 It gives time back in the order the budget feels it: a shorter tender, an earlier award, funds released sooner for the next project.
 

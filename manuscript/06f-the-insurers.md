@@ -44,7 +44,7 @@ The ask for sureties is narrow. What would a bid file need to show for a reading
 
 The project would like input from underwriters on the ranges and variance an off-the-shelf insurance policy for estimating bots would require. How far off may a bot's price be, how often, and how steady must that be before an insurer could sell a standard policy rather than a custom one?
 
-The project's own starting values are in the table. They come from the pricing model of chapter 3 and the term sheet in Appendix E, and they are there to be marked up.
+The project's own starting values are in the table. They come from the pricing model of chapter 3 and the term sheet in Appendix E, and they are there to be marked up. Appendix E says where a marked-up copy can be sent.
 
 | Term | Starting value | On an $8 million contract |
 |---|---|---|

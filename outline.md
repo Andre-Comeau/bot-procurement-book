@@ -6,7 +6,9 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Overview. Why do we need a standard?
 
-**Prologue.** How the project started: a working estimator's view of tendering, the tool built to understand it, and why the answer turned out to be a standard rather than a product.
+**The proposal in brief.** The problem in three places, the three standards, the cover on one $8 million job, the rungs to a bot that bids on its own, what exists today, and what each party is asked to do.
+
+**Prologue.** Why liability, and not arithmetic, is the hard part once a bot can price a tender: from Hammurabi's builder to the reasonable person, and the reasonable bot that has to follow. The long-term goal, and the two names, Bot Construction and Bot Procurement.
 
 ## Part I. What is the problem?
 

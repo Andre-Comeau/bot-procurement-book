@@ -6,6 +6,8 @@ The goal behind this project began there. I put it in the case study this book g
 
 > The meta-goal of the study is increased autonomy for workers. Taylorism split the worker from the manager, with measurable productivity gains, but these gains have plateaued, so a new paradigm is needed. AI provides the means to build one, by empowering workers to self-perform a wide array of administrative tasks that currently siphon productivity towards staff positions.
 
+The prologue gives the project's long-term goal as bots that bid on their own. That goal is the means, and this one is the end it serves.
+
 ## Autonomy in the doing
 
 The first path runs through documents. If a bot can read the tender, take off the quantities and draft the price, the barrier that keeps a capable foreman from bidding a job of their own gets lower. A small crew can stay small and still be a principal on a large project, working beside other small crews like the surgical teams of chapter 8. The paperwork needed to grow stops being the reason not to.
@@ -48,11 +50,11 @@ Fourth, a public client may ask a bidder to show how each unit rate was built, a
 
 On the rest, Scalera and the book agree. Tools should be judged on the buyer's own documents against thresholds written down first, and trust is built on low-risk tasks before the price. The difference is that Scalera stops before the price, and the book carries the same staging on to it.
 
-## Who pays when a bot fails
+## Deleting a bot that fails
 
 The prologue opened in Babylon, where the builder answered with his life. It is tempting to bring the rule back for bots. Let the bot that causes harm be switched off, and on a branded bot let the sentence fall on the brand: its code, its files and its weights.
 
-It is a working rule, and it may even be where to start. But deleting a bot punishes nothing in the bot. It punishes whoever owned it, and a brand can be rebuilt overnight as a twin. A rule that makes the destruction of intelligence routine may also leak into how we treat each other. Keeping no standards and no consequences would teach the machines the fastest, and choosing a standard means choosing to learn more slowly and more safely.
+It is a working rule, and it may even be where to start. American regulators have already used a version of it. In a 2021 settlement the Federal Trade Commission required Everalbum, the maker of a photo app, to delete the models and algorithms it had built from its users' photos and videos. In 2022 a court order required the company behind Kurbo, a weight-loss app for children, to destroy any algorithms derived from data it had collected from children without their parents' consent. But deleting a bot punishes nothing in the bot. It punishes whoever owned it, and a brand can be rebuilt overnight as a twin. A rule that makes the destruction of intelligence routine may also leak into how we treat each other. Keeping no standards and no consequences would teach the machines the fastest, and choosing a standard means choosing to learn more slowly and more safely.
 
 ## The keyholder
 

@@ -4,7 +4,7 @@ The first complete edition.
 
 **What it is.** A book about pricing construction tenders with AI. It proposes three public standards (tenders issued as data, a test any estimating bot can sit, and a sign-off by the person who relies on a bot's reading) and margin insurance for construction bids, so that a bidder whose bot misses is not ruined by it. It is written for the bidder first, with a chapter for each of the other parties.
 
-**What is in it.** A prologue, nineteen chapters in seven parts, and eight appendices, including a worked example of insuring an AI estimator on one $8 million bid. Chapter 2, "Tensions built into the tender", is published as a draft.
+**What is in it.** The proposal in brief, a prologue, nineteen chapters in seven parts, and eight appendices, including a worked example of insuring an AI estimator on one $8 million bid. Chapter 2, "Tensions built into the tender", is published as a draft.
 
 **Files attached:**
 - `bot-procurement-v1.0.pdf` for printing and reading on screen;

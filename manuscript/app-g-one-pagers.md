@@ -1,6 +1,6 @@
 # Appendix G. One page for each stakeholder
 
-Each page below is a summary of one stakeholder chapter, for a reader who wants the case on a single page before reading the chapter. They follow the same shape: the problem, what the standard gives you, what it asks of you, the first step, and where to read more. Figures are the book's own, in dollars and as a percent of the contract, and they come from the insurance business analysis in chapter 3, not from quotes.
+Each page below is a summary of one stakeholder chapter, for a reader who wants the case on a single page before reading the chapter. They follow the same shape: the problem, what the standard gives you, what it asks of you, the first step, and where to read more. Figures are the book's own, in dollars and as a percent of the contract, and they come from the insurance business analysis in chapter 3, not from quotes. To answer an ask, open an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 
 ## For bidders and estimators
 

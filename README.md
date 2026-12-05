@@ -12,7 +12,7 @@ The book began in public during the Protocol Institute's [PiBoWriMo 2026](https:
 
 ## What is in it
 
-- **Overview:** the prologue, on why we need a standard.
+- **Overview:** the proposal in brief, and the prologue, on why we need a standard.
 - **Part I, the problem:** the tender and the flood of AI bids; tensions built into the tender.
 - **Part II, the solution:** insuring the bidder's margin.
 - **Part III, why not something else:** why the hard bid survives; where bids already travel as data; bigger ideas set aside for now.

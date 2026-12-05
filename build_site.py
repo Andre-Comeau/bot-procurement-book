@@ -53,6 +53,8 @@ PREVIEWS = {
 
 # Descriptions for pages whose first paragraph does not say what they are.
 DESCRIPTIONS = {
+    "00a-the-proposal-in-brief.md": "Bot Procurement in brief: the problem, three standards, margin insurance "
+                                       "on one $8 million job, the rungs to a bot that bids on its own, and what exists today.",
     "00b-prologue.md": "The prologue of Bot Procurement: once AI can read a tender and price it, the hard question "
                        "is liability. Construction will need documents written for machines and a standard bot to read them.",
     "03-how-a-price-is-judged-today.md": "Five ways to hire a builder on one map, from the hard bid to the partnership, "
@@ -80,6 +82,7 @@ DESCRIPTIONS = {
 # passages laid out for writing). Add a file here once its text is drafted; every
 # other chapter is marked "Outline" on the contents pages and at the top of the page.
 DRAFTED = {
+    "00a-the-proposal-in-brief.md",
     "00b-prologue.md", "07-building-an-estimator-in-public.md",
     "03-how-a-price-is-judged-today.md", "03b-what-do-we-do-with-a-drunken-sailor.md",
     "00c-introduction.md", "06e-the-underwriters-chapter.md",
@@ -116,7 +119,9 @@ PARTS = [
     # File names keep their first numbers; this list is the reading order.
     # The part names are the book's questions, and each stakeholder has its own chapter number.
     ("Front matter", [("00-front-matter.md", "Front matter")]),
-    ("Overview. Why do we need a standard?", [("00b-prologue.md", "Prologue")]),
+    ("Overview. Why do we need a standard?", [
+        ("00a-the-proposal-in-brief.md", "The proposal in brief"),
+        ("00b-prologue.md", "Prologue")]),
     ("Part I. What is the problem?", [
         ("02-the-tender-is-the-api.md", "1. The tender and the flood of AI bids"),
         ("01-expecting-a-divorce.md", "2. Tensions built into the tender")]),
@@ -179,7 +184,7 @@ The same ideas are written twice: once as a book for people to read from start t
 
     Chapters that build one argument, from the problem through the people who gain to the road there. Read it in order, or start with your own chapter.
 
-    [Start with the prologue](working/00b-prologue.md) · [Contents](#contents) · [Outline](working/outline.md)
+    [The proposal in brief](00a-the-proposal-in-brief.md) · [Prologue](00b-prologue.md) · [Contents](#contents) · [Outline](working/outline.md)
 
 -   **For AI assistants: the AI edition**
 

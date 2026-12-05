@@ -2,7 +2,7 @@
 
 This appendix goes with [chapter 13, the insurers](06f-the-insurers.md), where the pilot it describes is the next step of the ask.
 
-This is a starting point for an underwriter to mark up, not an offer. Every number in brackets is a placeholder. The project does not sell insurance and has no stake in the terms an insurer chooses.
+This is a starting point for an underwriter to mark up, not an offer. Every number in brackets is a placeholder. The project does not sell insurance and has no stake in the terms an insurer chooses. A marked-up copy, or an objection to the whole design, can be sent as an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 
 **Insured:** The software vendor whose estimating bot prepares the bids, with each participating bidder named as an additional insured. The insurer may recover a payment from a bidder who breaks a condition or makes a false declaration, so the vendor does not carry risks only the bidder controls. *Alternative:* each bidder holds its own policy and buys it through the vendor, which acts as the insurer's licensed agent. Chapter 3 prices the cover that way.
 

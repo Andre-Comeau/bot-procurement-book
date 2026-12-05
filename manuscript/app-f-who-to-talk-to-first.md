@@ -34,3 +34,5 @@ The order matters. The first conversations are the ones that can prove the proje
 ## What to bring
 
 Each conversation needs the same three things: the book, the estimator's rehearsal scores with their limits stated, and the draft term sheet in Appendix E. Each one ends with the same question: what would it take for you to say no?
+
+An answer is welcome from anyone, asked or not. The public way to send one is an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose).

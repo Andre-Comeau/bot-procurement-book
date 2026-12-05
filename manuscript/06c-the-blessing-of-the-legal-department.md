@@ -136,7 +136,7 @@ None of this is a reason to stop. It is a list of what the standard must do so t
 
 ## When the bot bids on its own
 
-The goal of this book is a bot that bids with nobody checking each line. Three strands of legal writing say what happens when it does, and at first they seem to pull against each other.
+The goal of this book is a bot that bids with nobody checking each line. The rungs between today's signer and that bot are set out in the proposal in brief, at the front of the book, and at the end of chapter 17. Three strands of legal writing say what happens when it does, and at first they seem to pull against each other.
 
 The first says the bid binds. Matthew Oliver argues that a firm running a program that makes contracts has made an open offer to contract on whatever terms the program agrees. It takes the unprofitable deals with the profitable ones, and a mistake made by the program is not the kind of mistake that lets it walk away. Singapore's highest court reached a similar result in *Quoine v B2C2* in 2020. After a glitch, two trading programs dealt at about 250 times the going rate, and the platform reversed the trades. The court held that the trades stood. Whether anyone knew of the mistake was judged by what the programmer had in mind when writing the program, and the programmer had meant no trick. For autonomous bidding that is good news, because a bid with no signer still counts. It is also the risk, because every error the bot makes is the bidder's.
 
