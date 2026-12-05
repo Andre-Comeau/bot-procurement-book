@@ -46,7 +46,7 @@ Then there is the industry's transition to digital tools. BIM modelling has exis
 
 ## What can go wrong
 
-The danger is anachronistic technology crushing innovation, as maintaining the system becomes a rent-seeking enterprise. The impulse to innovate becomes buried under the desire to slow the velocity and raise the margins. Meanwhile, the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort does not vanish: it comes back as overhead in the next bid, and the buyers pay for it in the end.
+The danger is anachronistic technology crushing innovation, as maintaining the system becomes a rent-seeking enterprise. The impulse to innovate becomes buried under the desire to slow the velocity and raise the margins. Meanwhile, the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort does not vanish: it comes back as overhead in the next bid, and the buyers pay for it in the end. Chapter 5 gave one measure of the waste: around 1969, the US National Bureau of Standards reckoned that the takeoffs of everyone bidding on one $5 million building cost about $540,000 in all, roughly 11% of its value.
 
 ## The plan
 
@@ -65,3 +65,5 @@ The real challenge will come from the community building. Adventurers have passe
 The settlement of the new domain will de-wild the current graveyard. It will also create new spaces for thickets to form, places where wildness flows from human imagination, bringing new liveness into the world.
 
 The first tool for that campaign is being built at the workbench now. Chapter 16 follows what it will do, from the tender to the change order.
+
+Chapter 17 turns this plan into three standards: one for the documents a bot reads, one to test the bot, and one for the person who signs for what it found. Chapter 3 set margin insurance beside them, for the misses that get through.

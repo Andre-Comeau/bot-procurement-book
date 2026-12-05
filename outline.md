@@ -30,9 +30,11 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part IV. What do the stakeholders stand to gain?
 
-**7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, what each needs when bids multiply, and what a buyer's lawyer would ask before standing behind a reference price.
+**How high the bots can climb.** The opening of Part IV: automated procurement has an economic height, as a skyscraper does, and six parties decide how high it goes.
 
-**8. The bidders: what a check and cover change.** The bidder's stake, the kinds of firm set side by side, and what a standard and insurance would change for them.
+**7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, what each needs when bids multiply, what a published check does when it flags a bid and after the award, and what a buyer's lawyer would ask before standing behind a reference price.
+
+**8. The bidders: what a check and cover change.** The bidder's stake, the kinds of firm set side by side, one $8 million bid followed through the check and the cover, and what a standard and insurance would change for them.
 
 **9. The trades: who sets up the machines.** What changes for the trades when bots price and robots build, and why the people who set up the tools should own them.
 
@@ -40,7 +42,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **11. The software vendors: why a shared test suits them.** The software makers, from the big platforms to the startups, who carries the risk under their AI terms today, and why a shared standard suits them.
 
-**12. What a legal department needs before relying on a bot.** What a legal department, and the court behind it, needs before it can rely on a bot's reading: admissible is not the same as reliable. Also who answers when a bot misreads a tender, why a bidder should not be forced to report what its bot finds, and what changes when a bot bids on its own.
+**12. What a legal department needs before relying on a bot.** What a legal department, and the court behind it, needs before it can rely on a bot's reading: admissible is not the same as reliable. Also who answers when a bot misreads a tender, why a bidder should not be forced to report what its bot finds, what one shared reference means for competition, and what changes when a bot bids on its own.
 
 **13. The insurers: a pilot, then a standard.** Who already insures AI, the cover's starting values for an underwriter to mark up, and three steps from a pilot to a standard.
 

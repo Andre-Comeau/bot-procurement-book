@@ -57,6 +57,9 @@ DESCRIPTIONS = {
                                        "on one $8 million job, the rungs to a bot that bids on its own, and what exists today.",
     "00b-prologue.md": "The prologue of Bot Procurement: once AI can read a tender and price it, the hard question "
                        "is liability. Construction will need documents written for machines and a standard bot to read them.",
+    "02a-how-high-the-bots-can-climb.md": "The opening of Part IV of Bot Procurement: automated procurement has "
+                                          "an economic height, as a skyscraper does, and six parties decide "
+                                          "how high it goes.",
     "03-how-a-price-is-judged-today.md": "Five ways to hire a builder on one map, from the hard bid to the partnership, "
                                          "with the General Contractor in the centre. What each trades away, and why "
                                          "public work returns to the hard bid.",
@@ -82,7 +85,7 @@ DESCRIPTIONS = {
 # passages laid out for writing). Add a file here once its text is drafted; every
 # other chapter is marked "Outline" on the contents pages and at the top of the page.
 DRAFTED = {
-    "00a-the-proposal-in-brief.md",
+    "00a-the-proposal-in-brief.md", "02a-how-high-the-bots-can-climb.md",
     "00b-prologue.md", "07-building-an-estimator-in-public.md",
     "03-how-a-price-is-judged-today.md", "03b-what-do-we-do-with-a-drunken-sailor.md",
     "00c-introduction.md", "06e-the-underwriters-chapter.md",
@@ -132,6 +135,7 @@ PARTS = [
         ("08b-the-zombie-lost-to-a-file-format.md", "5. Where bids already travel as data"),
         ("09b-the-monsters-we-kept.md", "6. Bigger ideas set aside for now")]),
     ("Part IV. What do the stakeholders stand to gain?", [
+        ("02a-how-high-the-bots-can-climb.md", "How high the bots can climb"),
         ("02b-the-buyers.md", "7. The buyers: more bids than they can read"),
         ("02c-the-bidders.md", "8. The bidders: what a check and cover change"),
         ("09a-the-trades-who-holds-the-jig.md", "9. The trades: who sets up the machines"),

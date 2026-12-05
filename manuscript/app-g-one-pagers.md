@@ -34,7 +34,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What the standard gives you.** Cleaner tenders and cheaper paperwork, so a small team can bid as a principal. In time, the jigbot: a robot the tradesperson sets up and teaches, the way they build a jig today.
 
-**What it asks of you.** Say whether a second protocol fits the hand that built the bid depository. The trades built one already, out of an envelope and a clock.
+**What it asks of you.** Say whether a second protocol, this one for bots, fits the hand that built the first. The first is the bid depository, where a trade contractor's price goes in sealed and time-stamped for the general contractors to collect. The trades helped build it, out of an envelope and a clock, to keep a price where it was put.
 
 **First step.** One trade, one bid depository, one tender run with the template.
 

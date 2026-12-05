@@ -2,6 +2,10 @@
 
 The bidder's question is not the buyer's question. The buyer asks what the work should cost. The bidder asks what it will cost them, and what it will take to win. Most bids lose. Public work runs at about one win in six to ten bids, and estimating is overhead paid out of the jobs that are won. The stake on each is sharp. On a typical public highway job the gap between the lowest and the second-lowest bid is about 5 to 8%, and an American contractor's profit after all costs averages about 5 to 6%, in the same range. An estimating error the size of the winner's lead is the size of the whole profit on that job. Bid 5% high and the job goes to someone else, and the cost of bidding is lost. Bid 5% low and the firm wins a job that pays nothing.
 
+What this book offers a bidder is a check before the bid goes in, and cover on the margin for the misses that get through. This chapter says who the bidders are and follows one $8 million bid through the check and the cover. It then turns to what bidders need, what they fear and what a standard would change for them.
+
+Chapter 1 pictured the cost of preparing a bid as the heaviest limb of an old oak. AI has cut that limb, light reaches the ground where the shade was deepest, and a thicket is racing for it. The bidders are the thicket.
+
 Who is racing for the light?
 
 The small firm, first, because it needs the least from the project. When the whole picture, the crews, the equipment, the costs and the appetite for risk, fits in one head, an off-the-shelf AI already gives a bid to review, and a tool with insurance on top would turn profit into overhead. The small firm needs nothing from a standard except to be left alone by it, and not pressed by buyers to keep records it does not need.
@@ -24,6 +28,24 @@ Four of these bidders can be set side by side, by what the check and the cover a
 | The smaller firm reaching for a bigger job | A second opinion on a price it cannot discuss with anyone | Most useful here. A firm with a handful of bids a year cannot carry its own misses | The firm the system is built for |
 | The medium or large firm | A bid from one office that another can trust | For a mid-sized firm, about what it costs, and about a third more if a yearly cap or a reinsurer takes the worst years | The market, and where a pilot would start |
 | The large private firm that trades risk for profit | One more tool for capacity | By the arithmetic, no: it can carry its own misses. It may still buy, to have the risk side handled for it | The likeliest early adopter |
+
+## One bid, with the check and the cover
+
+Take one $8 million job, the size chapter 3 works with.
+
+The bot drafts the price from the owner's list of items and quantities, so it never has to count from a plan (chapter 5). The bidder declares its own costs in the estimate file, such as owned equipment, crew rates or a nearby yard. The estimate file is the record of the estimate and what went into it, fixed and time-stamped before the tender closes, and it stays the bidder's own (chapter 3).
+
+Two things happen before the bid goes in. The bidder runs the public standard on its own bid, privately, and nobody else sees the result before the bids are in. The check compares the bot's price with the reference price: what the job should cost by a published method fed with published, dated prices. A price more than 15% below it goes back to be priced by hand, and a bid sent in at that price anyway is not covered. And today a named person reads what the bot drafted, adjusts the lines it flagged, signs, and gives a reason. That signature is today's step and not the destination. The rungs from it to a bot that bids on its own are in the proposal in brief, at the front of the book.
+
+Suppose the bid wins. On the day of the award it is set beside the published reference price for the same job. If the reference price is $8.8 million, the bid sits $800,000 below it. The bidder keeps the first 5% of the contract price, $400,000, and the cover pays 80% of the other $400,000, which is $320,000. The cover never pays more than the job really lost, which is where the bidder's books come in. Whatever happens to prices after the award stays with the bidder, as it does now.
+
+In the project's pricing model, once a bot reaches its accuracy target, that cover costs about $3,000 on the job, 0.037% of the contract, bought with the software, and about $4,000 (0.050%) through a broker. Most of the bidder's gain is not the cover. It is cheaper estimating: about 1.6% of the work the firm wins, against pricing everything by hand.
+
+None of this can be bought today. No insurer sells the cover, and the reference price is not built. The project's own estimator typically misses by about 18% against winning bids, where the target is 4.5% against a bidder's own cost, and it should not be bid from yet (chapter 3).
+
+What all this asks of a bidder is to declare its own costs in the estimate file on bid day and to keep its books, as it already does for its bonding company. What stays with the person who signs is the work no bot takes over: deciding what to bid on, changing a price when they disagree, and appealing what was decided (chapter 19).
+
+The first version is for one kind of work, probably civil work, where the owner issues the quantities, each line is bid at a unit price and the bid prices are public. The price method reads only bids opened in public, the prime bids that owners publish. Trade prices are private, and the project has no data on them (chapter 9). A first step for a bidder is to run the estimator beside its own estimate on live tenders and compare. Appendix G has the bidders' page, and says how to send an answer.
 
 ## What they need
 

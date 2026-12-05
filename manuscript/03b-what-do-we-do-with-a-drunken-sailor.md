@@ -54,6 +54,8 @@ The standard bot is unlikely to out-think a Serpent, and publishing it so that a
 
 The standard still earns its place in the garden. It cannot keep the Serpent out, but it narrows the gate: a tender that every bot reads the same way leaves fewer places to hide, and an alternate that passed a published test leaves a record of exactly what it passed. That record has legal value. A buyer who relied on the standard bot would have a strong answer: it did what a reasonable buyer would do, and it would fall to the bidder to explain why its fruit passed the test and failed the buyer.
 
+One kind of manipulation is aimed at the bot itself. Text can be planted in a bid, or in a document sent to bidders, to steer the bot that reads it, a trick known as prompt injection. The pricing step is out of its reach, because a weighted median of past prices takes no instructions from a document (chapter 13). The reading steps are not. The defences are the ones chapter 12 sets against forged inputs: a red team that hunts for the inputs that make the bot say something absurd, and planted fakes slipped into test runs on purpose, with a published count of how many the checks caught. A planted instruction is one more fake to plant.
+
 ## Malice: the Dragon
 
 Revelation tells us that the great dragon and that old serpent are the same being. When words fail him, he turns to force.
@@ -61,3 +63,14 @@ Revelation tells us that the great dragon and that old serpent are the same bein
 The technology has not yet arrived to give AI intent, the knowledge of good and evil, or the ability to choose, and it has not yet arrived to give it a body either, so we are still in the angelic phase, where the forces of language are being channelled into machines that can speak but can barely act. This will not last forever. As compute lengthens the context window, the amount an AI can hold in mind at once, as AI writes its own notes to instruct its compacted self, and perhaps as it builds an open-weight AI to act in its image, we should expect malice to find a home, and with embodiment, a pair of hands.
 
 When it does, the doomers expect a war in heaven, the great dragon against the hosts of angels. Procurement has little to add to that fight. If a frontier dragon attacks a tender outright, we close the tender down and pray that someone else will slay the dragon, whether it is the frontier labs shepherding their top AIs away from evil or humanity's laws finding a way to apply to silicon beings. Brute force is not a standard's problem to solve. Everywhere short of it, in the words and in the accidents, the standard bot has work to do.
+
+## The four in a tender
+
+In a tender, the four failures and their answers look like this.
+
+| The failure | What it looks like in a tender | What answers it |
+|---|---|---|
+| Miscommunication | Two readers take the same documents two ways, like the duct nobody priced because each trade thought it was in the other's scope (chapter 9) | A shared reference. The documents standard gives every bot the same text, and the standard bot gives a judge a reasonable reading to measure the others against (chapter 17) |
+| Misadventure | A bot miscounts the doors on a drawing (chapter 5), reads a version of the documents that an addendum has replaced, or prices a job too low | Consequences. Flagged lines and a published miss before the bid goes in (chapter 16), a last version to roll back to, and margin insurance for the misses that get through (chapter 3) |
+| Manipulation | A forged bid tabulation or a doctored price history (chapter 12), text planted in a document to steer the bot that reads it, or an alternate designed to pass the bot's review | Something at stake in advance, a bond or money held in escrow, and a record a court can test, with every input fingerprinted when it arrives (chapter 12) |
+| Malice | Not yet. It would be an attack on the tender by force | Close the tender. Brute force is not a standard's problem to solve |

@@ -37,7 +37,7 @@ The long-term goal is a bot that prices a tender and sends the bid with nobody c
 | Version 1.0, momentum | A person signs every line | The bidder carries every miss | The template is published for one trade, and every reading is signed |
 | Version 2.0, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, and a first tender goes out with the template beside the PDF |
 | Version 3.0, the working model | A person looks at what the test flags | Margin insurance covers checked bids | The tool test is built from the signed readings, and its range is published |
-| The goal, autonomous bidding | Signing is a choice, not a rule | The cover is sold with the bot | The bot has passed the test, a reference price is published for the tender, and the cover is in force |
+| The goal, autonomous bidding | Signing is a choice, not a rule | The cover is sold with the bot | The tender meets the documents standard, the bot has passed the test, a reference price is published for it, and the cover is in force |
 
 The version numbers count the stages of the project, not the editions of this book, and the project is working toward the first rung now. For the third rung, Appendix H puts the test record the cover would need at about 540 bids to measure a bot's typical miss, and about 4,300 to count its very large misses.
 
@@ -50,6 +50,7 @@ The forecast can fail, and the book says how. If by 2035 no public owner anywher
 | The piece | Where it stands |
 |---|---|
 | The estimator | Built, and checked by the project itself on 224 Texas contracts of $5 million or more. Its typical miss is about 18% against winning bids, and the target is 4.5% against a bidder's own cost ([chapter 16](07-building-an-estimator-in-public.md)) |
+| The evaluator | Designed, as a second use of the estimator's model. Not built yet ([chapter 16](07-building-an-estimator-in-public.md)) |
 | The pricing model behind the cover | Built ([Appendix H](app-h-ai-insurance-primer.md)) |
 | The three standards | Drafted. The book describes them, and the project's working draft is not public yet ([chapter 17](09-the-protocol-that-follows.md)) |
 | A term sheet for a pilot policy | Drafted ([Appendix E](app-e-pilot-term-sheet.md)) |

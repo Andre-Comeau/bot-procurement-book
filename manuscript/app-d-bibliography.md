@@ -6,7 +6,7 @@ Abbott, Bud, and Lou Costello. "Who's on First?" Comedy routine, performed from 
 
 Actuarial Standards Board. Actuarial Standard of Practice No. 56, *Modeling*. (Relying on a model someone else built; chapter 17.)
 
-Ahlfeldt, Gabriel M., and Jason Barr. "The Economics of Skyscrapers: A Synthesis." Discussion Paper 1704, Centre for Economic Performance, London School of Economics, 2020. https://cep.lse.ac.uk/pubs/download/dp1704.pdf. (The elevator as the cost of height; chapter 7.)
+Ahlfeldt, Gabriel M., and Jason Barr. "The Economics of Skyscrapers: A Synthesis." Discussion Paper 1704, Centre for Economic Performance, London School of Economics, 2020. https://cep.lse.ac.uk/pubs/download/dp1704.pdf. (The elevator as the cost of height; the opening of Part IV.)
 
 AM Best. *Best's Special Report: Infrastructure Projects Spur Growth and Help Fuel Profits for U.S. Surety Insurers.* 19 January 2026. Summary: https://www.businesswire.com/news/home/20260119512086/en/.
 
@@ -34,7 +34,7 @@ Capen, E. C., R. V. Clapp and W. M. Campbell. "Competitive Bidding in High-Risk 
 
 Charan, Ram. *What the CEO Wants You to Know: How Your Company Really Works.* New York: Crown Business, 2001.
 
-Clark, W. C., and J. L. Kingston. *The Skyscraper: A Study in the Economic Height of Modern Office Buildings.* New York: American Institute of Steel Construction, 1930. (Sixty-three storeys on the most expensive land; chapter 7. Known through the Skyscraper Museum's exhibit text and Ahlfeldt and Barr.)
+Clark, W. C., and J. L. Kingston. *The Skyscraper: A Study in the Economic Height of Modern Office Buildings.* New York: American Institute of Steel Construction, 1930. (Sixty-three storeys on the most expensive land; the opening of Part IV. Known through the Skyscraper Museum's exhibit text and Ahlfeldt and Barr.)
 
 Clarke, Neil. "A Concerning Trend." Blog post, 15 February 2023; Clarkesworld closed submissions on 20 February 2023. https://neil-clarke.com/a-concerning-trend/.
 
