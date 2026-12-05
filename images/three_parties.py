@@ -106,13 +106,13 @@ parties = [
          q="Their question: what should the work cost?",
          need=["Volume handled without hiring", "Decisions that survive a challenge", "The door kept open, as the law asks",
                "Time back: funds freed sooner", "Capacity on jobs too big for one head"],
-         gives=["Same bid, same answer, measured miss", "No cap, no key, no fee at the door",
+         gives=["A published range, a measured miss", "No cap, no key, no fee at the door",
                 "Claims checked against evidence", "A shorter tender, an earlier award", "Who is liable when a bot is wrong"],
          catch=["Two answers to one bid invite a claim;", "their records become the market's memory."]),
     dict(name="The bidders", sub="racing for the light", tint=C["sec_t"], dark=D["sec"], icon=icon_bidders,
          q="Their question: what will it cost us, and what will it take to win?",
          need=["A check before the bid goes in", "Trust in bids a manager did not build", "Fewer wasted bids: five in six lose",
-               "Same bid, same answer, reasons given", "Room to spread the price their own way", "Their own data kept their own"],
+               "A consistent answer, reasons given", "Room to spread the price their own way", "Their own data kept their own"],
          gives=["A cheaper bid, with the margin covered", "A growing pie: more projects built",
                 "The surgical team in as a principal", "Proof of life in a polished thicket"],
          catch=["The record proves what they knew;", "everyone leaning on the same bot."]),
@@ -167,8 +167,8 @@ o.append(f'<rect x="80" y="{BY0}" width="{W-160}" height="{BH}" rx="10" fill="{m
 o.append(t(104, BY0 + 40, "THE ANSWER THEY CANNOT GIVE EACH OTHER", "bhead", C["ink"]))
 o.append(t(104, BY0 + 72, "The three meet as principals, none the agent or partner of another, so the answer has to stand outside them: a standard, and someone behind its number.", "bsub", C["ink2"]))
 halves = [
-    (104, "The standard", icon_rules, "A published check: the same answer to the same bid, a measured miss rate, and a record of what was checked. The referee none of the three can be for the others."),
-    (820, "Behind the number", icon_umbrella, "The buyer stands behind the standard bot's number. Insurance on the margin, priced from the test's measured misses, covers those who cannot carry the misses alone."),
+    (104, "The standard", icon_rules, "A published check: answers within a published range, a measured miss rate, and a record of what was checked. The referee none of the three can be for the others."),
+    (820, "Behind the number", icon_umbrella, "The buyer stands behind the reference price. Insurance on the margin, priced from the test's measured misses, covers those who cannot carry the misses alone."),
 ]
 for hx, name, icon, body in halves:
     o.append(icon(hx, BY0 + 104))
@@ -176,7 +176,7 @@ for hx, name, icon, body in halves:
     yy = BY0 + 160
     for ln in wrap(body, 56):
         o.append(t(hx + 90, yy, ln, "anstext", C["ink"])); yy += 26
-o.append(t(80, H - 40, "Each list is its chapter's sentences, shortened; who carries the loss is chapters 3 and 7g.", "foot", C["ink2"]))
+o.append(t(80, H - 40, "Each list is its chapter's sentences, shortened; who carries the loss is chapters 3 and 13.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}
 .title{{font:700 54px Georgia,"Times New Roman",serif;fill:{C["ink"]}}}

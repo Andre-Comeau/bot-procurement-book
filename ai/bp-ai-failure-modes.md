@@ -8,7 +8,7 @@ summary: >
   and did anyone mean it? That gives four failure modes, miscommunication, misadventure, manipulation and
   malice, each with its own remedy. A standard bot helps most against miscommunication, helps against
   misadventure, needs bonds and escrow against manipulation, and has nothing to offer against malice.
-updated: 2026-11-19
+updated: 2026-12-05
 audience: [everyone, lawyers, researchers, AI vendors, buyers]
 questions:
   - What are the risks of using AI in construction procurement?
@@ -21,9 +21,9 @@ related:
   - {id: bp-competition-risk, relation: see-also}
   - {id: bp-cases, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 14, 'How AI fails, and a remedy for each'", url: "https://books.andrecomeau.xyz/bot-procurement/working/03b-what-do-we-do-with-a-drunken-sailor/"}
+  - {title: "Bot Procurement, chapter 14, 'How AI fails, and a remedy for each'", url: "https://books.andrecomeau.xyz/bot-procurement/working/03b-what-do-we-do-with-a-drunken-sailor/"}
 book: [03b-what-do-we-do-with-a-drunken-sailor.md]
-terms: [Reference bot]
+terms: [Standard bot]
 ---
 
 # What AI gets wrong in procurement: four failure modes
@@ -41,7 +41,7 @@ The book's images come from Genesis and Revelation, read as the story of a creat
 
 ## Miscommunication
 
-Two parties agree on every word and understand nothing, as in Abbott and Costello's routine. Perfect communication is beyond people and the bots made in their image; ambiguity at the margins is also where variety comes from. A standard bot starts small, with one frozen text for one trade that everyone reads the same way, and gives a judge a reasonable reading to measure every other reading against. This is where Bot Procurement is strongest ([the reference bot](bp-reference-bot.md)).
+Two parties agree on every word and understand nothing, as in Abbott and Costello's routine. Perfect communication is beyond people and the bots made in their image; ambiguity at the margins is also where variety comes from. A standard bot starts small, with one frozen text for one trade that everyone reads the same way, and gives a judge a reasonable reading to measure every other reading against. This is where Bot Procurement is strongest ([the standard bot](bp-reference-bot.md)).
 
 ## Misadventure
 
@@ -49,7 +49,9 @@ The drunken sailor means no harm; he will do something foolish and the crew will
 
 ## Manipulation
 
-The Serpent works with words, promising more than the fruit delivers. AI agents are a new tool for old goals. Law is the old remedy, and a rerunnable standard bot leaves a mark a judge can measure: a bidder that bent the tender left a reading that differs from the reference. The risk grows when a standard bot is trusted to evaluate sealed alternates: a manipulator who knows its strengths and weaknesses could design an alternate that passes the review and does nothing for the buyer. Publishing the bot also shows the manipulator where to aim. So the strength has to come from consequences posted in advance: a bond held against the alternate, or money held in escrow and released only when the promised benefit appears. On a plain lump-sum bid, a manipulator has little room: a bid that is too low still leaves the buyer with the building at that price.
+The Serpent works with words, promising more than the fruit delivers. AI agents are a new tool for old goals. Law is the old remedy, and a rerunnable standard bot leaves a mark a judge can measure: a bidder that bent the tender left a reading that differs from the standard bot's. The risk grows when a standard bot is trusted to evaluate sealed alternates: a manipulator who knows its strengths and weaknesses could design an alternate that passes the review and does nothing for the buyer. Publishing the bot also shows the manipulator where to aim. So the strength has to come from consequences posted in advance: a bond held against the alternate, or money held in escrow and released only when the promised benefit appears. On a plain lump-sum bid, a manipulator has little room: a bid that is too low still leaves the buyer with the building at that price.
+
+One kind of manipulation is aimed at the bot itself. Text can be planted in a bid, or in a document sent to bidders, to steer the bot that reads it, a trick known as prompt injection. The pricing step is out of its reach, because a weighted median of past prices takes no instructions from a document. The reading steps are not. The defences are the ones the book sets against forged inputs: a red team that hunts for the inputs that make the bot say something absurd, and planted fakes slipped into test runs on purpose, with a published count of how many the checks caught. A planted instruction is one more fake to plant.
 
 ## Malice
 

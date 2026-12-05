@@ -6,7 +6,9 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Overview. Why do we need a standard?
 
-**Prologue.** How the project started: a working estimator's view of tendering, the tool built to understand it, and why the answer turned out to be a standard rather than a product.
+**The proposal in brief.** The problem in three places, the three standards, the cover on one $8 million job, the rungs to a bot that bids on its own, what exists today, and what each party is asked to do.
+
+**Prologue.** Why liability, and not arithmetic, is the hard part once a bot can price a tender: from Hammurabi's builder to the reasonable person, and the reasonable bot that has to follow. The long-term goal, and the two names, Bot Construction and Bot Procurement.
 
 ## Part I. What is the problem?
 
@@ -16,11 +18,11 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part II. How should we solve it?
 
-**3. Insuring the bidder's margin.** The proposed solution: insure a shortfall in margin across many tenders, measured against costs declared on bid day, and follow the AI frameworks that underwriters and lawyers already use. Along the way: who answers when a bot misreads a tender, and why a bidder should not be forced to report what its bot finds.
+**3. Insuring the bidder's margin.** The proposed solution: insure the margin on a job won at a bot's price, paying only the bot's part of a shortfall, measured on award day against a published reference price. The base case needs no insurer, because the buyer stands behind the reference price itself. Along the way: how often human prices run low, what economists already know about buying insurance, what the cover would cost, and four questions for underwriters.
 
 ## Part III. Why not use other tools? Why not change the contract type?
 
-**4. Why does the hard bid survive?** How a public buyer judges whether a price is fair and reasonable today, from the engineer's estimate to price books and bid tabulations, and why the sealed low bid keeps winning.
+**4. Why does the hard bid survive?** Five ways to hire a builder on one map, from the hard bid to the partnership, what each trades away, and why public work keeps returning to the hard bid.
 
 **5. Where bids already travel as data.** Where bids already travel as data, in Germany and on US highways: who measures, who carries the mistakes, and why a file format helps but is not enough.
 
@@ -28,9 +30,11 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part IV. What do the stakeholders stand to gain?
 
-**7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, and what each needs when bids multiply.
+**How high the bots can climb.** The opening of Part IV: automated procurement has an economic height, as a skyscraper does, and six parties decide how high it goes.
 
-**8. The bidders: what a check and cover change.** The bidder's stake, the firms the project is and is not for, and what a standard and insurance would change for them.
+**7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, what each needs when bids multiply, what a published check does when it flags a bid and after the award, and what a buyer's lawyer would ask before standing behind a reference price.
+
+**8. The bidders: what a check and cover change.** The bidder's stake, the kinds of firm set side by side, one $8 million bid followed through the check and the cover, and what a standard and insurance would change for them.
 
 **9. The trades: who sets up the machines.** What changes for the trades when bots price and robots build, and why the people who set up the tools should own them.
 
@@ -38,9 +42,9 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **11. The software vendors: why a shared test suits them.** The software makers, from the big platforms to the startups, who carries the risk under their AI terms today, and why a shared standard suits them.
 
-**12. What a legal department needs before relying on a bot.** What a court needs before it can rely on a bot's reading: admissible is not the same as reliable.
+**12. What a legal department needs before relying on a bot.** What a legal department, and the court behind it, needs before it can rely on a bot's reading: admissible is not the same as reliable. Also who answers when a bot misreads a tender, why a bidder should not be forced to report what its bot finds, what one shared reference means for competition, and what changes when a bot bids on its own.
 
-**13. The insurers: a pilot, then a standard.** Who already insures AI, what an off-the-shelf policy would require, and three steps from a pilot to a standard.
+**13. The insurers: a pilot, then a standard.** Who already insures AI, the cover's starting values for an underwriter to mark up, and three steps from a pilot to a standard.
 
 ## Part V. How are we going to get there?
 
@@ -50,7 +54,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **16. The estimator and the evaluator: a second opinion on every price.** The project's estimator and the fair and reasonable evaluator: one engine pointed in two directions, built and tested in public.
 
-**17. Three standards, and how they could stick.** How standards are made by small groups of people, the three standards the book proposes (the documents, the tool test and the sign-off), one failure followed from a tender to court, and how the standards could stick.
+**17. Three standards, and how they could stick.** How standards are made by small groups of people, the three standards the book proposes (the documents, the tool test and the sign-off), the AI frameworks the project follows, one failure followed from a tender to court, and how the standards could stick.
 
 ## Part VI. How have things changed in the past?
 

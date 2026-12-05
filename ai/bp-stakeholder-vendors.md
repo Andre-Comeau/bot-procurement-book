@@ -9,7 +9,7 @@ summary: >
   user. A published check, a proposal, would give them a target to build to, a source of demand from
   users who must show a bonding company or owner their numbers were checked, and protection from general-
   purpose models.
-updated: 2026-11-28
+updated: 2026-12-05
 audience: [AI vendors, software vendors, bidders]
 questions:
   - Do construction software vendors publish how accurate their AI estimates are?
@@ -22,7 +22,7 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 11, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02d-the-vendors/"}
+  - {title: "Bot Procurement, chapter 11, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02d-the-vendors/"}
 book: [02d-the-vendors.md]
 allow_words: [certified]
 ---
@@ -44,7 +44,11 @@ allow_words: [certified]
 1. **A target to build to.** A strict, public format lets a new tool compete on equal terms; a published check does the same for a bot.
 2. **Demand.** Each tool sold creates a user who relies on numbers under terms that leave the risk with them, and who will want a check they can show a bonding company or owner. Email authentication is the precedent: when the big mail providers required it, about two million domains adopted the standard in a year.
 3. **Protection from general models.** Insurance on outputs, and the ability to use numbers without being solely responsible for them, would favour tools that pass a published check ([margin insurance](bp-margin-insurance.md)).
-4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. In the project's pricing model the cover costs less sold this way: about 0.037 percent of the contract against about 0.050 percent through a broker, which is about $3,000 against $4,000 on an $8 million contract.
+4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. In the project's pricing model the cover costs less sold this way: about 0.037 percent of the contract against about 0.050 percent through a broker, which is about $3,000 against $4,000 on an $8 million contract. The same vendor would hold the declared costs of firms that bid against each other, so it would have to keep each firm's estimate file from every other client, as a bonding company already does with the books of contractors who compete.
+
+## What the standard asks of a vendor
+
+Sit the [tool test](bp-tool-test.md) in public, with a version of the bot that is frozen, so that the bot that sat the test is the bot insured, and fingerprinted, with a short code that changes completely if a single character of its files changes. State its scope, with what the bot is not for written down, so that the scope can go into a contract. The test is drafted and not yet built, so the first step waits on it: when a public test set exists, run the bot on it and publish the score. What sitting the test would cost a vendor is not known.
 
 ## The objection vendors raise
 

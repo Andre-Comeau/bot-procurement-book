@@ -8,7 +8,7 @@ summary: >
   tender, a named person confirms that the bot passed the test for that kind of work, that it read the
   version of the documents that governs, and that someone able to overrule it looked at what it found,
   then puts their name to the reading. It is a proposal; no profession or buyer has adopted it.
-updated: 2026-12-04
+updated: 2026-12-05
 audience: [buyers, bidders, designers, lawyers, insurers, standard writers]
 questions:
   - Who is responsible when someone relies on an AI's reading of a tender?
@@ -26,12 +26,12 @@ related:
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement (book in draft), chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06c-the-blessing-of-the-legal-department/"}
+  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06c-the-blessing-of-the-legal-department/"}
   - {title: "Actuarial Standards Board, ASOP No. 56, Modeling"}
   - {title: "RICS, professional standard on the responsible use of AI in surveying practice (mandatory from 9 March 2026)"}
 book: [09-the-protocol-that-follows.md, 06c-the-blessing-of-the-legal-department.md]
-terms: [Sign-off, Tool test, Template, Record, Keyholder]
+terms: [Sign-off, Tool test, Template, Record, Keyholder, Standard bot]
 ---
 
 # The sign-off: who answers for an AI's reading of a construction tender
@@ -40,7 +40,7 @@ terms: [Sign-off, Tool test, Template, Record, Keyholder]
 
 ## In short
 
-- **One of three.** The book proposes three standards: one for the documents a bot reads ([the tender template](bp-tender-template.md)), one to test the bot (the tool test, with [the reference bot](bp-reference-bot.md) as the first tool to sit it), and this one, for the person who signs for what the bot found.
+- **One of three.** The book proposes three standards: one for the documents a bot reads ([the tender template](bp-tender-template.md)), one to test the bot ([the tool test](bp-tool-test.md), with the project's estimator as the first tool to sit it), and this one, for the person who signs for what the bot found. Beside the three sits [the standard bot](bp-reference-bot.md), a published reader that anyone can rerun.
 - **What it binds:** the person, not the tool. Whoever relies on the reading signs for it: the buyer's evaluator, the bidder's estimator, or the designer checking that a bot read the drawings as intended.
 - **What they check first:** that the bot passed the test for this kind of work, that it read the version of the documents that governs, and that someone able to overrule it looked at what it found.
 - **Why a name:** a flag nobody owns is a flag nobody reads.
@@ -64,3 +64,7 @@ Anyone may write an extension to the Open Contracting Data Standard, from the Op
 ## Why it comes early
 
 A court can work with the documents and the sign-off long before anyone agrees on a tolerance for the test: the documents show what was asked, and the sign-off shows who relied on the answer and what they checked. So the book's order is the documents now, the sign-off as soon as anyone relies on a bot, which is already, and the test when the project's estimator has produced the evidence to set its tolerance.
+
+## An open question: the signer's own cover
+
+Whether a signer's own professional cover answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies that are being rewritten now. The book cannot answer it. Each signer would have to ask their own insurer, and a professional body would want it answered before writing the sign-off into its practice standard.

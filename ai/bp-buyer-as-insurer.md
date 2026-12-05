@@ -4,15 +4,18 @@ title: "The buyer as its own insurer: who stands behind the reference price"
 type: proposal
 status: draft
 summary: >
-  The book's base case for who carries the risk of a reference bot's price is a proposal: the buyer
-  stands behind the reference price itself, under a payment rule fixed and fingerprinted before bids
-  open, with third-party insurance for the smaller buyers and bidders it would not cover. Over enough
-  tenders, cheaper bids should outweigh the occasional payout.
-updated: 2026-11-29
+  The book's base case for who carries the risk of a bot's price is a proposal: the buyer has the
+  standard bot read its tender and the Model price it, publishes that number as the reference price and
+  stands behind it, with third-party insurance for the smaller buyers and bidders it would not cover.
+  The rule that would govern the promise is to be fixed before the bids open and is not written yet. The
+  book argues that over enough tenders cheaper bids should outweigh the occasional payout, and says the
+  saving is not proven.
+updated: 2026-12-05
 audience: [buyers, insurers, lawyers, bidders]
 questions:
-  - Who should pay when a reference bot's price is wrong?
+  - Who should pay when a reference price is wrong?
   - Can a public buyer self-insure an AI price?
+  - What would a buyer's lawyer ask before standing behind a reference price?
   - How would a buyer stop bidders from bidding low and claiming high?
   - What happens with lump-sum contracts?
 related:
@@ -24,21 +27,22 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-competition-risk, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
+  - {title: "Bot Procurement, chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
   - {title: "US Federal Acquisition Regulation 52.211-18, Variation in Estimated Quantity", url: "https://www.acquisition.gov/far/52.211-18"}
-book: [06e-the-underwriters-chapter.md]
-terms: [Buyer as its own insurer, Reference bot]
+book: [06e-the-underwriters-chapter.md, 02b-the-buyers.md]
+terms: [Buyer as its own insurer, Standard bot, Reference price, Model]
 ---
 
 # The buyer as its own insurer: who stands behind the reference price
 
-> This is the book's base case, and it is a proposal. The mechanism below is the project's working sketch and has not been checked by counsel.
+> This is the book's base case, and it is a proposal. The book says the rule that would govern the promise is not written yet. The mechanism sketched below is the project's own working sketch, not the book's rule, and has not been checked by counsel.
 
 ## In short
 
 - **The tension:** a probabilistic process that lowers costs for all parties, against the question of who carries the cost when it is wrong.
-- **The move:** the buyer insures the reference price, not the bidder's performance. Over many tenders, cheaper and tighter bids outweigh the occasional payout.
-- **The trigger:** a formula fixed before bids open, computed by a neutral party after, using the market (bids on this tender and the same items in other lettings), never the winning firm's own costs.
+- **The move:** the buyer has the standard bot read its tender and the Model price it, publishes that number as the reference price, and stands behind it. If the number was wrong, the buyer carries the loss, not the bidder. The buyer insures the reference price, not the bidder's performance.
+- **Why it could pay:** a reliable number draws the bids closer together, and for a buyer with many tenders the cheaper bids across a year should outweigh the occasional payout. The saving is not proven, and a pilot would have to show it.
+- **What is not written:** the rule. The book lists five questions a buyer's lawyer would want answered first, and outlines answers to four of them.
 - **Who else:** third-party insurance remains essential for small buyers and for marginal bidders the self-insurer will not sponsor.
 
 ## Why the buyer
@@ -47,13 +51,31 @@ The buyer already controls its cost through the reverse auction and already carr
 
 {{cite: buyer-quantity-reset}}
 
-## The rule, fixed before opening
+## Five questions before the promise
 
-1. Before bids open, the buyer fixes the reference price and its method and records a fingerprint of both, so it can never be revised. Whether the reference itself is revealed before close is an open question: the draft standard releases nothing to bidders before close, for competition reasons ([the competition risk](bp-competition-risk.md)).
+A buyer's lawyer would want five answers before agreeing to stand behind the number.
+
+1. What decides, before the bids open, when the number counts as wrong, and what the buyer pays when it does?
+2. Who works that out after a loss, and from which record?
+3. What keeps a bidder from bidding low on the strength of the number and claiming high when the job goes wrong?
+4. Does the buyer let enough tenders to carry a bad year itself, or does it need an insurer behind it?
+5. Does the buyer's own procurement law let it make the promise at all?
+
+The book gives the outline of the first four: the rule is fixed before the bids open, the standard's record settles what happened, and a buyer with few tenders insures the promise. The fifth is for each buyer's own counsel. Turning the outline into a clause is work for a pilot, with a buyer willing to try it on a few tenders.
+
+## The saving is not proven
+
+The nearest evidence is about a number that was published but not stood behind. When Oklahoma began releasing its engineer's estimate before the bids were opened, the bids on each job drew closer together and the average bid fell by about 5 percent against Texas, but the winning bids did not change by an amount the study could tell from chance ([the competition risk](bp-competition-risk.md)). A pilot would have to show the saving.
+
+## One sketch of the rule
+
+The project's working sketch answers the first three questions this way. It is not the book's rule.
+
+1. Before bids open, the buyer fixes the reference price and its method and records a fingerprint of both, so it can never be revised. The book has the buyer publish the number and does not say when; whether it is revealed to bidders before the bids close is an open question ([the competition risk](bp-competition-risk.md)).
 2. After opening, a neutral party compares the reference with the market: the bids received and the same items in other lettings that quarter.
 3. If the reference missed by more than the agreed band, the buyer pays a set amount (the gap times the quantity, minus a deductible, capped). Otherwise nothing.
 
-This is parametric insurance, like area-yield crop insurance, which pays on the county's harvest rather than one farm's.
+The trigger uses the market, never the winning firm's own costs. This is parametric insurance, like area-yield crop insurance, which pays on the county's harvest rather than one farm's.
 
 ## Gaming, and what stops it
 

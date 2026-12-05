@@ -8,7 +8,7 @@ summary: >
   (API), and construction as the compilation. One interface means one builder answers for everything
   behind it, usually with a bonding company behind the builder. But the interface is a stack of PDFs, called once
   by each bidder, and AI is about to flood it with cheap bids.
-updated: 2026-11-28
+updated: 2026-12-05
 audience: [everyone, buyers, bidders, AI vendors, researchers]
 questions:
   - How is a construction tender like a software API?
@@ -25,7 +25,7 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02-the-tender-is-the-api/"}
+  - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02-the-tender-is-the-api/"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
 book: [02-the-tender-is-the-api.md, 02b-the-buyers.md, 02c-the-bidders.md, 02d-the-vendors.md]
 terms: [The tender as the interface, Tender]
@@ -65,4 +65,4 @@ A bot that bids on its own needs a tender it can read without guessing ([autonom
 
 ## Aside: four ways software handles a flooded interface
 
-Software has four answers to too many calls: rate limits, keys, fees, and checking each request against a published format. Construction already uses keys (prequalification) and fees (bonds, document charges). Caps mostly fail public procurement's proportionality rules. The missing piece is the fourth: a published check that gives the same answer for the same bid, which is what the [reference bot](bp-reference-bot.md) would be.
+Software has four answers to too many calls: rate limits, keys, fees, and checking each request against a published format. Construction already uses keys (prequalification) and fees (bonds, document charges). Caps mostly fail public procurement's proportionality rules. The missing piece is the fourth: a published check that keeps its answers on the same bid within a published range, which the [standard bot](bp-reference-bot.md) would make possible.

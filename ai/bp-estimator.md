@@ -5,17 +5,20 @@ type: tool
 status: draft
 summary: >
   The project is building an estimator that will price each line of a tender from past public bids. On
-  the project's own checks, an early version missed the average of the three lowest bids by a median of
-  21 percent line by line (the state's engineer's estimate: 29 percent) and came within about 10 percent
-  on whole contracts. Nobody outside the project has rerun these figures, and the check on newer
-  contracts has not been run.
-updated: 2026-11-28
+  the project's own checks in October 2026, an early version missed the average of the three lowest bids
+  by a median of 21 percent line by line (the state's engineer's estimate: 29 percent) and came within
+  about 10 percent on whole contracts. The version rebuilt in November, scored against winning bids,
+  typically misses by about 18 percent and leans about 8 percent high; the two were scored in different
+  ways and cannot be set side by side. Nobody outside the project has rerun these figures, the check on
+  newer contracts has not been run, and the estimator should not be bid from yet.
+updated: 2026-12-05
 audience: [researchers, estimators, buyers, AI vendors, insurers]
 questions:
   - How accurate is an AI estimator on highway bids?
   - What data was the project's estimator built on?
   - Why did the project build an estimator before an evaluator?
   - Why use an offline open-weight model?
+  - Can a bidder bid from the project's estimator today?
 related:
   - {id: bp-evaluator, relation: supports}
   - {id: bp-model, relation: depends-on}
@@ -25,9 +28,9 @@ related:
   - {id: bp-ai-strengths, relation: see-also}
   - {id: bp-cases, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
   - {title: "Texas Department of Transportation, public bid tabulations"}
-book: [07-building-an-estimator-in-public.md]
+book: [07-building-an-estimator-in-public.md, 06e-the-underwriters-chapter.md]
 terms: [Estimator (the project's), Engineer's estimate, Second opinion]
 ---
 
@@ -41,14 +44,16 @@ terms: [Estimator (the project's), Engineer's estimate, Second opinion]
 - **Data:** Texas Department of Transportation bid tabulations: about a million line prices over two years, every bidder's price for every line of every highway contract, alongside the state engineers' own estimate.
 - **Early numbers (project's own checks, October 2026):** learned on contracts let before May 2026; checked on contracts let from May 2026. Line by line, a median miss of 21 percent against the average of the three lowest bids, versus 29 percent for the engineer's estimate. Whole contracts: typically within plus or minus 10 percent, level with the engineer's estimate.
 - **For scale:** on the same lines, the three lowest bidders disagreed with each other by a median of 50 percent.
-- **Its lean has changed sides:** the October prototype leaned low by design: on whole contracts its total came in under the average of the three lowest bids on 64 percent of the checked contracts, against 41 percent for the engineer's estimate. The estimator rebuilt in late November leans high: its median estimate sits about 8 percent above the winning bid on Texas construction contracts of $5 million or more (about 10 percent on smaller ones), against about 15 percent for the engineer's estimate.
+- **Its lean has changed sides:** the version checked in October leaned low, as expected of a version that started from a floor: on whole contracts its total came in under the average of the three lowest bids on 64 percent of the checked contracts, against 41 percent for the engineer's estimate. The estimator rebuilt in late November leans high: its median estimate sits about 8 percent above the winning bid on Texas construction contracts of $5 million or more (about 10 percent on smaller ones), against about 15 percent for the engineer's estimate.
+- **How the rebuild was checked:** against the winning bid on 224 Texas construction contracts of $5 million or more, let from March 2025 to April 2026, in a walk-forward test that prices each contract using only records from before its own date. Two contracts in three land within about 18 percent of the middle one, which is its typical miss. The two versions were scored in different ways, so their numbers cannot be set side by side.
+- **Not yet a price to bid from:** as the tools stand, a check would send about one bid in ten back to be priced by hand, and cover on a checked bid would cost about 2.3 percent of the contract, about $188,000 on an $8 million job, against about 0.037 percent for a bot at the 4.5 percent target ([margin insurance](bp-margin-insurance.md)).
 - **Aim:** not to match the winning bid to within two or three percent, which no estimate can, because bidders pricing the same drawings differ by 5 to 8 percent. The aim is to pass the proposed [tool test](bp-tool-test.md). Until then its price is a [second opinion](bp-glossary.md#second-opinion), not a decision.
 
 ## How to read the numbers
 
 The checks used contracts the estimator had not learned from, so they show the method works beyond its training data and that its error is known on that set. But each version was chosen knowing how the previous one scored, so the figures probably flatter it a little, by an amount nobody has measured. A check on newer bid results that the project has left alone will come once there is a product and someone who wants the answer. The figures do not show that someone outside the project can rerun them, or that a court would accept the number.
 
-Three data sets, in plain words:
+Three data sets, in plain words, for the version checked in October:
 
 | Set | Contracts | Use |
 |---|---|---|
@@ -58,9 +63,9 @@ Three data sets, in plain words:
 
 ## Which way it leans
 
-The prototype started from a floor: the bottom of the market, not its middle. Part of its low lean had a plainer cause. Prices rose during the months it was checked on, and its price history stopped in April 2026. More than a quarter under the three lowest bids happened on 11 percent of the checked contracts, against 6 percent for the engineer's estimate.
+The October version started from a floor: the bottom of the market, not its middle. Part of its low lean had a plainer cause. Prices rose during the months it was checked on, and its price history stopped in April 2026. More than a quarter under the three lowest bids happened on 11 percent of the checked contracts, against 6 percent for the engineer's estimate.
 
-The rebuilt estimator leans high, about 8 percent above the winning bid at the median. That is the safer side for a check, because a reference that sits low makes a dangerously low bid look normal, but it is the wrong place to bid from. Trimming the lean does not fix it: the misses are wide (a spread of about 15 percent), and one bid in five already lands more than 10 percent below the winner, so moving the middle down pushes those further into a loss. Later versions will have to narrow the spread and say plainly where they sit.
+The rebuilt estimator leans high, about 8 percent above the winning bid at the median. That is the safer side for a check, because a reference that sits low makes a dangerously low bid look normal, but it is the wrong place to bid from. Trimming the lean does not fix it: the misses are wide (two contracts in three land within about 18 percent of the middle one), and one bid in five already lands more than 10 percent below the winner, so moving the middle down pushes those further into a loss. Later versions will have to narrow the spread and say plainly where they sit.
 
 ## Why the estimator came before the evaluator
 
@@ -68,11 +73,11 @@ On paper the [evaluator](bp-evaluator.md) should have come first: it only needs 
 
 ## Why offline, pinned models
 
-A reading has to be rerunnable next year for a dispute to be settled. Hosted models change without notice; an offline open-weight model whose weights do not change can be rerun exactly. The first version is a proof of concept that starts the flywheel, and scales to other AI only if demand justifies it.
+A reading has to be rerunnable next year for a dispute to be settled, and hosted models change without notice. The estimator's pricing step is an ordinary statistical model, which gives the same answer every time on the same code, data and settings. A step that reads with a language model can vary slightly between runs even with pinned weights, so the record of the run that was used is the evidence, and a rerun is a check against a published range ([the standard bot](bp-reference-bot.md)). The first version is a proof of concept that starts the flywheel, and scales to other AI only if demand justifies it.
 
 ## The flywheel
 
-Version 1.0 builds momentum by being usable. Version 2.0 shows benefits a buyer can count (claims never started, reviews not paid for), which is the evaluator's job. Version 3.0 is a working model from which a first standard can be reverse-engineered. Owners who adopt it produce standard records, which make the next tool cheaper and more accurate.
+The version numbers count stages of the project, not editions of the book. Version 1.0 builds momentum by being usable. Version 2.0 shows benefits a buyer can count (claims never started, reviews not paid for), which is the evaluator's job. Version 3.0 is a working model from which a first standard can be reverse-engineered. Owners who adopt it produce standard records, which make the next tool cheaper and more accurate.
 
 ## Aside: what the estimator costs bidders
 

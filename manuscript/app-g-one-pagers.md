@@ -1,10 +1,10 @@
 # Appendix G. One page for each stakeholder
 
-Each page below is a summary of one stakeholder chapter, for a reader who wants the case on a single page before reading the chapter. They follow the same shape: the problem, what the standard gives you, what it asks of you, the first step, and where to read more. Figures are the book's own, in dollars and as a percent of the contract, and they come from the insurance business analysis in chapter 3, not from quotes.
+Each page below is a summary of one stakeholder chapter, for a reader who wants the case on a single page before reading the chapter. They follow the same shape: the problem, what the standard gives you, what it asks of you, the first step, and where to read more. Figures are the book's own, in dollars and as a percent of the contract, and they come from the insurance business analysis in chapter 3, not from quotes. To answer an ask, open an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 
 ## For bidders and estimators
 
-**The problem.** Most bids lose, about five in six, and estimating is paid for out of the jobs you win. On a typical highway job the two lowest bids differ by about 5 to 8%, which is about a year's profit on that job. A bot can price faster, but a bot that misses low wins the jobs it got wrong.
+**The problem.** Most bids lose, about five in six, and estimating is paid for out of the jobs you win. On a typical highway job the two lowest bids differ by about 5 to 8%, which is about the whole profit on that job. A bot can price faster, but a bot that misses low wins the jobs it got wrong.
 
 **What the standard gives you.** A check before the bid goes in: your price against a public reference, with the far misses sent back to be priced by hand. Cover on your margin for the misses that get through. In the project's pricing model, cover for a checked bot at the 4.5% target costs about 0.037% of the contract bought with the software, about $3,000 on an $8 million job, or about 0.050% ($4,000) through a broker. Most of the gain comes from cheaper estimating, not the cover: about 1.6% of the work you win, against pricing everything by hand.
 
@@ -21,11 +21,11 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What the standard gives you.** A published check that sets a reasonable baseline for every bid, with a measured miss rate, so the person who signs the award signs a rule applied, not a judgment made. A second opinion on every change order after award. Tenders written as data, so every bidder's bot reads the same thing.
 
-**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's memory the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder.
+**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's memory the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder. The base case of the plan asks one thing more: publish a reference price for the job and stand behind it, carrying the loss if the number was wrong (chapters 3 and 7).
 
 **First step.** Pilot one tender with the template beside the PDF, with every reading signed.
 
-**Read.** Chapters 7, 1 and 16.
+**Read.** Chapters 7, 3, 1 and 16.
 
 
 ## For the trades
@@ -34,7 +34,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What the standard gives you.** Cleaner tenders and cheaper paperwork, so a small team can bid as a principal. In time, the jigbot: a robot the tradesperson sets up and teaches, the way they build a jig today.
 
-**What it asks of you.** Say whether a second protocol fits the hand that built the bid depository. The trades built one already, out of an envelope and a clock.
+**What it asks of you.** Say whether a second protocol, this one for bots, fits the hand that built the first. The first is the bid depository, where a trade contractor's price goes in sealed and time-stamped for the general contractors to collect. The trades helped build it, out of an envelope and a clock, to keep a price where it was put.
 
 **First step.** One trade, one bid depository, one tender run with the template.
 
@@ -84,9 +84,9 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **The problem.** Insurers already cover AI performance, one model at a time, with custom validation for each. Nobody insures construction prices, and there is no loss history.
 
-**What the standard gives you.** One public test and reference standard that every product is measured against, so the validation is done once. A cover that pays on the average margin across many completed jobs, measured against costs declared on bid day, not on one losing job. A pilot whose lessons go into an open standard, and first-hand experience before anyone else.
+**What the standard gives you.** One public test and reference standard that every product is measured against, so the validation is done once. A cover that pays only the bot's part of a shortfall: the gap between the bid and a published reference price on the day of award, a number neither the bidder nor the insurer can move. A pilot whose lessons go into an open standard, and first-hand experience before anyone else.
 
-**What it asks of you.** Mark up the draft term sheet in Appendix E. Suggested starting values: the bidder keeps the first 5% of a miss, the cover pays 80% of the rest, out to a range edge 15% below the standard, with a yearly cap per bot version. Premium about 0.037% of the contract on each job won (about $3,000 on an $8 million job), paid at award like a bond premium.
+**What it asks of you.** Mark up the draft term sheet in Appendix E. Suggested starting values: the bidder keeps the first 5% of the contract price, the cover pays 80% of the rest of the gap, and the range ends at a bid 15% below the reference price. Premium about 0.037% of the contract on each job won (about $3,000 on an $8 million job), or about 0.025% (about $2,000) with a yearly cap, paid at award like a bond premium.
 
 **First step.** A small pilot on a few bidders, reporting claims, near misses and the spread of margins.
 

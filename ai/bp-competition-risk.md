@@ -5,10 +5,11 @@ type: risk
 status: draft
 summary: >
   A shared reference price can act as a focal point that moves bids together, and bots built alike make
-  the same mistakes at the same time. The evidence on publishing a buyer's estimate cuts both ways. The
-  project's draft standard therefore releases nothing to bidders before bids close and treats the
-  reference as a check, never a price. The question is open and belongs with competition lawyers.
-updated: 2026-12-04
+  the same mistakes at the same time. The evidence on publishing a buyer's estimate cuts both ways. In
+  the project's design the check flags and never sets a price, each firm runs it privately on its own
+  bid, and nobody else sees the result before the bids are in. The question is open and belongs with
+  competition lawyers.
+updated: 2026-12-05
 audience: [lawyers, bidders, buyers, standard writers, researchers]
 questions:
   - Could a shared AI reference price help bidders collude?
@@ -22,9 +23,9 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
-  - {title: "Bot Procurement (book in draft), chapter 8, 'The bidders: what a check and cover change'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02c-the-bidders/"}
-book: [02b-the-buyers.md, 02c-the-bidders.md, 06e-the-underwriters-chapter.md]
-terms: [Reference bot]
+  - {title: "Bot Procurement, chapter 8, 'The bidders: what a check and cover change'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02c-the-bidders/"}
+book: [02b-the-buyers.md, 02c-the-bidders.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md]
+terms: [Standard bot, Reference price]
 allow_words: [tested]
 ---
 
@@ -37,7 +38,7 @@ allow_words: [tested]
 - **The worry:** a reference price everyone can see before close becomes a target. Bids cluster around it; estimating effort weakens; collusion gets easier. Japan's ministries warn of exactly this about published reserve prices.
 - **The evidence the other way:** when Oklahoma began releasing its engineer's estimate to bidders (from 1999 to 2000), average bids fell about 5 percent relative to Texas and their spread narrowed; winning bids did not move significantly (De Silva et al., 2008).
 - **The correlated-error worry:** the winner's curse works because each bidder's estimate has its own error. If every bidder uses the same bot, errors stop being independent, and the same mistake lands in every bid in the same week.
-- **The project's position:** the reference is a check that flags lines for each firm's own review; nothing it produces is released to bidders before close; the firm sets its own spread.
+- **The project's position:** the check flags lines for each firm's own review and never sets a price; each firm runs it privately on its own bid, and nobody else sees the result before the bids are in; the price history behind it is drawn only from bids opened in public, and a firm's own costs are never shown to another bidder; the firm sets its own spread.
 
 ## The answer the book gives: more bots, not fewer
 
@@ -49,7 +50,7 @@ Bidders may not discuss prices with each other. Pooling non-public competitor da
 
 ## How the draft standard handles it
 
-From the project's working draft (not public): no release of any output to bidders before close by anyone acting under the standard; no shared no-cost reference; no public per-contract price vectors; and before two implementations are called independent, their independence is measured and published (from the project's draft standard, not yet public).
+From the project's working draft (not public): before the bids close, a run's output for a live tender goes to nobody but its own user; no shared no-cost reference; no public per-contract price vectors; and before two implementations are called independent, their independence is measured and published (from the project's draft standard, not yet public). So a bidder can run the public standard on its own bid before the tender closes, which is what the cover's range relies on ([margin insurance](bp-margin-insurance.md)), and nothing passes from one bidder to another. Whether a buyer that stands behind its number reveals it to bidders before the bids close is still open ([the buyer as its own insurer](bp-buyer-as-insurer.md)).
 
 ## Aside: never say winning bids fell
 

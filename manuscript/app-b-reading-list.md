@@ -1,6 +1,6 @@
 # Appendix B. A reading list
 
-Appendix D lists every work the book draws on. This is a shorter list, a few works for each part, for a reader who wants to go further. Full details are in Appendix D.
+Appendix D is the book's bibliography. This is a shorter list, a few works for each part, for a reader who wants to go further. Full details are in Appendix D.
 
 ## For the problem
 

@@ -12,7 +12,7 @@ About 495 BCE, Rome let the building of a temple to contractors, the first such 
 
 In 1809, the United States Congress required federal purchases to be advertised for proposals. That procedure became the sealed bid, and the open call took the choice of supplier out of the official's hands.
 
-In 1873, the first edition of a builders' price book gave the owner a number before the market spoke. It is the forerunner of the engineer's estimate, the number a pricing bot is now measured against.
+In 1873, the first edition of a builders' price book gave the owner a number before the market spoke. It is the forerunner of the engineer's estimate, the number a pricing bot is now compared with.
 
 In 1921 came the bid protest and the record: an award could be tested against the file the agency made at the time.
 

@@ -8,15 +8,15 @@ The book began in public during the Protocol Institute's [PiBoWriMo 2026](https:
 
 **Why:** "I work in this industry, I saw a problem, I built a tool to understand it, and I wrote a book to think it through. The standard is public so anyone can run it. I don't have a plan for what comes after." (Andre Comeau)
 
-**Status:** working draft on the way to version 1.0. Every chapter is drafted.
+**Status:** version 0.9, December 2026: a complete draft, published before the author's own read-through of the whole book. Version 1.0 follows that read-through. Work continues in public in this repository.
 
 ## What is in it
 
-- **Overview:** the prologue, on why we need a standard.
+- **Overview:** the proposal in brief, and the prologue, on why we need a standard.
 - **Part I, the problem:** the tender and the flood of AI bids; tensions built into the tender.
 - **Part II, the solution:** insuring the bidder's margin.
 - **Part III, why not something else:** why the hard bid survives; where bids already travel as data; bigger ideas set aside for now.
-- **Part IV, what each party gains:** buyers, bidders, trades, designers and consultants, software vendors, legal departments, insurers.
+- **Part IV, what each party gains:** an opening page on how far automation can go, then buyers, bidders, trades, designers and consultants, software vendors, legal departments, insurers.
 - **Part V, how we get there:** how AI fails and a remedy for each; what AI gets right; the estimator and the evaluator; three standards and how they could stick.
 - **Parts VI and VII:** two centuries of tendering, and where this ends up.
 - **Appendices:** Procurement Machines cards, a reading list, a glossary, a bibliography, a draft term sheet for a pilot policy, who to talk to first, one page for each stakeholder, and a worked example of insuring an AI estimator.

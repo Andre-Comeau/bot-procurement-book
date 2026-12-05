@@ -54,7 +54,7 @@ The fears are better named here than said back to the project later.
 
 The first is faster bid shopping. A general contractor's machine that compares every sub-bid in seconds is the depository's old enemy with a new engine. The depository's answer still holds: seal the price, stamp the time, keep a copy. Anything the project builds should work with the clock on the wall, not around it.
 
-The second is being watched. A machine that reads everything can feel like a machine that watches everyone. This is why the third far world of this project is called bot admin, not bot monitoring: what the machines keep track of is the work and the documents, not the people.
+The second is being watched. A machine that reads everything can feel like a machine that watches everyone. This is why the project's map, which chapter 16 draws, calls one of its far worlds bot admin, not bot monitoring: what the machines keep track of is the work and the documents, not the people.
 
 The third is replacement. Machines are coming to construction sites, slowly, and the trades have heard the promises before. That is where the jig comes back.
 

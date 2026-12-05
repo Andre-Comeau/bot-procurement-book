@@ -30,7 +30,7 @@
 
 **Bot Procurement.** This book, and the proposal inside it: the part of Bot Construction kept small enough to test first, which asks what price a bot puts on a tender and who is liable when it gets it wrong (prologue).
 
-**Buyer as insurer.** The base case of the book's plan: the buyer runs the standard bot, publishes its number and carries the loss if the number was wrong, so no insurer is needed (chapter 3).
+**Buyer as insurer.** The base case of the book's plan: the buyer has the standard bot read its tender and the Model price it, publishes that number as the reference price and carries the loss if the number was wrong, so no insurer is needed (chapters 3 and 7).
 
 **Cap.** One of the four answers to a flood of requests: a limit on how many anyone may send. Construction's cap is the shortlist (chapter 1).
 
@@ -48,7 +48,9 @@
 
 **Documents standard.** The first of the three standards: the tender written as data a bot can read, beside the PDF, with a rule for which copy governs when they disagree. Its working form is the template (chapters 12 and 17).
 
-**Engineer's estimate.** The price the buyer's own engineers put on the work before the tender. It is the price the estimator will be measured against (chapter 16).
+**Engineer's estimate.** The price the buyer's own engineers put on the work before the tender. The estimator's prices are scored against what bidders bid, and the engineer's estimate, scored the same way, is what they are compared with (chapter 16).
+
+**Estimate file.** The record of an estimate and what went into it, with the costs the bidder declared, fixed and time-stamped before the tender closes. It stays the bidder's own (chapter 3).
 
 **Estimator.** A bot the project is building that will put a price on each line of a tender from what bidders have charged before, as a second opinion before the tender closes (chapter 16).
 
@@ -70,17 +72,21 @@
 
 **Key.** One of the four answers to a flood of requests: deciding who may send one. Construction's keys are prequalification and capacity ratings (chapter 1).
 
-**Keyholder.** The named person who reviews what a bot drafted, adjusts the flagged lines, decides and signs, with a reason (chapters 12, 16 and 17). The keyholder is today's step: the long-term goal is a bot that bids on its own, which the keyholder may still choose to sign but no longer has to (chapter 19).
+**Keyholder.** The named person who reviews what a bot drafted, adjusts the flagged lines, decides and signs, with a reason (chapters 12, 16 and 17). The keyholder is today's step: the long-term goal is a bot that bids on its own, which the keyholder may still choose to sign but no longer has to (chapter 19). The keyholder has nothing to do with the key of chapter 1, which decides who may bid.
+
+**Lean.** Whether the middle of a bot's prices sits above or below the price it is checked against, and by how much. The estimator rebuilt in November 2026 leans about 8% high against winning bids; the version checked in October leaned low (chapters 3 and 16).
 
 **Listener.** The buyer's bot that collects bidders' questions during a tender, from people or bots. A question raised by any bidder's bot is answered to every bidder, by a new version of the template (chapter 17).
 
 **Lump sum.** One price for the whole of the work, or for a few large parts, instead of a price for each line (chapters 4 and 16).
 
-**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall when the average margin on a bidder's covered contracts falls below its target. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendix E).
+**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall on a job won at a bot's price, when the bid sat more than 5% of the contract price below a published reference price on the day of award. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendices E and H).
 
-**Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test scores a bot against it, and a sound bid below the floor counts against the model first (chapters 17 and 19).
+**Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first (chapters 17 and 19).
 
 **Moral hazard.** Being insured can make a customer less careful; a deductible, and a share of the rest kept by the customer, are the usual repair (Appendix H).
+
+**New Nature.** Venkatesh Rao's name for laws made by technology that are nearly as hard to appeal as nature's own. The book counts AI as the newest of them (prologue and chapter 19).
 
 **Patent and latent errors.** A patent error is one a careful bidder should have spotted in the tender; a latent one could not have been seen. A bidder who should have seen a patent error and did not ask usually cannot charge for it later (chapter 17).
 
@@ -92,15 +98,19 @@
 
 **Pure economic loss.** A loss of money with no injury to anyone and no damage to property, which is what a low price causes. Products liability does not cover it and negligence rarely reaches it, which is why the book carries it with margin insurance instead (chapter 12).
 
+**Range.** The published band around the standard's answer inside which another answer counts as reasonable. A tool whose answers land inside it on the test set can be deemed reasonable, and a policy covers only a price inside it. In the book's insurance design the range ends at a bid 15% below the reference price (chapters 3 and 17).
+
 **Reasonable bot.** The bot a judge would compare others against when asking what a careful reader should have understood from a tender, the way the law already asks what a reasonable bidder would have understood (prologue and chapters 14 and 17).
 
 **Record.** What is kept each time a bot's reading is relied on: the tender, the version of the standard it was read against, and the reading, so a court can check it later. It is a clause in the tool test and the sign-off rather than a standard of its own (chapters 12 and 17).
 
-**Reference price.** A published price for a job, worked out from dated public prices, that a claim is settled against (Appendix H).
+**Reference price.** A published price for a job, worked out by a published method from dated public prices, that a claim is settled against. The Model is the project's first attempt at one (chapter 3 and Appendix H).
 
 **Reinsurer.** An insurer's insurer, which takes on the worst years in return for part of the premium (chapter 3, Appendix H).
 
 **Risk tolerance.** How large a swing in profit a firm can carry without real harm; the less it can carry, the more a policy is worth to it (Appendix H).
+
+**Sealed alternate.** A bidder's own proposal to build the work a different way from the one drawn, sent in sealed as a bid is. Such proposals are hard to judge, because the criteria cannot be written before the idea is known. The book's hope is a published estimator that prices every alternate the same way, so that the method is the criterion the tender states in advance (chapters 14 and 15).
 
 **Second opinion.** What the estimator and the evaluator will offer: a price drawn from past tenders, beside the price the buyer is being asked to pay, for a person to weigh (chapter 16).
 
@@ -108,11 +118,17 @@
 
 **Slack.** Time, money and cushion kept between the parts of a system so that nobody has to know everything. Construction has always chosen slack; the book asks for more capacity to read instead (chapter 1).
 
-**Standard bot.** A proposal: a published bot that reads a tender the way the standard says it should be read, so anyone can rerun it and a judge can measure other bots against it (chapters 14, 15 and 17).
+**Spread.** How widely a bot's prices scatter around their own middle. The typical miss is the book's number for it. The bid spread is a different thing (chapter 16).
+
+**Standard bot.** A proposal: a published bot that reads a tender the way the standard says it should be read, so anyone can rerun it and a judge can measure other bots against it. It reads, and the price comes from the Model (chapters 14, 15 and 17).
+
+**Stevenson Test.** The test, named for Sean Stevenson, that opens the book: New Nature is wherever there is nobody to appeal to (prologue and chapter 19).
 
 **Stipend.** A payment from the buyer to the losing bidders on a large job, to cover part of what their bids cost to prepare (chapter 1).
 
 **Surety.** The industry's word for a bonding company: a company that guarantees a builder's promise to the buyer, through a bid bond and, if the builder wins, performance and payment bonds. The builder and its owners promise to repay any loss, so a surety underwrites the firm rather than the price (chapter 13).
+
+**Surgical team.** Fred Brooks's picture, in *The Mythical Man-Month* (1975), of a small team built around one lead, with everyone else there in support. The book borrows it for a small crew that stays small and still works as a principal on a large project (chapters 8 and 19).
 
 **Template.** A tender's items, units and quantities written as plain data beside the PDF, so a bot can read them without guessing and a person can read them without software (chapter 17).
 
@@ -122,9 +138,11 @@
 
 **Three standards.** The book's proposal for the documents a bot reads (the template), the test a pricing bot sits (the tool test) and the person who signs for what it found (the sign-off) (chapter 17).
 
-**Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. It scores a bot against the Model's four prices, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
+**Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. A bot that lands inside the tolerance on that set passes, and the tolerance is not set yet. The first prices it measures are the Model's four, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
 
-**Typical miss.** How far a bot's prices usually land from the price it is checked against; the realistic target is 4.5%, against the bidder's own cost (chapter 3, Appendix H).
+**Trigger.** What sets off a payment under a policy. In the book's design it is a bid more than 5% of the contract price below the reference price on the day of award, on a job that goes on to lose money (chapter 3 and Appendix H).
+
+**Typical miss.** The book's one number for how widely a bot's prices scatter: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost. The median miss that chapter 16 reports line by line is a different measure: half the misses are smaller than it (chapter 3, Appendix H).
 
 **Unit price.** A price for one unit of a line in a bill of quantities, such as a tonne of asphalt. The buyer pays the unit price times the quantity actually built, so a wrong quantity changes the bill but not the price (chapters 1 and 5).
 
@@ -132,10 +150,12 @@
 
 **Witness and Oracle.** A pair of bots inside any buyer-side system: the Witness reads the full records, and the Oracle checks what leaves, so the bot that faces outward never touches the files (chapter 16).
 
+**Worlds.** The stages on the project's map, which chapter 16 draws in the style of a video game. World 1 runs from the tender to the change order and holds the estimator and the evaluator. World 2 is the standard (chapter 17). Worlds 3, 4 and 5, which the book only points at, are BIM for bots, bot admin and robotic construction.
+
 ## Acronyms
 
 - **AACE.** AACE International, which publishes the estimate classes used to say how accurate an estimate can be at each stage of design.
-- **AI.** Artificial intelligence; in this book, mostly the language models that read and write text.
+- **AI.** Artificial intelligence; in this book, mostly the language models that read and write text. The book writes "Model", with a capital, only for its own four-price Model.
 - **AIUC-1.** A standard for AI agents written by a venture-funded firm, with about fifty requirements; it sets no price-accuracy test.
 - **API.** Application programming interface: the agreed way one program asks another for something.
 - **ASOP 56.** The American actuaries' standard of practice on relying on models, including models someone else built.
@@ -143,6 +163,7 @@
 - **CCDC.** Canadian Construction Documents Committee, which publishes Canada's standard construction contracts.
 - **FAR.** The US Federal Acquisition Regulation.
 - **GAEB.** The German standard for exchanging bills of quantities as data.
+- **GAN.** Generative adversarial network: a pair of programs trained against each other, one making fakes and the other trying to catch them (chapters 7 and 12).
 - **IDS.** Information Delivery Specification, a buildingSMART format that says what information a model must contain.
 - **IFC, IFCX.** Industry Foundation Classes, the open format for building models; IFCX is the next version, being written as small JSON records.
 - **ISO 10845.** The international standard for construction procurement procedure.

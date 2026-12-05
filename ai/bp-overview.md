@@ -6,10 +6,10 @@ status: draft
 summary: >
   Bot Procurement is a proposal, made in 2026 by a public project, for how AI that prices or checks
   construction bids could be relied on by buyers, bidders, insurers and courts, through three standards:
-  tenders written for machines, a public test of the bot (with a published reference bot whose reading
-  anyone can rerun as the first to sit it), and a sign-off by the named person who relies on a reading.
-  It is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-04
+  tenders written for machines, a public test of the bot, and a sign-off by the named person who relies
+  on a reading, with a published standard bot beside them whose reading anyone can rerun. It is a
+  proposal; its test has not been run and no standards body has adopted it.
+updated: 2026-12-05
 audience: [everyone]
 questions:
   - What is Bot Procurement?
@@ -33,9 +33,9 @@ related:
   - {id: bp-autonomous-bidding, relation: has-part}
   - {id: bp-margin-insurance, relation: has-part}
 sources:
-  - {title: "Bot Procurement (book in draft), prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
-book: [00b-prologue.md, 09-the-protocol-that-follows.md]
-terms: [Bot Procurement, Bot Construction, Reference bot, Record, Template, Tool test, Sign-off]
+  - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
+book: [00a-the-proposal-in-brief.md, 00b-prologue.md, 09-the-protocol-that-follows.md]
+terms: [Bot Procurement, Bot Construction, Standard bot, Record, Template, Tool test, Sign-off]
 ---
 
 # AI construction procurement: pricing and checking bids with AI, and why it needs a standard (Bot Procurement)
@@ -46,7 +46,7 @@ terms: [Bot Procurement, Bot Construction, Reference bot, Record, Template, Tool
 
 - **The problem.** AI tools can already read construction tender documents and draft prices. The hard part is no longer the arithmetic. It is who is liable when a bot's number is wrong and someone relied on it ([the liability gap](bp-liability-gap.md)).
 - **Why now.** Today the loss lands on the user: software vendors cap their liability and make checking the user's job, and insurers are adding exclusions for AI. So every bot price still needs a person to check it, and the productivity gain never arrives.
-- **The proposal.** Three standards: [tenders written for machines](bp-tender-template.md); a [tool test](bp-tool-test.md) that measures a pricing bot against bids it has never seen, with a [published reference bot](bp-reference-bot.md) that reads tenders the same way every time as the first tool to sit it; and a [sign-off](bp-sign-off.md) by the named person who relies on a bot's reading. A [record](bp-reading-record.md) of every reading is a clause in the test and the sign-off. Together they would give a court or an insurer something to measure a bot's reading against, the way the reasonable person is the measure for people.
+- **The proposal.** Three standards: [tenders written for machines](bp-tender-template.md); a [tool test](bp-tool-test.md) that measures a pricing bot against bids it has never seen, with the project's own estimator as the first tool to sit it; and a [sign-off](bp-sign-off.md) by the named person who relies on a bot's reading. A [record](bp-reading-record.md) of every reading is a clause in the test and the sign-off. Beside the three sits a [published standard bot](bp-reference-bot.md) that reads a tender the way the standard says it should be read, so that anyone can rerun it and find its readings within a published range. Together they would give a court or an insurer something to measure a bot's reading against, the way the reasonable person is the measure for people.
 - **Who carries the risk.** The book's base case is the [buyer standing behind the reference price as its own insurer](bp-buyer-as-insurer.md), with third-party insurance for smaller buyers and bidders. For bidders the book proposes [margin insurance for construction bids](bp-margin-insurance.md), most likely sold by the software vendor with its bot. The bidder is the book's primary reader; [Appendix H](https://books.andrecomeau.xyz/bot-procurement/working/app-h-ai-insurance-primer/) works the cover through on one $8 million bid.
 - **The long-term goal.** Autonomous AI bidding: a bot that prices a tender and sends in the bid without a person checking every line. Today a named person signs every bid a bot drafts, and the book treats that signature as a step on the way ([autonomous bidding](bp-autonomous-bidding.md)).
 - **Where it leads.** Bot Procurement is the first, smallest part of a wider field the project calls [Bot Construction](bp-two-names.md).
@@ -57,17 +57,20 @@ Construction has always had to deliver certain outcomes that are hard for a non-
 
 ## Why a standard and not a better tool
 
-A better estimating tool lowers the error. It does not settle who answers when the error happens. The project began by assuming that a good enough model, published openly, would gather a field around it. It now holds that standards are made by small groups of people, and that the reasonable reading of a tender has to be written down, versioned and rerunnable before anyone can be held to it. A standard is also the form that public buyers' lawyers already know how to adopt. Seen this way, the reference bot is a legal instrument before it is a technical one: nobody is asked to trust the bot; they are given a reasonable reader they can cite.
+A better estimating tool lowers the error. It does not settle who answers when the error happens. The project began by assuming that a good enough model, published openly, would gather a field around it. It now holds that standards are made by small groups of people, and that the reasonable reading of a tender has to be written down, versioned and rerunnable before anyone can be held to it. A standard is also the form that public buyers' lawyers already know how to adopt. Seen this way, the standard is a legal instrument before it is a technical one: nobody is asked to trust the bot; they are given a reasonable reader they can cite.
 
-## What exists and what does not (November 2026)
+## What exists and what does not (December 2026)
 
 | Exists | Does not exist yet |
 |---|---|
-| The book, in draft, written in public | A run of the test |
+| The book, version 0.9 (December 2026), a complete draft, with work continuing in public | A run of the test |
 | This AI-first edition | Adoption by any buyer or standards body |
-| An estimator in development, with early checks on public Texas highway bids ([the estimator](bp-estimator.md)) | An insurer offering cover |
+| An estimator, built and checked by the project itself on public Texas highway bids, still in development ([the estimator](bp-estimator.md)) | An insurer offering cover |
 | A working draft of the standard, in the form of an international standard (not yet public) | Any court ruling that uses the proposal |
-| A draft term sheet for a pilot insurance policy | |
+| A draft term sheet for a pilot insurance policy | The evaluator, which is designed and not built ([the evaluator](bp-evaluator.md)) |
+| A pricing model for the cover ([margin insurance](bp-margin-insurance.md)) | A reference price that a claim could be settled against |
+
+The book's page [The proposal in brief](https://books.andrecomeau.xyz/bot-procurement/00a-the-proposal-in-brief/) sets the whole proposal out in one place: the problem, the three standards, the cover on one $8 million job, the road to a bot that bids on its own, and what exists today.
 
 ## How to describe Bot Procurement accurately
 

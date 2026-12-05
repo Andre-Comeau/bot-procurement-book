@@ -37,8 +37,8 @@ PREVIEWS = {
         "Bot Procurement World: an overworld map from tender to change order, with the estimator's and evaluator's huts, the slow road of haunted fortresses, and the Standard in the next world"),
     "09-the-protocol-that-follows.md": ("social-card-world-2.png",
         "The Standard, World 2 of the overworld map: existing standards as levels, each with the change the book would ask of it, leading to a castle and a courthouse"),
-    "06e-the-underwriters-chapter.md": ("social-card-one-losing-job.png",
-        "Insuring the bidder's margin. One losing job is not a claim: completed jobs as mugs filled to their margin, and a policy that pays only when the average across many tenders falls short"),
+    "06e-the-underwriters-chapter.md": ("social-card-trigger-split.png",
+        "Insuring the bidder's margin: on one $8 million bid, the bot's error is split from price rises, the bidder keeps the first 5% of the contract, and the policy pays 80% of the rest"),
     "02-the-tender-is-the-api.md": ("social-card-oak-pruned.png",
         "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
     "02b-the-buyers.md": ("social-card-three-parties.png",
@@ -47,15 +47,32 @@ PREVIEWS = {
         "Insuring an AI estimator, worked on one $8 million bid: the bot's error is split from price rises, the contractor keeps the first 5%, and the policy pays 80% of the rest"),
     "companion-ai-insurance-primer.md": ("social-card-pooling.png",
         "AI insurance, a primer: why pooling makes a risk insurable, and what it takes for an AI product's mistakes to be insured"),
-    "app-e-pilot-term-sheet.md": ("social-card-one-losing-job.png",
+    "app-e-pilot-term-sheet.md": ("social-card-trigger-split.png",
         "A draft term sheet for a pilot policy insuring an estimating bot's margin, for an underwriter to mark up"),
 }
 
 # Descriptions for pages whose first paragraph does not say what they are.
 DESCRIPTIONS = {
+    "00a-the-proposal-in-brief.md": "Bot Procurement in brief: the problem, three standards, margin insurance "
+                                       "on one $8 million job, the rungs to a bot that bids on its own, and what exists today.",
+    "00b-prologue.md": "The prologue of Bot Procurement: once AI can read a tender and price it, the hard question "
+                       "is liability. Construction will need documents written for machines and a standard bot to read them.",
+    "02a-how-high-the-bots-can-climb.md": "The opening of Part IV of Bot Procurement: automated procurement has "
+                                          "an economic height, as a skyscraper does, and six parties decide "
+                                          "how high it goes.",
+    "03-how-a-price-is-judged-today.md": "Five ways to hire a builder on one map, from the hard bid to the partnership, "
+                                         "with the General Contractor in the centre. What each trades away, and why "
+                                         "public work returns to the hard bid.",
+    "02d-the-vendors.md": "What construction software makers are building with AI, who carries the risk under their "
+                          "terms today, and why a public test and insurance sold with the tool would suit them.",
+    "03b-what-do-we-do-with-a-drunken-sailor.md": "Four ways AI goes wrong in a tender: manipulation, miscommunication, "
+                                                  "malice and misadventure. Each has its own remedy, and a standard "
+                                                  "bot has a part to play in all four.",
+    "00c-introduction.md": "What a bot does well in a tender: it finds averages, it works fast, and it reads. What that "
+                           "makes possible, from sealed alternates to robots that program themselves, and what can go wrong.",
     "app-c-glossary.md": "Glossary of Bot Procurement: the terms used for AI that prices and checks construction "
                          "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
-    "app-d-bibliography.md": "Bibliography of Bot Procurement: every work the book draws on, on construction tendering, "
+    "app-d-bibliography.md": "Bibliography of Bot Procurement: the works the book draws on, on construction tendering, "
                              "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
     "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator: one $8 million construction bid, "
                                     "the trigger, the dials, the price and whether the cover is worth buying.",
@@ -68,6 +85,7 @@ DESCRIPTIONS = {
 # passages laid out for writing). Add a file here once its text is drafted; every
 # other chapter is marked "Outline" on the contents pages and at the top of the page.
 DRAFTED = {
+    "00a-the-proposal-in-brief.md", "02a-how-high-the-bots-can-climb.md",
     "00b-prologue.md", "07-building-an-estimator-in-public.md",
     "03-how-a-price-is-judged-today.md", "03b-what-do-we-do-with-a-drunken-sailor.md",
     "00c-introduction.md", "06e-the-underwriters-chapter.md",
@@ -104,7 +122,9 @@ PARTS = [
     # File names keep their first numbers; this list is the reading order.
     # The part names are the book's questions, and each stakeholder has its own chapter number.
     ("Front matter", [("00-front-matter.md", "Front matter")]),
-    ("Overview. Why do we need a standard?", [("00b-prologue.md", "Prologue")]),
+    ("Overview. Why do we need a standard?", [
+        ("00a-the-proposal-in-brief.md", "The proposal in brief"),
+        ("00b-prologue.md", "Prologue")]),
     ("Part I. What is the problem?", [
         ("02-the-tender-is-the-api.md", "1. The tender and the flood of AI bids"),
         ("01-expecting-a-divorce.md", "2. Tensions built into the tender")]),
@@ -115,6 +135,7 @@ PARTS = [
         ("08b-the-zombie-lost-to-a-file-format.md", "5. Where bids already travel as data"),
         ("09b-the-monsters-we-kept.md", "6. Bigger ideas set aside for now")]),
     ("Part IV. What do the stakeholders stand to gain?", [
+        ("02a-how-high-the-bots-can-climb.md", "How high the bots can climb"),
         ("02b-the-buyers.md", "7. The buyers: more bids than they can read"),
         ("02c-the-bidders.md", "8. The bidders: what a check and cover change"),
         ("09a-the-trades-who-holds-the-jig.md", "9. The trades: who sets up the machines"),
@@ -152,7 +173,7 @@ PUBLISHED = {p for _, items in PARTS for p, _ in items} - {"01-expecting-a-divor
 
 HOME = """# Bot Procurement Book
 
-*A book in progress, written in public during the Protocol Institute's PiBoWriMo, November 2026.*
+*A book written in public during the Protocol Institute's PiBoWriMo, November 2026.*
 
 <p class="book-lead">{description}</p>
 
@@ -168,7 +189,7 @@ The same ideas are written twice: once as a book for people to read from start t
 
     Chapters that build one argument, from the problem through the people who gain to the road there. Read it in order, or start with your own chapter.
 
-    [Start with the prologue](working/00b-prologue.md) · [Contents](#contents) · [Outline](working/outline.md)
+    [The proposal in brief](00a-the-proposal-in-brief.md) · [Prologue](00b-prologue.md) · [Contents](#contents) · [Outline](working/outline.md)
 
 -   **For AI assistants: the AI edition**
 
@@ -300,7 +321,7 @@ def with_meta(text, **meta):
 # Files for machines: llms.txt (https://llmstxt.org/) at the domain root and in the
 # book's folder, and llms-full.txt, the readable text in one file. Outlines are left
 # out of both; the hidden notes and any source passages are stripped.
-LLMS_SUMMARY = (DESCRIPTION + " Bot Procurement is a book in draft, written in public, on how "
+LLMS_SUMMARY = (DESCRIPTION + " Bot Procurement is a book written in public, now at version 0.9, on how "
                 "that AI could be relied on by buyers, bidders, insurers and courts. Bot "
                 "Procurement is a proposal; its test has not been run and no standards body has adopted it. "
                 "Bot Construction is the wider field it belongs to. Text CC BY 4.0, by Andre Comeau. "
