@@ -2,7 +2,7 @@
 
 Usage: python images/delivery_methods_2x2.py images/delivery-methods-2x2
 Writes the .svg and an .html; render the PNG with
-node images/project_hex_map_render.js "$PWD/images/delivery-methods-2x2.html" images/delivery-methods-2x2.png 1600 1300
+node images/render_html.js "$PWD/images/delivery-methods-2x2.html" images/delivery-methods-2x2.png 1600 1300
 """
 import sys, html
 

@@ -9,7 +9,7 @@ summary: >
   low. The project's view is that a price check adds little to what sureties already do with the bid
   spread; its one standing use case, a proposal, is the US Small Business Administration's surety bond
   guarantee program, which could ask for a recorded check on the small contractors' bids it backs.
-updated: 2026-11-19
+updated: 2026-11-29
 audience: [sureties, insurers, buyers, bidders, researchers]
 questions:
   - What does a construction surety do with a bid price?
@@ -58,6 +58,14 @@ In a Surety & Fidelity Association of America review of 86 claims (reported 2007
 In a dispute over whether a low bid was a clerical slip or a deliberate bet, the surety stands with its contractor: if the bidder proves a slip, the surety is released from the bid bond too (for example *Olympus Painting v. West Virginia DOT*, West Virginia Intermediate Court of Appeals, 2025, not final). A record that tells slips from bets protects the buyer. For the surety its use comes earlier: knowing quickly whether to back the bidder's claim or to prepare for a losing job.
 
 ## The SBA program as a buyer of the check
+
+The Congressional Research Service sets out the program's terms in a report updated in July 2025: contracts of up to $9 million, or $14 million on federal work where a contracting officer certifies the need, with 80 to 90 percent of the surety's loss covered on a default.
+
+{{cite: sureties-sba-terms}}
+
+The US Small Business Administration reported in January 2026 that fiscal 2025 was the program's largest year, with $10.6 billion in guarantees for more than 2,200 small businesses.
+
+{{cite: sureties-sba-fy2025}}
 
 Here the buyer of a check would be the agency, not the surety. How much risk it removes depends on how many of the program's claims start with an underpriced bid. The program does not publish claims by cause; the newest public loss figures found are from the US Government Accountability Office for bonds issued in fiscal 1991 to 1993.
 

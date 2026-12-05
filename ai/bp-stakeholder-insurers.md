@@ -8,7 +8,7 @@ summary: >
   reference standard, a proposal, would give them a baseline for measuring how far any estimating
   product deviates, and the project proposes insuring margin across many tenders rather than any
   single low bid.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [insurers, sureties, AI vendors]
 questions:
   - Would insurers cover AI construction estimating?
@@ -23,7 +23,7 @@ related:
   - {id: bp-sureties, relation: has-part}
   - {id: bp-estimate-accuracy, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 3, 'The insurable event'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
+  - {title: "Bot Procurement (book in draft), chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
   - {title: "Bot Procurement (book in draft), chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06f-the-insurers/"}
 book: [06e-the-underwriters-chapter.md, 06f-the-insurers.md, app-e-pilot-term-sheet.md]
 ---
@@ -35,8 +35,8 @@ book: [06e-the-underwriters-chapter.md, 06f-the-insurers.md, app-e-pilot-term-sh
 
 - **Today:** insurers measure AI products one at a time, each with custom validation, which makes it hard for a vendor to shop for a better price. General liability insurers are adding exclusions for generative AI.
 - **The pitch:** a reference standard as a common baseline for measuring how far any estimating product deviates; a record that settles, after a loss, whether the bot or the bidder caused it.
-- **The product the project proposes:** [margin insurance](bp-margin-insurance.md), paid when a bot's bids keep falling short of a target margin across many completed contracts; one losing job is not a claim. A draft term sheet exists for an underwriter to mark up.
-- **Bonding companies (sureties):** they guarantee the builder, not the price, and lose money mainly on firms that grow too fast; the project's one standing surety use case is the SBA guarantee program ([sureties](bp-sureties.md)).
+- **The product the project proposes:** [margin insurance](bp-margin-insurance.md), paid when a bot's bids keep falling short of a target margin across many completed contracts; one losing job is not a claim. The project's insurance business analysis puts the lowest workable price at about 0.15 percent of the contract sold on its own ($12,000 on an $8 million contract) and about 0.11 percent sold by the software vendor with its bot ($8,800). A draft term sheet exists for an underwriter to mark up.
+- **Bonding companies (sureties):** they guarantee the builder, not the price, and lose money mainly on firms that grow too fast; the project's one standing use case for bonding companies is the SBA guarantee program ([sureties](bp-sureties.md)).
 - **The base rate:** human prices run far below the market often (the low bid more than 20 percent under the engineer's estimate on one Texas highway contract in eight) and lose money less often ([estimate accuracy](bp-estimate-accuracy.md)).
 - **The base case for large buyers:** the buyer as its own insurer, with third-party cover essential for small buyers and marginal bidders ([buyer as insurer](bp-buyer-as-insurer.md)).
 
@@ -50,6 +50,10 @@ The adoption bottleneck for AI tools is the trial period. Munich Re's public mat
 2. How the tails are capped or priced.
 3. A record fixed before bid close: the bid, the estimate file and the declared costs, time-stamped.
 4. A reference range in force on bid day that does not move afterwards.
+
+## Who answers for the reading
+
+The book expects liability for what a bot reads to sit with the user of the bot, as it does for a human estimator: the buyer answers for its documents, and each bidder answers for its own reading of them. So the cover is the bidder's, for the bidder's own bot. The book also argues the buyer should not run a bot that answers bidders' questions, because answers that differ from one bidder to the next would each be a liability ([who is liable](bp-liability-gap.md)).
 
 ## Aside: correlated failure
 

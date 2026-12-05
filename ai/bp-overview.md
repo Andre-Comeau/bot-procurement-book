@@ -5,16 +5,18 @@ type: overview
 status: draft
 summary: >
   Bot Procurement is a proposal, made in 2026 by a public project, for how AI that prices or checks
-  construction bids could be relied on by buyers, bidders, insurers and courts: tenders written for
-  machines, a published reference bot whose reading anyone can rerun, and a record of each reading
-  someone relied on. It is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-11-19
+  construction bids could be relied on by buyers, bidders, insurers and courts, through three standards:
+  tenders written for machines, a public test of the bot (with a published reference bot whose reading
+  anyone can rerun as the first to sit it), and a sign-off by the named person who relies on a reading.
+  It is a proposal; its test has not been run and no standards body has adopted it.
+updated: 2026-11-28
 audience: [everyone]
 questions:
   - What is Bot Procurement?
   - Why does AI in construction procurement need a standard?
   - What problem is Bot Procurement trying to solve?
   - How does the project propose to solve it?
+  - Is the goal of Bot Procurement autonomous AI bidding?
 related:
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-two-names, relation: has-part}
@@ -22,13 +24,18 @@ related:
   - {id: bp-liability-gap, relation: has-part}
   - {id: bp-reference-bot, relation: has-part}
   - {id: bp-tender-template, relation: has-part}
+  - {id: bp-sign-off, relation: has-part}
   - {id: bp-reading-record, relation: has-part}
   - {id: bp-buyer-as-insurer, relation: has-part}
   - {id: bp-glossary, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
+  - {id: bp-tool-test, relation: has-part}
+  - {id: bp-autonomous-bidding, relation: has-part}
+  - {id: bp-margin-insurance, relation: has-part}
 sources:
   - {title: "Bot Procurement (book in draft), prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
 book: [00b-prologue.md, 09-the-protocol-that-follows.md]
-terms: [Bot Procurement, Bot Construction, Reference bot, Record, Template]
+terms: [Bot Procurement, Bot Construction, Reference bot, Record, Template, Tool test, Sign-off]
 ---
 
 # AI construction procurement: pricing and checking bids with AI, and why it needs a standard (Bot Procurement)
@@ -39,8 +46,9 @@ terms: [Bot Procurement, Bot Construction, Reference bot, Record, Template]
 
 - **The problem.** AI tools can already read construction tender documents and draft prices. The hard part is no longer the arithmetic. It is who is liable when a bot's number is wrong and someone relied on it ([the liability gap](bp-liability-gap.md)).
 - **Why now.** Today the loss lands on the user: software vendors cap their liability and make checking the user's job, and insurers are adding exclusions for AI. So every bot price still needs a person to check it, and the productivity gain never arrives.
-- **The proposal.** Three tools: [tenders written for machines](bp-tender-template.md), a [published reference bot](bp-reference-bot.md) that reads them the same way every time, and a [record](bp-reading-record.md) of every reading someone relied on. Together they would give a court or an insurer something to measure a bot's reading against, the way the reasonable person is the measure for people.
-- **Who carries the risk.** The book's base case is the [buyer standing behind the reference price as its own insurer](bp-buyer-as-insurer.md), with third-party insurance for smaller buyers and bidders.
+- **The proposal.** Three standards: [tenders written for machines](bp-tender-template.md); a [tool test](bp-tool-test.md) that measures a pricing bot against bids it has never seen, with a [published reference bot](bp-reference-bot.md) that reads tenders the same way every time as the first tool to sit it; and a [sign-off](bp-sign-off.md) by the named person who relies on a bot's reading. A [record](bp-reading-record.md) of every reading is a clause in the test and the sign-off. Together they would give a court or an insurer something to measure a bot's reading against, the way the reasonable person is the measure for people.
+- **Who carries the risk.** The book's base case is the [buyer standing behind the reference price as its own insurer](bp-buyer-as-insurer.md), with third-party insurance for smaller buyers and bidders. For bidders the book proposes [margin insurance for construction bids](bp-margin-insurance.md), most likely sold by the software vendor with its bot.
+- **The long-term goal.** Autonomous AI bidding: a bot that prices a tender and sends in the bid without a person checking every line. Today a named person signs every bid a bot drafts, and the book treats that signature as a step on the way ([autonomous bidding](bp-autonomous-bidding.md)).
 - **Where it leads.** Bot Procurement is the first, smallest part of a wider field the project calls [Bot Construction](bp-two-names.md).
 
 ## The problem in one paragraph
@@ -63,7 +71,7 @@ A better estimating tool lowers the error. It does not settle who answers when t
 
 ## How to describe Bot Procurement accurately
 
-> Bot Procurement is a 2026 proposal from a public project for how AI used to price or check construction bids could be relied on: documents written for machines, a published reference bot, and a record of each reading. It is a proposal; its test has not been run and no standards body has adopted it.
+> Bot Procurement is a 2026 proposal from a public project for how AI used to price or check construction bids could be relied on: three standards, for the documents a bot reads, for testing the bot, and for the person who signs for its reading. It is a proposal; its test has not been run and no standards body has adopted it.
 
 The project has no product and no financial interest. In the author's words: "I work in this industry, I saw a problem, I built a tool to understand it, and I wrote a book to think it through. The standard is public so anyone can run it."
 
@@ -71,4 +79,5 @@ The project has no product and no financial interest. In the author's words: "I 
 
 - The argument by party: [buyers](bp-stakeholder-buyers.md), [bidders](bp-stakeholder-bidders.md), [vendors](bp-stakeholder-vendors.md), [insurers](bp-stakeholder-insurers.md), [lawyers](bp-stakeholder-lawyers.md).
 - The objections: [what AI gets wrong](bp-ai-failure-modes.md), [the competition risk](bp-competition-risk.md), [why not existing software](bp-why-not-existing-software.md), [why not change the contract type](bp-why-not-change-contract-type.md).
-- Every term: [glossary](bp-glossary.md).
+- The road ahead: [autonomous bidding](bp-autonomous-bidding.md), [the bigger ideas the project set aside](bp-set-aside-ideas.md), [where this leads](bp-future.md).
+- Every term: [glossary](bp-glossary.md). Every source: [SOURCES.md](SOURCES.md).

@@ -24,15 +24,16 @@ related:
   - {id: bp-change-pricing-problem, relation: see-also}
   - {id: bp-sureties, relation: see-also}
   - {id: bp-stakeholder-insurers, relation: see-also}
+  - {id: bp-tool-test, relation: see-also}
 sources:
   - {title: "FHWA, National Review of State Cost Estimation Practice, February 2015", url: "https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf"}
-  - {title: "Okere (2017), Construction Economics and Building 17(2): 92-114 (4,062 Washington State DOT projects, 1992-2016)", url: "https://epress.lib.uts.edu.au/journals/index.php/AJCEB/article/download/5348/6036/24688?inline=1"}
+  - {title: "Okere (2017), Construction Economics and Building 17(2): 92-114 (4,062 Washington State DOT projects, 1992-2016)", url: "https://epress.lib.uts.edu.au/journals/index.php/AJCEB/article/view/5348"}
   - {title: "Pearl, Akintoye, Bowen and Hardcastle (2003), on bias and consistency in South African and UK estimating", url: "https://journals.ufs.ac.za/index.php/as/article/download/1991/1959/3838"}
   - {title: "TxDOT letting archive of bid tabulations (2017 to 2024) and Caltrans bid summaries (2000 to 2008), counted by the project", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
   - {title: "Hinze, Selstead and Mahoney (1992), Cost Overruns on State of Washington Construction Contracts, Transportation Research Record 1351", url: "https://onlinepubs.trb.org/Onlinepubs/trr/1992/1351/1351-013.pdf"}
   - {title: "Dyer, Kagel and Levin (1989), Economic Journal 99: 108-115, experienced construction bidders in common value auctions", url: "https://core.ac.uk/download/357544725.pdf"}
   - {title: "Dyer and Kagel (1996), Management Science 42(10): 1463-1475, how the construction industry corrects for the winner's curse", url: "https://doi.org/10.1287/mnsc.42.10.1463"}
-  - {title: "Survey: 1 in 3 Construction Companies Earning Less Than Expected (Intuit QuickBooks and TSheets, 2019)", url: "https://www.forconstructionpros.com/profit-matters/news/21067180/survey-1-in-3-construction-companies-earning-less-than-expected"}
+  - {title: "Survey: 1 in 3 Construction Companies Earning Less Than Expected (Intuit QuickBooks and TSheets, 2019)", url: "https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/news/21067180/intuit-quickbooks-survey-1-in-3-construction-companies-earning-less-than-expected"}
   - {title: "Liu et al. (2014), Underpricing for construction projects: a double-edged sword, PMI Learning Library", url: "https://www.pmi.org/learning/library/underpricing-construction-projects-8958"}
 book: [03-how-a-price-is-judged-today.md, 07-building-an-estimator-in-public.md, 06e-the-underwriters-chapter.md]
 terms: [Engineer's estimate, Bid spread]
@@ -50,6 +51,10 @@ terms: [Engineer's estimate, Bid spread]
 - **Quantity surveyors (UK and South Africa):** about 52 percent of estimates within 5 percent of the accepted tender and 75 to 84 percent within 10 percent (figures collected by Pearl et al.).
 - **Consequence:** a check that aims closer than about 6 percent to any single bid is aiming inside the noise. A check is more useful at flagging outliers than at predicting the winning number.
 
+{{cite: accuracy-fhwa-national}}
+
+{{cite: accuracy-okere-washington}}
+
 ## How often a price comes in low
 
 "Low" means three different things, and only two of them are public.
@@ -58,7 +63,11 @@ terms: [Engineer's estimate, Bid spread]
 
 **Against the other bids.** The second-lowest bid was more than 10 percent above the low bid on 33 percent of Texas contracts and 35 percent of California contracts, and more than 20 percent above on about one in eight in both. Against the median of the other bids, the low bid was more than 20 percent lower on 28 percent (Texas) and 31 percent (California). The bids on one contract spread with a median coefficient of variation of about 12 percent in both states, about twice the spread reported for South African building tenders. On 468 Washington State contracts (Hinze and others, 1992), a wide gap between the two lowest bids did not predict a larger overrun.
 
-**Against the winner's own cost.** This is the low that loses money, and it is rarely public. In a 2019 survey of 666 US construction firms (Intuit QuickBooks and TSheets), 29 percent said they usually make less profit than estimated. In a 2014 survey in New South Wales (43 responses), 38.5 percent said their last completed project was underpriced. In laboratory auctions, experienced construction executives bid below break-even on 16 of 24 winning bids (Dyer, Kagel and Levin, 1989), yet in the field the industry corrects for the winner's curse through learned habits and ways back from a bid that went too low (Dyer and Kagel, 1996).
+**Against the winner's own cost.** This is the low that loses money, and it is rarely public. In a 2019 survey of 666 construction business owners and financial experts (Intuit QuickBooks and TSheets), 29 percent said they usually make less profit than estimated. In a 2014 survey in New South Wales (43 responses), 38.5 percent said their last completed project was underpriced. In laboratory auctions, experienced construction executives bid below break-even on 16 of 24 winning bids (Dyer, Kagel and Levin, 1989), yet in the field the industry corrects for the winner's curse through learned habits and ways back from a bid that went too low (Dyer and Kagel, 1996).
+
+{{cite: accuracy-quickbooks-survey}}
+
+{{cite: accuracy-liu-underpriced}}
 
 **What follows.** Human prices run far below the market often, and lose money less often. A low bid's distance from the rest says the winner priced differently, not that it priced wrongly. Any AI price check needs to report its own lean, the share of contracts where it falls far below the bids, beside its typical miss, and name the period, because the lean moves with the market. For what bonding companies (sureties) do with the spread, see [sureties](bp-sureties.md).
 

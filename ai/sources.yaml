@@ -1,0 +1,310 @@
+# Sources of the AI-first edition, and the claims that rest on them.
+#
+# `sources`: one record per source.
+#   title    the source's full name, as a reader would look it up
+#   short    the name a sentence uses for it; the paragraph above a source note must contain it
+#   also     other wordings a sentence may use instead of `short`
+#   by, year who published it, and when
+#   url      where it can be read (the publisher's own page where there is one)
+#   kind     how much of it may be quoted; the kinds and their limits are in tools/build_ai.py
+#   licence  for openly licensed sources
+#
+# `cites`: one record per claim. A module points at it with a line `{{cite: <id>}}` placed
+# straight after the paragraph that makes the claim.
+#   source   the source's id
+#   pin      the place in the source: page, paragraph, section or clause
+#   quote    the source's own words, copied exactly, within the limit for its kind
+#   says     the point in our words (instead of a quote, or after one)
+#   read     the day the source was opened and the words checked
+#   reading  true where the module's sentence is the project's own reading of the source
+
+sources:
+  may-v-ferndale:
+    title: "May v. Ferndale Institution, 2005 SCC 82"
+    short: "May v Ferndale"
+    also: ["May v. Ferndale"]
+    by: Supreme Court of Canada
+    year: 2005
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2265/index.do
+    kind: ca-federal
+  haghshenas:
+    title: "Haghshenas v. Canada (Citizenship and Immigration), 2023 FC 464"
+    short: "Haghshenas"
+    by: Federal Court of Canada
+    year: 2023
+    url: https://decisions.fct-cf.gc.ca/fc-cf/decisions/en/item/523219/index.do
+    kind: ca-federal
+  ryan-v-victoria:
+    title: "Ryan v. Victoria (City), [1999] 1 S.C.R. 201"
+    short: "Ryan v Victoria"
+    also: ["Ryan v. Victoria"]
+    by: Supreme Court of Canada
+    year: 1999
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/1679/index.do
+    kind: ca-federal
+  ron-engineering:
+    title: "The Queen (Ontario) v. Ron Engineering & Construction (Eastern) Ltd., [1981] 1 S.C.R. 111"
+    short: "Ron Engineering"
+    by: Supreme Court of Canada
+    year: 1981
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2504/index.do
+    kind: ca-federal
+  canada-evidence-act:
+    title: "Canada Evidence Act, R.S.C. 1985, c. C-5"
+    short: "Canada Evidence Act"
+    by: Government of Canada
+    url: https://laws-lois.justice.gc.ca/eng/acts/C-5/section-31.2.html
+    kind: ca-federal
+  vermont-blockchain:
+    title: "Vermont Statutes, Title 12, section 1913, 'Blockchain enabling'"
+    short: "Vermont"
+    by: Vermont General Assembly
+    url: https://legislature.vermont.gov/statutes/section/12/081/01913
+    kind: us-law
+  usda-margin-protection:
+    title: "Margin Protection: frequently asked questions"
+    short: "Margin Protection"
+    by: US Department of Agriculture, Risk Management Agency
+    year: 2023
+    url: https://www.rma.usda.gov/about-crop-insurance/frequently-asked-questions/margin-protection
+    kind: us-federal
+  moffatt-v-air-canada:
+    title: "Moffatt v. Air Canada, 2024 BCCRT 149"
+    short: "Moffatt v Air Canada"
+    also: ["Moffatt v. Air Canada", "Air Canada"]
+    by: British Columbia Civil Resolution Tribunal
+    year: 2024
+    url: https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do
+    kind: reserved
+  far-52-211-18:
+    title: "Federal Acquisition Regulation 52.211-18, Variation in Estimated Quantity (April 1984)"
+    short: "FAR 52.211-18"
+    by: United States government
+    url: https://www.acquisition.gov/far/52.211-18
+    kind: us-federal
+  edgeworth:
+    title: "Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd., [1993] 3 S.C.R. 206"
+    short: "Edgeworth"
+    by: Supreme Court of Canada
+    year: 1993
+    url: https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/1046/index.do
+    kind: ca-federal
+  ep-robotics-2017:
+    title: "European Parliament resolution of 16 February 2017 with recommendations to the Commission on Civil Law Rules on Robotics (2015/2103(INL))"
+    short: "European Parliament"
+    by: European Parliament
+    year: 2017
+    url: https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html
+    kind: reserved
+  crs-sba-surety:
+    title: "SBA Surety Bond Guarantee Program, report R42037, updated 18 July 2025"
+    short: "Congressional Research Service"
+    by: Congressional Research Service
+    year: 2025
+    url: https://www.everycrsreport.com/reports/R42037.html
+    kind: us-federal
+  sba-surety-fy2025:
+    title: "Growth in Demand for Manufacturing Drives Record Surety Bond Guarantees in FY25, news release 26-20"
+    short: "Small Business Administration"
+    by: US Small Business Administration
+    year: 2026
+    url: https://legacy.sba.gov/article/2026/01/13/growth-demand-manufacturing-drives-record-surety-bond-guarantees-fy25
+    kind: us-federal
+
+  fhwa-cost-review-2015:
+    title: "National Review of State Cost Estimation Practices, National Review Program, February 2015"
+    short: "FHWA"
+    also: ["Federal Highway Administration"]
+    by: US Federal Highway Administration
+    year: 2015
+    url: https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf
+    kind: us-federal
+  okere-2017:
+    title: "George Okere, 'Reliance on and Reliability of the Engineer's Estimate in Heavy Civil Projects', Construction Economics and Building 17, no. 2 (2017)"
+    short: "Okere"
+    by: Construction Economics and Building (UTS ePress)
+    year: 2017
+    url: https://epress.lib.uts.edu.au/journals/index.php/AJCEB/article/view/5348
+    kind: open-licence
+    licence: CC BY 4.0
+  npr-clarkesworld-2023:
+    title: "NPR, 'A sci-fi magazine has cut off submissions after a flood of AI-generated stories', 24 February 2023"
+    short: "Clarkesworld"
+    also: ["NPR"]
+    by: NPR
+    year: 2023
+    url: https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories
+    kind: reserved
+  clarke-concerning-trend:
+    title: "Neil Clarke, 'A Concerning Trend', 15 February 2023"
+    short: "Clarkesworld"
+    also: ["Neil Clarke"]
+    by: Neil Clarke
+    year: 2023
+    url: https://neil-clarke.com/a-concerning-trend/
+    kind: reserved
+  cardinal-v-brockville:
+    title: "Legal 500, 'Focus on construction: liability of consultants in tendering process' (quoting Cardinal Construction Ltd. v. Brockville (Town), 1984)"
+    short: "Cardinal Construction"
+    also: ["Brockville"]
+    by: Legal 500
+    url: https://www.legal500.com/intelligence/canada/real-estate-and-construction/focus-on-construction-liability-of-consultants-in-tendering-process
+    kind: reserved
+  vals-lawnext-2025:
+    title: "LawNext, report of the Vals AI legal research benchmark, 23 October 2025"
+    short: "Vals AI"
+    by: LawNext
+    year: 2025
+    kind: reserved
+  quickbooks-2019:
+    title: "Survey: 1 in 3 Construction Companies Earning Less Than Expected (Intuit QuickBooks and TSheets, 3 May 2019)"
+    short: "QuickBooks"
+    by: For Construction Pros
+    year: 2019
+    url: https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/news/21067180/intuit-quickbooks-survey-1-in-3-construction-companies-earning-less-than-expected
+    kind: reserved
+  liu-pmi-2014:
+    title: "Liu et al. (2014), 'Underpricing for construction projects: a double-edged sword', PMI Learning Library"
+    short: "New South Wales"
+    also: ["Liu"]
+    by: Project Management Institute
+    year: 2014
+    url: https://www.pmi.org/learning/library/underpricing-construction-projects-8958
+    kind: reserved
+  de-silva-2008:
+    title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181"
+    short: "Oklahoma"
+    also: ["De Silva"]
+    by: European Economic Review (abstract at Lancaster EPrints)
+    year: 2008
+    url: https://eprints.lancs.ac.uk/id/eprint/52461
+    kind: reserved
+
+cites:
+  lawyers-officer-decided:
+    source: haghshenas
+    pin: "paragraph 24"
+    quote: "Whether a decision is reasonable or unreasonable will determine if it is upheld or set aside, whether or not artificial intelligence was used."
+    says: "The court found that a visa officer, not the software, made the decision, and judged the decision by its reasons."
+    read: 2026-11-28
+  lawyers-hidden-method:
+    source: may-v-ferndale
+    pin: "paragraph 117"
+    quote: "The appellants knew what the factors were, but did not know how values were assigned to them or how those values factored into the generation of the final score."
+    says: "The court declared the transfers null and void (paragraph 120)."
+    read: 2026-11-28
+  lawyers-authentic-not-true-vermont:
+    source: vermont-blockchain
+    pin: "subsection (b)(4)"
+    quote: "A presumption does not extend to the truthfulness, validity, or legal status of the contents of the fact or record."
+    read: 2026-11-28
+  lawyers-authentic-not-true-canada:
+    source: canada-evidence-act
+    pin: "section 31.2(1)(a)"
+    quote: "on proof of the integrity of the electronic documents system by or in which the electronic document was recorded or stored"
+    says: "This is one of the two ways the Act says the best evidence rule is met for an electronic document. It tests the system that kept the record, not whether the record is right."
+    read: 2026-11-28
+  liability-standard-not-a-defence:
+    source: ryan-v-victoria
+    pin: "paragraph 29"
+    quote: "By the same token, mere compliance with a statute does not, in and of itself, preclude a finding of civil liability."
+    read: 2026-11-28
+  liability-bid-binds:
+    source: ron-engineering
+    pin: "pages 121 to 122"
+    quote: "If the tenderer has committed an error in the calculation leading to the tender submitted with the tender deposit, and at least in those circumstances where at that moment the tender is capable of acceptance in law, the rights of the parties under contract A have thereupon crystallized."
+    says: "\"Contract A\" is the court's name for the contract that arises when a tender is submitted. The bidder had told the owner of its error soon after the tenders were opened, and still lost its deposit."
+    read: 2026-11-28
+  insurance-area-margin:
+    source: usda-margin-protection
+    pin: "answer to 'What is Margin Protection (MP)?'"
+    quote: "Because MP is area-based (average for a county), an individual farm may have a decrease in its margin but not receive an indemnity or vice-versa."
+    read: 2026-11-28
+  liability-chatbot-not-separate:
+    source: moffatt-v-air-canada
+    pin: "paragraph 27"
+    quote: "the chatbot is a separate legal entity that is responsible for its own actions"
+    says: "These are the tribunal's words for what Air Canada's argument amounted to. The tribunal called it a remarkable submission and held the airline responsible for everything on its website, chatbot included."
+    read: 2026-11-28
+  buyer-quantity-reset:
+    source: far-52-211-18
+    pin: "the clause, first sentence"
+    quote: "If the quantity of a unit-priced item in this contract is an estimated quantity and the actual quantity of the unit-priced item varies more than 15 percent above or below the estimated quantity, an equitable adjustment in the contract price shall be made upon demand of either party."
+    says: "The next sentence of the clause bases the adjustment on the change in costs caused by the variation beyond 15 percent, which is why the reset is settled from costs."
+    read: 2026-11-29
+  liability-designer-answers-to-bidder:
+    source: edgeworth
+    pin: "reasons of McLachlin J. for the majority"
+    quote: "In the scheme of things, it makes good practical and economic sense to place the responsibility for the adequacy of the design on the shoulders of the designing engineering firm, assuming reasonable reliance and barring disclaimers."
+    says: "The court let the contractor's claim go ahead against the engineering firm, and dismissed it against the individual engineers who had sealed the drawings."
+    read: 2026-11-29
+  liability-electronic-persons:
+    source: ep-robotics-2017
+    pin: "paragraph 59(f)"
+    quote: "the status of electronic persons responsible for making good any damage they may cause"
+    says: "This is one of six options the Parliament asked the Commission to explore. The first on the same list, at paragraph 59(a), is compulsory insurance for some kinds of robot."
+    read: 2026-11-29
+  sureties-sba-terms:
+    source: crs-sba-surety
+    pin: "Summary"
+    quote: "The program guarantees individual contracts of up to $9 million, and up to $14 million for federal contracts if a federal contracting officer certifies that such a guarantee is necessary. The SBA's guarantee currently ranges from 80% to 90% of the surety's loss if a default occurs."
+    says: "The same report gives fiscal 2024 as 11,092 bid and final bonds with a total contract value of $9.21 billion."
+    read: 2026-11-29
+  sureties-sba-fy2025:
+    source: sba-surety-fy2025
+    pin: "first paragraph"
+    quote: "Today, the U.S. Small Business Administration (SBA) announced that its Surety Bond Guarantee (SBG) Program delivered record results in fiscal year (FY) 2025 with $10.6 billion in guarantees, marking the strongest year in the program’s history."
+    says: "The release goes on to say the program supported more than 2,200 small businesses in that year."
+    read: 2026-11-29
+  accuracy-fhwa-national:
+    source: fhwa-cost-review-2015
+    pin: "page 18, Observation 15"
+    quote: "As shown the percentage of project on a national basis that are within 10% of the EE nationally is 774, or 48%, which is slightly under FHWA's non-regulatory guidance Guidelines on Preparing Engineer's Estimate, Bid Reviews, and Evaluation dated January 20, 2004 which states \"the engineer's estimate should be within 10 percent of the low bid for at least 50 percent of the projects.\""
+    says: "The 1,611 projects were drawn from the Compliance Assessment Program's 2012 and 2013 project data (same page)."
+    read: 2026-11-29
+  accuracy-okere-washington:
+    source: okere-2017
+    pin: "page 6, results"
+    quote: "For all the bids received, 11.91% of the engineer's estimate came within a range of 95-105% (±5%) of the lowest bids, only 32.14% of the engineer's estimate came within the ±10% range of the lowest bids, and 50.96% of the engineer's estimate came within the ±15% range of the lowest bids."
+    says: "The 4,062 projects are Washington State Department of Transportation contracts from 1992 to 2016."
+    read: 2026-11-29
+  flood-clarkesworld-counts:
+    source: npr-clarkesworld-2023
+    pin: "quoting the editor, Neil Clarke"
+    quote: "we had received 700 legitimate submissions and 500 machine-written ones"
+    says: "Clarke told NPR this was the count when the magazine closed submissions around noon on 20 February 2023."
+    read: 2026-11-29
+  flood-clarkesworld-why:
+    source: clarke-concerning-trend
+    pin: "the paragraphs on the late-2022 spike and on which markets are hit"
+    quote: "websites and channels that promote \"write for money\" schemes"
+    says: "Clarke links the spike to chatbots and to side-hustle advice that steers people to markets that are always open and pay well."
+    read: 2026-11-29
+  liability-bidder-relies-on-documents:
+    source: cardinal-v-brockville
+    pin: "the passage quoting the Ontario court (paragraph 54 of the judgment)"
+    quote: "entitled and expected to rely on the tender documents"
+    says: "The article quotes the Ontario court on a bidder's reliance on the engineer's tender documents."
+    read: 2026-11-29
+  strengths-vals-lawyers:
+    source: vals-lawnext-2025
+    pin: "the results paragraphs"
+    quote: "Lawyers averaged 71% accuracy."
+    says: "The same report gives ChatGPT 70 percent on citing the right authority, against 76 percent for the best specialised tool."
+    read: 2026-11-29
+  accuracy-quickbooks-survey:
+    source: quickbooks-2019
+    pin: "first paragraphs"
+    quote: "666 construction business owners and financial experts"
+    says: "Of those surveyed, 29 percent said they usually make less profit than they estimated."
+    read: 2026-11-29
+  accuracy-liu-underpriced:
+    source: liu-pmi-2014
+    pin: "survey results"
+    says: "The survey had 43 responses; 38.5 percent said their last completed project had been underpriced."
+    read: 2026-11-29
+  competition-oklahoma-disclosure:
+    source: de-silva-2008
+    pin: "abstract"
+    says: "After Oklahoma began publishing its engineer's estimate, the average bid fell relative to Texas and the spread of bids within each auction narrowed. The size of the fall is in the body of the paper, which was not read for this note."
+    read: 2026-11-29

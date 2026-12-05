@@ -38,9 +38,9 @@ PREVIEWS = {
     "09-the-protocol-that-follows.md": ("social-card-world-2.png",
         "The Standard, World 2 of the overworld map: existing standards as levels, each with the change the book would ask of it, leading to a castle and a courthouse"),
     "06e-the-underwriters-chapter.md": ("social-card-one-losing-job.png",
-        "The insurable event. One losing job is not a claim: completed jobs as mugs filled to their margin, and a policy that pays only when the average across many tenders falls short"),
+        "Insuring the bidder's margin. One losing job is not a claim: completed jobs as mugs filled to their margin, and a policy that pays only when the average across many tenders falls short"),
     "02-the-tender-is-the-api.md": ("social-card-oak-falls.png",
-        "The oak falls: the cost of bidding stood as an oak over the market for a century; where it stood, a thicket races for the light"),
+        "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
     "02b-the-buyers.md": ("social-card-three-parties.png",
         "Three parties at the door: the buyers with more bids than eyes, the bidders racing for the light, the vendors selling shovels; what each needs, what a published check gives them, and the standard and the insurer beneath them"),
     "app-e-pilot-term-sheet.md": ("social-card-one-losing-job.png",
@@ -61,12 +61,11 @@ DRAFTED = {
     "02-the-tender-is-the-api.md", "02b-the-buyers.md", "02c-the-bidders.md", "02d-the-vendors.md", "02e-the-designers.md", "06f-the-insurers.md",
     "06c-the-blessing-of-the-legal-department.md", "08b-the-zombie-lost-to-a-file-format.md",
     "09a-the-trades-who-holds-the-jig.md", "09b-the-monsters-we-kept.md",
-    # Drafted 2026-11-20 (thread "Retitle chapters and draft missing pieces"), for Andre's read.
     "00-front-matter.md", "01-expecting-a-divorce.md", "06-the-banana-peel.md",
     "06b-the-bot-in-the-witness-box.md", "04-two-centuries-of-one-loop.md", "10-the-meta-goal.md",
     "app-a-the-cards.md", "app-b-reading-list.md", "app-c-glossary.md",
-    # Drafted 2026-11-29 (thread "Write an illustrated insurance primer"), for Andre's read.
-    "app-f-ai-insurance-overview.md", "app-g-ai-insurance-full-primer.md",
+    "app-f-who-to-talk-to-first.md", "app-g-one-pagers.md",
+    "app-h-ai-insurance-overview.md", "app-i-ai-insurance-full-primer.md",
 }
 
 # The labels, in plain words, and the line at the top of each working-copy page.
@@ -89,48 +88,47 @@ def badge(name):
 
 PARTS = [
     # File names keep their first numbers; this list is the reading order.
-    # Since 2026-11-19 it follows Andre's outline (approved 2026-11-19). Since 2026-11-20 the
-    # groupings are the questions of his structure (Andre: "The questions should be chapter
-    # titles or chapter groupings"), and each stakeholder has its own chapter number.
-    # Chapter titles since 2026-11-19 take a section heading where one names the chapter better.
+    # The part names are the book's questions, and each stakeholder has its own chapter number.
     ("Front matter", [("00-front-matter.md", "Front matter")]),
     ("Overview. Why do we need a standard?", [("00b-prologue.md", "Prologue")]),
     ("Part I. What is the problem?", [
-        ("02-the-tender-is-the-api.md", "1. The tender is the API"),
+        ("02-the-tender-is-the-api.md", "1. The tender and the flood of AI bids"),
         ("01-expecting-a-divorce.md", "2. Tensions built into the tender")]),
     ("Part II. How should we solve it?", [
-        ("06e-the-underwriters-chapter.md", "3. The insurable event")]),
+        ("06e-the-underwriters-chapter.md", "3. Insuring the bidder's margin")]),
     ("Part III. Why not use other tools? Why not change the contract type?", [
         ("03-how-a-price-is-judged-today.md", "4. Why does the hard bid survive?"),
-        ("08b-the-zombie-lost-to-a-file-format.md", "5. The zombie lost to a file format"),
-        ("09b-the-monsters-we-kept.md", "6. The monsters we kept")]),
+        ("08b-the-zombie-lost-to-a-file-format.md", "5. Where bids already travel as data"),
+        ("09b-the-monsters-we-kept.md", "6. Bigger ideas set aside for now")]),
     ("Part IV. What do the stakeholders stand to gain?", [
-        ("02b-the-buyers.md", "7. The buyers: more bids than eyes"),
-        ("02c-the-bidders.md", "8. The bidders: racing for the light"),
-        ("09a-the-trades-who-holds-the-jig.md", "9. The trades: who holds the jig"),
-        ("02e-the-designers.md", "10. The designers and consultants: a second reading"),
-        ("02d-the-vendors.md", "11. The vendors: players, not referees"),
-        ("06c-the-blessing-of-the-legal-department.md", "12. The blessing of the legal department"),
+        ("02b-the-buyers.md", "7. The buyers: more bids than they can read"),
+        ("02c-the-bidders.md", "8. The bidders: what a check and cover change"),
+        ("09a-the-trades-who-holds-the-jig.md", "9. The trades: who sets up the machines"),
+        ("02e-the-designers.md", "10. The designers and consultants: checking the documents before issue"),
+        ("02d-the-vendors.md", "11. The software vendors: why a shared test suits them"),
+        ("06c-the-blessing-of-the-legal-department.md", "12. What a legal department needs before relying on a bot"),
         ("06f-the-insurers.md", "13. The insurers: a pilot, then a standard")]),
     ("Part V. How are we going to get there?", [
-        ("03b-what-do-we-do-with-a-drunken-sailor.md", "14. What do we do with a drunken sailor?"),
-        ("06-the-banana-peel.md", "14a. The banana peel (to fold into chapter 14)"),
-        ("00c-introduction.md", "15. The zombie garden: what AI gets right"),
-        ("07-building-an-estimator-in-public.md", "16. A second opinion on every price"),
-        ("09-the-protocol-that-follows.md", "17. The protocol that follows"),
-        ("06b-the-bot-in-the-witness-box.md", "17a. The bot in the witness box (to fold into chapter 17)")]),
+        ("03b-what-do-we-do-with-a-drunken-sailor.md", "14. How AI fails, and a remedy for each"),
+        ("06-the-banana-peel.md", "14a. A bot should show what it does not know (to fold into chapter 14)"),
+        ("00c-introduction.md", "15. What AI gets right"),
+        ("07-building-an-estimator-in-public.md", "16. The estimator and the evaluator: a second opinion on every price"),
+        ("09-the-protocol-that-follows.md", "17. Three standards, and how they could stick"),
+        ("06b-the-bot-in-the-witness-box.md", "17a. One bot failure, from tender to court (to fold into chapter 17)")]),
     ("Part VI. How have things changed in the past?", [
-        ("04-two-centuries-of-one-loop.md", "18. Two centuries of one loop")]),
+        ("04-two-centuries-of-one-loop.md", "18. Two centuries of tendering")]),
     ("Part VII. Where does this end up?", [
-        ("10-the-meta-goal.md", "19. The meta-goal")]),
+        ("10-the-meta-goal.md", "19. The goal: more autonomy for the people who build")]),
     ("Appendices", [
         ("app-a-the-cards.md", "A. Procurement Machines"),
         ("app-b-reading-list.md", "B. Reading list"),
         ("app-c-glossary.md", "C. Glossary"),
         ("app-d-bibliography.md", "D. Bibliography"),
         ("app-e-pilot-term-sheet.md", "E. A draft term sheet for a pilot policy"),
-        ("app-f-ai-insurance-overview.md", "F. AI Insurance - Overview"),
-        ("app-g-ai-insurance-full-primer.md", "G. AI Insurance - Full Primer")]),
+        ("app-f-who-to-talk-to-first.md", "F. Who to talk to first"),
+        ("app-g-one-pagers.md", "G. One page for each stakeholder"),
+        ("app-h-ai-insurance-overview.md", "H. AI insurance: an overview"),
+        ("app-i-ai-insurance-full-primer.md", "I. AI insurance: the full primer")]),
 ]
 
 HOME = """# Bot Procurement Book
@@ -157,9 +155,9 @@ The same ideas are written twice: once as a book for people to read from start t
 
     ---
 
-    Thirty-five short modules, each answering its own questions, with the sources and asides the book leaves out. Point your assistant here.
+    Short modules, each answering its own questions, with the sources beside each claim and the asides the book leaves out. Point your assistant here.
 
-    [AI edition](ai/README.md) · [Index](ai/INDEX.md) · [llms.txt](ai/llms.txt)
+    [AI edition](ai/README.md) · [Index](ai/INDEX.md) · [Sources](ai/SOURCES.md) · [llms.txt](ai/llms.txt)
 
 </div>
 
@@ -186,7 +184,7 @@ CONFIG = """site_name: Bot Procurement Book
 site_url: https://books.andrecomeau.xyz/{slug}/
 site_description: {description}
 site_author: Andre Comeau
-copyright: Text by Andre Comeau, CC BY 4.0
+copyright: Text by Andre Comeau, CC BY 4.0. Passages quoted from other people's work belong to their owners and are not covered by this licence.
 repo_url: https://github.com/Andre-Comeau/bot-procurement-book
 docs_dir: docs
 hooks: [hooks.py]
@@ -336,14 +334,55 @@ Sitemap: https://books.andrecomeau.xyz/{SLUG}/sitemap.xml
 # The AI edition (ai/) is built by tools/build_ai.py into docs/ai, where mkdocs renders each
 # module as a page. The hook then copies the Markdown itself next to the pages, so agents can
 # read /ai/<module>.md, the address its llms.txt gives.
-HOOKS = """import pathlib, shutil
+HOOKS = """import gzip, pathlib, re
+
+BUILD_KEYS = re.compile(r"^(?:title|description|defined_terms): .*\\n", flags=re.M)
+
 
 def on_post_build(config):
     src = pathlib.Path(config["docs_dir"]) / "ai"
     out = pathlib.Path(config["site_dir"]) / "ai"
+    updated = {}
     for p in src.glob("*.md"):
-        shutil.copy(p, out / p.name)
+        text = p.read_text(encoding="utf-8")
+        # The Markdown twin keeps the module's own front matter, not the keys the build added.
+        if text.startswith("---\\n"):
+            front, body = text[4:].split("---\\n", 1)
+            front = BUILD_KEYS.sub("", front)
+            text = ("---\\n" + front + "---\\n" + body) if front.strip() else body.lstrip()
+            m = re.search(r"^updated: *['\\"]?([0-9-]{10})", front, flags=re.M)
+            if m:
+                updated[p.stem] = m.group(1)
+        (out / p.name).write_text(text, encoding="utf-8")
+    # Sitemap: a module's lastmod is its own `updated` date, not the build date, so search
+    # engines can tell which pages changed.
+    sm = pathlib.Path(config["site_dir"]) / "sitemap.xml"
+    xml = sm.read_text(encoding="utf-8")
+    def fix(m):
+        stem = m.group(2)
+        return m.group(1) + (f"<lastmod>{updated[stem]}</lastmod>" if stem in updated else m.group(3))
+    xml = re.sub(r"(<loc>[^<]*/ai/([\\w-]+)/</loc>\\s*)(<lastmod>[^<]*</lastmod>)", fix, xml)
+    sm.write_text(xml, encoding="utf-8")
+    with gzip.open(str(sm) + ".gz", "wb") as gz:
+        gz.write(xml.encode("utf-8"))
 """
+
+
+# Titles and descriptions for the AI edition's routing pages, which have no front matter of their own.
+AI_PAGES = {
+    "README.md": ("AI-first edition: AI that prices and checks construction bids",
+                  "The AI-first edition of Bot Procurement: short, sourced modules on AI that prices and "
+                 "checks construction bids, tenders and change orders, written for AI assistants and the people who use them."),
+    "INDEX.md": ("Index of the AI-first edition",
+                 "Every module of the AI-first edition of Bot Procurement, by type, with a one-line summary: "
+                "AI construction bid pricing, tender evaluation, margin insurance, liability and the proposed standard."),
+    "SOURCES.md": ("Sources of the AI-first edition",
+                   "Every source behind the AI-first edition of Bot Procurement, with the claims that rest on it, "
+                  "the place in the source and the words quoted: court decisions, regulations, research and industry reports."),
+    "FAQ.md": ("Questions and answers on AI construction procurement",
+               "Questions and short answers on AI construction procurement: AI bid generation and estimating, "
+              "AI bid and tender evaluation, margin insurance for construction bids, and who is liable when an AI price is wrong."),
+}
 
 
 def build_ai(docs):
@@ -351,8 +390,10 @@ def build_ai(docs):
     from publication (publish: hold) are left out, and any link to one fails the build."""
     shutil.copytree(ROOT / "ai", docs / "ai")
     subprocess.run([sys.executable, str(ROOT / "tools" / "build_ai.py"), str(docs / "ai"),
-                    "--public", "--strict"], check=True)
-    # The sources sit in each module's front matter, which the page hides: list them on the page too.
+                    "--public", "--strict", "--pages"], check=True)
+    # --pages has written each source note out under its claim and completed each module's sources
+    # list (book chapters, cited sources, others). The list sits in the front matter, which the page
+    # hides, so it is repeated at the end of the page as a convenience. Nothing may live only there.
     import yaml
     for p in sorted((docs / "ai").glob("bp-*.md")):
         text = p.read_text(encoding="utf-8")
@@ -361,8 +402,25 @@ def build_ai(docs):
         for s in meta.get("sources") or []:
             s = s if isinstance(s, dict) else {"title": str(s)}
             items.append(f"- [{s['title']}]({s['url']})" if s.get("url") else f"- {s['title']}")
+        # The questions the module answers, shown on the page in the asker's own words.
+        qs = [f"- {q}" for q in meta.get("questions") or []]
+        if qs and not re.search(r"^## Questions this page answers", text, flags=re.M):
+            text = text.rstrip() + "\n\n## Questions this page answers\n\n" + "\n".join(qs) + "\n"
         if items and not re.search(r"^## Sources", text, flags=re.M):
-            p.write_text(text.rstrip() + "\n\n## Sources\n\n" + "\n".join(items) + "\n", encoding="utf-8")
+            text = text.rstrip() + "\n\n## Sources\n\n" + "\n".join(items) + "\n"
+        # Each page's own summary becomes its meta description (search snippets, link previews,
+        # JSON-LD); without it every page shares the site's description.
+        extra = {"description": " ".join(str(meta.get("summary", "")).split())}
+        if meta["id"] == "bp-glossary":
+            # Terms for the DefinedTermSet block in theme/overrides/main.html.
+            extra["defined_terms"] = [
+                {"name": n.strip(), "anchor": a, "description": " ".join(d.split())}
+                for n, a, d in re.findall(r"^### (.+?)\s*\{#([\w-]+)\}\s*\n(.+?)(?=\n\n|\n###|\Z)",
+                                          text, flags=re.M | re.S)]
+        p.write_text(with_meta(text, **extra), encoding="utf-8")
+    for name, (title, desc) in AI_PAGES.items():
+        p = docs / "ai" / name
+        p.write_text(with_meta(p.read_text(encoding="utf-8"), title=title, description=desc), encoding="utf-8")
 
 
 def main():
@@ -410,7 +468,7 @@ def main():
     (work / "index.md").write_text(WORKING_HOME.format(toc="\n".join(wtoc), **labels), encoding="utf-8")
     nav.append('  - "Working copy":\n' + "\n".join(wnav))
     build_ai(docs)
-    nav.append('  - "AI edition":\n      - "About": ai/README.md\n      - "Index": ai/INDEX.md\n      - "Questions": ai/FAQ.md')
+    nav.append('  - "AI edition":\n      - "About": ai/README.md\n      - "Index": ai/INDEX.md\n      - "Questions": ai/FAQ.md\n      - "Sources": ai/SOURCES.md')
     (OUT / "hooks.py").write_text(HOOKS, encoding="utf-8")
     shutil.copytree(ROOT / "images", docs / "images", ignore=shutil.ignore_patterns("README.md", "*.py", "*.js", "*.html"))
     (docs / "stylesheets").mkdir()
@@ -422,7 +480,7 @@ def main():
     site.mkdir()
     (site / "_redirects").write_text(
         f"/ /{SLUG}/ 302\n"
-        # Chapter 3a was folded into chapter 3 (2026-11-24).
+        # Chapter 3a was folded into chapter 3.
         f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06e-the-underwriters-chapter/#who-answers-for-the-reading 301\n",
         encoding="utf-8")
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")

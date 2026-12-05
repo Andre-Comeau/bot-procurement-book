@@ -4,6 +4,8 @@
 
 *Each term names the chapter where it is used most.*
 
+**Autonomous bidding.** A bot that prices and sends a bid with nobody checking each line. It is the book's long-term goal; the person who signs today is a step on the way (chapters 12 and 19).
+
 **Bid bond.** A guarantee, usually from a bonding company, that a bidder who wins will sign the contract at the price it bid. It is one of the four answers highway construction already has to a flood of bids (chapter 1).
 
 **Bid cushion.** The money a bidder adds to cover what it could not check in the time it had: errors in the drawings, unclear quantities, risk it cannot price. The book calls it slack (chapter 1).
@@ -28,8 +30,6 @@
 
 **Change order.** A signed change to the work after the contract is let, with its price. Every change is a purchase from a supplier of one, because only the builder already on site can do it (chapter 16).
 
-**Checking the estimator.** The estimator learned from Texas contracts let before May 2026 and was checked, version by version, on contracts let after, which it had not learned from. Because each version was chosen knowing how the last one scored, those scores probably flatter it a little. A check on newer contracts, left alone so far, will be run once there is a product and someone who wants the answer (chapter 16).
-
 **Construction Manager.** A builder hired early, for its qualifications, to advise on the design and then manage the building of it, usually at a price agreed with open books (chapter 4).
 
 **Cost plus.** A contract that pays the builder what the work costs plus a fee, instead of a price fixed in advance (chapter 4).
@@ -37,6 +37,8 @@
 **Design-Bid-Build.** The traditional order: the owner's designers finish the drawings, builders bid on them, and the winner builds what was drawn (chapter 4).
 
 **Design-Build.** One firm both designs and builds, under one contract. In progressive Design-Build the team is chosen for its qualifications and the price is agreed in packages as the design firms up (chapter 4).
+
+**Documents standard.** The first of the three standards: the tender written as data a bot can read, beside the PDF, with a rule for which copy governs when they disagree. Its working form is the template (chapters 12 and 17).
 
 **Engineer's estimate.** The price the buyer's own engineers put on the work before the tender. It is the price the estimator will be measured against (chapter 16).
 
@@ -50,6 +52,8 @@
 
 **Flag.** A mark the estimator or the evaluator will put on a line it has seen too rarely to price with confidence, so that a person prices it instead. A flag only works if someone has to act on it (chapter 16).
 
+**Floor.** The lowest of the Model's four prices: what the work would cost if every item came from an owner-operator at the lowest cost, with no payroll, coordination, overhead or profit. A winning bid below it gets a close look, but the Model is taken to be wrong first (chapter 17).
+
 **General Contractor.** The builder that holds the contract with the owner and hires the trade contractors who do most of the work (chapter 4).
 
 **Hard bid.** A tender won on price alone, usually a lump sum, by the lowest bidder that meets the terms (chapter 4).
@@ -58,29 +62,33 @@
 
 **Key.** One of the four answers to a flood of requests: deciding who may send one. Construction's keys are prequalification and capacity ratings (chapter 1).
 
-**Keyholder.** The named person who reviews what a bot drafted, adjusts the flagged lines, decides and signs, with a reason (chapters 16 and 17a).
+**Keyholder.** The named person who reviews what a bot drafted, adjusts the flagged lines, decides and signs, with a reason (chapters 12, 16 and 17a). The keyholder is today's step: the long-term goal is a bot that bids on its own, which the keyholder may still choose to sign but no longer has to (chapter 19).
 
-**Listener.** A bot that collects bidders' questions during a tender, from people or bots, and answers with no more than a nod, a shake or a shrug (chapter 17).
+**Listener.** The buyer's bot that collects bidders' questions during a tender, from people or bots. A question raised by any bidder's bot is answered to every bidder, by a new version of the template (chapter 17).
 
 **Lump sum.** One price for the whole of the work, or for a few large parts, instead of a price for each line (chapters 4 and 16).
 
-**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall when the average margin on a bidder's covered contracts falls below its target. No insurer offers it yet (chapter 3 and Appendix E).
+**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall when the average margin on a bidder's covered contracts falls below its target. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendix E).
+
+**Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test scores a bot against it, and a sound bid below the floor counts against the model first (chapters 17 and 19).
 
 **Patent and latent errors.** A patent error is one a careful bidder should have spotted in the tender; a latent one could not have been seen. A bidder who should have seen a patent error and did not ask usually cannot charge for it later (chapter 17a).
 
 **PDF zombie.** The tender document that died as a technology but kept walking as a protocol, because it carries the seal and the signatures the law still asks for (chapters 1, 5 and 15).
 
-**Pinned and published.** Two kinds of specification: pinned parts are the must-have and critical systems, fixed in detail; published parts set a baseline to guide bidders without fixing how the work is done (chapter 17).
-
 **Prequalification.** Checking that a bidder has the capacity and record for the work before it may bid (chapters 1 and 7).
 
 **Published check.** One of the four answers to a flood of requests: checking every request against rules that everyone can read. It is the answer this book builds on (chapter 1).
 
-**Reasonable bot.** The bot a judge would compare others against when asking what a careful reader should have understood from a tender, the way the law already asks what a reasonable bidder would have understood (prologue and chapter 14).
+**Pure economic loss.** A loss of money with no injury to anyone and no damage to property, which is what a low price causes. Products liability does not cover it and negligence rarely reaches it, which is why the book carries it with margin insurance instead (chapter 12).
 
-**Record.** What is kept each time a bot's reading is relied on: the tender, the version of the standard it was read against, and the reading, so a court can check it later (chapter 17).
+**Reasonable bot.** The bot a judge would compare others against when asking what a careful reader should have understood from a tender, the way the law already asks what a reasonable bidder would have understood (prologue and chapters 14 and 17).
+
+**Record.** What is kept each time a bot's reading is relied on: the tender, the version of the standard it was read against, and the reading, so a court can check it later. It is a clause in the tool test and the sign-off rather than a standard of its own (chapters 12 and 17).
 
 **Second opinion.** What the estimator and the evaluator will offer: a price drawn from past tenders, beside the price the buyer is being asked to pay, for a person to weigh (chapter 16).
+
+**Sign-off.** The third of the book's three standards: before relying on a bot's reading of a tender, a named person confirms the bot passed the test for that kind of work, read the version of the documents that governs, and had what it found looked at by someone able to overrule it, then puts their name to the reading (chapter 17).
 
 **Slack.** Time, money and cushion kept between the parts of a system so that nobody has to know everything. Construction has always chosen slack; the book asks for more capacity to read instead (chapter 1).
 
@@ -94,7 +102,15 @@
 
 **Tender.** The package a buyer issues to invite priced offers for construction work, and the competition that follows until the bids are opened. The book's first chapter treats it as an interface between the buyer and everyone who bids (chapter 1).
 
-**Thicket.** The crowd of new bids that springs up once bidding becomes nearly free, the way a thicket fills the clearing where an old oak fell (chapters 1 and 15).
+**Thicket.** The crowd of new bids that springs up once bidding becomes nearly free, the way a thicket fills the gap where an old oak's heaviest limb was cut (chapters 1 and 15).
+
+**Three standards.** The book's proposal for the documents a bot reads (the template), the test a pricing bot sits (the tool test) and the person who signs for what it found (the sign-off) (chapter 17).
+
+**Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. It scores a bot against the Model's four prices, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
+
+**Unit price.** A price for one unit of a line in a bill of quantities, such as a tonne of asphalt. The buyer pays the unit price times the quantity actually built, so a wrong quantity changes the bill but not the price (chapters 1 and 5).
+
+**Winner's curse.** In a tender the winning bid tends to be the one whose estimate was most wrong, so a bidder that is right on average still loses on the jobs it wins (chapters 3 and 8).
 
 **Witness and Oracle.** A pair of bots inside any buyer-side system: the Witness reads the full records, and the Oracle checks what leaves, so the bot that faces outward never touches the files (chapter 16).
 
@@ -102,6 +118,9 @@
 
 - **AACE.** AACE International, which publishes the estimate classes used to say how accurate an estimate can be at each stage of design.
 - **AI.** Artificial intelligence; in this book, mostly the language models that read and write text.
+- **AIUC-1.** A standard for AI agents written by a venture-funded firm, with about fifty requirements; it sets no price-accuracy test.
+- **API.** Application programming interface: the agreed way one program asks another for something.
+- **ASOP 56.** The American actuaries' standard of practice on relying on models, including models someone else built.
 - **BIM.** Building information modelling: a shared digital model of a building or structure.
 - **CCDC.** Canadian Construction Documents Committee, which publishes Canada's standard construction contracts.
 - **FAR.** The US Federal Acquisition Regulation.
@@ -109,5 +128,10 @@
 - **IDS.** Information Delivery Specification, a buildingSMART format that says what information a model must contain.
 - **IFC, IFCX.** Industry Foundation Classes, the open format for building models; IFCX is the next version, being written as small JSON records.
 - **ISO 10845.** The international standard for construction procurement procedure.
+- **JSON.** A plain-text format for structured data that both people and programs can read.
+- **NIST AI RMF.** The US National Institute of Standards and Technology's AI Risk Management Framework.
 - **OCDS, OC4IDS.** The Open Contracting Data Standard, for publishing public contracts as data, and its version for infrastructure projects.
+- **OSI.** Open Systems Interconnection, a complete plan for computer networking begun in 1977 that lost to the simpler Internet protocols.
+- **PDF.** Portable Document Format, the fixed-page file most tenders are issued in.
 - **RFI.** Request for information: a question from the builder about the drawings or specifications.
+- **RICS.** The Royal Institution of Chartered Surveyors, whose professional standard on the responsible use of AI in surveying became mandatory in March 2026.

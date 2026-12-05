@@ -9,7 +9,7 @@ summary: >
   21 percent line by line (the state's engineer's estimate: 29 percent) and came within about 10 percent
   on whole contracts. Nobody outside the project has rerun these figures, and the check on newer
   contracts has not been run.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [researchers, estimators, buyers, AI vendors, insurers]
 questions:
   - How accurate is an AI estimator on highway bids?
@@ -25,7 +25,7 @@ related:
   - {id: bp-ai-strengths, relation: see-also}
   - {id: bp-cases, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 16, 'A second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement (book in draft), chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
   - {title: "Texas Department of Transportation, public bid tabulations"}
 book: [07-building-an-estimator-in-public.md]
 terms: [Estimator (the project's), Engineer's estimate, Second opinion]
@@ -41,7 +41,8 @@ terms: [Estimator (the project's), Engineer's estimate, Second opinion]
 - **Data:** Texas Department of Transportation bid tabulations: about a million line prices over two years, every bidder's price for every line of every highway contract, alongside the state engineers' own estimate.
 - **Early numbers (project's own checks, October 2026):** learned on contracts let before May 2026; checked on contracts let from May 2026. Line by line, a median miss of 21 percent against the average of the three lowest bids, versus 29 percent for the engineer's estimate. Whole contracts: typically within plus or minus 10 percent, level with the engineer's estimate.
 - **For scale:** on the same lines, the three lowest bidders disagreed with each other by a median of 50 percent.
-- **Aim:** 2 to 3 percent, about the margin a contractor works to. Until then its price is a [second opinion](bp-glossary.md#second-opinion), not a decision.
+- **Its lean has changed sides:** the October prototype leaned low by design: on whole contracts its total came in under the average of the three lowest bids on 64 percent of the checked contracts, against 41 percent for the engineer's estimate. The estimator rebuilt in late November leans high: its median estimate sits about 8 percent above the winning bid on Texas construction contracts of $5 million or more (about 10 percent on smaller ones), against about 15 percent for the engineer's estimate.
+- **Aim:** not to match the winning bid to within two or three percent, which no estimate can, because bidders pricing the same drawings differ by 5 to 8 percent. The aim is to pass the proposed [tool test](bp-tool-test.md). Until then its price is a [second opinion](bp-glossary.md#second-opinion), not a decision.
 
 ## How to read the numbers
 
@@ -54,6 +55,12 @@ Three data sets, in plain words:
 | Learn | Texas lettings before May 2026 | The estimator learns prices from them (researchers: training data) |
 | Check while building | Texas lettings from May 2026 | Each version is checked, improved and checked again (validation data) |
 | Final check, not yet run | Newer bid results, left alone | The only figures fit to quote as accuracy (test data) |
+
+## Which way it leans
+
+The prototype started from a floor: the bottom of the market, not its middle. Part of its low lean had a plainer cause. Prices rose during the months it was checked on, and its price history stopped in April 2026. More than a quarter under the three lowest bids happened on 11 percent of the checked contracts, against 6 percent for the engineer's estimate.
+
+The rebuilt estimator leans high, about 8 percent above the winning bid at the median. That is the safer side for a check, because a reference that sits low makes a dangerously low bid look normal, but it is the wrong place to bid from. Trimming the lean does not fix it: the misses are wide (a spread of about 15 percent), and one bid in five already lands more than 10 percent below the winner, so moving the middle down pushes those further into a loss. Later versions will have to narrow the spread and say plainly where they sit.
 
 ## Why the estimator came before the evaluator
 

@@ -1,8 +1,8 @@
-# Appendix F. AI Insurance - Overview
+# Appendix H. AI insurance: an overview
 
 *Can an AI product be insured? A short guide*
 
-A short guide for readers who have never looked at insurance from the insurer's side. It applies to any AI product that makes decisions with money riding on them: pricing a job, approving a loan, reading a scan, answering a customer. The two figures come from a simple illustrative model, not from any real product. Dollar figures are US dollars. [Appendix G, the full primer](app-g-ai-insurance-full-primer.md), works the same ideas through one example from start to finish: an AI estimator pricing an $8 million construction bid.
+A short guide for readers who have never looked at insurance from the insurer's side. It applies to any AI product that makes decisions with money riding on them: pricing a job, approving a loan, reading a scan, answering a customer. The two figures come from a simple illustrative model, not from any real product. Dollar figures are US dollars. [Appendix I, the full primer](app-i-ai-insurance-full-primer.md), works the same ideas through one example from start to finish: an AI estimator pricing an $8 million construction bid.
 
 **The short answer.** An AI product's mistakes can be insured when four things hold. Its error has been measured on a fair test. The policy pays on numbers that neither side can move. The customer keeps the first part of any loss. And the insurer can survive the day the AI is wrong for every customer at once. Insurers already sell policies of this kind for some AI products, and the market is less than two years old.
 

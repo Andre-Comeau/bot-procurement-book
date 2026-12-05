@@ -6,7 +6,7 @@ status: draft
 summary: >
   The terms used across the Bot Procurement modules, each with one meaning. Where a module uses one of
   these terms, it means what this glossary says. Bot Procurement itself is a proposal; its test has not been run.
-updated: 2026-11-19
+updated: 2026-11-28
 audience: [everyone]
 questions:
   - What does a term used in Bot Procurement mean?
@@ -32,7 +32,7 @@ book: [app-c-glossary.md]
 Each heading carries an anchor, so a term can be cited as `bp-glossary.md#<anchor>`. Where a term names something the project proposes, the definition says "proposal" in the same sentence.
 
 ### Bot Procurement {#bot-procurement}
-A proposal, made in 2026 by a public project, for how a bot that prices or checks a construction bid could be relied on: documents written for machines to read, a published reference bot to read them, and a record of each reading someone relied on. It is also the name of the book that argues for it. Bot Procurement is a proposal; its test has not been run.
+A proposal, made in 2026 by a public project, for how a bot that prices or checks a construction bid could be relied on, through three standards: documents written for machines to read (the template), a public test of the bot (the tool test), and a sign-off by the person who relies on its reading. It is also the name of the book that argues for it. Bot Procurement is a proposal; its test has not been run.
 
 Not to be confused with procurement of bots (buying AI software); the proposal is about bots used inside procurement.
 
@@ -57,7 +57,7 @@ The test a public buyer applies to a price it cannot get from competition, such 
 The price a buyer's own engineers put on the work before the tender, used to judge the bids.
 
 ### Estimator (the project's) {#estimator}
-A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. It is in development. Its early versions were checked on public Texas highway bids (see BP-CLAIM-005).
+A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. It is in development. Its early versions were checked on public Texas highway bids, The prototype leaned low by design; the version rebuilt in November 2026 leans high, about 8 percent above the winning bid.
 
 ### Fair and Reasonable Evaluator {#evaluator}
 A checking bot the project plans to build on the estimator, which will price each line of a change, compare it with what the market has paid, flag lines that are unusually high or low, and draft the fair-and-reasonable memo for a named person to decide and sign.
@@ -66,7 +66,7 @@ A checking bot the project plans to build on the estimator, which will price eac
 What a pricing bot's number is until its error is small enough and well enough known to stand on its own: a check beside the engineer's estimate and the reviewer's judgment, not a replacement for them.
 
 ### Keyholder {#keyholder}
-The named person who reviews a bot's draft, adjusts the flagged lines, decides and signs, with a reason. A flag is sent to a keyholder; a bot does not sign.
+The named person who reviews a bot's draft, adjusts the flagged lines, decides and signs, with a reason. A flag is sent to a keyholder; a bot does not sign. The book treats the signature as today's step: the long-term goal is a bot that can bid on its own, with the keyholder free to sign but not obliged to check every line.
 
 ### Flag {#flag}
 A written note from a bot that a price, an item or a document needs a person's decision, sent to someone whose job it is to act on it. The book's rule of thumb: a flag without an owner is a flag nobody reads.
@@ -87,9 +87,15 @@ The proposed form of a tender written for machines: plain text, Markdown for the
 In the book: Template (tender template).
 
 ### Record {#record}
-The entry kept for each bot reading someone relies on: which documents were read (by fingerprint), which bot and version, with what settings, what it found, when, and who chose to rely on it. It is what lets a dispute be settled after a loss. A proposal.
+The entry kept for each bot reading someone relies on: which documents were read (by fingerprint), which bot and version, with what settings, what it found, when, and who chose to rely on it. It is what lets a dispute be settled after a loss. A proposal; it is a clause in the tool test and the sign-off rather than a standard of its own.
 
 In the book: Record (run record).
+
+### Tool test {#tool-test}
+The second of Bot Procurement's three standards: a public set of tenders a pricing bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance around it. A proposal; it has not been run, and its tolerance waits for evidence from the project's estimator.
+
+### Sign-off {#sign-off}
+The third of Bot Procurement's three standards: before relying on a bot's reading of a tender, a named person confirms that the bot passed the tool test for that kind of work, that it read the version of the documents that governs, and that someone able to overrule it looked at what it found, then puts their name to the reading. A proposal.
 
 ### PDF zombie (the zombie garden) {#pdf-zombie}
 The book's image for tender documents issued as PDFs: dead as a technology, still walking as a protocol, because the PDF inherited the stamped paper set's place in law. It is safe (nothing changes) and has no liveness (nothing can grow). The garden is the set of practices built to live with them.
@@ -104,7 +110,7 @@ A proposed buyer-side bot that collects bidders' questions during a tender, whet
 The book's base case for who carries the risk of relying on a reference bot: the buyer stands behind the reference price itself, under a rule fixed before the bids open, with third-party insurance for the smaller buyers and bidders it would not cover. A proposal.
 
 ### Margin insurance {#margin-insurance}
-A proposed insurance product for bidders who rely on an estimating bot: it pays when the bot's bids keep falling short of a target margin across many tenders, measured against costs the bidder declared on bid day, not when one job loses money. No insurer offers it.
+A proposed insurance product for bidders who rely on an estimating bot: it pays when the bot's bids keep falling short of a target margin across many tenders, measured against costs the bidder declared on bid day, not when one job loses money. In full, margin insurance for construction bids; it is modelled on the US crop program Margin Protection. No insurer offers it.
 
 ### Patent and latent errors {#patent-latent}
 Errors in tender documents that a careful bidder should see (patent) and those it could not reasonably find (latent). Tender law treats them differently, and a reference bot would sharpen the line between them.
@@ -126,7 +132,7 @@ Time, money and cushion kept between the parts of a system so that nobody has to
 The four ways software handles a flood of requests, used in the book for a flood of AI-written bids: a cap limits how many anyone may send (construction's shortlist), a key decides who may send (prequalification), a fee makes each sender pay (the bid bond and the cost of bidding), and a published check tests every request against rules everyone can read. Bot Procurement builds on the published check.
 
 ### Thicket {#thicket}
-The crowd of new bids that springs up once preparing a bid becomes nearly free, as a thicket fills the clearing where an old oak fell. The oak is the old cost of bidding, which kept the stack of bids small enough for a committee to read.
+The crowd of new bids that springs up once preparing a bid becomes nearly free, as a thicket fills the gap where an old oak's heaviest limb was cut. The limb is the old cost of bidding, which kept the stack of bids small enough for a committee to read.
 
 ### Stipend {#stipend}
 A payment from the buyer to losing bidders on a large job, to cover part of what their bids cost to prepare. United States design-build rules allow it.

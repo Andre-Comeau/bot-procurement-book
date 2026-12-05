@@ -1,8 +1,8 @@
-# Appendix G. AI Insurance - Full Primer
+# Appendix I. AI insurance: the full primer
 
 *How insurance works, and how it could cover an AI product*
 
-This appendix goes with [Appendix F, the overview](app-f-ai-insurance-overview.md), which gives the same ideas in two pages without the worked example, and with chapters 3 and 13, [the insurable event](06e-the-underwriters-chapter.md) and [the insurers](06f-the-insurers.md). It is a standalone primer and can be read on its own.
+This appendix goes with [Appendix H, the overview](app-h-ai-insurance-overview.md), which gives the same ideas in two pages without the worked example, and with chapters 3 and 13, [the insurable event](06e-the-underwriters-chapter.md) and [the insurers](06f-the-insurers.md). It is a standalone primer and can be read on its own.
 
 An illustrated primer. The worked example is an AI estimator that prices construction bids. Draft v0.7, 29 November 2026.
 

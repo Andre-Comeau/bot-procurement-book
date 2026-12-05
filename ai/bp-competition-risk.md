@@ -21,7 +21,7 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
-  - {title: "Bot Procurement (book in draft), chapter 8, 'The bidders: racing for the light'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02c-the-bidders/"}
+  - {title: "Bot Procurement (book in draft), chapter 8, 'The bidders: what a check and cover change'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02c-the-bidders/"}
 book: [02b-the-buyers.md, 02c-the-bidders.md, 06e-the-underwriters-chapter.md]
 terms: [Reference bot]
 allow_words: [tested]
@@ -49,6 +49,8 @@ From the project's working draft (not public): no release of any output to bidde
 ## Aside: never say winning bids fell
 
 The Oklahoma result is easy to overstate. Average bids fell and tightened; the winning bid did not move significantly. A later experiment (Oo, 2017) found lower, tighter bids but no clearly lower winning bid. The honest reading is that public information disciplines the field without obviously changing the price the buyer pays.
+
+{{cite: competition-oklahoma-disclosure}}
 
 ## Aside: the smaller ambitious firm
 

@@ -8,7 +8,7 @@ summary: >
   stands behind the reference price itself, under a payment rule fixed and fingerprinted before bids
   open, with third-party insurance for the smaller buyers and bidders it would not cover. Over enough
   tenders, cheaper bids should outweigh the occasional payout.
-updated: 2026-11-19
+updated: 2026-11-29
 audience: [buyers, insurers, lawyers, bidders]
 questions:
   - Who should pay when a reference bot's price is wrong?
@@ -24,7 +24,7 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-competition-risk, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 3, 'The insurable event'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
+  - {title: "Bot Procurement (book in draft), chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
   - {title: "US Federal Acquisition Regulation 52.211-18, Variation in Estimated Quantity", url: "https://www.acquisition.gov/far/52.211-18"}
 book: [06e-the-underwriters-chapter.md]
 terms: [Buyer as its own insurer, Reference bot]
@@ -44,6 +44,8 @@ terms: [Buyer as its own insurer, Reference bot]
 ## Why the buyer
 
 The buyer already controls its cost through the reverse auction and already carries estimate risk on unit-price jobs: when a real quantity departs far from the tendered one, the price is reset (the US federal clause FAR 52.211-18 uses a 15 percent band; many highway agencies use about 25). That reset is negotiated from the costs of the overrun, which is where claims live, so it is a warning about how not to settle, not a model. The bidder has no matching control: it shifts risk down to subcontractors and keeps the upside when costs come in low.
+
+{{cite: buyer-quantity-reset}}
 
 ## The rule, fixed before opening
 
