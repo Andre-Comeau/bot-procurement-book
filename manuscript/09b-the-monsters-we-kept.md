@@ -62,7 +62,7 @@ The monstrous trait is the empty wallet. A judgment against a person who owns no
 
 Then there is the builder of the bot. Nobody builds a bot that keeps none of its takings, unless it is a public service. Good Samaritan laws will not shelter that service, since they cover first aid in an emergency, not advice on a tender.
 
-What would open the cage: a bot with assets, an insurer and an address where a claim can be served. That is a company with a bot inside it and a bonding company behind it. Personhood changes who gets sued. It does not change what has to be proved, and the yardstick for a wrong price is still the standard.
+What would open the cage: a bot with assets, an insurer and an address where a claim can be served. That is a company with a bot inside it and a bonding company behind it. Personhood changes who gets sued. It does not change what has to be proved, and the benchmark for a wrong price is still the standard.
 
 ## The swarm that needs no standard
 

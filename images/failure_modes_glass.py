@@ -136,7 +136,7 @@ TOPY, BOTY = YM - GAP - BH, YM + GAP
 # (emblem fn, column x, row top?, corner name, character, remedy lines)
 PANES = [
     (serpent, LX, True, "Manipulation", "The Serpent",
-     ["Caught by a bond posted", "in advance, and by the", "courts' yardstick."]),
+     ["Caught by a bond posted", "in advance, and by the", "courts' test."]),
     (diamond, RX, True, "Miscommunication", "\u201cWho\u2019s on First?\u201d",
      ["Eased by a shared reference:", "the reading a judge", "measures against."]),
     (dragon, LX, False, "Malice", "The Dragon",

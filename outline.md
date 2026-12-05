@@ -76,4 +76,6 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **G. One page for each stakeholder.** The book's case, one page per reader.
 
-**H. AI insurance: a primer.** How insurance works, what crop insurance teaches, who insures AI today, and one example worked through, an AI estimator pricing an $8 million bid, from the test record to the premium.
+**H. Insuring an AI estimator: a worked example.** One AI estimator pricing an $8 million bid, from the test record to the premium, and where the design strains.
+
+**Companion. AI insurance: a primer.** The full illustrated primer: how insurance works, what crop insurance teaches, who insures AI today, and the worked example of Appendix H.

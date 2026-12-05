@@ -40,7 +40,7 @@ Not everyone wants this destination. Scalera, a Zürich firm that sells AI for s
 
 First, tender data is not structured enough for a machine to decide on. That is true, and it is truer in North America than in the German-speaking countries Scalera serves, where bills of quantities already travel as standard files. The goal depends on the documents standard. Until a tender meets it, a bot should not bid on it alone.
 
-Second, language models give fluent wrong answers, and people trust them too much. Scalera's guides cite Germany's federal IT security office, which advises that critical outputs be checked and finished by hand. The book does not rely on the bot being right. It measures how often the bot is wrong, in public, and pays for the misses through insurance. Over-trust is an argument against the half-way state, a person who nods through what the machine drafted, and that half-way state is what a tool with a mandatory human finish sells. The human check is not a safe net either: a study Scalera itself cites found that people inspecting spreadsheets caught only about 60 percent of the errors.
+Second, language models give fluent wrong answers, and people trust them too much. Scalera's guides cite Germany's federal IT security office, which advises that critical outputs be checked and finished by hand. The book does not rely on the bot being right. It measures how often the bot is wrong, in public, and pays for the misses through insurance. Over-trust is an argument against the half-way state, a person who nods through what the machine drafted, and that half-way state is what a tool with a mandatory human finish sells. The human check is not a safe net either: a study Scalera itself cites found that people inspecting spreadsheets caught only about 60% of the errors.
 
 Third, pricing stays with people and with the rules in the firm's own systems. But rules in a firm's system are already automated pricing: the person approves, and the rules decide. The Model in chapter 17 is the same thing made public and testable. The fair point is that the book still has to show how a firm's own cost records feed the bot, and chapter 3 begins that with the costs a bidder declares on bid day.
 
@@ -48,7 +48,7 @@ Fourth, a public client may ask a bidder to show how each unit rate was built, a
 
 On the rest, Scalera and the book agree. Tools should be judged on the buyer's own documents against thresholds written down first, and trust is built on low-risk tasks before the price. The difference is that Scalera stops before the price, and the book carries the same staging on to it.
 
-## Hammurabi for bots
+## Who pays when a bot fails
 
 The prologue opened in Babylon, where the builder answered with his life. It is tempting to bring the rule back for bots. Let the bot that causes harm be switched off, and on a branded bot let the sentence fall on the brand: its code, its files and its weights.
 

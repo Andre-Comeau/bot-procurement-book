@@ -19,9 +19,9 @@ ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "manuscript", ROOT / "_site_src"
 SLUG = "bot-procurement"  # the book's path on books.andrecomeau.xyz
 # Shown in link previews (Discord and the like) for pages without prose of their own.
-DESCRIPTION = ("A free, open guide to AI that prices and checks construction bids, tenders and change "
-               "orders in public procurement: how accurate it is, who can rely on it, and a proposed open "
-               "test of how far its prices miss.")
+DESCRIPTION = ("A free, open book on AI that prices construction bids: a public test of how far a bot's "
+               "prices miss, margin insurance for construction bids, and what bidders, buyers, lawyers and "
+               "insurers need before relying on one.")
 
 # Link previews for chapters that have been worked on: their own figure (a card
 # made by images/social_card.py) and their opening line as the description, in the
@@ -53,8 +53,10 @@ DESCRIPTIONS = {
                          "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
     "app-d-bibliography.md": "Bibliography of Bot Procurement: every work the book draws on, on construction tendering, "
                              "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
-    "app-h-ai-insurance-primer.md": "How insurance works and how it could cover an AI product: a primer for "
-                                    "builders of AI construction estimating tools and the bidders who use them.",
+    "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator: one $8 million construction bid, "
+                                    "the trigger, the dials, the price and whether the cover is worth buying.",
+    "companion-ai-insurance-primer.md": "How insurance works and how it could cover an AI product: a primer for "
+                                        "builders of AI construction estimating tools and the bidders who use them.",
 }
 
 # Chapters that go on the public site. Add a file here when it is ready to read.
@@ -75,7 +77,7 @@ DRAFTED = {
     "04-two-centuries-of-one-loop.md", "10-the-meta-goal.md",
     "app-a-the-cards.md", "app-b-reading-list.md", "app-c-glossary.md",
     "app-f-who-to-talk-to-first.md", "app-g-one-pagers.md",
-    "app-h-ai-insurance-primer.md",
+    "app-h-ai-insurance-primer.md", "companion-ai-insurance-primer.md",
 }
 
 # The labels, in plain words, and the line at the top of each working-copy page.
@@ -135,7 +137,9 @@ PARTS = [
         ("app-e-pilot-term-sheet.md", "E. A draft term sheet for a pilot policy"),
         ("app-f-who-to-talk-to-first.md", "F. Who to talk to first"),
         ("app-g-one-pagers.md", "G. One page for each stakeholder"),
-        ("app-h-ai-insurance-primer.md", "H. AI insurance: a primer")]),
+        ("app-h-ai-insurance-primer.md", "H. Insuring an AI estimator: a worked example")]),
+    ("Companion", [
+        ("companion-ai-insurance-primer.md", "AI insurance: a primer")]),
 ]
 
 HOME = """# Bot Procurement Book

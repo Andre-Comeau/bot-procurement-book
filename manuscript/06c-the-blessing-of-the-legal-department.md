@@ -68,7 +68,7 @@ That is most of what a blockchain offers, without the blockchain. The law agrees
 
 Which is the earlier point again, from the other side. The chain handles admissibility. Reliability needs a test.
 
-## The forger's workshop
+## How a record can be faked
 
 Here the open standard creates its own problem.
 
@@ -84,7 +84,7 @@ The last idea comes from an unexpected place. A generative adversarial network, 
 
 None of this has to be finished before version 1.0. All of it should be planned for now, because a standard that ignores forgery invites it.
 
-## A black box on the stand
+## A bot's reasoning in court
 
 The model at the centre of a mature standard bot will probably be a black box: a system whose reasoning cannot be read off its code. A glass box, where every step can be read, is the thing to aim for, and the project's estimator is being built to be one: each price it gives will show the past prices it came from and the corrections applied, beside the number. The models that come later may not be. The honest promise is translucence, not transparency: enough can be seen to test the box, if not to read it.
 

@@ -30,7 +30,7 @@ Two sets of figures, from two countries, point the same way.
 
 In Australia, between 2006 and 2025, the number of construction managers went from about 61,000 to about 131,000. Over the same years the number of trades workers went from about 345,000 to about 414,000. Managers more than doubled; trades grew by about a fifth. In 2006 there were about five and a half trades workers for every manager. By 2025 there were about three.
 
-In the United States, between 2005 and 2024, the trades went from 71 percent of the construction workforce to under 59 percent, while managers went from 10 to 17 percent.
+In the United States, between 2005 and 2024, the trades went from 71% of the construction workforce to under 59%, while managers went from 10 to 17%.
 
 More of the industry now manages and documents than builds. Why is not known. New design and project software, stricter codes and compliance rules, bigger firms, and perhaps job titles that changed name all play a part, and nobody has measured how much each does.
 

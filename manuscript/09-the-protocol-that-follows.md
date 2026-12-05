@@ -18,7 +18,7 @@ Dudley's answer was not a louder specification. A good one, he came to think, ne
 
 That is this project's story, more than a century early. A buyer measured what it was being sold, published the result, met the sellers' resistance, and then built a place where both sides write the test. Rails came first. The project would like prices to follow.
 
-David Lang came to standards the way Dudley did, by needing one. His open-source underwater robot, OpenROV, taught its team that the bottleneck in ocean technology was the connector, not the robot. His essay for the Summer of Protocols, the programme that became the Protocol Institute, "Standards Make the World", is the history he went looking for.
+David Lang came to standards the way Dudley did, by needing one. His open-source underwater robot, OpenROV, taught its team that the bottleneck in ocean technology was the connector, not the robot. His essay for the Summer of Protocols, the program that became the Protocol Institute, "Standards Make the World", is the history he went looking for.
 
 A standard that makes the world, rather than ruling it, had to be made first, by somebody. Lang's answer to who that somebody is: standards "are made and remade by (usually small) groups of people", and "standards-making is something that anyone can engage in, even though almost no one thinks to do it."
 
@@ -77,7 +77,7 @@ None of the three needs a new institution. Each can ride on an existing standard
 
 The international standard for managing building information, ISO 19650, already has a place for both the template and the record. Under its second part, the client's information requirements form part of the tender documents, and the UK guidance asks that they be written so that both people and technology can read them. A bot-readable tender is an information requirement for the bid itself. The standard's common data environment moves each file through four states, from work in progress to shared, published and archived, with a status, a revision and an approval at each step. The bid as sent is a published file, and the record a court or insurer reads later is the archived one. The Gemini Principles, the values Britain set out in 2018 for connecting its digital twins, ask that quality be "transparent, defined and measured", the same idea the published miss rate applies to prices. They also say that issues of liability and risk must be addressed, and stop there. That is the gap this book is written for.
 
-**Where the test goes.** AACE's estimate classes say how accurate an estimate can be expected to be at each stage of design; a conformance class beside them would measure a bot against the bids it is meant to check. No estimate can match the winning bid to within two or three percent, because on a typical highway job the two lowest bids for the same drawings differ by about 5 to 8 percent (chapter 8).
+**Where the test goes.** AACE's estimate classes say how accurate an estimate can be expected to be at each stage of design; a conformance class beside them would measure a bot against the bids it is meant to check. No estimate can match the winning bid to within two or three percent, because on a typical highway job the two lowest bids for the same drawings differ by about 5 to 8% (chapter 8).
 
 So the class measures the Model's four prices: an owner-operator floor, with every item at its lowest cost and no payroll costs, coordination, overhead or profit, and three bands for small, middling and large firms, each adding the costs such a firm carries. A winning bid should sit above the band for a firm its size by about that firm's profit, a few percent, and the test reports the share of contracts that do. The estimator built on the Model may need wider bands until it can read enough of each job's drawings and specifications to see what sets that job apart. The bands are a rough proxy, since the gap mixes margin with bidders reading the job differently, but they are what both sides care about: where the work stops paying the bidder, and how much of the bid is more than the work. A winning bid below the floor gets a close look, but it counts against the Model first: unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong, and the contract becomes a lesson for the next version. A true cost check waits for records from finished jobs.
 
@@ -115,7 +115,7 @@ The way out of the stadium is the move Lang describes, into a consortium or stan
 
 It is also a reason not to build the castle alone. The neighbouring bodies on the map already meet, and joining them may be faster than founding a new one, and three standards can go to three different neighbours. This book goes alone only because a problem has to be described before it can be shared. Owners can help before then, as Kelly Roegies's guide to open protocols suggests, by rewarding suppliers who contribute upstream.
 
-## The campaign for World 2
+## From version 1.0 to 3.0
 
 The versions in chapter 16 now line up with the three standards.
 
