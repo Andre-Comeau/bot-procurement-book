@@ -21,7 +21,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What the standard gives you.** A published check that sets a reasonable baseline for every bid, with a measured miss rate, so the person who signs the award signs a rule applied, not a judgment made. A second opinion on every change order after award. Tenders written as data, so every bidder's bot reads the same thing.
 
-**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's memory the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder. The base case of the plan asks one thing more: publish a reference price for the job and stand behind it, carrying the loss if the number was wrong (chapters 3 and 7).
+**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's record the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder. The base case of the plan asks one thing more: publish a reference price for the job and stand behind it, carrying the loss if the number was wrong (chapters 3 and 7).
 
 **First step.** Pilot one tender with the template beside the PDF, with every reading signed.
 

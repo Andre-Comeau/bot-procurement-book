@@ -108,7 +108,7 @@ parties = [
                "Time back: funds freed sooner", "Capacity on jobs too big for one head"],
          gives=["A published range, a measured miss", "No cap, no key, no fee at the door",
                 "Claims checked against evidence", "A shorter tender, an earlier award", "Who is liable when a bot is wrong"],
-         catch=["Two answers to one bid invite a claim;", "their records become the market's memory."]),
+         catch=["Two answers to one bid invite a claim;", "their records become the market's shared record."]),
     dict(name="The bidders", sub="racing for the light", tint=C["sec_t"], dark=D["sec"], icon=icon_bidders,
          q="Their question: what will it cost us, and what will it take to win?",
          need=["A check before the bid goes in", "Trust in bids a manager did not build", "Fewer wasted bids: five in six lose",
