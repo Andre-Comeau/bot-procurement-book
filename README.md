@@ -19,7 +19,8 @@ The book began in public during the Protocol Institute's [PiBoWriMo 2026](https:
 - **Part IV, what each party gains:** buyers, bidders, trades, designers and consultants, software vendors, legal departments, insurers.
 - **Part V, how we get there:** how AI fails and a remedy for each; what AI gets right; the estimator and the evaluator; three standards and how they could stick.
 - **Parts VI and VII:** two centuries of tendering, and where this ends up.
-- **Appendices:** Procurement Machines cards, a reading list, a glossary, a bibliography, a draft term sheet for a pilot policy, and who to talk to first.
+- **Appendices:** Procurement Machines cards, a reading list, a glossary, a bibliography, a draft term sheet for a pilot policy, who to talk to first, one page for each stakeholder, and a worked example of insuring an AI estimator.
+- **Companion:** a primer on insuring any AI product, published beside the book.
 
 ## Layout
 
@@ -28,7 +29,7 @@ The book began in public during the Protocol Institute's [PiBoWriMo 2026](https:
   - `00b-prologue.md` is the author's status write-up for the Institute, placed as the prologue.
 - `outline.md`: a map of the book in reading order, one paragraph per chapter.
 - `ai/`: the AI-first edition, written for AI assistants and search engines: one short Markdown module per question, with its sources beside each claim. `ai/README.md` explains the format, and `ai/sources.yaml` holds the sources and the passages quoted from them.
-- `tools/`: `build_ai.py` checks the modules and writes their index, FAQ and sources page; `ai_sync.py` reports which modules to revisit after the book has changed.
+- `tools/`: `build_ai.py` checks the modules and writes their index, FAQ and sources page; `ai_sync.py` reports which modules to revisit after the book has changed; `release_check.py` runs the checks before a release; `build_book.py` builds the whole book as one Markdown file, plain text, EPUB and PDF.
 - `images/`: figures for the book, the site and the listing.
 - `TONE.md`: working notes on the book's voice, with before-and-after examples.
 - `CLAUDE.md`: house rules for the AI assistant that helps with drafting.
@@ -46,9 +47,13 @@ Each module names the chapters it draws on (`book:` in its front matter). After 
 
 The site build (`python build_site.py`, then `mkdocs build -f _site_src/mkdocs.yml`) runs the same check and publishes the modules under `/ai/`.
 
-## Formats
+## Formats and releases
 
-One Markdown source builds the website, and will build the print edition and the EPUB.
+One Markdown source builds the website and the whole-book files.
+
+- `python tools/release_check.py` builds the site and checks links, the sitemap, the insurance numbers, and that no private material has crept in. It runs on every pull request.
+- `python tools/build_book.py --version v1.0` writes `dist/bot-procurement-v1.0.md`, `.txt`, `.epub` and `.pdf`. The EPUB needs pandoc; the PDF also needs Playwright.
+- Pushing a tag such as `v1.0` runs both, checks the EPUB with epubcheck, and drafts a GitHub release with the files attached and `RELEASE_NOTES.md` as its text.
 
 ## Licence
 

@@ -1,0 +1,141 @@
+"""One command before a release, or on every pull request.
+
+    python tools/release_check.py            # build + all checks below
+    python tools/release_check.py --no-build # checks only, on an existing _site/
+
+Checks, each printed as OK or FAIL:
+  1. build      build_site.py and mkdocs build run without a warning
+  2. links      every relative link and image in the manuscript resolves
+  3. keep-out   no private material: hidden notes, local paths, an email address,
+                dated working remarks, or names kept out of the public repo
+  4. sitemap    the sitemap lists the home page and every chapter page
+  5. numbers    the AI edition and the site carry the book's one set of insurance
+                numbers, and none of the retired ones
+Exits non-zero if any check fails.
+"""
+import os, pathlib, re, subprocess, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+MS = ROOT / "manuscript"
+SITE = ROOT / "_site" / "bot-procurement"
+fails = []
+
+
+def report(name, problems):
+    if problems:
+        fails.append(name)
+        print(f"FAIL {name}")
+        for p in problems[:40]:
+            print("     -", p)
+        if len(problems) > 40:
+            print(f"     ... and {len(problems) - 40} more")
+    else:
+        print(f"OK   {name}")
+
+
+def check_build():
+    env = dict(os.environ, NO_MKDOCS_2_WARNING="1")
+    a = subprocess.run([sys.executable, "build_site.py"], cwd=ROOT, capture_output=True, text=True, env=env)
+    problems = [] if a.returncode == 0 else [a.stderr.strip()[-500:]]
+    problems += [l for l in a.stdout.splitlines() if "warning" in l.lower() and " 0 warnings" not in l]
+    b = subprocess.run(["mkdocs", "build", "-f", "_site_src/mkdocs.yml"], cwd=ROOT, capture_output=True, text=True, env=env)
+    if b.returncode:
+        problems.append(b.stderr.strip()[-500:])
+    problems += [l for l in b.stderr.splitlines() if l.startswith("WARNING")]
+    report("build", problems)
+
+
+def check_links():
+    problems = []
+    for f in sorted(MS.glob("*.md")):
+        for m in re.finditer(r"\]\(([^)\s]+?)(?:#[^)]*)?\)", f.read_text(encoding="utf-8")):
+            target = m.group(1)
+            if re.match(r"[a-z]+:", target) or target.startswith("#"):
+                continue
+            if not (f.parent / target).resolve().exists():
+                problems.append(f"{f.name}: {target}")
+    report("links", problems)
+
+
+KEEP_OUT = [
+    (r"<!--", "hidden note"),
+    (r"(?<![\w\\])[A-Za-z]:\\\\?[A-Za-z]", "Windows path"),
+    (r"(?<![\w/.])(/mnt/|/home/\w|/Users/\w|/tmp/\w)", "local path"),
+    (r"[\w.+-]+@(?!anthropic\.com)[\w-]+\.(com|ca|org|net|xyz)\b", "email address"),
+    (r"(?i)hex[_ ]?ai|hex map", "private folder or figure name"),
+    (r"(?i)bot[- ]council|transcripts?\\", "council records"),
+    (r"(?i)\bREVIEW\.local\b|\bchat log\b|\bproject thread\b", "working notes"),
+    (r"(?i)\bAndre (said|asked|wrote|wants|told|thinks)\b", "dated or personal remark"),
+    (r"(?i)^## Source passages", "source passages"),
+]
+PUBLIC = ["manuscript", "ai", "images", "tools", "theme", "README.md", "build_site.py", "outline.md"]
+SKIP = {"release_check.py"}
+
+
+def check_keep_out():
+    problems = []
+    for p in PUBLIC:
+        base = ROOT / p
+        files = [base] if base.is_file() else [x for x in base.rglob("*") if x.is_file()]
+        for f in files:
+            if f.name in SKIP or f.suffix.lower() not in {".md", ".py", ".js", ".json", ".jsonl", ".txt", ".yaml", ".yml", ".html", ".css", ".svg"}:
+                continue
+            text = f.read_text(encoding="utf-8", errors="ignore")
+            for pat, what in KEEP_OUT:
+                if f.suffix == ".py" and what == "hidden note":
+                    continue  # build_site.py strips hidden notes and names the pattern
+                for m in re.finditer(pat, text, flags=re.M):
+                    line = text.count("\n", 0, m.start()) + 1
+                    problems.append(f"{f.relative_to(ROOT)}:{line} {what}: {text[m.start():m.start()+50]!r}")
+    report("keep-out", problems)
+
+
+def check_sitemap():
+    problems = []
+    sm = SITE / "sitemap.xml"
+    if not sm.exists():
+        report("sitemap", ["no sitemap.xml in _site/bot-procurement"])
+        return
+    xml = sm.read_text(encoding="utf-8")
+    sys.path.insert(0, str(ROOT))
+    import build_site
+    for part, items in build_site.PARTS:
+        for name, _ in items:
+            stem = name[:-3]
+            if stem not in xml:
+                problems.append(f"{stem} not in sitemap")
+    report("sitemap", problems)
+
+
+CURRENT = ["0.037%", "4.5%"]
+RETIRED = [r"0\.15%", r"\$12,000", r"\$8,800", r"0\.11%", r"\$12\.80", r"\$11\.24"]
+
+
+def check_numbers():
+    problems = []
+    texts = {}
+    for d in [ROOT / "ai", MS]:
+        for f in d.glob("*.md"):
+            if f.name.startswith("companion"):
+                continue
+            texts[f] = f.read_text(encoding="utf-8")
+    joined = "\n".join(texts.values())
+    for c in CURRENT:
+        if c not in joined:
+            problems.append(f"current figure {c} appears nowhere")
+    for f, t in texts.items():
+        for r in RETIRED:
+            for m in re.finditer(r, t):
+                problems.append(f"{f.relative_to(ROOT)}: retired figure {m.group(0)}")
+    report("numbers", problems)
+
+
+if __name__ == "__main__":
+    if "--no-build" not in sys.argv:
+        check_build()
+    check_links()
+    check_keep_out()
+    check_sitemap()
+    check_numbers()
+    print("\nAll checks passed." if not fails else f"\n{len(fails)} check(s) failed: {', '.join(fails)}")
+    sys.exit(1 if fails else 0)
