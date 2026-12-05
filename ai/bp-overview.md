@@ -63,7 +63,7 @@ A better estimating tool lowers the error. It does not settle who answers when t
 
 | Exists | Does not exist yet |
 |---|---|
-| The book, version 1.0 (December 2026), with the next edition drafted in public | A run of the test |
+| The book, version 0.9 (December 2026), a complete draft, with work continuing in public | A run of the test |
 | This AI-first edition | Adoption by any buyer or standards body |
 | An estimator, built and checked by the project itself on public Texas highway bids, still in development ([the estimator](bp-estimator.md)) | An insurer offering cover |
 | A working draft of the standard, in the form of an international standard (not yet public) | Any court ruling that uses the proposal |
