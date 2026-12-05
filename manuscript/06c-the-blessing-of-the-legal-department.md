@@ -28,7 +28,7 @@ This is good news for the keyholder, the named person who signs the number and g
 
 It is less good news for the idea that a bot's number could stand alone today. For this audience, it won't until a standard exists that a court already trusts. The signature is today's step, not the destination (chapter 19). The bot's job is to make the person's reasons better and faster, and to leave a trail that shows it.
 
-A bidder's counsel will read this chapter with other questions, and most of the answers are further on. Whether the bid binds, and what a proven slip changes, is under "Who is liable when the standard is wrong". Whether the firm has to report what its bot finds, and what its own record can then prove, is under "Who answers for the reading". What a vendor's terms leave the firm with is in chapter 11. What the law makes of a bid that nobody signed is under "When the bot bids on its own".
+A bidder's counsel will read this chapter with other questions, and most of the answers are further on. Whether the bid binds, and what a proven slip changes, is under "Who is liable when the standard is wrong". Whether the firm has to report what its bot finds, and what its own record can then prove, is under "Who answers for the reading". What a vendor's terms leave the firm with is in chapter 11. What the law makes of a bid that nobody signed is under "When the bot bids on its own". The decisions, statutes and rules behind this chapter are listed in Appendix D, each with the point it supports.
 
 ## Admissible is not the same as reliable
 

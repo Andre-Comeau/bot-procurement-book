@@ -72,7 +72,7 @@ DESCRIPTIONS = {
                            "makes possible, from sealed alternates to robots that program themselves, and what can go wrong.",
     "app-c-glossary.md": "Glossary of Bot Procurement: the terms used for AI that prices and checks construction "
                          "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
-    "app-d-bibliography.md": "Bibliography of Bot Procurement: every work the book draws on, on construction tendering, "
+    "app-d-bibliography.md": "Bibliography of Bot Procurement: the works the book draws on, on construction tendering, "
                              "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
     "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator: one $8 million construction bid, "
                                     "the trigger, the dials, the price and whether the cover is worth buying.",

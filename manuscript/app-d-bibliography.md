@@ -2,51 +2,73 @@
 
 AACE International. Recommended Practice 17R-97, *Cost Estimate Classification System*. (Estimate classes by stage of design; chapter 17.)
 
-Abbott, Bud, and Lou Costello. "Who's on First?" Comedy routine, performed from 1937; filmed in *The Naughty Nineties* (Universal, 1945). (Named, not quoted.)
+Abbott, Bud, and Lou Costello. "Who's on First?" Comedy routine, performed from 1937; filmed in *The Naughty Nineties* (Universal, 1945). (Named, not quoted; chapter 14.)
 
 Actuarial Standards Board. Actuarial Standard of Practice No. 56, *Modeling*. (Relying on a model someone else built; chapter 17.)
 
 Ahlfeldt, Gabriel M., and Jason Barr. "The Economics of Skyscrapers: A Synthesis." Discussion Paper 1704, Centre for Economic Performance, London School of Economics, 2020. https://cep.lse.ac.uk/pubs/download/dp1704.pdf. (The elevator as the cost of height; the opening of Part IV.)
 
-AM Best. *Best's Special Report: Infrastructure Projects Spur Growth and Help Fuel Profits for U.S. Surety Insurers.* 19 January 2026. Summary: https://www.businesswire.com/news/home/20260119512086/en/.
+AM Best. *Best's Special Report: Infrastructure Projects Spur Growth and Help Fuel Profits for U.S. Surety Insurers.* 19 January 2026. Summary: https://www.businesswire.com/news/home/20260119512086/en/. (Chapter 13.)
+
+American Institute of Architects. AIA Document A701-2018, *Instructions to Bidders*, section 3.2.1. (A bidder notifies the architect of the errors, inconsistencies or ambiguities it discovers; chapter 12.)
 
 Armilla AI. "Armilla Launches Affirmative AI Liability Insurance with Lloyd's Underwriter Chaucer." https://www.armilla.ai/resources/armilla-launches-affirmative-ai-liability-insurance-with-lloyds-underwriter-chaucer. (Chapter 13.)
 
-Arrow, Kenneth J. "Uncertainty and the Welfare Economics of Medical Care." *American Economic Review* 53, no. 5 (1963): 941–973.
+Arrow, Kenneth J. "Uncertainty and the Welfare Economics of Medical Care." *American Economic Review* 53, no. 5 (1963): 941–973. (Chapter 3.)
 
-Artificial Intelligence Underwriting Company. *AIUC-1*, a standard for AI agents; requirements E004 ("Assign accountability") and E015 ("Log AI system activity") in its evidence index, read 19 November 2026. https://standard.aiuc-1.com/. Terms of use, 15 July 2025, https://standard.aiuc-1.com/legal/terms.md.
+Artificial Intelligence Underwriting Company. *AIUC-1*, a standard for AI agents; requirements E004 ("Assign accountability") and E015 ("Log AI system activity") in its evidence index, read 19 November 2026. https://standard.aiuc-1.com/. Terms of use, 15 July 2025, https://standard.aiuc-1.com/legal/terms.md. (Chapter 13.)
 
-ASTM International. "The History of ASTM International." https://about.astm.org/ABOUT/history_book.html (page retired; archived copy: https://webarchive.library.unt.edu/web/20170125133247/https://www.astm.org/ABOUT/history_book.html).
+ASTM International. "The History of ASTM International." https://about.astm.org/ABOUT/history_book.html (page retired; archived copy: https://webarchive.library.unt.edu/web/20170125133247/https://www.astm.org/ABOUT/history_book.html). (Chapter 17.)
 
-Auditor General of Ontario. *Annual Report 2024*, chapter "Procurement and Delivery of Selected Infrastructure Projects". Toronto: Office of the Auditor General of Ontario, 2024. https://www.auditor.on.ca/en/content/annualreports/arreports/en24/pa_infrastructureON_en24.pdf.
+Auditor General of Ontario. *Annual Report 2024*, chapter "Procurement and Delivery of Selected Infrastructure Projects". Toronto: Office of the Auditor General of Ontario, 2024. https://www.auditor.on.ca/en/content/annualreports/arreports/en24/pa_infrastructureON_en24.pdf. (Chapter 1.)
+
+Bhat, Achintya S., Erik A. Poirier and Sheryl Staub-French. "Investigating the Potential of BIM to Address Project Delivery Issues." Canadian Society for Civil Engineering conference *Leadership in Sustainable Infrastructure*, Vancouver, 31 May to 3 June 2017. https://legacy.csce.ca/elf/apps/CONFERENCEVIEWER/conferences/2017/pdfs/CONSPEC/FinalPaper_190.pdf. (About 1,400 construction messages on one public building in Edmonton, sorted by cause; chapter 10.)
+
+Black, Jared. "Investigating the Cause of Requests for Information (RFIs) in Civil Construction Projects." Honours dissertation, Bachelor of Civil Engineering, University of Southern Queensland, 2017. https://sear.unisq.edu.au/40892/. (Where the questions asked during construction come from, on four building projects and on civil works; chapter 10.)
+
+Bolotnyy, Valentin, and Shoshana Vasserman. "Scaling Auctions as Insurance: A Case Study in Infrastructure Procurement." *Econometrica* 91, no. 4 (2023): 1205–1259. https://doi.org/10.3982/ECTA17673. (Unit prices against lump sums on Massachusetts bridge work; chapter 5.)
 
 Bolton, Alexandra, Mark Enzer, Jennifer Schooling, et al. *The Gemini Principles*. Cambridge: Centre for Digital Built Britain and Digital Framework Task Group, 2018. https://doi.org/10.17863/CAM.32260. Licence CC BY 3.0. (Quality "transparent, defined and measured"; liability named and left open; chapter 17.)
 
-Brooks, Frederick P., Jr. *The Mythical Man-Month: Essays on Software Engineering.* Reading, MA: Addison-Wesley, 1975. Chapter 3, "The Surgical Team".
+Bowman, Tom. "Changing Course to Get It Right: The Advisory Committee Reviews Its AI Evidence Rule." Center for Democracy & Technology, 6 August 2026. https://cdt.org/insights/changing-course-to-get-it-right-the-advisory-committee-reviews-its-ai-evidence-rule/. (The proposed federal rule of evidence 707, sent back for revision in May 2026; chapters 12 and 17.)
 
-buildingSMART International. *Information Delivery Specification (IDS)*, version 1.0. Final standard, 4 June 2024. https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/.
+Brooks, Frederick P., Jr. *The Mythical Man-Month: Essays on Software Engineering.* Reading, MA: Addison-Wesley, 1975. Chapter 3, "The Surgical Team". (Chapter 8.)
 
-California Department of Transportation (Caltrans). Bid summaries for state highway construction contracts, bid openings 1999 to 2009, as collected by the project.
+buildingSMART International. *Information Delivery Specification (IDS)*, version 1.0. Final standard, 4 June 2024. https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/. (Chapter 17.)
 
-Canadian Construction Documents Committee. *CCDC 23 – 2018: A Guide to Calling Bids and Awarding Construction Contracts.* Ottawa: CCDC, 2018.
+California Department of Transportation (Caltrans). Bid summaries for state highway construction contracts, bid openings 1999 to 2009, as collected by the project. (Chapter 3.)
 
-Capen, E. C., R. V. Clapp and W. M. Campbell. "Competitive Bidding in High-Risk Situations." *Journal of Petroleum Technology* 23, no. 6 (1971): 641–653.
+Calm Tech Institute. "Calm Technology Workshop Report: AXIS Gallery Tokyo." 2026. https://www.calmtech.institute/post/calm-technology-workshop-report-axis-gallery-tokyo. (Amber Case's banana peel, from her talk at the AXIS Gallery, Tokyo, on 4 March 2026; chapter 14.)
 
-Charan, Ram. *What the CEO Wants You to Know: How Your Company Really Works.* New York: Crown Business, 2001.
+Canada. *Canada Evidence Act*, R.S.C. 1985, c. C-5, section 31.2(1)(a). https://laws-lois.justice.gc.ca/eng/acts/C-5/section-31.2.html. (For an electronic document, proof of the integrity of the system that recorded or stored it; chapter 12.)
+
+Canada. *Canadian International Trade Tribunal Procurement Inquiry Regulations*, SOR/93-602, sections 6 and 7. https://laws-lois.justice.gc.ca/eng/regulations/sor-93-602/page-2.html. (Ten working days to complain, and five for the tribunal to decide whether the complaint goes ahead; chapter 12.)
+
+Canadian Construction Documents Committee. *CCDC 23 – 2018: A Guide to Calling Bids and Awarding Construction Contracts.* Ottawa: CCDC, 2018. (Chapter 17.)
+
+Canadian Free Trade Agreement. Chapter Five, "Government Procurement", Article 509, "Technical Specifications". https://www.cfta-alec.ca/cfta-agreement/chapter-five-government-procurement. (A buyer that names a brand must consider equivalents; chapter 12.)
+
+Capen, E. C., R. V. Clapp and W. M. Campbell. "Competitive Bidding in High-Risk Situations." *Journal of Petroleum Technology* 23, no. 6 (1971): 641–653. (Chapter 3 and Appendix H.)
+
+Charan, Ram. *What the CEO Wants You to Know: How Your Company Really Works.* New York: Crown Business, 2001. (Margin times velocity; chapter 4.)
 
 Clark, W. C., and J. L. Kingston. *The Skyscraper: A Study in the Economic Height of Modern Office Buildings.* New York: American Institute of Steel Construction, 1930. (Sixty-three storeys on the most expensive land; the opening of Part IV. Known through the Skyscraper Museum's exhibit text and Ahlfeldt and Barr.)
 
-Clarke, Neil. "A Concerning Trend." Blog post, 15 February 2023; Clarkesworld closed submissions on 20 February 2023. https://neil-clarke.com/a-concerning-trend/.
+Clarke, Neil. "A Concerning Trend." Blog post, 15 February 2023; Clarkesworld closed submissions on 20 February 2023. https://neil-clarke.com/a-concerning-trend/. (Chapter 1.)
 
-Clarkesworld Magazine. "Submission Guidelines." Web page, 2025. https://clarkesworldmagazine.com/submissions/.
+Clarkesworld Magazine. "Submission Guidelines." Web page, 2025. https://clarkesworldmagazine.com/submissions/. (Chapter 1.)
 
-Competition Bureau Canada. *Algorithmic Pricing and Competition: Discussion Paper.* June 2025. https://competition-bureau.canada.ca/en/node/963.
+Competition Bureau Canada. *Algorithmic Pricing and Competition: Discussion Paper.* June 2025. https://competition-bureau.canada.ca/en/node/963. (Pricing software that competitors share; chapter 8.)
 
-Congressional Research Service. *SBA Surety Bond Guarantee Program.* Report R42037, updated 18 July 2025. https://www.everycrsreport.com/reports/R42037.html.
+Congressional Research Service. *SBA Surety Bond Guarantee Program.* Report R42037, updated 18 July 2025. https://www.everycrsreport.com/reports/R42037.html. (Chapter 13.)
 
-Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they are evaluated. *Silicon Republic*, 26 May 2026. https://www.siliconrepublic.com/business/opinion-ai-transforming-how-tenders-are-written-but-not-how-theyre-evaluated.
+Constructing Excellence. "Bid Cost Survey Blog 1 – Bid Cost as % of Project Value." Blog post by Philip Collard, 28 January 2016, on a MarketingWorks survey of bids made in 2014. https://constructingexcellence.org.uk/4015-2/. (The cost of preparing a bid, about 0.57% of the project's value; chapter 5.)
 
-Dark Reading. "Google's DMARC Push Pays Off, but Email Security Challenges Remain." February 2025. https://www.darkreading.com/remote-workforce/google-dmarc-push-email-security-challenges.
+Construction Financial Management Association and Industry Insights. "CFMA's 2024 Construction Financial Benchmarker Executive Summary." https://beta.cfma.org/articles/cfma-s-2-24-construction-financial-benchmarker-executive-summary. (Contractors' net income before taxes, 6.3% of revenue in 2023 and 5.0% in 2022; chapter 8.)
+
+Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they are evaluated. *Silicon Republic*, 26 May 2026. https://www.siliconrepublic.com/business/opinion-ai-transforming-how-tenders-are-written-but-not-how-theyre-evaluated. (Chapters 1 and 8.)
+
+Dark Reading. "Google's DMARC Push Pays Off, but Email Security Challenges Remain." February 2025. https://www.darkreading.com/remote-workforce/google-dmarc-push-email-security-challenges. (Chapters 1 and 11.)
 
 De Silva, Dakshina G., Timothy Dunne, Anuruddha Kankanamge and Georgia Kosmopoulou. "The Impact of Public Information on Bidding in Highway Procurement Auctions." *European Economic Review* 52, no. 1 (2008): 150–181. (Oklahoma's release of its engineer's estimate before bidding; chapter 3. The figures were read in the authors' working paper of November 2005, not in the journal.)
 
@@ -54,49 +76,59 @@ Del Valle. "Bid Express Turns 20: A History." Infotech blog, 20 November 2019. h
 
 Design-Build Institute of America. "New FMI Report 2024." Blog post, 7 January 2025. https://dbia.org/blog/new-fmi-report-2024/. (Design-build forecast; chapter 18.)
 
-Deutsches Institut für Normung. DIN 476, *Papierformate* (paper formats). Berlin, 1922.
+Deutsches Institut für Normung. DIN 476, *Papierformate* (paper formats). Berlin, 1922. (Chapter 1.)
 
 Dionysius of Halicarnassus. *Roman Antiquities*, book 6, 17.2 and 94. Translated by Earnest Cary, Loeb Classical Library, 1940. https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dionysius_of_Halicarnassus/6A*.html. (The temple contracts of about 495 BCE; chapter 18 and Appendix A.)
 
-"Drunken Sailor" ("What Shall We Do with the Drunken Sailor?"). Traditional sea shanty, first printed in the nineteenth century.
+"Drunken Sailor" ("What Shall We Do with the Drunken Sailor?"). Traditional sea shanty, first printed in the nineteenth century. (Chapter 14.)
 
-Dwork, Cynthia, and Moni Naor. "Pricing via Processing or Combatting Junk Mail." In *Advances in Cryptology: CRYPTO '92*, 139–147. Lecture Notes in Computer Science 740. Berlin: Springer, 1993.
+Dwork, Cynthia, and Moni Naor. "Pricing via Processing or Combatting Junk Mail." In *Advances in Cryptology: CRYPTO '92*, 139–147. Lecture Notes in Computer Science 740. Berlin: Springer, 1993. (Chapter 1.)
 
-Dyer, Douglas, and John H. Kagel. "Bidding in Common Value Auctions: How the Commercial Construction Industry Corrects for the Winner's Curse." *Management Science* 42, no. 10 (1996): 1463–1475. https://doi.org/10.1287/mnsc.42.10.1463.
+Dyer, Douglas, and John H. Kagel. "Bidding in Common Value Auctions: How the Commercial Construction Industry Corrects for the Winner's Curse." *Management Science* 42, no. 10 (1996): 1463–1475. https://doi.org/10.1287/mnsc.42.10.1463. (Chapter 3.)
 
-Dyer, Douglas, John H. Kagel and Dan Levin. "A Comparison of Naive and Experienced Bidders in Common Value Offer Auctions: A Laboratory Analysis." *Economic Journal* 99, no. 394 (1989): 108–115.
+Dyer, Douglas, John H. Kagel and Dan Levin. "A Comparison of Naive and Experienced Bidders in Common Value Offer Auctions: A Laboratory Analysis." *Economic Journal* 99, no. 394 (1989): 108–115. (Chapter 3.)
 
-Eghbal, Nadia. *Working in Public: The Making and Maintenance of Open Source Software.* San Francisco: Stripe Press, 2020.
+Eghbal, Nadia. *Working in Public: The Making and Maintenance of Open Source Software.* San Francisco: Stripe Press, 2020. (Chapter 17.)
 
-Ehrlich, Isaac, and Gary S. Becker. "Market Insurance, Self-Insurance, and Self-Protection." *Journal of Political Economy* 80, no. 4 (1972): 623–648.
+Ehrlich, Isaac, and Gary S. Becker. "Market Insurance, Self-Insurance, and Self-Protection." *Journal of Political Economy* 80, no. 4 (1972): 623–648. (Chapter 3.)
+
+Ellis, Ralph, Jae-Ho Pyeon, Zohar Herbsman, Edward Minchin and Keith Molenaar. *Evaluation of Alternative Contracting Techniques on FDOT Construction Projects.* Final report to the Florida Department of Transportation, contract BDC51, July 2007. https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdc51-rpt.pdf. (Florida's lump-sum and unit-price contracts set against the department's estimates, tables 3-2 and 3-4; chapter 5.)
 
 European Commission, Directorate-General for Research and Innovation. Maija Breque, Lars De Nul and Athanasios Petridis. *Industry 5.0: Towards a Sustainable, Human-Centric and Resilient European Industry*. Luxembourg: Publications Office of the European Union, 2021. (Chapter 19.)
 
-European Commission. Proposal for a Regulation on public procurement and concessions (Public Procurement Act), COM(2026) 590, 9 September 2026.
+European Commission. Proposal for a Regulation on public procurement and concessions (Public Procurement Act), COM(2026) 590, 9 September 2026. (Chapter 7.)
 
-European Court of Auditors. *Public Procurement in the EU: Less Competition for Contracts Awarded for Works, Goods and Services in the 10 Years up to 2021.* Special Report 28/2023. Luxembourg, 2023.
+European Court of Auditors. *Public Procurement in the EU: Less Competition for Contracts Awarded for Works, Goods and Services in the 10 Years up to 2021.* Special Report 28/2023. Luxembourg, 2023. (Chapter 1.)
+
+European Parliament. Resolution of 16 February 2017 with recommendations to the Commission on Civil Law Rules on Robotics (2015/2103(INL)), paragraph 59(f). https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html. (A status of "electronic persons" for the most autonomous robots; chapter 6.)
+
+European Union. Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement and repealing Directive 2004/18/EC, Articles 22, 58 and 69. (Electronic tools that are generally available; the cap on the turnover a buyer may demand; a bid that appears abnormally low; chapters 5 and 7.)
 
 European Union. Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), Article 15, "Accuracy, robustness and cybersecurity." *Official Journal of the European Union*, 12 July 2024. https://eur-lex.europa.eu/eli/reg/2024/1689/oj. (Declared accuracy and its metrics; chapter 17.)
 
-Federal Highway Administration. *Alternative Contracting Method Performance in U.S. Highway Construction.* TechBrief FHWA-HRT-17-100. McLean, VA: FHWA, April 2018. https://www.fhwa.dot.gov/publications/research/infrastructure/17100/17100.pdf
+Federal Highway Administration. *Alternative Contracting Method Performance in U.S. Highway Construction.* TechBrief FHWA-HRT-17-100. McLean, VA: FHWA, April 2018. https://www.fhwa.dot.gov/publications/research/infrastructure/17100/17100.pdf. (Chapter 4.)
 
-Federal Highway Administration. *National Review of State Cost Estimation Practice.* Washington, DC: FHWA, February 2015. https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf.
+Federal Highway Administration. *National Review of State Cost Estimation Practice.* Washington, DC: FHWA, February 2015. https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf. (Chapter 3.)
+
+Federal Highway Administration. *Performance-Based Contractor Prequalification as an Alternative to Performance Bonds.* Publication FHWA-HRT-14-034, August 2014. Chapter 4, "Benefit-Cost Analysis of Performance Bonds". https://www.fhwa.dot.gov/publications/research/infrastructure/14034/005.cfm. (The gap between the lowest and the second-lowest bid, estimated there at 7%; chapters 8 and 17 and Appendix G.)
 
 Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology. https://m.flsenate.gov/Statutes/627.0628. (Private hurricane models accepted against published standards; chapter 17.)
 
-Freedberg, Sydney J., Jr. "The Myth of the $600 Hammer." *Government Executive*, 7 December 1998. https://www.govexec.com/federal-news/1998/12/the-myth-of-the-600-hammer/5271/.
+Freedberg, Sydney J., Jr. "The Myth of the $600 Hammer." *Government Executive*, 7 December 1998. https://www.govexec.com/federal-news/1998/12/the-myth-of-the-600-hammer/5271/. (Chapter 4.)
 
-Galbraith, J. R. *Achieving Integration through Information Systems.* Working paper 364-68. Cambridge, MA: MIT Sloan School of Management, December 1968.
+Galbraith, J. R. *Achieving Integration through Information Systems.* Working paper 364-68. Cambridge, MA: MIT Sloan School of Management, December 1968. (Chapter 1.)
 
-Galbraith, Jay R. "Organization Design: An Information Processing View." *Interfaces* 4, no. 3 (1974): 28–36.
+Galbraith, Jay R. "Organization Design: An Information Processing View." *Interfaces* 4, no. 3 (1974): 28–36. (Chapter 1.)
 
-Galdin, Anaïs, and Jesse Silbert. "Making Talk Cheap: Generative AI and Labor Market Signaling." arXiv:2511.08785, November 2025. https://arxiv.org/abs/2511.08785.
+Galdin, Anaïs, and Jesse Silbert. "Making Talk Cheap: Generative AI and Labor Market Signaling." arXiv:2511.08785, November 2025. https://arxiv.org/abs/2511.08785. (Chapter 1.)
 
-Graham, Paul. "A Plan for Spam." August 2002. https://www.paulgraham.com/spam.html.
+Graham, Paul. "A Plan for Spam." August 2002. https://www.paulgraham.com/spam.html. (Chapter 1.)
 
-Gransberg, Douglas D., and Marko Pala. *Open-Book Pricing Practices for Construction Manager/General Contractor and Progressive Design-Build Projects.* NCHRP Synthesis 653. Washington, DC: The National Academies Press, 2025. https://doi.org/10.17226/29084.
+Gransberg, Douglas D., and Marko Pala. *Open-Book Pricing Practices for Construction Manager/General Contractor and Progressive Design-Build Projects.* NCHRP Synthesis 653. Washington, DC: The National Academies Press, 2025. https://doi.org/10.17226/29084. (Chapter 4.)
 
-Hammurabi. *The Code of Hammurabi*, c. 1750 BCE. Translated by L. W. King, 1910.
+Guajardo, Leslie. "Bid-Hit Ratios Provide Valuable Road Map." *Engineering News-Record*, 1 January 2010. https://www.enr.com/articles/23952-bid-hit-ratios-provide-valuable-road-map. (General contractors on public works win about one bid in six to ten; chapters 1 and 8 and Appendix G.)
+
+Hammurabi. *The Code of Hammurabi*, c. 1750 BCE. Translated by L. W. King, 1910. (Prologue and chapter 18.)
 
 Herbosch, Maarten. "Liability for AI Agents." *North Carolina Journal of Law & Technology* 26, no. 3 (2025): 391. (Developer liability and insurance; pure economic loss; the informed user; chapter 12.)
 
@@ -104,163 +136,199 @@ Herbosch, Maarten. *Intelligent contracteren: Het precontractueel gebruik van sy
 
 Herbosch, Maarten. "Contracting with Artificial Intelligence: A Comparative Analysis of the Intent to Contract." *Rabels Zeitschrift für ausländisches und internationales Privatrecht* 87, no. 4 (2023): 672. (A manifestly undesirable declaration; chapter 12.)
 
-*The Holy Bible*, King James Version, 1611: Genesis 2 to 3, 6 to 9 and 11; Leviticus 13 to 14 and 19:27; Ecclesiastes 1:9; Revelation 12:7 to 9.
+*The Holy Bible*, King James Version, 1611: Genesis 2 to 3, 6 to 9 and 11; Leviticus 13 to 14 and 19:27; Ecclesiastes 1:9; Revelation 12:7 to 9. (Chapter 14.)
 
-Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the Procurement of Artificial Intelligence and Automated Decision Systems*. New York: IEEE, 2025.
+Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the Procurement of Artificial Intelligence and Automated Decision Systems*. New York: IEEE, 2025. (Chapters 11 and 17.)
 
-International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City: IAAO, 2013. https://www.iaao.org/.
+International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City: IAAO, 2013. https://www.iaao.org/. (Chapter 17.)
 
 International Organization for Standardization. ISO 19650-2:2018, *Organization and digitization of information about buildings and civil engineering works, including building information modelling (BIM): Information management using building information modelling: Part 2: Delivery phase of the assets*. Geneva: ISO, 2018. (Information requirements in the tender; chapter 17.)
 
-International Organization for Standardization. ISO 216, *Writing paper and certain classes of printed matter: Trimmed sizes: A and B series*. Geneva, 1975.
+International Organization for Standardization. ISO 216, *Writing paper and certain classes of printed matter: Trimmed sizes: A and B series*. Geneva, 1975. (Chapter 1.)
 
-International Organization for Standardization. ISO 10845-1:2020, *Construction procurement: Part 1: Processes, methods and procedures*. 2nd ed. Geneva, 2020. First edition 2010.
+International Organization for Standardization. ISO 10845-1:2020, *Construction procurement: Part 1: Processes, methods and procedures*. 2nd ed. Geneva, 2020. First edition 2010. (Chapters 11 and 17.)
 
-International Organization for Standardization. ISO 10845-3, *Construction procurement: Part 3: Standard conditions of tender*. Geneva.
+International Organization for Standardization. ISO 10845-3, *Construction procurement: Part 3: Standard conditions of tender*. Geneva. (Chapter 17.)
 
 International Organization for Standardization and International Electrotechnical Commission. ISO/IEC 42001:2023, *Information technology: Artificial intelligence: Management system*. Geneva: ISO, 2023. (Cited by clause number only; chapter 17.)
 
-Intuit QuickBooks and TSheets. Job-costing survey of 666 construction business owners and financial experts, 2019. Reported in "Survey: 1 in 3 Construction Companies Earning Less Than Expected", *For Construction Pros*, 3 May 2019. https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/news/21067180/intuit-quickbooks-survey-1-in-3-construction-companies-earning-less-than-expected.
+Intuit QuickBooks and TSheets. Job-costing survey of 666 construction business owners and financial experts, 2019. Reported in "Survey: 1 in 3 Construction Companies Earning Less Than Expected", *For Construction Pros*, 3 May 2019. https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/news/21067180/intuit-quickbooks-survey-1-in-3-construction-companies-earning-less-than-expected. (Chapter 3.)
 
-Kahneman, Daniel, Olivier Sibony, and Cass R. Sunstein. *Noise: A Flaw in Human Judgment.* New York: Little, Brown Spark, 2021.
+Jergler, Don. "Insurer Interest in AI Coverage Exclusions Growing as Risk Becomes Omnipresent." *Insurance Journal*, 17 August 2026. https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881424.htm. (Exclusions for generative AI in liability policies; chapter 12.)
 
-Kaplow, Louis. "Rules versus Standards: An Economic Analysis." *Duke Law Journal* 42, no. 3 (1992): 557–629. https://scholarship.law.duke.edu/dlj/vol42/iss3/2.
+Kahneman, Daniel, Olivier Sibony, and Cass R. Sunstein. *Noise: A Flaw in Human Judgment.* New York: Little, Brown Spark, 2021. (Chapter 1.)
 
-Kolt, Noam. "Governing AI Agents." *Notre Dame Law Review* 101 (2026): 335. Preprint, arXiv:2501.07913, 2025.
+Kaplow, Louis. "Rules versus Standards: An Economic Analysis." *Duke Law Journal* 42, no. 3 (1992): 557–629. https://scholarship.law.duke.edu/dlj/vol42/iss3/2. (Chapter 1.)
 
-Lamport, Leslie. "Proving the Correctness of Multiprocess Programs." *IEEE Transactions on Software Engineering* SE-3, no. 2 (1977): 125–143.
+Kolt, Noam. "Governing AI Agents." *Notre Dame Law Review* 101 (2026): 335. Preprint, arXiv:2501.07913, 2025. (Chapter 19 and Appendix B.)
 
-Lang, David. "Standards Make the World." Summer of Protocols, Ethereum Foundation, December 2023. https://summerofprotocols.com/standards-make-the-world-web (page retired; archived copy: https://web.archive.org/web/20251115202328/https://summerofprotocols.com/standards-make-the-world-web). Also in *The Protocol Reader*.
+Lamport, Leslie. "Proving the Correctness of Multiprocess Programs." *IEEE Transactions on Software Engineering* SE-3, no. 2 (1977): 125–143. (Safety and liveness; chapter 15.)
 
-Lang, David. Opening talk and roundtable on field building, with Timber Stinson-Schroff and Venkatesh Rao. Protocol Symposium 2026, 23 September 2026. https://www.youtube.com/watch?v=nx-3L5Apbgw.
+Lang, David. "Standards Make the World." Summer of Protocols, Ethereum Foundation, December 2023. https://summerofprotocols.com/standards-make-the-world-web (archived copy: https://web.archive.org/web/20251115202328/https://summerofprotocols.com/standards-make-the-world-web). Also in *The Protocol Reader*. (The words quoted are in its sections "Scope and Scale", "Disruptive Standards Making" and "How Standardization Efforts Fail"; chapter 17.)
 
-Laurie, Ben, and Richard Clayton. "'Proof-of-Work' Proves Not to Work." Workshop on the Economics of Information Security, Minneapolis, May 2004. https://www.cl.cam.ac.uk/~rnc1/proofwork.pdf.
+Lang, David. Opening talk and roundtable on field building, with Timber Stinson-Schroff and Venkatesh Rao. Protocol Symposium 2026, 23 September 2026. https://www.youtube.com/watch?v=nx-3L5Apbgw. (Chapter 17.)
 
-Liu, Bannerman, Elliot, Ewart and Atkinson. "Underpricing for Construction Projects: A Double-Edged Sword." PMI Learning Library, 2014. https://www.pmi.org/learning/library/underpricing-construction-projects-8958.
+Laurie, Ben, and Richard Clayton. "'Proof-of-Work' Proves Not to Work." Workshop on the Economics of Information Security, Minneapolis, May 2004. https://www.cl.cam.ac.uk/~rnc1/proofwork.pdf. (Chapter 1.)
 
-Mayers, David, and Clifford W. Smith, Jr. "On the Corporate Demand for Insurance." *Journal of Business* 55, no. 2 (1982): 281–296.
+Liu, Bannerman, Elliot, Ewart and Atkinson. "Underpricing for Construction Projects: A Double-Edged Sword." PMI Learning Library, 2014. https://www.pmi.org/learning/library/underpricing-construction-projects-8958. (Chapter 3.)
+
+Mayers, David, and Clifford W. Smith, Jr. "On the Corporate Demand for Insurance." *Journal of Business* 55, no. 2 (1982): 281–296. (Chapter 3.)
 
 MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. https://atlas.mitre.org/. (Poisoned data; chapters 3 and 17.)
 
-Mossin, Jan. "Aspects of Rational Insurance Purchasing." *Journal of Political Economy* 76, no. 4 (1968): 553–568.
+Mossin, Jan. "Aspects of Rational Insurance Purchasing." *Journal of Political Economy* 76, no. 4 (1968): 553–568. (Chapter 3.)
 
 Munich Re. "Insure AI" and its FAQ. https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html. (Insuring the performance of AI models; chapter 13.)
 
+National Bureau of Standards (United States). *A Cost Analysis/Cost Synthesis System.* NBS Report 9691, prepared for the Veterans Administration, about 1969. https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport9691.pdf. (The takeoffs for one $5 million building, about $540,000 in all; chapters 5 and 15.)
+
 National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1. Gaithersburg, MD: NIST, January 2023. https://doi.org/10.6028/NIST.AI.100-1. (Chapter 17.)
 
-Nithyanantham, Bharathi Kannan, Clemens Kujat, Tobias Sesterhenn, et al. "BIM-Edit: Benchmarking Large Language Models for IFC-Based Building Information Modeling." arXiv:2606.20146, June 2026. https://arxiv.org/abs/2606.20146.
+Nithyanantham, Bharathi Kannan, Clemens Kujat, Tobias Sesterhenn, et al. "BIM-Edit: Benchmarking Large Language Models for IFC-Based Building Information Modeling." arXiv:2606.20146, June 2026. https://arxiv.org/abs/2606.20146. (Chapter 10.)
 
-Old Republic Surety. "Can You Explain Your Bid Spread?" Blog post, undated. https://orsurety.com/blog/can-you-explain-your-bid-spread.
+NPR. "A sci-fi magazine has cut off submissions after a flood of AI-generated stories." 24 February 2023. https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories. (The count of real and machine-written stories when Clarkesworld closed; chapter 1.)
+
+Old Republic Surety. "Can You Explain Your Bid Spread?" Blog post, undated. https://orsurety.com/blog/can-you-explain-your-bid-spread. (Chapters 3 and 13.)
 
 Oliver, Matthew. "Contracting by Artificial Intelligence: Open Offers, Unilateral Mistakes, and Why Algorithms Are Not Agents." *ANU Journal of Law and Technology* 2, no. 1 (2021): 45. https://anujolt.org/article/24466. (The operator of a contracting program is bound by its deals; chapter 12.)
 
-Ontario General Contractors Association. "Progressive Procurement P3 – Q&As" (on Infrastructure Ontario's progressive P3s: "a proposal fee will be offered"). https://www.naylornetwork.com/oga-nwl/pdf/Progressive_Procurement_P3_-_Q&As.pdf.
+Ontario. *Crown Liability and Proceedings Act, 2019*, S.O. 2019, c. 7, Sched. 17, section 18. https://www.ontario.ca/laws/statute/19c07c. (Sixty days' notice before a claim for damages against the Crown, and a claim without it a nullity; chapter 12.)
 
-Open Contracting Partnership. *Open Contracting Data Standard*, version 1.0, 2015; and, with CoST – the Infrastructure Transparency Initiative, *Open Contracting for Infrastructure Data Standard* (OC4IDS), 2019. https://standard.open-contracting.org/.
+Ontario General Contractors Association. "Progressive Procurement P3 – Q&As" (on Infrastructure Ontario's progressive P3s: "a proposal fee will be offered"). https://www.naylornetwork.com/oga-nwl/pdf/Progressive_Procurement_P3_-_Q&As.pdf. (Chapter 1.)
+
+Open Contracting Partnership. *Open Contracting Data Standard*, version 1.0, 2015; and, with CoST – the Infrastructure Transparency Initiative, *Open Contracting for Infrastructure Data Standard* (OC4IDS), 2019. https://standard.open-contracting.org/. (Chapter 17.)
 
 Procore Technologies. "Procore Launches Construction Insurance Brokerage to Empower Builders." Press release, Business Wire, 21 March 2023. https://www.businesswire.com/news/home/20230321005294/en/Procore-Launches-Construction-Insurance-Brokerage-to-Empower-Builders. (A software vendor as licensed insurance broker; chapter 11.)
 
-Rao, Justin M., and David H. Reiley. "The Economics of Spam." *Journal of Economic Perspectives* 26, no. 3 (2012): 87–110.
+Rao, Justin M., and David H. Reiley. "The Economics of Spam." *Journal of Economic Perspectives* 26, no. 3 (2012): 87–110. (Chapter 1.)
 
-Rao, Venkatesh. "Cognitive Mercantilism: AI Panic Weirdly Resembles the Anxiety That Accompanied Early Capitalism." *Contraptions* (newsletter), 25 October 2026. https://contraptions.venkateshrao.com/p/cognitive-mercantilism.
+Rao, Venkatesh. "Cognitive Mercantilism: AI Panic Weirdly Resembles the Anxiety That Accompanied Early Capitalism." *Contraptions* (newsletter), 25 October 2026. https://contraptions.venkateshrao.com/p/cognitive-mercantilism. (Chapter 15.)
 
 Rao, Venkatesh. "On Learning to Ride Your Brain." *Contraptions* (newsletter), 24 October 2026. https://contraptions.venkateshrao.com/p/on-learning-to-ride-your-brain. (The brain a bicycle, AI a motorcycle; chapter 19.)
 
-Rao, Venkatesh. "The Gramsci Gap: System Emergence in Monstrously Morbid Interregnums between Worlds." *Contraptions* (newsletter), 11 January 2025. https://contraptions.venkateshrao.com/p/the-gramsci-gap.
+Rao, Venkatesh. "The Gramsci Gap: System Emergence in Monstrously Morbid Interregnums between Worlds." *Contraptions* (newsletter), 11 January 2025. https://contraptions.venkateshrao.com/p/the-gramsci-gap. (Prologue.)
 
-Rao, Venkatesh. Note on margin and product velocity ("I think a basic thing people don't get is that most businesses do not try normally try to make their products cheaper"). *Contraptions*, Substack Notes, 31 October 2026. https://substack.com/@contraptions/note/c-374727395.
+Rao, Venkatesh. Note on margin and product velocity ("I think a basic thing people don't get is that most businesses do not try normally try to make their products cheaper"). *Contraptions*, Substack Notes, 31 October 2026. https://substack.com/@contraptions/note/c-374727395. (Chapter 4.)
 
-Rao, Venkatesh. "New Nature: Contours of Can't-Be-Evil Futures." *Contraptions* (newsletter), 16 January 2026. https://contraptions.venkateshrao.com/p/new-nature.
+Rao, Venkatesh. "New Nature: Contours of Can't-Be-Evil Futures." *Contraptions* (newsletter), 16 January 2026. https://contraptions.venkateshrao.com/p/new-nature. (Prologue and chapter 19.)
 
-Red Green (Steve Smith). *How to Do Everything: From the Man Who Should Know.* Toronto: Anchor Canada, 2011. Paperback.
+Red Green (Steve Smith). *How to Do Everything: From the Man Who Should Know.* Toronto: Anchor Canada, 2011. Paperback. (Self-performance; chapter 4.)
 
-Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March 2026. https://protocolized.io/p/a-government-guide-to-open-protocols.
+Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March 2026. https://protocolized.io/p/a-government-guide-to-open-protocols. (Chapter 17.)
 
-Royal Institution of Chartered Surveyors. *Cost Prediction.* RICS professional standard, 1st ed. London: RICS, 2020; effective 1 July 2021. https://www.rics.org/.
+Royal Institution of Chartered Surveyors. *Cost Prediction.* RICS professional standard, 1st ed. London: RICS, 2020; effective 1 July 2021. https://www.rics.org/. (Chapter 17.)
 
 Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapter 17.)
 
-Royal Institution of Chartered Surveyors. *RICS Data Standard* (v3.3.3, MIT licence). https://www.isurv.com/homepage/945/rics_data_standards_and_schema.
+Royal Institution of Chartered Surveyors. *RICS Data Standard* (v3.3.3, MIT licence). https://www.isurv.com/homepage/945/rics_data_standards_and_schema. (Chapter 17.)
 
-Russell, Andrew L. "OSI: The Internet That Wasn't." *IEEE Spectrum*, 29 July 2013. https://spectrum.ieee.org/osi-the-internet-that-wasnt.
+Russell, Andrew L. "OSI: The Internet That Wasn't." *IEEE Spectrum*, 29 July 2013. https://spectrum.ieee.org/osi-the-internet-that-wasnt. (The source of Einar Stefferud's words; chapter 17.)
 
-Santoleri, Pietro, Francesco Rentocchini and Francesco Lelli. "LLM-Assisted Proposal Writing in Competitive R&D Funding: Evidence from Horizon Europe." JRC Working Papers on Territorial Modelling and Analysis No 02/2026. European Commission, Joint Research Centre, 18 March 2026. https://publications.jrc.ec.europa.eu/repository/handle/JRC146131.
+Santoleri, Pietro, Francesco Rentocchini and Francesco Lelli. "LLM-Assisted Proposal Writing in Competitive R&D Funding: Evidence from Horizon Europe." JRC Working Papers on Territorial Modelling and Analysis No 02/2026. European Commission, Joint Research Centre, 18 March 2026. https://publications.jrc.ec.europa.eu/repository/handle/JRC146131. (Chapter 1.)
 
-Sathe, Aneesh. "The Birth of Thickets: An Interregnum in Space." Blog post, 19 July 2026. https://aneeshsathe.com/the-birth-of-thickets/.
+Sathe, Aneesh. "The Birth of Thickets: An Interregnum in Space." Blog post, 19 July 2026. https://aneeshsathe.com/the-birth-of-thickets/. (The thicket; chapters 1 and 15.)
 
-Sathe, Aneesh. *Prime Radiant.* World Machines project. https://primeradiant.worldmachines.org/.
+Sathe, Aneesh. *Prime Radiant.* World Machines project. https://primeradiant.worldmachines.org/. (Prologue.)
 
 Scalera (RA Scale AG). Guides on AI for tenders and quotes, including "ChatGPT for Bills of Quantities: What Works and What Doesn't", "Piloting AI tender software: a test plan" and "Construction tender pricing: how a unit rate is built". https://scalera.ai/en/, read 25 November 2026. (The case against autonomous bidding; chapter 19.)
 
 Scholz, Lauren Henry. "Algorithmic Contracts." *Stanford Technology Law Review* 20 (2017): 128. https://law.stanford.edu/wp-content/uploads/2018/03/3_SCHOLZ-FINAL_Formatted_Mar18.pdf. (Insurance beside a human approval as a way to show intent to be bound, p. 167; chapter 12.)
 
-Scitovsky, Tibor. "The Benefits of Asymmetric Markets." *Journal of Economic Perspectives* 4, no. 1 (1990): 135–148.
+Scitovsky, Tibor. "The Benefits of Asymmetric Markets." *Journal of Economic Perspectives* 4, no. 1 (1990): 135–148. (Appendix B.)
 
-Sewell, William H., Jr. "Three Temporalities: Toward an Eventful Sociology." In *The Historic Turn in the Human Sciences*, edited by Terrence J. McDonald, 245–280. Ann Arbor: University of Michigan Press, 1996.
+Sewell, William H., Jr. "Three Temporalities: Toward an Eventful Sociology." In *The Historic Turn in the Human Sciences*, edited by Terrence J. McDonald, 245–280. Ann Arbor: University of Michigan Press, 1996. (Chapter 1.)
 
-Solicitors Regulation Authority. "SRA approves first AI-driven law firm." Press release, 6 May 2025. https://www.sra.org.uk/sra/news/press/garfield-ai-authorised/.
+Solicitors Regulation Authority. "SRA approves first AI-driven law firm." Press release, 6 May 2025. https://www.sra.org.uk/sra/news/press/garfield-ai-authorised/. (Chapter 11.)
 
 *Spon's Architects' and Builders' Price Book.* First edition 1873; 150th edition, Boca Raton: CRC Press, 2025. (The price book; chapter 18 and Appendix A.)
 
-Stevenson, Sean. Post on the Stevenson Test ("What an honor to have my own test!"). *blyg* (blog), 1 October 2026. https://blyg.seanstevenson.org/t/4smjqsxxaxqr8xbvh7m98wg9z7/.
+Stevenson, Sean. Post on the Stevenson Test ("What an honor to have my own test!"). *blyg* (blog), 1 October 2026. https://blyg.seanstevenson.org/t/4smjqsxxaxqr8xbvh7m98wg9z7/. (Prologue and chapter 19.)
 
-Stevenson, Sean. "De-Dramatizing the Digital: How AI Descends Into New Nature." Talk, Protocol Symposium 2026, 23 September 2026. https://www.youtube.com/watch?v=Ktdu6HjhYFo.
+Stevenson, Sean. "De-Dramatizing the Digital: How AI Descends Into New Nature." Talk, Protocol Symposium 2026, 23 September 2026. https://www.youtube.com/watch?v=Ktdu6HjhYFo. (The Stevenson Test; prologue and chapter 19.)
 
-Stinson-Schroff, Timber. "Introducing the Protocol Institute." *Protocolized*, 27 April 2026. https://protocolized.summerofprotocols.com/p/introducing-the-protocol-institute.
+Stinson-Schroff, Timber. "Introducing the Protocol Institute." *Protocolized*, 27 April 2026. https://protocolized.summerofprotocols.com/p/introducing-the-protocol-institute. (Chapter 17.)
 
-Surety & Fidelity Association of America. *Surety Results 2023Y* (preliminary). Washington, DC: SFAA, 2024. Copy: https://mbasurety.com/wp-content/uploads/2024/04/SFAA-Surety-Results_2023Y.pdf.
+Surety & Fidelity Association of America. *Surety Results 2023Y* (preliminary). Washington, DC: SFAA, 2024. Copy: https://mbasurety.com/wp-content/uploads/2024/04/SFAA-Surety-Results_2023Y.pdf. (Chapter 13.)
 
-Surety Information Office. Article on why contractors fail. *Modern Contractor Solutions*, October 2007, 42–43, reporting an SFAA review of 86 claims. https://suretyinfo.org/pdf/WhyContractorsFailMCS.pdf.
+Surety Information Office. Article on why contractors fail. *Modern Contractor Solutions*, October 2007, 42–43, reporting an SFAA review of 86 claims. https://suretyinfo.org/pdf/WhyContractorsFailMCS.pdf. (Chapter 13.)
 
-Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/.
+Texas Administrative Code, title 43, section 9.2, "Contract Claim Procedure". https://www.law.cornell.edu/regulations/texas/43-Tex-Admin-Code-SS-9-2. (A certified claim to the transportation department's Contract Claim Committee before an administrative hearing; chapter 12.)
 
-Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013 to 2024. ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/bidtab/.
+Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapter 16.)
 
-Thomson, Martin, and David Schinazi. *Maintaining Robust Protocols.* RFC 9413. Internet Architecture Board, June 2023. https://www.rfc-editor.org/rfc/rfc9413.html.
+Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013 to 2024. ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/bidtab/. (Chapter 3.)
+
+Thomson, Martin, and David Schinazi. *Maintaining Robust Protocols.* RFC 9413. Internet Architecture Board, June 2023. https://www.rfc-editor.org/rfc/rfc9413.html. (Chapter 11.)
 
 UK BIM Alliance, Centre for Digital Built Britain and BSI. *Information Management according to BS EN ISO 19650: Guidance Part 1: Concepts*. 1st ed., April 2019. (Requirements readable by people and technology; the common data environment; chapter 17.)
 
-U.S. Small Business Administration. "Growth, Demand in Manufacturing Drives Record Surety Bond Guarantees in FY25." News release 26-20, 13 January 2026. https://legacy.sba.gov/article/2026/01/13/growth-demand-manufacturing-drives-record-surety-bond-guarantees-fy25.
+U.S. Small Business Administration. "Growth, Demand in Manufacturing Drives Record Surety Bond Guarantees in FY25." News release 26-20, 13 January 2026. https://legacy.sba.gov/article/2026/01/13/growth-demand-manufacturing-drives-record-surety-bond-guarantees-fy25. (Chapter 13.)
 
-UNCITRAL. *Guide to Enactment of the UNCITRAL Model Law on Public Procurement.* New York: United Nations, 2012. Paragraphs 101 to 102.
+UNCITRAL. *Guide to Enactment of the UNCITRAL Model Law on Public Procurement.* New York: United Nations, 2012. Paragraphs 101 to 102. (Chapter 1.)
 
 United States. Act of 3 March 1809, chapter 28, section 5. *Statutes at Large*, vol. 2, 10th Congress, 2nd session. https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_2/10th_Congress/2nd_Session/Chapter_28. (Formal advertising; chapter 18 and Appendix A.)
 
-United States. Code of Federal Regulations, title 23, part 636, *Design-Build Contracting*, sections 636.112 and 636.113 (stipends).
+United States. Code of Federal Regulations, title 23, part 636, *Design-Build Contracting*, sections 636.112 and 636.113 (stipends). (Chapter 1.)
 
-United States. Federal Acquisition Regulation, 48 CFR 15.404-1, "Proposal Analysis Techniques". https://www.acquisition.gov/far/15.404-1.
+United States. Federal Acquisition Regulation, 48 CFR 15.404-1, "Proposal Analysis Techniques". https://www.acquisition.gov/far/15.404-1. (Chapters 7 and 16.)
 
-United States Department of Justice. Press release on the proposed RealPage settlement ("Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information"), 24 November 2025. https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and.
+United States Department of Agriculture, Risk Management Agency. "Margin Protection: Frequently Asked Questions." 2023. https://www.rma.usda.gov/about-crop-insurance/frequently-asked-questions/margin-protection. (Cover settled on a county's average can leave a farm's own loss unpaid; chapter 3.)
 
-Vals AI. *VLAIR – Legal Research*, October 2025, as reported by LawNext, 23 October 2025. https://www.lawnext.com/2025/10/vals-ais-latest-benchmark-finds-legal-and-general-ai-now-outperform-lawyers-in-legal-research-accuracy.html.
+United States Department of Justice. Press release on the proposed RealPage settlement ("Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information"), 24 November 2025. https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and. (Pricing software that competitors share; chapter 8.)
 
-Watermeyer, R. B. "A Generic and Systemic Approach to Procurement: The Case for an International Standard." *Public Procurement Law Review*, no. 1 (2005): 39–61.
+Vals AI. *VLAIR – Legal Research*, October 2025, as reported by LawNext, 23 October 2025. https://www.lawnext.com/2025/10/vals-ais-latest-benchmark-finds-legal-and-general-ai-now-outperform-lawyers-in-legal-research-accuracy.html. (Chapter 11.)
 
-World Machines. Project of SIGPSY, the Special Interest Group in Psychohistory, Protocol Institute, led by Venkatesh Rao and Aneesh Sathe. https://worldmachines.org/.
+Vermont Statutes Annotated, title 12, section 1913, "Blockchain enabling", subsection (b)(4). https://legislature.vermont.gov/statutes/section/12/081/01913. (A record verified on a blockchain is presumed authentic, not true; chapter 12.)
 
-World Trade Organization. *Agreement on Government Procurement*, as revised in 2012 (in force 2014), Articles VIII and IX.
+Watermeyer, R. B. "A Generic and Systemic Approach to Procurement: The Case for an International Standard." *Public Procurement Law Review*, no. 1 (2005): 39–61. (Chapter 17.)
 
-Xu, Jiannan, Gujie Li and Jane Yi Jiang. "AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights." arXiv:2509.00462, 2025. https://arxiv.org/abs/2509.00462.
+Werner, Debra. "Cubesat co-inventor Jordi Puig-Suari sails into the sunset." Interview. *SpaceNews*, 2018. https://spacenews.com/cubesat-co-inventor-jordi-puig-suari-sails-into-the-sunset/. (The source of Puig-Suari's words on the CubeSat standard; chapter 17.)
 
-Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, widely mirrored.
+Wilbur, Tim. "Ontario to Formalize Civil Procedure Rules on AI-Generated Evidence." *Law Times*, 3 November 2026. https://www.lawtimesnews.com/practice-areas/privacy-and-data/ontario-to-formalize-civil-procedure-rules-on-ai-generated-evidence/393562. (Ontario's draft rule on evidence generated by AI; chapter 12.)
+
+World Machines. Project of SIGPSY, the Special Interest Group in Psychohistory, Protocol Institute, led by Venkatesh Rao and Aneesh Sathe. https://worldmachines.org/. (Prologue.)
+
+World Trade Organization. *Agreement on Government Procurement*, as revised in 2012 (in force 2014), Articles IV, VIII and IX. (Chapters 1, 5 and 7.)
+
+Xu, Jiannan, Gujie Li and Jane Yi Jiang. "AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights." arXiv:2509.00462, 2025. https://arxiv.org/abs/2509.00462. (Chapter 1.)
+
+Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, widely mirrored. (Chapter 1.)
 
 ## Cases and orders
 
+*Arteaga, State v.*, 476 N.J. Super. 36, 296 A.3d 542 (App. Div. 2023). Superior Court of New Jersey, Appellate Division, 7 June 2023. (Disclosure of a facial-recognition search's software, error rates and source code; the words quoted are on page 33 of the court's slip opinion; chapter 12.)
+
 *Battelle Memorial Institute*, B-418047.3, B-418047.4. US Government Accountability Office, 2020. https://www.gao.gov/products/b-418047.3,b-418047.4. (A single scoring inconsistency sustained a protest; chapter 7.)
+
+*Blue & Gold Fleet, L.P. v. United States*, 492 F.3d 1308 (Fed. Cir. 2007). US Court of Appeals for the Federal Circuit. (A patent error in a solicitation has to be raised before the bids close, or the objection is lost in a later protest; chapter 17.)
+
+Bundesgerichtshof (Federal Court of Justice, Germany). Judgment of 16 May 2023, XIII ZR 14/21. (A bid not sent by the electronic means the buyer required is not in the required form; chapter 5. Known through Hermann Summa, "Der BGH – schlecht in Form", Vergabeblog, 4 December 2023, https://vergabeblog.de/2023-12-04/der-bgh-schlecht-in-form-bgh-urt-v-16-05-2023-xiii-zr-14-21/.)
 
 *Calgary (City) v. Northern Construction Co.*, [1987] 2 S.C.R. 757, affirming [1986] 2 W.W.R. 426 (Alta. C.A.). Supreme Court of Canada. (A bidder held to a mistaken price it disclosed before award; chapter 12.)
 
 *Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993). Supreme Court of the United States. (Reliability of expert evidence, including a known error rate; chapter 17.)
 
-*Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd.*, [1993] 3 S.C.R. 206. Supreme Court of Canada. (The engineering firm behind a tender's documents can answer to a bidder who relied on them; chapter 10.)
+*Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd.*, [1993] 3 S.C.R. 206. Supreme Court of Canada. (The engineering firm behind a tender's documents can answer to a bidder who relied on them; chapters 10 and 12.)
 
 *Everalbum, Inc., In the Matter of*. US Federal Trade Commission, File No. 192-3172, decision and order, 2021. (Deletion of models built on improperly collected data; chapter 19.)
 
-*Kurbo, Inc. and WW International, Inc., United States v.* US District Court, Northern District of California, stipulated order, 2022. (The same remedy; chapter 19.)
+*Haghshenas v. Canada (Citizenship and Immigration)*, 2023 FC 464. Federal Court of Canada, paragraph 24. https://decisions.fct-cf.gc.ca/fc-cf/decisions/en/item/523219/index.do. (An officer, not the Chinook tool, made the decision, which is judged by its reasons; chapter 12.)
 
-*M.J.B. Enterprises Ltd. v. Defence Construction (1951) Ltd.*, [1999] 1 S.C.R. 619. Supreme Court of Canada. (The tender contract, Contract A; chapter 15.)
+*Kurbo, Inc. and WW International, Inc., United States v.* US District Court, Northern District of California, stipulated order, 2022. (Destruction of algorithms built on improperly collected data; chapter 19.)
+
+*Ledcor Construction Ltd. v. Northbridge Indemnity Insurance Co.*, 2016 SCC 37, [2016] 2 S.C.R. 23. Supreme Court of Canada, paragraph 4. (The meaning of a standard-form contract as a question of law; chapter 12.)
+
+*Martel Building Ltd. v. Canada*, 2000 SCC 60, [2000] 2 S.C.R. 860. Supreme Court of Canada. (A buyer's implied duty to treat all bids fairly and equally; chapter 12.)
+
+*May v. Ferndale Institution*, 2005 SCC 82. Supreme Court of Canada, paragraphs 117 and 120. https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2265/index.do. (Prison transfers void because the scoring matrix behind them was not disclosed; chapter 12.)
+
+*M.J.B. Enterprises Ltd. v. Defence Construction (1951) Ltd.*, [1999] 1 S.C.R. 619. Supreme Court of Canada. (The tender contract, Contract A; one of the decisions behind chapter 15's remark that the courts have resolved most of the issues.)
 
 *Moffatt v. Air Canada*, 2024 BCCRT 149. British Columbia Civil Resolution Tribunal, paragraph 27. https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do. (A company answers for its chatbot; chapter 6.)
+
+*MT Højgaard A/S v E.ON Climate & Renewables UK Robin Rigg East Ltd*, [2017] UKSC 59. Supreme Court of the United Kingdom, 3 August 2017, paragraph 22. (A contractor answered for a failure although the industry standard it followed was wrong by a factor of about ten; chapter 12.)
+
+Oberlandesgericht Köln (Higher Regional Court of Cologne). Judgment of 7 February 2024, 11 U 118/20. (The buyer was right to exclude a bidder that did not send its bill of quantities in the file format required; chapter 5. Known through Heuking, "Leistungsverzeichnisse nur im geforderten Dateiformat", 11 December 2024, https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/leistungsverzeichnisse-nur-im-geforderten-dateiformat.html.)
 
 *Office Design Group v. United States*, 951 F.3d 1366 (Fed. Cir. 2020). US Court of Appeals for the Federal Circuit. (Unequal scoring of indistinguishable proposals; chapter 7.)
 
@@ -272,6 +340,12 @@ Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, wide
 
 *Ryan v. Victoria (City)*, [1999] 1 S.C.R. 201. Supreme Court of Canada. (Following a standard is evidence of reasonable care, not a complete defence; chapter 12.)
 
-*Tercon Contractors Ltd. v. British Columbia (Transportation and Highways)*, 2010 SCC 4, [2010] 1 S.C.R. 69. Supreme Court of Canada. (Exclusion clauses in a tender; chapter 15.)
+*Safarian v. Canada (Citizenship and Immigration)*, 2023 FC 775. Federal Court of Canada, 2 June 2023. (A refusal set aside because the officer's main finding was unreasonable; its notes appeared to come from the Chinook tool; chapter 12.)
 
-*Trax v. United States*, No. 26-796. US Court of Federal Claims, Judge Carolyn N. Lerner; opinion filed under seal 3 September 2026, public 22 September 2026. (An agency's AI evaluations ordered into the record; chapters 1, 12, 15 and 17.)
+*Spearin, United States v.*, 248 U.S. 132 (1918). Supreme Court of the United States. (A contractor does not answer for defects in the plans and specifications the owner supplies; chapter 12.)
+
+*Tercon Contractors Ltd. v. British Columbia (Transportation and Highways)*, 2010 SCC 4, [2010] 1 S.C.R. 69. Supreme Court of Canada. (Exclusion clauses in a tender; another of the decisions behind chapter 15's remark that the courts have resolved most of the issues.)
+
+*Trax v. United States*, No. 26-796. US Court of Federal Claims, Judge Carolyn N. Lerner; opinion filed under seal 3 September 2026, public 22 September 2026. (An agency's AI evaluations ordered into the record; chapters 1, 12, 15, 17 and 18, and Appendix A.)
+
+*Triax Pacific, Inc. v. West*, 130 F.3d 1469 (Fed. Cir. 1997). US Court of Appeals for the Federal Circuit. (A patent ambiguity is read against a contractor that did not ask about it; chapters 12 and 17.)
