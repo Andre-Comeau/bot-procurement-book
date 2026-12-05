@@ -34,7 +34,7 @@ They need the door kept open. Trade law has already settled the conflict of prin
 
 They need time back. Tenders cost money to run and, more importantly, take time. Buyers need to set aside the funding for the work to ensure payments can be made, and that money cannot be allocated to other work at the same time. Accelerating the tender process will lead to faster overall project life cycles and faster acquisition of the project's benefits, allowing more projects to be built.
 
-And on the largest jobs they need capacity of a kind no hiring can supply. Multi-billion dollar projects are already outside the ability of one human to hold in their head. They generate human-based hallucinations on the part of the participants, and the hallucinations are controlled by multiple parties acting as a GAN to each other, each checking the other's output. AI will be a capacity enhancer if the risk of its own hallucinations can be mitigated or covered through insurance, and if the parties checking each other do not all run the same model, a risk chapter 8 takes up.
+And on the largest jobs they need capacity of a kind no hiring can supply. Multi-billion dollar projects are already outside the ability of one human to hold in their head. They generate human-based hallucinations on the part of the participants, and the hallucinations are controlled by multiple parties acting as a GAN to each other (a pair of programs trained against each other, chapter 12), each checking the other's output. AI will be a capacity enhancer if the risk of its own hallucinations can be mitigated or covered through insurance, and if the parties checking each other do not all run the same model, a risk chapter 8 takes up.
 
 ## What a standard does for them
 
@@ -46,6 +46,6 @@ It checks claims against evidence rather than prose. A statement of experience p
 
 It gives time back in the order the budget feels it: a shorter tender, an earlier award, funds released sooner for the next project.
 
-The private owner gains the same check as an option and keeps its freedom to narrow the door. What it gets that it cannot buy today is a bid it can compare across firms on the same terms, and a known answer to who is liable when a bot somewhere in the chain is wrong. Chapter 3 takes up that question.
+The private owner gains the same check as an option and keeps its freedom to narrow the door. What it gets that it cannot buy today is a bid it can compare across firms on the same terms, and a known answer to who is liable when a bot somewhere in the chain is wrong. Chapter 12 takes up that question.
 
 The buyers' part of the convergence is the one they will like least. The market's memory is made of their records. Every bid tabulation they publish, the table of every price in every bid opened, with a licence that lets anyone read it, is a line in the memory the check reads against, and every one they keep behind a paywall or in a PDF is a line the thicket grows into instead.

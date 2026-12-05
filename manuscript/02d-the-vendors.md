@@ -1,6 +1,6 @@
 # The software vendors: why a shared test suits them
 
-My first reaction to a survey of what construction's software vendors are building with AI was that this is sort of good news. The technology is being used, which is good, but the vendors may be able to outcompete an open approach thanks to high levels of service and pockets deep enough for a user to sue for product malfunctions. Still, there seems to be room for an open solution to sprout. The rest of this chapter is what the survey found, sorted by who sells what to whom.
+My first reaction to a survey of what construction's software vendors are building with AI was that this is sort of good news. The technology is being used, which is good, but the vendors may be able to outcompete an open approach thanks to high levels of service and pockets deep enough for a user to sue for product malfunctions. Still, there seems to be room for an open solution to sprout. The rest of this chapter is what the survey found in November 2026, sorted by who sells what to whom.
 
 The big platforms hold the model and the project record. Their bots read PDF drawings, count and measure from them, and spot what changed between revisions. Their plugs let an outside AI work inside a model or a project file. Their newest agents compare subcontractors' quotes for a General Contractor. To them, "procurement" means tracking materials after the contract is signed. Nothing they sell checks a price against the market.
 

@@ -8,7 +8,7 @@ The book began in public during the Protocol Institute's [PiBoWriMo 2026](https:
 
 **Why:** "I work in this industry, I saw a problem, I built a tool to understand it, and I wrote a book to think it through. The standard is public so anyone can run it. I don't have a plan for what comes after." (Andre Comeau)
 
-**Status:** working draft on the way to version 1.0. Every chapter is drafted.
+**Status:** version 1.0, December 2026. Work on the next edition continues in public in this repository.
 
 ## What is in it
 

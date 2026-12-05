@@ -94,7 +94,7 @@ Graham, Paul. "A Plan for Spam." August 2002. https://www.paulgraham.com/spam.ht
 
 Gransberg, Douglas D., and Marko Pala. *Open-Book Pricing Practices for Construction Manager/General Contractor and Progressive Design-Build Projects.* NCHRP Synthesis 653. Washington, DC: The National Academies Press, 2025. https://doi.org/10.17226/29084.
 
-Hammurabi. *The Code of Hammurabi*, c. 1750 BC. Translated by L. W. King, 1910.
+Hammurabi. *The Code of Hammurabi*, c. 1750 BCE. Translated by L. W. King, 1910.
 
 Herbosch, Maarten. "Liability for AI Agents." *North Carolina Journal of Law & Technology* 26, no. 3 (2025): 391. (Developer liability and insurance; pure economic loss; the informed user; chapter 12.)
 

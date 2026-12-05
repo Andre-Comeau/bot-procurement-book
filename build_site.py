@@ -53,6 +53,18 @@ PREVIEWS = {
 
 # Descriptions for pages whose first paragraph does not say what they are.
 DESCRIPTIONS = {
+    "00b-prologue.md": "The prologue of Bot Procurement: once AI can read a tender and price it, the hard question "
+                       "is liability. Construction will need documents written for machines and a standard bot to read them.",
+    "03-how-a-price-is-judged-today.md": "Five ways to hire a builder on one map, from the hard bid to the partnership, "
+                                         "with the General Contractor in the centre. What each trades away, and why "
+                                         "public work returns to the hard bid.",
+    "02d-the-vendors.md": "What construction software makers are building with AI, who carries the risk under their "
+                          "terms today, and why a public test and insurance sold with the tool would suit them.",
+    "03b-what-do-we-do-with-a-drunken-sailor.md": "Four ways AI goes wrong in a tender: manipulation, miscommunication, "
+                                                  "malice and misadventure. Each has its own remedy, and a standard "
+                                                  "bot has a part to play in all four.",
+    "00c-introduction.md": "What a bot does well in a tender: it finds averages, it works fast, and it reads. What that "
+                           "makes possible, from sealed alternates to robots that program themselves, and what can go wrong.",
     "app-c-glossary.md": "Glossary of Bot Procurement: the terms used for AI that prices and checks construction "
                          "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
     "app-d-bibliography.md": "Bibliography of Bot Procurement: every work the book draws on, on construction tendering, "
@@ -151,7 +163,7 @@ PUBLISHED = {p for _, items in PARTS for p, _ in items} - {"01-expecting-a-divor
 
 HOME = """# Bot Procurement Book
 
-*A book in progress, written in public during the Protocol Institute's PiBoWriMo, November 2026.*
+*A book written in public during the Protocol Institute's PiBoWriMo, November 2026.*
 
 <p class="book-lead">{description}</p>
 
@@ -299,7 +311,7 @@ def with_meta(text, **meta):
 # Files for machines: llms.txt (https://llmstxt.org/) at the domain root and in the
 # book's folder, and llms-full.txt, the readable text in one file. Outlines are left
 # out of both; the hidden notes and any source passages are stripped.
-LLMS_SUMMARY = (DESCRIPTION + " Bot Procurement is a book in draft, written in public, on how "
+LLMS_SUMMARY = (DESCRIPTION + " Bot Procurement is a book written in public, now at version 1.0, on how "
                 "that AI could be relied on by buyers, bidders, insurers and courts. Bot "
                 "Procurement is a proposal; its test has not been run and no standards body has adopted it. "
                 "Bot Construction is the wider field it belongs to. Text CC BY 4.0, by Andre Comeau. "

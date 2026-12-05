@@ -4,7 +4,7 @@
 
 A companion to *Bot Procurement*. It is a standalone primer and can be read on its own. Its Part 4, the worked example, is also the book's [Appendix H](app-h-ai-insurance-primer.md), and chapters 3 and 13, [insuring the bidder's margin](06e-the-underwriters-chapter.md) and [the insurers](06f-the-insurers.md), make the book's argument from it.
 
-An illustrated primer. The worked example is an AI estimator that prices construction bids. Draft v0.7, 29 November 2026.
+An illustrated primer. The worked example is an AI estimator that prices construction bids. Version 0.7, 29 November 2026.
 
 ## Start here
 

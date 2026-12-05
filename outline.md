@@ -20,7 +20,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part III. Why not use other tools? Why not change the contract type?
 
-**4. Why does the hard bid survive?** How a public buyer judges whether a price is fair and reasonable today, from the engineer's estimate to price books and bid tabulations, and why the sealed low bid keeps winning.
+**4. Why does the hard bid survive?** Five ways to hire a builder on one map, from the hard bid to the partnership, what each trades away, and why public work keeps returning to the hard bid.
 
 **5. Where bids already travel as data.** Where bids already travel as data, in Germany and on US highways: who measures, who carries the mistakes, and why a file format helps but is not enough.
 
@@ -38,7 +38,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **11. The software vendors: why a shared test suits them.** The software makers, from the big platforms to the startups, who carries the risk under their AI terms today, and why a shared standard suits them.
 
-**12. What a legal department needs before relying on a bot.** What a court needs before it can rely on a bot's reading: admissible is not the same as reliable.
+**12. What a legal department needs before relying on a bot.** What a legal department, and the court behind it, needs before it can rely on a bot's reading: admissible is not the same as reliable. Also who answers when a bot misreads a tender, why a bidder should not be forced to report what its bot finds, and what changes when a bot bids on its own.
 
 **13. The insurers: a pilot, then a standard.** Who already insures AI, what an off-the-shelf policy would require, and three steps from a pilot to a standard.
 

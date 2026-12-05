@@ -4,7 +4,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 ## For bidders and estimators
 
-**The problem.** Most bids lose, about five in six, and estimating is paid for out of the jobs you win. On a typical highway job the two lowest bids differ by about 5 to 8%, which is about a year's profit on that job. A bot can price faster, but a bot that misses low wins the jobs it got wrong.
+**The problem.** Most bids lose, about five in six, and estimating is paid for out of the jobs you win. On a typical highway job the two lowest bids differ by about 5 to 8%, which is about the whole profit on that job. A bot can price faster, but a bot that misses low wins the jobs it got wrong.
 
 **What the standard gives you.** A check before the bid goes in: your price against a public reference, with the far misses sent back to be priced by hand. Cover on your margin for the misses that get through. In the project's pricing model, cover for a checked bot at the 4.5% target costs about 0.037% of the contract bought with the software, about $3,000 on an $8 million job, or about 0.050% ($4,000) through a broker. Most of the gain comes from cheaper estimating, not the cover: about 1.6% of the work you win, against pricing everything by hand.
 

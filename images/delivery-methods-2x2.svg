@@ -63,7 +63,7 @@
 <text x="870" y="767.0" class="trade" text-anchor="middle" fill="#2c2c2a">it has the most leverage, competition</text>
 <text x="870" y="797.0" class="trade" text-anchor="middle" fill="#2c2c2a">for the rest.</text>
 <line x1="1430" y1="278" x2="810" y2="278" stroke="#d85a30" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#ah-a)"/>
-<text x="830" y="264" class="drift" text-anchor="middle" fill="#9e3d18">Profits = Margin × Velocity: velocity fades, and the Principal returns to the hungry parties</text>
+<text x="830" y="264" class="drift" text-anchor="middle" fill="#9e3d18">Return = Margin × Velocity: velocity fades, and the Principal returns to the hungry parties</text>
 <text x="80" y="1224" class="foot" text-anchor="start">Off the grid: self-performance, where the Principal and the Agent are one person.</text>
 <text x="80" y="1280" class="foot" text-anchor="start">The diagonal runs from cheap and stressful to peaceful and expensive; the centre square balances both axes.</text>
 <text x="80" y="1252" class="foot" text-anchor="start">Design-Build lands in two squares: a lump sum puts it beside Design-Bid-Build; progressive Design-Build agrees its price as the design grows.</text>

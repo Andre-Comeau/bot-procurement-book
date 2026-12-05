@@ -96,7 +96,7 @@ o.append(t(XM, cy + 232, "for the rest.", "trade", C["ink"], "middle"))
 # the velocity drift: cooperation decays back to competition
 ay = Y0 - 22
 o.append(f'<line x1="{XM + QW - 60}" y1="{ay}" x2="{X0 + QW - 60}" y2="{ay}" stroke="{C["acc"]}" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#ah-a)"/>')
-o.append(t(XM - 40, ay - 14, "Profits = Margin × Velocity: velocity fades, and the Principal returns to the hungry parties", "drift", C["acc_d"], "middle"))
+o.append(t(XM - 40, ay - 14, "Return = Margin × Velocity: velocity fades, and the Principal returns to the hungry parties", "drift", C["acc_d"], "middle"))
 
 # self-performance sits outside the grid
 o.append(t(80, H - 76, "Off the grid: self-performance, where the Principal and the Agent are one person.", "foot"))

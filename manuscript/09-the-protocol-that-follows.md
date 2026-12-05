@@ -97,7 +97,7 @@ To answer, the court needs four things. The first is a reasonable reader: a publ
 
 The case separates two things this book has sometimes run together. Accuracy is the estimator's job, and it is measured in percent. Defensibility is the standard's job, and it is measured under cross-examination. A bot can be accurate and still be useless in court if nobody can rerun it, and a bot with a modest record can be good evidence if its misses are known.
 
-Liability then lands where the earlier chapters said it should. The design sits with the designer, the reading with each bidder's bot, and the addendum with whoever issued it. That holds only if each of the four exists. Without them, the court is left with three bidders' word against each other and a bot nobody can call back.
+Liability then lands where the earlier chapters said it should. The design sits with the designer, the reading with the bidder whose bot made it, and the addendum with whoever issued it. That holds only if each of the four exists. Without them, the court is left with three bidders' word against each other and a bot nobody can call back.
 
 The last witness is the keyholder: the person who chose to rely on the reading and signed. The Army case in chapter 1 shows the gap: the court could not tell what the tool had done, or who had relied on it. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
 

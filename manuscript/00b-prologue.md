@@ -24,7 +24,7 @@ solution to the principal-agent problem has required a far more complex framewor
 These days the tension is distributed through multiple protocols: training, certification, inspection,
 licensing, engineering, claims, and contracts. This system for resolving appeals and counterappeals has
 developed over thousands of years and, in common law jurisdictions, resists New Nature through a single
-legal fiction: the reasonable person. **[b]**
+legal fiction: the reasonable person.
 
 The Gramsci monster in our story, the one that spawns in the time between machines, is the reasonable bot.
 
@@ -36,12 +36,12 @@ realized if humans must always review the work of bots?
 
 For long-time followers of the Protocol Institute, the answer may have been obvious: standardization. For
 those who, like me, needed to take the long route, a mini-Prime Radiant project focused on Bot Procurement
-may be needed to arrive at the same answer: [Procurement Machines](https://books.andrecomeau.xyz/bot-procurement/working/app-a-the-cards/).
+may be needed to arrive at the same answer: [Procurement Machines](https://books.andrecomeau.xyz/bot-procurement/app-a-the-cards/).
 
 AI-first procurement will need two tools: documents written for machines to read, and a standardized bot to
 read them. With these tools, engineers and architects could still certify the canonical copy, the court could use the
 standardized bot as a surrogate for a reasonable bot, and bidders would be able to lower their estimating
-costs. **[d]**
+costs.
 
 The long-term goal is autonomous AI procurement, with bots that bid on their own. For now a person signs
 every bid the bot drafts. That signature is a step on the way, not the destination. Some vendors call
