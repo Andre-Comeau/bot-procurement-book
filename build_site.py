@@ -63,8 +63,6 @@ DESCRIPTIONS = {
                                         "builders of AI construction estimating tools and the bidders who use them.",
 }
 
-# Chapters that go on the public site. Add a file here when it is ready to read.
-PUBLISHED = {"00b-prologue.md"}
 
 # Chapters with written text, as against an outline (a brief, notes and source
 # passages laid out for writing). Add a file here once its text is drafted; every
@@ -146,6 +144,11 @@ PARTS = [
         ("companion-ai-insurance-primer.md", "AI insurance: a primer")]),
 ]
 
+
+# Chapters that go on the public site, outside the draft.
+# Version 1.0: every chapter and appendix except chapter 2, whose fate is still open.
+PUBLISHED = {p for _, items in PARTS for p, _ in items} - {"01-expecting-a-divorce.md"}
+
 HOME = """# Bot Procurement Book
 
 *A book in progress, written in public during the Protocol Institute's PiBoWriMo, November 2026.*
@@ -184,7 +187,7 @@ The same ideas are written twice: once as a book for people to read from start t
 
 ## Contents
 
-Every chapter is in the [working copy](working/index.md) as it stands today, and it changes often. Chapters marked {drafted} can be read there as drafts. The source is on [GitHub](https://github.com/Andre-Comeau/bot-procurement-book).
+This is version 1.0 (December 2026). The next edition is drafted in public in the [next edition (draft)](working/index.md), and changes often. Chapters marked {drafted} can be read only there. The source is on [GitHub](https://github.com/Andre-Comeau/bot-procurement-book).
 
 {toc}
 
@@ -196,7 +199,7 @@ By Andre Comeau. Text licensed [CC BY 4.0](https://creativecommons.org/licenses/
 SITE_NAME = "Bot Procurement Book"
 
 # The edition named in every page's footer. Change it here when a version is tagged.
-VERSION = "Working draft for version 1.0"
+VERSION = "Version 1.0, December 2026"
 
 CONFIG = """site_name: Bot Procurement Book
 site_url: https://books.andrecomeau.xyz/{slug}/
@@ -230,12 +233,12 @@ nav:
 {nav}"""
 
 
-WORKING_BANNER = """!!! warning "Working copy"
-    Draft text, rebuilt from the manuscript on every change. None of it is final yet. [Back to the working copy contents](index.md)
+WORKING_BANNER = """!!! warning "Next edition (draft)"
+    Draft text for the next edition, rebuilt from the manuscript on every change. None of it is final yet. Version 1.0 is on the [home page](../index.md). [Back to the draft contents](index.md)
 
 """
 
-WORKING_HOME = """# Working copy
+WORKING_HOME = """# Next edition (draft)
 
 Every chapter as it stands in the manuscript today, with a one-page outline of the book.
 
@@ -509,8 +512,14 @@ def main():
         items = []
         for name, title in chapters:
             if name in PUBLISHED:
-                text = (SRC / name).read_text(encoding="utf-8")
-                (docs / name).write_text(with_description(strip_notes(text), name), encoding="utf-8")
+                text = strip_notes((SRC / name).read_text(encoding="utf-8"))
+                # Links to a chapter that is not published go to its draft.
+                text = re.sub(r"\]\(([\w\-]+\.md)", lambda m: "](" + ("" if m.group(1) in PUBLISHED else "working/") + m.group(1), text)
+                text = text.replace("](../images/", "](images/")
+                text = with_description(text, name)
+                if name in DESCRIPTIONS:
+                    text = with_meta(text, description=DESCRIPTIONS[name])
+                (docs / name).write_text(text, encoding="utf-8")
                 toc.append(f"    - [{title}]({name})")
                 items.append(f'      - "{title}": {name}')
             else:
@@ -548,7 +557,7 @@ def main():
         wtoc.append("")
     labels = {k: BADGE.format(kind=k, label=v[0]) for k, v in STATUS.items()}
     (work / "index.md").write_text(WORKING_HOME.format(toc="\n".join(wtoc), **labels), encoding="utf-8")
-    nav.append('  - "Working copy":\n' + "\n".join(wnav))
+    nav.append('  - "Next edition (draft)":\n' + "\n".join(wnav))
     build_ai(docs)
     nav.append('  - "AI edition":\n      - "About": ai/README.md\n      - "Index": ai/INDEX.md\n      - "Questions": ai/FAQ.md\n      - "Sources": ai/SOURCES.md')
     (OUT / "hooks.py").write_text(HOOKS, encoding="utf-8")
@@ -564,16 +573,16 @@ def main():
     (site / "_redirects").write_text(
         f"/ /{SLUG}/ 302\n"
         # Chapter 3a was folded into chapter 3.
-        f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/working/06c-the-blessing-of-the-legal-department/#who-answers-for-the-reading 301\n"
+        f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/06c-the-blessing-of-the-legal-department/#who-answers-for-the-reading 301\n"
         # The oak figure was renamed when its title became "The oak is pruned".
         f"/{SLUG}/images/oak-falls.png /{SLUG}/images/oak-pruned.png 301\n"
         f"/{SLUG}/images/social-card-oak-falls.png /{SLUG}/images/social-card-oak-pruned.png 301\n"
         # Chapters 14a and 17a were folded into chapters 14 and 17.
-        f"/{SLUG}/working/06-the-banana-peel/ /{SLUG}/working/03b-what-do-we-do-with-a-drunken-sailor/#the-banana-peel 301\n"
-        f"/{SLUG}/working/06b-the-bot-in-the-witness-box/ /{SLUG}/working/09-the-protocol-that-follows/#the-bot-in-the-witness-box 301\n"
+        f"/{SLUG}/working/06-the-banana-peel/ /{SLUG}/03b-what-do-we-do-with-a-drunken-sailor/#the-banana-peel 301\n"
+        f"/{SLUG}/working/06b-the-bot-in-the-witness-box/ /{SLUG}/09-the-protocol-that-follows/#the-bot-in-the-witness-box 301\n"
         # The insurance overview became Appendix H's worked example; the full primer became the companion.
-        f"/{SLUG}/working/app-f-ai-insurance-overview/ /{SLUG}/working/app-h-ai-insurance-primer/ 301\n"
-        f"/{SLUG}/working/app-g-ai-insurance-full-primer/ /{SLUG}/working/companion-ai-insurance-primer/ 301\n",
+        f"/{SLUG}/working/app-f-ai-insurance-overview/ /{SLUG}/app-h-ai-insurance-primer/ 301\n"
+        f"/{SLUG}/working/app-g-ai-insurance-full-primer/ /{SLUG}/companion-ai-insurance-primer/ 301\n",
         encoding="utf-8")
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (site / "_headers").write_text(headers(docs), encoding="utf-8")
