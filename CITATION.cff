@@ -5,7 +5,7 @@ title: "Bot Procurement: AI that prices construction bids, a public test of how 
 authors:
   - family-names: Comeau
     given-names: Andre
-version: "1.0"
+version: "0.9"
 license: CC-BY-4.0
 url: "https://books.andrecomeau.xyz/bot-procurement/"
 repository-code: "https://github.com/Andre-Comeau/bot-procurement-book"
@@ -21,7 +21,7 @@ preferred-citation:
   authors:
     - family-names: Comeau
       given-names: Andre
-  version: "1.0"
+  version: "0.9"
   year: 2026
   license: CC-BY-4.0
   url: "https://books.andrecomeau.xyz/bot-procurement/"

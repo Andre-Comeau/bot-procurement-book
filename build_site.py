@@ -146,7 +146,8 @@ PARTS = [
 
 
 # Chapters that go on the public site, outside the draft.
-# Version 1.0: every chapter and appendix except chapter 2, whose fate is still open.
+# Version 0.9: every chapter and appendix except chapter 2, whose fate is still open.
+# Not yet version 1.0: the author reads the whole book first. Move up the 0.x numbers until then.
 PUBLISHED = {p for _, items in PARTS for p, _ in items} - {"01-expecting-a-divorce.md"}
 
 HOME = """# Bot Procurement Book
@@ -187,7 +188,7 @@ The same ideas are written twice: once as a book for people to read from start t
 
 ## Contents
 
-This is version 1.0 (December 2026). The next edition is drafted in public in the [next edition (draft)](working/index.md), and changes often. Chapters marked {drafted} can be read only there. The source is on [GitHub](https://github.com/Andre-Comeau/bot-procurement-book).
+This is version 0.9 (December 2026). The next edition is drafted in public in the [next edition (draft)](working/index.md), and changes often. Chapters marked {drafted} can be read only there. The source is on [GitHub](https://github.com/Andre-Comeau/bot-procurement-book).
 
 {toc}
 
@@ -199,7 +200,7 @@ By Andre Comeau. Text licensed [CC BY 4.0](https://creativecommons.org/licenses/
 SITE_NAME = "Bot Procurement Book"
 
 # The edition named in every page's footer. Change it here when a version is tagged.
-VERSION = "Version 1.0, December 2026"
+VERSION = "Version 0.9, December 2026"
 
 CONFIG = """site_name: Bot Procurement Book
 site_url: https://books.andrecomeau.xyz/{slug}/
@@ -234,7 +235,7 @@ nav:
 
 
 WORKING_BANNER = """!!! warning "Next edition (draft)"
-    Draft text for the next edition, rebuilt from the manuscript on every change. None of it is final yet. Version 1.0 is on the [home page](../index.md). [Back to the draft contents](index.md)
+    Draft text for the next edition, rebuilt from the manuscript on every change. None of it is final yet. Version 0.9 is on the [home page](../index.md). [Back to the draft contents](index.md)
 
 """
 
