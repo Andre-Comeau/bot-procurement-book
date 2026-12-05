@@ -4,7 +4,9 @@ Chapter 3 asked what an insurer would need to measure before it could cover an e
 
 ## The players on the field
 
-Two organizations are already insuring AI, and both are a few years ahead of this project. Neither is working on construction pricing.
+As of late 2026 the market for insuring AI comes in four kinds. Guarantees pay when an AI's measured error rate passes an agreed level; Munich Re and Armilla sell them. Liability policies pay when an outsider makes a claim against the AI's user; Armilla, Testudo, Relm and HSB, among others, sell those. Clauses are added to ordinary policies, and standards such as AIUC-1 set what a product must show before it is covered. And ordinary policies are starting to leave AI out. Outside the guarantees, little covers a customer's own loss from a wrong answer, which is the loss this book is about. Most of the market is less than two years old.
+
+Two organizations are closest to this project, and both are a few years ahead of it. Neither is working on construction pricing.
 
 AIUC. The Artificial Intelligence Underwriting Company is a venture-funded firm founded in 2025. It wrote AIUC-1, a standard for AI agents with about fifty requirements across six areas: data, security, safety, reliability, accountability and society. Products are audited against it, certified for a year and retested every quarter, and the firm arranges insurance for certified products. Two of its accountability requirements come close to the estimate file: a named lead who approves each material change to the system, and a log of the system's inputs and outputs, which the standard suggests, but does not require, making tamper-evident.
 

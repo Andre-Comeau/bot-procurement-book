@@ -14,7 +14,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 
 **Payment:** [y] percent of the shortfall below the trigger. The bidder carries the rest of the shortfall.
 
-**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's pricing model puts the lowest fair price, for a bot that typically misses by 4.5 percent, at about 0.037 percent sold by the vendor and 0.050 percent through a broker: about $3,000 to $4,000 on an $8 million contract (chapter 3 and Appendix I).
+**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's pricing model puts the lowest fair price, for a bot that typically misses by 4.5 percent, at about 0.037 percent sold by the vendor and 0.050 percent through a broker: about $3,000 to $4,000 on an $8 million contract (chapter 3 and Appendix H).
 
 **Limits:** [$] per contract, and a total of no more than [number] times the premiums paid in the policy period.
 
