@@ -14,7 +14,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 
 **Payment:** [y] percent of the shortfall below the trigger. The bidder carries the rest of the shortfall.
 
-**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's insurance business analysis puts the lowest fair price at about 0.11 to 0.15 percent: $8,800 to $12,000 on an $8 million contract (chapter 3).
+**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's pricing model puts the lowest fair price, for a bot that typically misses by 4.5 percent, at about 0.037 percent sold by the vendor and 0.050 percent through a broker: about $3,000 to $4,000 on an $8 million contract (chapter 3 and Appendix I).
 
 **Limits:** [$] per contract, and a total of no more than [number] times the premiums paid in the policy period.
 
@@ -41,7 +41,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 | Range edge (condition 2) | 15 percent below the reference standard | Where a small bidder and the insurer meet |
 | Limit per contract [$] | 8 percent of the contract price | 80 percent of the band from 5 to 15 percent |
 | Total limit | A yearly cap for each version of the bot, about twice the payouts expected in a year | Shared errors that more clients cannot average out |
-| Premium [p] | About 0.15 percent sold on its own; about 0.11 percent sold by the vendor | The insurer's lowest price for a typical bot whose bids are checked |
+| Premium [p] | About 0.037 percent sold by the vendor; about 0.050 percent through a broker | The insurer's lowest price for a bot at the 4.5 percent target whose bids are checked |
 
 The other blanks, the measurement period, the numbers of tenders and bidders and the years of books kept, are for the insurer and the pilot's partners to set.
 

@@ -6,7 +6,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **The problem.** Most bids lose, about five in six, and estimating is paid for out of the jobs you win. On a typical highway job the two lowest bids differ by about 5 to 8 percent, which is about a year's profit on that job. A bot can price faster, but a bot that misses low wins the jobs it got wrong.
 
-**What the standard gives you.** A check before the bid goes in: your price against a public reference, with the far misses sent back to be priced by hand. Cover on your margin for the misses that get through. In the insurance business analysis, a typical checked bot with cover costs about 0.15 percent of the contract, about $12,000 on an $8 million job, or about 0.11 percent ($8,800) bought with the software. The check saves more than the cover: about 0.8 percent of the work you win, against pricing everything by hand.
+**What the standard gives you.** A check before the bid goes in: your price against a public reference, with the far misses sent back to be priced by hand. Cover on your margin for the misses that get through. In the project's pricing model, cover for a checked bot at the 4.5 percent target costs about 0.037 percent of the contract bought with the software, about $3,000 on an $8 million job, or about 0.050 percent ($4,000) through a broker. Most of the gain comes from cheaper estimating, not the cover: about 1.6 percent of the work you win, against pricing everything by hand.
 
 **What it asks of you.** Declare your own costs in the estimate file on bid day (owned equipment, crew rates, a nearby yard). Keep your books, as you already do for your bonding company.
 
@@ -58,7 +58,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **The problem.** No vendor publishes how far its prices miss, so a buyer, a bonding company or an insurer cannot tell a good bot from a cheap one. General AI models are coming for the specialised tools.
 
-**What the standard gives you.** A public test that lets a good bot prove itself and a cheap one earn trust. Insurance on the outputs, which needs a measured error rate and gives you a premium market. You can sell the cover with the bot as a licensed agent, as Procore already does for builder's risk through its own brokerage: in the insurance business analysis that cuts the premium by about a quarter, from $12,000 to $8,800 on an $8 million job.
+**What the standard gives you.** A public test that lets a good bot prove itself and a cheap one earn trust. Insurance on the outputs, which needs a measured error rate and gives you a premium market. You can sell the cover with the bot as a licensed agent, as Procore already does for builder's risk through its own brokerage: in the project's pricing model that cuts the premium by about a quarter, from about $4,000 to about $3,000 on an $8 million job.
 
 **What it asks of you.** Sit the test in public, with a frozen, fingerprinted version and a stated scope.
 
@@ -86,7 +86,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What the standard gives you.** One public test and reference standard that every product is measured against, so the validation is done once. A cover that pays on the average margin across many completed jobs, measured against costs declared on bid day, not on one losing job. A pilot whose lessons go into an open standard, and first-hand experience before anyone else.
 
-**What it asks of you.** Mark up the draft term sheet in Appendix E. Suggested starting values: the bidder keeps the first 5 percent of a miss, the cover pays 80 percent of the rest, out to a range edge 15 percent below the standard, with a yearly cap per bot version. Premium about 0.15 percent of the contract on each job won, paid at award like a bond premium.
+**What it asks of you.** Mark up the draft term sheet in Appendix E. Suggested starting values: the bidder keeps the first 5 percent of a miss, the cover pays 80 percent of the rest, out to a range edge 15 percent below the standard, with a yearly cap per bot version. Premium about 0.037 percent of the contract on each job won (about $3,000 on an $8 million job), paid at award like a bond premium.
 
 **First step.** A small pilot on a few bidders, reporting claims, near misses and the spread of margins.
 

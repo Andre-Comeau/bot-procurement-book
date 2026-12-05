@@ -54,7 +54,7 @@ terms: [Margin insurance]
 - **The insurable event:** a shortfall in margin, measured against a cost model built from costs the bidder declared in the estimate file on bid day (owned equipment, crew rates, a nearby yard).
 - **The trigger:** the average margin across the covered, completed contracts falls more than a set number of points below the target. One losing job does not trigger anything.
 - **The bidder keeps the small misses.** In the project's model the bidder carries the first 5 percent of any miss and the cover pays 80 percent of the rest.
-- **What it might cost:** in the project's model, about 0.15 percent of the contract when sold on its own ($12,000 on an $8 million job) and about 0.11 percent when sold by the software vendor with its bot ($8,800 on the same job). These are the model's figures, not an insurer's quote.
+- **What it might cost:** in the project's pricing model, for a bot that typically misses by 4.5 percent, about 0.037 percent of the contract when sold by the software vendor with its bot ($3,000 on an $8 million job) and about 0.050 percent through a broker ($4,000). These are the model's figures, not an insurer's quote.
 - **Guards:** costs on site never enter the claim, so inflating them gains nothing; a false declaration voids cover; the insurer keeps a right to audit, as bonding companies do; a bid sent in below the reference standard's range is not covered.
 
 ## The model it follows: crop margin insurance
@@ -67,29 +67,20 @@ The proposal is not crop insurance. It is called margin insurance for constructi
 
 ## Who would buy it
 
-The project's model tries the cover on two Texas highway bidders. Both price with a bot that typically misses by 6 percent, both check every price before it goes out, and both keep the first 5 percent of any miss, with the cover paying 80 percent of the rest.
+The project's pricing model (28 November 2026) tries the cover on a medium Texas highway bidder: 31 bids a year on jobs of about $8 million, winning about one in six. It prices with a bot that typically misses by 4.5 percent, checks every price before it goes out (a price more than 15 percent below the standard is priced by hand; about 2 bids in 100), keeps the first 5 percent of any miss, and the cover pays 80 percent of the rest.
 
-| Bidder | Bids a year | Typical job | Wins a year | Earns a year |
-|---|---|---|---|---|
-| Medium | 31 | About $8 million | About 5 | About $2 million |
-| Small | 12 | About $1.5 million | About 2 | About $125,000 |
-
-The model gives two prices, each the lowest an insurer could charge and still earn a fair return.
-
-| How the cover is sold | Price, as a share of the contract | On an $8 million job | On a $1.5 million job |
-|---|---|---|---|
-| On its own, through a broker | About 0.15 percent | $12,000 | $2,250 |
-| By the software vendor with its bot, with claims handled automatically and a yearly cap on what the insurer pays | About 0.11 percent | $8,800 | $1,650 |
-
-What the cover is worth to a bidder depends on how much a bad year would hurt it, which comes down mostly to its capital.
-
-| Bidder's capital | Cover sold on its own | Cover sold by the software vendor |
+| How the cover is sold and carried | Premium on an $8 million job | Worth to the bidder |
 |---|---|---|
-| Thin | Buys | Buys |
-| Typical | The small bidder buys; the medium bidder does not | Buys |
-| Deep | Does not buy | Only just |
+| By the vendor; the insurer carries the shared bad year on its own capital | About $3,000 (0.037 percent) | About $3,100 (0.038 percent) |
+| By the vendor, with a yearly cap on what the insurer pays | About $2,000 (0.025 percent) | About $2,700 (0.034 percent) |
+| Through a broker | About $4,000 (0.050 percent) | About $3,100 (0.038 percent) |
 
-So the cover sells to any firm with thin capital, and through the vendor to most firms. It rarely sells on its own to a firm with deep pockets. These are the project's own model figures, on assumptions that a real bidder's books would replace. The 6 percent miss is an assumption for the pilot, not a measured result.
+- **Thin margin on the insurer's own capital;** about a third more worth than cost with a yearly cap or a fairly priced reinsurer.
+- **Not worth buying** through a broker, or for a firm that can carry twice the risk (until its bot misses by about 7 percent).
+- **A band:** below a typical miss of about 4 percent the cover costs more than it is worth (mostly capital for the shared bad year); above about 8 percent the bot no longer beats estimating by hand.
+- **Most of the gain is cheaper estimating,** about 1.6 percent of the work won, not the cover.
+
+These are the project's own model figures, on assumptions that a real bidder's books would replace. The 4.5 percent miss is a target, measured against the bidder's own cost, not a measured result.
 
 ## What economists already know about buying insurance
 
