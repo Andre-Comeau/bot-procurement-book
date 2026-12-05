@@ -168,7 +168,7 @@ o.append(t(104, BY0 + 40, "THE ANSWER THEY CANNOT GIVE EACH OTHER", "bhead", C["
 o.append(t(104, BY0 + 72, "The three meet as principals, none the agent or partner of another, so the answer has to stand outside them: a standard, and someone behind its number.", "bsub", C["ink2"]))
 halves = [
     (104, "The standard", icon_rules, "A published check: answers within a published range, a measured miss rate, and a record of what was checked. The referee none of the three can be for the others."),
-    (820, "Behind the number", icon_umbrella, "The buyer stands behind the standard bot's number. Insurance on the margin, priced from the test's measured misses, covers those who cannot carry the misses alone."),
+    (820, "Behind the number", icon_umbrella, "The buyer stands behind the reference price. Insurance on the margin, priced from the test's measured misses, covers those who cannot carry the misses alone."),
 ]
 for hx, name, icon, body in halves:
     o.append(icon(hx, BY0 + 104))

@@ -30,7 +30,7 @@
 
 **Bot Procurement.** This book, and the proposal inside it: the part of Bot Construction kept small enough to test first, which asks what price a bot puts on a tender and who is liable when it gets it wrong (prologue).
 
-**Buyer as insurer.** The base case of the book's plan: the buyer runs the standard bot, publishes its number and carries the loss if the number was wrong, so no insurer is needed (chapter 3).
+**Buyer as insurer.** The base case of the book's plan: the buyer has the standard bot read its tender and the Model price it, publishes that number as the reference price and carries the loss if the number was wrong, so no insurer is needed (chapters 3 and 7).
 
 **Cap.** One of the four answers to a flood of requests: a limit on how many anyone may send. Construction's cap is the shortlist (chapter 1).
 
@@ -49,6 +49,8 @@
 **Documents standard.** The first of the three standards: the tender written as data a bot can read, beside the PDF, with a rule for which copy governs when they disagree. Its working form is the template (chapters 12 and 17).
 
 **Engineer's estimate.** The price the buyer's own engineers put on the work before the tender. It is the price the estimator will be measured against (chapter 16).
+
+**Estimate file.** The record of an estimate and what went into it, with the costs the bidder declared, fixed and time-stamped before the tender closes. It stays the bidder's own (chapter 3).
 
 **Estimator.** A bot the project is building that will put a price on each line of a tender from what bidders have charged before, as a second opinion before the tender closes (chapter 16).
 
@@ -76,7 +78,7 @@
 
 **Lump sum.** One price for the whole of the work, or for a few large parts, instead of a price for each line (chapters 4 and 16).
 
-**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall when the average margin on a bidder's covered contracts falls below its target. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendix E).
+**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall on a job won at a bot's price, when the bid sat more than 5% of the contract price below a published reference price on the day of award. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendices E and H).
 
 **Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test scores a bot against it, and a sound bid below the floor counts against the model first (chapters 17 and 19).
 
@@ -92,11 +94,13 @@
 
 **Pure economic loss.** A loss of money with no injury to anyone and no damage to property, which is what a low price causes. Products liability does not cover it and negligence rarely reaches it, which is why the book carries it with margin insurance instead (chapter 12).
 
+**Range.** The published band around the standard's answer inside which another answer counts as reasonable. A tool whose answers land inside it on the test set can be deemed reasonable, and a policy covers only a price inside it. In the book's insurance design the range ends at a bid 15% below the reference price (chapters 3 and 17).
+
 **Reasonable bot.** The bot a judge would compare others against when asking what a careful reader should have understood from a tender, the way the law already asks what a reasonable bidder would have understood (prologue and chapters 14 and 17).
 
 **Record.** What is kept each time a bot's reading is relied on: the tender, the version of the standard it was read against, and the reading, so a court can check it later. It is a clause in the tool test and the sign-off rather than a standard of its own (chapters 12 and 17).
 
-**Reference price.** A published price for a job, worked out from dated public prices, that a claim is settled against (Appendix H).
+**Reference price.** A published price for a job, worked out by a published method from dated public prices, that a claim is settled against. The Model is the project's first attempt at one (chapter 3 and Appendix H).
 
 **Reinsurer.** An insurer's insurer, which takes on the worst years in return for part of the premium (chapter 3, Appendix H).
 
@@ -123,6 +127,8 @@
 **Three standards.** The book's proposal for the documents a bot reads (the template), the test a pricing bot sits (the tool test) and the person who signs for what it found (the sign-off) (chapter 17).
 
 **Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. It scores a bot against the Model's four prices, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
+
+**Trigger.** What sets off a payment under a policy. In the book's design it is a bid more than 5% of the contract price below the reference price on the day of award, on a job that goes on to lose money (chapter 3 and Appendix H).
 
 **Typical miss.** How far a bot's prices usually land from the price it is checked against; the realistic target is 4.5%, against the bidder's own cost (chapter 3, Appendix H).
 

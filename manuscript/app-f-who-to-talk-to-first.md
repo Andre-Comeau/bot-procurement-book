@@ -9,7 +9,7 @@ The order matters. The first conversations are the ones that can prove the proje
 | Who | Why first | The ask |
 |---|---|---|
 | A state transportation department that publishes every bid, such as Texas | Its bid tabulations are the market memory the estimator learns from and the test is scored against | Confirm the licence for reuse, and whether newer lettings can be held back as a fresh test |
-| Bidders on civil work, small and medium | They are the primary users, and only their books can show whether a margin really fell short | Run the estimator beside their own estimate on live tenders, and share the outcome on jobs won |
+| Bidders on civil work, of every size | They are the primary users, and only their books can show whether a margin really fell short. The smaller firm reaching for a bigger job is the one the system is built for, and the large private firm is the likeliest to try it first (chapter 8) | Run the estimator beside their own estimate on live tenders, and share the outcome on jobs won |
 | Estimating societies, such as AACE International and the Canadian Institute of Quantity Surveyors | They already publish how accurate an estimate should be at each stage | Comment on the tool test as a conformance class beside the estimate classes |
 
 ## Second: the people who would price the risk

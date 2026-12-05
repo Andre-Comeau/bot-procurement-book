@@ -16,7 +16,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part II. How should we solve it?
 
-**3. Insuring the bidder's margin.** The proposed solution: insure a shortfall in margin across many tenders, measured against costs declared on bid day, and follow the AI frameworks that underwriters and lawyers already use. Along the way: who answers when a bot misreads a tender, and why a bidder should not be forced to report what its bot finds.
+**3. Insuring the bidder's margin.** The proposed solution: insure the margin on a job won at a bot's price, paying only the bot's part of a shortfall, measured on award day against a published reference price. The base case needs no insurer, because the buyer stands behind the reference price itself. Along the way: how often human prices run low, what economists already know about buying insurance, what the cover would cost, and four questions for underwriters.
 
 ## Part III. Why not use other tools? Why not change the contract type?
 
@@ -28,9 +28,9 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part IV. What do the stakeholders stand to gain?
 
-**7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, and what each needs when bids multiply.
+**7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, what each needs when bids multiply, and what a buyer's lawyer would ask before standing behind a reference price.
 
-**8. The bidders: what a check and cover change.** The bidder's stake, the firms the project is and is not for, and what a standard and insurance would change for them.
+**8. The bidders: what a check and cover change.** The bidder's stake, the kinds of firm set side by side, and what a standard and insurance would change for them.
 
 **9. The trades: who sets up the machines.** What changes for the trades when bots price and robots build, and why the people who set up the tools should own them.
 
@@ -40,7 +40,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **12. What a legal department needs before relying on a bot.** What a legal department, and the court behind it, needs before it can rely on a bot's reading: admissible is not the same as reliable. Also who answers when a bot misreads a tender, why a bidder should not be forced to report what its bot finds, and what changes when a bot bids on its own.
 
-**13. The insurers: a pilot, then a standard.** Who already insures AI, what an off-the-shelf policy would require, and three steps from a pilot to a standard.
+**13. The insurers: a pilot, then a standard.** Who already insures AI, the cover's starting values for an underwriter to mark up, and three steps from a pilot to a standard.
 
 ## Part V. How are we going to get there?
 
@@ -50,7 +50,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **16. The estimator and the evaluator: a second opinion on every price.** The project's estimator and the fair and reasonable evaluator: one engine pointed in two directions, built and tested in public.
 
-**17. Three standards, and how they could stick.** How standards are made by small groups of people, the three standards the book proposes (the documents, the tool test and the sign-off), one failure followed from a tender to court, and how the standards could stick.
+**17. Three standards, and how they could stick.** How standards are made by small groups of people, the three standards the book proposes (the documents, the tool test and the sign-off), the AI frameworks the project follows, one failure followed from a tender to court, and how the standards could stick.
 
 ## Part VI. How have things changed in the past?
 

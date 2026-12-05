@@ -21,11 +21,11 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What the standard gives you.** A published check that sets a reasonable baseline for every bid, with a measured miss rate, so the person who signs the award signs a rule applied, not a judgment made. A second opinion on every change order after award. Tenders written as data, so every bidder's bot reads the same thing.
 
-**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's memory the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder.
+**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's memory the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder. The base case of the plan asks one thing more: publish a reference price for the job and stand behind it, carrying the loss if the number was wrong (chapters 3 and 7).
 
 **First step.** Pilot one tender with the template beside the PDF, with every reading signed.
 
-**Read.** Chapters 7, 1 and 16.
+**Read.** Chapters 7, 3, 1 and 16.
 
 
 ## For the trades
@@ -84,9 +84,9 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **The problem.** Insurers already cover AI performance, one model at a time, with custom validation for each. Nobody insures construction prices, and there is no loss history.
 
-**What the standard gives you.** One public test and reference standard that every product is measured against, so the validation is done once. A cover that pays on the average margin across many completed jobs, measured against costs declared on bid day, not on one losing job. A pilot whose lessons go into an open standard, and first-hand experience before anyone else.
+**What the standard gives you.** One public test and reference standard that every product is measured against, so the validation is done once. A cover that pays only the bot's part of a shortfall: the gap between the bid and a published reference price on the day of award, a number neither the bidder nor the insurer can move. A pilot whose lessons go into an open standard, and first-hand experience before anyone else.
 
-**What it asks of you.** Mark up the draft term sheet in Appendix E. Suggested starting values: the bidder keeps the first 5% of a miss, the cover pays 80% of the rest, out to a range edge 15% below the standard, with a yearly cap per bot version. Premium about 0.037% of the contract on each job won (about $3,000 on an $8 million job), paid at award like a bond premium.
+**What it asks of you.** Mark up the draft term sheet in Appendix E. Suggested starting values: the bidder keeps the first 5% of the contract price, the cover pays 80% of the rest of the gap, and the range ends at a bid 15% below the reference price. Premium about 0.037% of the contract on each job won (about $3,000 on an $8 million job), or about 0.025% (about $2,000) with a yearly cap, paid at award like a bond premium.
 
 **First step.** A small pilot on a few bidders, reporting claims, near misses and the spread of margins.
 

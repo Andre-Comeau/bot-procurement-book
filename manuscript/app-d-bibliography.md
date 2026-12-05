@@ -4,7 +4,7 @@ AACE International. Recommended Practice 17R-97, *Cost Estimate Classification S
 
 Abbott, Bud, and Lou Costello. "Who's on First?" Comedy routine, performed from 1937; filmed in *The Naughty Nineties* (Universal, 1945). (Named, not quoted.)
 
-Actuarial Standards Board. Actuarial Standard of Practice No. 56, *Modeling*. (Relying on a model someone else built; chapters 3 and 17.)
+Actuarial Standards Board. Actuarial Standard of Practice No. 56, *Modeling*. (Relying on a model someone else built; chapter 17.)
 
 Ahlfeldt, Gabriel M., and Jason Barr. "The Economics of Skyscrapers: A Synthesis." Discussion Paper 1704, Centre for Economic Performance, London School of Economics, 2020. https://cep.lse.ac.uk/pubs/download/dp1704.pdf. (The elevator as the cost of height; chapter 7.)
 
@@ -48,6 +48,8 @@ Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not
 
 Dark Reading. "Google's DMARC Push Pays Off, but Email Security Challenges Remain." February 2025. https://www.darkreading.com/remote-workforce/google-dmarc-push-email-security-challenges.
 
+De Silva, Dakshina G., Timothy Dunne, Anuruddha Kankanamge and Georgia Kosmopoulou. "The Impact of Public Information on Bidding in Highway Procurement Auctions." *European Economic Review* 52, no. 1 (2008): 150–181. (Oklahoma's release of its engineer's estimate before bidding; chapter 3. The figures were read in the authors' working paper of November 2005, not in the journal.)
+
 Del Valle. "Bid Express Turns 20: A History." Infotech blog, 20 November 2019. https://www.infotechinc.com/blog/bid-express-turns-20-a-history/. (Open bid data from 1982; chapter 18.)
 
 Design-Build Institute of America. "New FMI Report 2024." Blog post, 7 January 2025. https://dbia.org/blog/new-fmi-report-2024/. (Design-build forecast; chapter 18.)
@@ -74,13 +76,13 @@ European Commission. Proposal for a Regulation on public procurement and concess
 
 European Court of Auditors. *Public Procurement in the EU: Less Competition for Contracts Awarded for Works, Goods and Services in the 10 Years up to 2021.* Special Report 28/2023. Luxembourg, 2023.
 
-European Union. Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), Article 15, "Accuracy, robustness and cybersecurity." *Official Journal of the European Union*, 12 July 2024. https://eur-lex.europa.eu/eli/reg/2024/1689/oj. (Declared accuracy and its metrics; chapter 3.)
+European Union. Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), Article 15, "Accuracy, robustness and cybersecurity." *Official Journal of the European Union*, 12 July 2024. https://eur-lex.europa.eu/eli/reg/2024/1689/oj. (Declared accuracy and its metrics; chapter 17.)
 
 Federal Highway Administration. *Alternative Contracting Method Performance in U.S. Highway Construction.* TechBrief FHWA-HRT-17-100. McLean, VA: FHWA, April 2018. https://www.fhwa.dot.gov/publications/research/infrastructure/17100/17100.pdf
 
 Federal Highway Administration. *National Review of State Cost Estimation Practice.* Washington, DC: FHWA, February 2015. https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf.
 
-Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology. https://m.flsenate.gov/Statutes/627.0628. (Private hurricane models accepted against published standards; chapter 3.)
+Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology. https://m.flsenate.gov/Statutes/627.0628. (Private hurricane models accepted against published standards; chapter 17.)
 
 Freedberg, Sydney J., Jr. "The Myth of the $600 Hammer." *Government Executive*, 7 December 1998. https://www.govexec.com/federal-news/1998/12/the-myth-of-the-600-hammer/5271/.
 
@@ -116,7 +118,7 @@ International Organization for Standardization. ISO 10845-1:2020, *Construction 
 
 International Organization for Standardization. ISO 10845-3, *Construction procurement: Part 3: Standard conditions of tender*. Geneva.
 
-International Organization for Standardization and International Electrotechnical Commission. ISO/IEC 42001:2023, *Information technology: Artificial intelligence: Management system*. Geneva: ISO, 2023. (Cited by clause number only; chapter 3.)
+International Organization for Standardization and International Electrotechnical Commission. ISO/IEC 42001:2023, *Information technology: Artificial intelligence: Management system*. Geneva: ISO, 2023. (Cited by clause number only; chapter 17.)
 
 Intuit QuickBooks and TSheets. Job-costing survey of 666 construction business owners and financial experts, 2019. Reported in "Survey: 1 in 3 Construction Companies Earning Less Than Expected", *For Construction Pros*, 3 May 2019. https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/news/21067180/intuit-quickbooks-survey-1-in-3-construction-companies-earning-less-than-expected.
 
@@ -138,13 +140,13 @@ Liu, Bannerman, Elliot, Ewart and Atkinson. "Underpricing for Construction Proje
 
 Mayers, David, and Clifford W. Smith, Jr. "On the Corporate Demand for Insurance." *Journal of Business* 55, no. 2 (1982): 281–296.
 
-MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. https://atlas.mitre.org/. (Poisoned data; chapter 3.)
+MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. https://atlas.mitre.org/. (Poisoned data; chapters 3 and 17.)
 
 Mossin, Jan. "Aspects of Rational Insurance Purchasing." *Journal of Political Economy* 76, no. 4 (1968): 553–568.
 
 Munich Re. "Insure AI" and its FAQ. https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html. (Insuring the performance of AI models; chapter 13.)
 
-National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1. Gaithersburg, MD: NIST, January 2023. https://doi.org/10.6028/NIST.AI.100-1. (Chapter 3.)
+National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1. Gaithersburg, MD: NIST, January 2023. https://doi.org/10.6028/NIST.AI.100-1. (Chapter 17.)
 
 Nithyanantham, Bharathi Kannan, Clemens Kujat, Tobias Sesterhenn, et al. "BIM-Edit: Benchmarking Large Language Models for IFC-Based Building Information Modeling." arXiv:2606.20146, June 2026. https://arxiv.org/abs/2606.20146.
 
@@ -176,7 +178,7 @@ Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March
 
 Royal Institution of Chartered Surveyors. *Cost Prediction.* RICS professional standard, 1st ed. London: RICS, 2020; effective 1 July 2021. https://www.rics.org/.
 
-Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapters 3 and 17.)
+Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapter 17.)
 
 Royal Institution of Chartered Surveyors. *RICS Data Standard* (v3.3.3, MIT licence). https://www.isurv.com/homepage/945/rics_data_standards_and_schema.
 

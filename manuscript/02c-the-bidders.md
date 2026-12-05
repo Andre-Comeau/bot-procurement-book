@@ -4,11 +4,11 @@ The bidder's question is not the buyer's question. The buyer asks what the work 
 
 Who is racing for the light?
 
-The small firm, first, because it is the one the project is not for. When the whole picture, the crews, the equipment, the costs and the appetite for risk, fits in one head, an off-the-shelf AI already gives a bid to review, and a tool with insurance on top would turn profit into overhead. The small firm needs nothing from a standard except to be left alone by it, and not pressed by buyers to keep records it does not need.
+The small firm, first, because it needs the least from the project. When the whole picture, the crews, the equipment, the costs and the appetite for risk, fits in one head, an off-the-shelf AI already gives a bid to review, and a tool with insurance on top would turn profit into overhead. The small firm needs nothing from a standard except to be left alone by it, and not pressed by buyers to keep records it does not need.
 
-The ambitious smaller firm stretching to a bigger job is the exception worth naming. Firms cannot discuss prices with other bidders under collusion legislation, so a smaller ambitious firm would either need to take a massive amount of risk when bidding a bigger project, or use AI to confirm its hand calculation. The check is the second option made respectable. But better estimation and bidding strategies are only part of a firm's capacity to deliver projects. Front-line, supervision, administrative, management and accounting skill all need to grow in order to increase capacity. Bonding companies know this and are unlikely to change their winning strategies.
+The ambitious smaller firm stretching to a bigger job is the one the system is built for. Firms cannot discuss prices with other bidders under collusion legislation, so a smaller ambitious firm would either need to take a massive amount of risk when bidding a bigger project, or use AI to confirm its hand calculation. The check is the second option made respectable. But better estimation and bidding strategies are only part of a firm's capacity to deliver projects. Front-line, supervision, administrative, management and accounting skill all need to grow in order to increase capacity. Bonding companies know this and are unlikely to change their winning strategies.
 
-The medium and large firm is the market. It has several estimating offices, middle managers between the estimators and the people who sign, and a bonding line in the tens of millions. It bids the largest jobs, where a losing bid wastes the most work and where no single person can check everything. What it needs from a check is trust between its own people: a senior manager relying on a bid built in another office, with a record of what was checked.
+The medium and large firm is the market. It has several estimating offices, middle managers between the estimators and the people who sign, and a bonding line in the tens of millions. It bids the largest jobs, where a losing bid wastes the most work and where no single person can check everything. What it needs from a check is trust between its own people: a senior manager relying on a bid built in another office, with a record of what was checked. Among them, the large private firm that trades risk for profit, or invests heavily in its own capacity, needs slack least. For it, autonomous bidding is one more capacity tool with risks to manage, and a turnkey way to manage them is worth paying for. It is the likeliest early adopter.
 
 The largest firms have a different ailment. For them, velocity has been replaced by speed. They bid on a lot, they work on a lot, but their overall company size and the value of work on the books usually plateau. There is simply not much market share left to share, and the velocity of younger firms makes margin growth difficult to sustain.
 
@@ -16,11 +16,20 @@ The surgical team, in Fred Brooks's sense, is the bidder the project is for in t
 
 And then the new species: firms that had never tendered, now feeding their sales material to a bid-writing tool and submitting to everything. They are the thicket. What they need is a hearing on what they can build, not on how well their tool writes.
 
+Four of these bidders can be set side by side, by what the check and the cover are worth to each. The cover column draws on the project's pricing model in chapter 3.
+
+| The bidder | What the check gives it | Is the cover worth buying? | Its place in the plan |
+|---|---|---|---|
+| The small firm that holds the whole job in one head | Little it does not already have | No. It would turn profit into overhead | It needs the least from the project |
+| The smaller firm reaching for a bigger job | A second opinion on a price it cannot discuss with anyone | Most useful here. A firm with a handful of bids a year cannot carry its own misses | The firm the system is built for |
+| The medium or large firm | A bid from one office that another can trust | For a mid-sized firm, about what it costs, and about a third more if a yearly cap or a reinsurer takes the worst years | The market, and where a pilot would start |
+| The large private firm that trades risk for profit | One more tool for capacity | By the arithmetic, no: it can carry its own misses. It may still buy, to have the risk side handled for it | The likeliest early adopter |
+
 ## What they need
 
 Put plainly, a bidder wants six things from the tender's door.
 
-A check before the bid goes in, because the money is in the gap. A way for managers to trust bids they did not build. Fewer wasted bids, which means clean documents, questions answered before the bids close, and the five losing bids in six costing less to prepare. A fair and predictable hearing, where the same bid gets a consistent answer within a published range and the reasons are given. Room to spread the price their own way, so a check flags a line for the firm's own review and never sets the price. And their own data kept their own: a firm's bid history is its memory, and it will share the market's record, not its own.
+A check before the bid goes in, because the money is in the gap. A way for managers to trust bids they did not build. Fewer wasted bids, which means clean documents, questions answered before the bids close, and the five losing bids in six costing less to prepare. A fair and predictable hearing, where the same bid gets a consistent answer within a published range and the reasons are given. Room to spread the price their own way, so a check flags a line for the firm's own review and never sets the price. And their own data kept their own: a firm's bid history is its own record, and it will share the market's, not its own.
 
 A seventh is a bonding company that sees the difference between a firm that checked its bid and one that did not. The bonding market will be the slowest to move, for the reason given above; chapter 13 says where a check could still help a bonding company.
 

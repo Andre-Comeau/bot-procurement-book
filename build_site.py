@@ -37,8 +37,8 @@ PREVIEWS = {
         "Bot Procurement World: an overworld map from tender to change order, with the estimator's and evaluator's huts, the slow road of haunted fortresses, and the Standard in the next world"),
     "09-the-protocol-that-follows.md": ("social-card-world-2.png",
         "The Standard, World 2 of the overworld map: existing standards as levels, each with the change the book would ask of it, leading to a castle and a courthouse"),
-    "06e-the-underwriters-chapter.md": ("social-card-one-losing-job.png",
-        "Insuring the bidder's margin. One losing job is not a claim: completed jobs as mugs filled to their margin, and a policy that pays only when the average across many tenders falls short"),
+    "06e-the-underwriters-chapter.md": ("social-card-trigger-split.png",
+        "Insuring the bidder's margin: on one $8 million bid, the bot's error is split from price rises, the bidder keeps the first 5% of the contract, and the policy pays 80% of the rest"),
     "02-the-tender-is-the-api.md": ("social-card-oak-pruned.png",
         "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
     "02b-the-buyers.md": ("social-card-three-parties.png",
@@ -47,7 +47,7 @@ PREVIEWS = {
         "Insuring an AI estimator, worked on one $8 million bid: the bot's error is split from price rises, the contractor keeps the first 5%, and the policy pays 80% of the rest"),
     "companion-ai-insurance-primer.md": ("social-card-pooling.png",
         "AI insurance, a primer: why pooling makes a risk insurable, and what it takes for an AI product's mistakes to be insured"),
-    "app-e-pilot-term-sheet.md": ("social-card-one-losing-job.png",
+    "app-e-pilot-term-sheet.md": ("social-card-trigger-split.png",
         "A draft term sheet for a pilot policy insuring an estimating bot's margin, for an underwriter to mark up"),
 }
 
