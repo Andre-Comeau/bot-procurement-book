@@ -22,7 +22,7 @@ related:
   - {id: bp-tender-template, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 4, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/working/03-how-a-price-is-judged-today/"}
+  - {title: "Bot Procurement, chapter 4, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/working/03-how-a-price-is-judged-today/"}
   - {title: "Bolotnyy and Vasserman, Econometrica, 2023 (model of 440 Massachusetts bridge projects, 1998 to 2015)"}
   - {title: "Ellis et al., University of Florida, study of lump-sum and unit-price contracts for the Florida Department of Transportation, 2007"}
 book: [03-how-a-price-is-judged-today.md, 08b-the-zombie-lost-to-a-file-format.md]

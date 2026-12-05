@@ -28,8 +28,8 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement (book in draft), prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
+  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
   - {title: "David Lang, 'Standards Make the World', Summer of Protocols (Protocol Institute)"}
 book: [00b-prologue.md, 09-the-protocol-that-follows.md]
 terms: [Reference bot, Reasonable bot, Record, Template, Tool test, Sign-off]

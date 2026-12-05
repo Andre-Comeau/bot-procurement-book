@@ -26,8 +26,8 @@ related:
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement (book in draft), chapter 19, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/working/10-the-meta-goal/"}
-  - {title: "Bot Procurement (book in draft), chapter 9, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09a-the-trades-who-holds-the-jig/"}
+  - {title: "Bot Procurement, chapter 19, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/working/10-the-meta-goal/"}
+  - {title: "Bot Procurement, chapter 9, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09a-the-trades-who-holds-the-jig/"}
 book: [10-the-meta-goal.md, 09a-the-trades-who-holds-the-jig.md, 02b-the-buyers.md]
 terms: [Bot Construction, Bot Procurement]
 ---

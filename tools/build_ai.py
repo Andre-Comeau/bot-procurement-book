@@ -179,8 +179,9 @@ def chapter_sources(files):
         m = re.match(r"^(\d+[a-z]?)\. (.+)$", t)
         a = re.match(r"^([A-Z])\. (.+)$", t)
         label = f"chapter {m.group(1)}, '{m.group(2)}'" if m else f"appendix {a.group(1)}, '{a.group(2)}'" if a else t
-        out.append({"title": f"Bot Procurement (book in draft), {label}",
-                    "url": build_site.page_url(f, f not in build_site.PUBLISHED)})
+        draft = f not in build_site.PUBLISHED
+        out.append({"title": f"Bot Procurement{' (chapter in draft)' if draft else ''}, {label}",
+                    "url": build_site.page_url(f, draft)})
     return out
 
 
@@ -198,9 +199,13 @@ def page_sources(meta, body, lib):
         items.append(s if isinstance(s, dict) else {"title": str(s)})
     seen, out = set(), []
     for s in items:
-        key = s.get("url") or s["title"]
-        if key not in seen:
-            seen.add(key)
+        url = s.get("url")
+        keys = {url or s["title"]}
+        if url:
+            # A chapter listed by hand at its working-copy address is the page `book:` already gave.
+            keys.add((url.replace("/working/", "/"), s["title"]))
+        if not keys & seen:
+            seen |= keys
             out.append(s)
     return out
 

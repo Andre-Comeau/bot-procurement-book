@@ -13,9 +13,11 @@ Checks, each printed as OK or FAIL:
   5. sitemap    the sitemap lists the home page and every chapter page
   6. numbers    the AI edition and the site carry the book's one set of insurance
                 numbers, and none of the retired ones
+  7. one copy   Appendix H and Part 4 of the companion primer, which are the same worked
+                example, still say the same thing
 Exits non-zero if any check fails.
 """
-import os, pathlib, re, subprocess, sys
+import difflib, os, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MS = ROOT / "manuscript"
@@ -160,6 +162,73 @@ def check_numbers():
     report("numbers", problems)
 
 
+# Appendix H is Part 4 of the companion primer, printed in the book. The two differ only in
+# how each one points at the rest of the primer, and in what the companion adds for a reader
+# who has no chapter 3 beside it. Each difference that is meant is written down here; any
+# other difference is a drift, and the check names the paragraph.
+ONE_COPY = (MS / "app-h-ai-insurance-primer.md", MS / "companion-ai-insurance-primer.md")
+ONE_COPY_BOTH = [  # the appendix's wording, then the companion's
+    ("This is the question that opens the full primer.", "This is the question that opened Part 1."),
+    ("Chapter 3 sets it beside the industry's in a figure.", "Compare the industry bar above it."),
+]
+ONE_COPY_COMPANION_ONLY_SECTIONS = ["### A recipe for any AI product", "### The whole argument in ten lines"]
+ONE_COPY_COMPANION_ONLY_PARAGRAPHS = [  # the first words of each
+    "![Two bars showing where each $100 of premium goes.",
+    "*This project's pricing model of 28 November 2026, beside the industry figures from Part 1.*",
+]
+
+
+def _between(text, start, end):
+    """The lines from the heading `start` up to the heading `end`, or None."""
+    lines = text.split("\n")
+    try:
+        a = lines.index(start)
+        b = lines.index(end, a)
+    except ValueError:
+        return None
+    return lines[a:b]
+
+
+def _paragraphs(lines):
+    return [p.strip() for p in "\n".join(lines).split("\n\n") if p.strip()]
+
+
+def check_one_copy():
+    problems = []
+    app_file, comp_file = ONE_COPY
+    app = _between(app_file.read_text(encoding="utf-8"), "### The risk", "## Sources")
+    comp = _between(comp_file.read_text(encoding="utf-8"), "### The risk", "## Glossary")
+    if app is None or comp is None:
+        report("one copy", ["the worked example was not found between its headings in "
+                            + (app_file.name if app is None else comp_file.name)])
+        return
+    kept, skipping = [], False
+    for line in comp:
+        if line.startswith("#"):
+            skipping = line in ONE_COPY_COMPANION_ONLY_SECTIONS
+        if not skipping:
+            kept.append(line)
+    comp_pars = [p for p in _paragraphs(kept) if not any(p.startswith(x) for x in ONE_COPY_COMPANION_ONLY_PARAGRAPHS)]
+    app_pars = _paragraphs(app)
+
+    def same_words(p, in_appendix):
+        p = re.sub(r"[Tt]he full primer's (Part \d)", r"\1", p)
+        for a, c in ONE_COPY_BOTH:
+            p = p.replace(a if in_appendix else c, "<the same sentence>")
+        return p
+
+    a_norm = [same_words(p, True) for p in app_pars]
+    c_norm = [same_words(p, False) for p in comp_pars]
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a_norm, c_norm, autojunk=False).get_opcodes():
+        if tag == "equal":
+            continue
+        if i2 > i1:
+            problems.append(f"{app_file.name} differs from the companion at: {app_pars[i1][:70]!r}")
+        else:
+            problems.append(f"{comp_file.name} has a paragraph the appendix lacks: {comp_pars[j1][:70]!r}")
+    report("one copy", problems)
+
+
 if __name__ == "__main__":
     if "--no-build" not in sys.argv:
         check_build()
@@ -168,5 +237,6 @@ if __name__ == "__main__":
     check_built()
     check_sitemap()
     check_numbers()
+    check_one_copy()
     print("\nAll checks passed." if not fails else f"\n{len(fails)} check(s) failed: {', '.join(fails)}")
     sys.exit(1 if fails else 0)
