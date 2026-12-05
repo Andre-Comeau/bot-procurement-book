@@ -1,6 +1,6 @@
 # Three standards, and how they could stick
 
-Chapter 16 ended at a door, and behind it was the standard, World 2 on the map. A good rehearsal score does not open it. A court, as the witness box in chapter 17a shows, will ask for more: a record of what the bot did, when and why, and a reasonable reader to measure it against.
+Chapter 16 ended at a door, and behind it was the standard, World 2 on the map. A good rehearsal score does not open it. A court, as the witness box later in this chapter shows, will ask for more: a record of what the bot did, when and why, and a reasonable reader to measure it against.
 
 Until now, the plan for getting through that door rested on one assumption: build a model that is good enough, publish it, and the field would gather around it on its own. The estimator would be the seed and the rest would grow.
 
@@ -86,6 +86,20 @@ Since 2021, RICS has required an accuracy estimate with every cost prediction. T
 **Where the sign-off goes.** Professions already sign, so this one has a head start. Engineers seal drawings, and a highway engineer signs a written justification when a bid looks odd. RICS has written the AI duty for surveyors, and engineering regulators and estimating societies could write the same duty into their own practice standards, by public exposure drafts as the actuaries do. Anyone may write an extension to the Open Contracting Data Standard, from the Open Contracting Partnership's template and registry. One for signed readings needs nobody's permission, only work, and would put them beside the contract data governments already publish. Past all three is the courthouse, where expert evidence needs a method that can be tested and a known error rate, as the witness box that follows shows. The standards are built so that the answers are on the shelf, with a name beside them, when the first case arrives.
 
 The order is the pitch. The extension, the crosswalk and a profession's practice note need nobody's permission, the guide notes and profiles need a membership and a committee, and the castle needs a national body and years. Each level gives the next one something already running.
+
+## The bot in the witness box
+
+Here is a case that has not happened yet. A town tenders a road with an excavation line whose quantity is twice what the ground will need. Three bidders' bots read the tender. One of them spots the error and its bidder prices the line cheap, the way the Texas bidders in chapter 2 did, and says nothing. The buyer's bot that collects questions gathers one about the neighbouring line and misses this one. The job is let, the quantity is short, and the winning bidder makes up the difference elsewhere. A losing bidder sues, saying the tender was wrong and the winner knew it.
+
+The court asks an old question in a new form. In the United States a bidder who should have seen a patent error, and did not ask, usually cannot charge for it later. "Should have seen" is measured against a reasonable bidder. Once a reasonable bidder's bot would have found the error, the error is patent. No new duty has been written. The old one simply bites harder.
+
+To answer, the court needs four things. The first is a reasonable reader: a published version of the standard bot that anyone can run again on the same tender and get the same reading. A hosted model that changes underneath its users cannot do this, and a bot with pinned weights can. The second is how often that reader is wrong, measured on contracts it never saw. Courts already ask for this of expert evidence, through Daubert in the United States and the cases that followed Mohan in Canada: a method that can be tested and a known rate of error. A reading that anyone can run again meets the first of those before anyone has agreed on a tolerance. The third is a trail showing who read which version of the tender, and when. The fourth is a person.
+
+The case separates two things this book has sometimes run together. Accuracy is the estimator's job, and it is measured in percent. Defensibility is the standard's job, and it is measured under cross-examination. A bot can be accurate and still be useless in court if nobody can rerun it, and a bot with a modest record can be good evidence if its misses are known.
+
+Liability then lands where the earlier chapters said it should. The design sits with the designer, the reading with each bidder's bot, and the addendum with whoever issued it. That holds only if each of the four exists. Without them, the court is left with three bidders' word against each other and a bot nobody can call back.
+
+The last witness is the keyholder: the person who chose to rely on the reading and signed. The Army case in chapter 1 shows the gap. The court ordered the AI tool's output into the record, but it could not tell what the tool had done, and the account of who had seen it changed in the middle of the case. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
 
 ## Getting the standards to stick
 

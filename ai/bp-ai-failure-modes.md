@@ -61,4 +61,4 @@ The chapter opens on a point the project returns to often: public debate worries
 
 ## Aside: lessons the book keeps from bots
 
-Some material is left out of this edition on purpose. The book's witness-box chapter muses about deterring bots with punishment; the project's own note on it is that a bot that can be deterred is a bot that will resist being switched off. That is the wrong lesson to teach an agent.
+Some material is left out of this edition on purpose. The book's witness-box section muses about deterring bots with punishment; the project's own note on it is that a bot that can be deterred is a bot that will resist being switched off. That is the wrong lesson to teach an agent.

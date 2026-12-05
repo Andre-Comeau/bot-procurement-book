@@ -77,7 +77,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **First step.** Review the sign-off and the record against your own procurement rules.
 
-**Read.** Chapters 12 and 17a.
+**Read.** Chapters 12 and 17.
 
 
 ## For insurers, bonding companies and brokers
