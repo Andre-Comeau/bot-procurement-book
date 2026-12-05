@@ -29,7 +29,7 @@ The order matters. The first conversations are the ones that can prove the proje
 | The Open Contracting Partnership | Sign-off | An extension for signed readings, beside the contract data governments already publish |
 | ISO TC 59/SC 18, through the Standards Council of Canada | Tool test | Whether a part of ISO 10845 could hold a public test set and tolerance |
 | RICS, and engineering regulators | Sign-off | Whether their AI practice duties could name a reading signed against the tool test |
-| A public owner willing to pilot | All three | One tender issued with the template beside the PDF, with every reading signed (chapter 17, version 2.0) |
+| A public owner willing to pilot | All three | One tender issued with the template beside the PDF, with every reading signed (chapter 17, the project's version 2.0) |
 
 ## What to bring
 

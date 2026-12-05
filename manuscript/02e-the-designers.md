@@ -70,7 +70,7 @@ Administration shrinks in stages, and each stage needs the one before it.
 4. The model governs. The checked model becomes the contract document. That ends arguments over the drawing against the model, and the separate upkeep of the bid item list. It needs the owner's rule that the model governs, and someone who signs the model.
 5. Administer. Bots answer routine questions from the model and show the source, check submittals and measure progress for payment. That removes most routine administration. It needs a written meaning of "checked" for each task. The professional signs and takes the exceptions.
 
-The first stage can be tried now. The second is near wherever a good model exists. The third is far. The second stage is also where this chapter meets the rest of the book: counted quantities are what a standard bot prices, and a price is only as good as the count under it.
+The first stage can be tried now. The second is near wherever a good model exists. The third is far. The second stage is also where this chapter meets the rest of the book: counted quantities are what a bot prices, and a price is only as good as the count under it.
 
 A standard is what turns each stage from one firm's habit into something an owner can ask for. It gives "independent" and "checked" their written meanings. It gives the testers a method to be accredited against, the owner a clause to put in the terms of reference, and the designer a report in a common format with a rule for closing every flag. Without it, each check is a private opinion. With it, the check is a second reading anyone can repeat.
 

@@ -88,7 +88,7 @@ Since the market sets the margin, the Principal must manage the velocity, and ve
 
 For a public buyer, the arrow is drawn in law. Procurement rules ask for open competition, and often for the lowest compliant price, so most public work is tendered in the cheap and stressful corner whatever the buyer would prefer, and every step away from it has to be justified to an auditor.
 
-This is the world a standard bot would enter. It does not much care which corner of the map you chose. Wherever you stand, someone eventually puts a number in front of you, and the bot has to answer the question every buyer asks in the end: is this price fair and reasonable?
+This is the world a pricing bot would enter. It does not much care which corner of the map you chose. Wherever you stand, someone eventually puts a number in front of you, and the bot has to answer the question every buyer asks in the end: is this price fair and reasonable?
 
 !!! note "Sidebar: two $600 hammers"
 

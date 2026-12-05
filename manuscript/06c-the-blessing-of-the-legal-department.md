@@ -24,7 +24,7 @@ An older Supreme Court case shows the other side. Prison officials used a scorin
 
 Put those together and a legal department's checklist writes itself. A person must decide, and be seen to decide. The reasons must be the person's own and must make sense without the tool. And whatever the tool contributed must be disclosed, because a court can order it into the record anyway. In 2026 an American court did exactly that with the Army contract of chapter 1, once the agency admitted its AI evaluations had been sent to two board members and the contracting officer.
 
-This is good news for the keyholder that chapter 16 introduces, the named person who signs the number and gives a reason. The keyholder is not a courtesy. It is the part of the design a legal department will look for first.
+This is good news for the keyholder, the named person who signs the number and gives a reason, whom chapter 16 shows at work. The keyholder is not a courtesy. It is the part of the design a legal department will look for first.
 
 It is less good news for the idea that a bot's number could stand alone today. For this audience, it won't until a standard exists that a court already trusts. The signature is today's step, not the destination (chapter 19). The bot's job is to make the person's reasons better and faster, and to leave a trail that shows it.
 
@@ -82,7 +82,7 @@ The first is to fingerprint every input when it arrives, before any bot touches 
 
 The last idea comes from an unexpected place. A generative adversarial network, or GAN, is a pair of programs trained against each other: one makes fakes, the other tries to catch them, and each gets better because of the other. It is one of the main ways deepfakes are made. The estimator does not need a GAN, and training it on synthetic prices would weaken the one claim it can make, that it learned from real ones. But it needs the habit of mind. A second, independently built model that prices the same lines and flags the ones where the two disagree badly. A red team that hunts for the inputs that make the model say something absurd. Tests that change something that should not matter, the order of the lines, the wording of a description, and check that the price does not move. And planted fakes, doctored bids slipped into test runs on purpose, with a published count of how many the checks caught.
 
-None of this has to be finished before version 1.0. All of it should be planned for now, because a standard that ignores forgery invites it.
+None of this has to be finished before the project's version 1.0, the first of the stages in chapter 17. All of it should be planned for now, because a standard that ignores forgery invites it.
 
 ## A bot's reasoning in court
 
@@ -110,7 +110,7 @@ Liability for what a bot reads will likely sit with the bot's user, not with the
 
 Two statements are true at once. The bidder's bot's reading of the requirements is the bidder's responsibility, and when the reading is wrong, the bidder eats the cost. The buyer and its designers are still responsible for documents free of errors. Those documents are written for people today, and that is why a move to documents written for bots needs a standard. Until one limits what a designer answers for, few designers will write for machines.
 
-It also explains why the buyer should not run a bot that answers bidders' questions. Bidders would each ask differently, a bot answers from probabilities, and the answers would differ from one bidder to the next. In Canada the buyer has to treat bidders equally, and a bidder who lost could say it relied on what it was told. A shared bot would turn every answer into a liability.
+It also explains why the buyer should not run a bot that answers bidders' questions. Bidders would each ask differently, a bot answers from probabilities, and the answers would differ from one bidder to the next. In Canada the buyer has to treat bidders equally, and a bidder who lost could say it relied on what it was told. A shared bot would turn every answer into a liability. The Listener of chapter 17 is a different thing: the buyer's bot that collects bidders' questions, so that each one is answered once, to every bidder, by a new version of the template.
 
 So each bidder brings its own bot, and the bidder decides whether to raise what the bot finds. Compelling it to report would not work, for five reasons. Bidders are not the designers, and a duty to find errors hands them a licensed professional's liability. Nobody pays them for the review, and paying for it invites bidders who bid for the fee. A flood of minor issues would hide the major one and push tenders into the building season. Anyone can be made to ask a question, but nobody can be made to ask a useful one. And designers would have less reason to get the drawings right if the bidders were made to check them.
 

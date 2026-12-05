@@ -38,9 +38,9 @@ For long-time followers of the Protocol Institute, the answer may have been obvi
 those who, like me, needed to take the long route, a mini-Prime Radiant project focused on Bot Procurement
 may be needed to arrive at the same answer: [Procurement Machines](https://books.andrecomeau.xyz/bot-procurement/app-a-the-cards/).
 
-AI-first procurement will need two tools: documents written for machines to read, and a standardized bot to
+AI-first procurement will need two tools: documents written for machines to read, and a standard bot to
 read them. With these tools, engineers and architects could still certify the canonical copy, the court could use the
-standardized bot as a surrogate for a reasonable bot, and bidders would be able to lower their estimating
+standard bot as a surrogate for a reasonable bot, and bidders would be able to lower their estimating
 costs.
 
 The long-term goal is autonomous AI procurement, with bots that bid on their own. For now a person signs
