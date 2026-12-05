@@ -35,7 +35,7 @@ allow_words: [certified]
 - **Big platforms** hold the model and the project record; their bots read PDF drawings, count, measure and spot revisions. Nothing they sell checks a price against the market.
 - **Estimating specialists** sell to bidders: agents draft a first estimate from the firm's past jobs, flag every AI number, and leave the call to a person.
 - **Startups** price straight from PDF plans with a general model and a supplier's price list, close to the project's own approach. None publishes how far its prices miss.
-- **The bid platform:** in the United States one company sits on both sides of nearly every state highway letting and sells the states' bid data back under licence. It owns the memory; it does not price.
+- **The bid platform:** in the United States one company sits on both sides of nearly every state highway letting and sells the states' bid data back under licence. It owns the record; it does not price.
 - **Germany's vendors** compete to read and write a public data standard, certified per program. Nobody there publishes a price error either, but the referee's whistle exists.
 - **General models** with a chosen level of effort may erode the specialists' edge.
 

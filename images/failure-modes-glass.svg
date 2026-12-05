@@ -237,8 +237,8 @@
 <circle cx="800.0" cy="1110" r="122" fill="none" stroke="#2c2c2a" stroke-width="2"/>
 <text x="800.0" y="1080" class="rose" text-anchor="middle" fill="#2c2c2a">The standard</text>
 <text x="800.0" y="1122" class="rose" text-anchor="middle" fill="#2c2c2a">bot</text>
-<text x="800.0" y="1162" class="rose-s" text-anchor="middle" fill="#004fcc">reads every tender</text>
-<text x="800.0" y="1190" class="rose-s" text-anchor="middle" fill="#004fcc">the same way</text>
+<text x="800.0" y="1162" class="rose-s" text-anchor="middle" fill="#004fcc">sets the reasonable</text>
+<text x="800.0" y="1190" class="rose-s" text-anchor="middle" fill="#004fcc">baseline</text>
 <text x="154" y="783.0" class="axis" text-anchor="end" fill="#5f5e5a">WORDS</text>
 <text x="154" y="815.0" class="axis-s" text-anchor="end" fill="#5f5e5a">what is said</text>
 <text x="154" y="1425.0" class="axis" text-anchor="end" fill="#5f5e5a">DEEDS</text>
