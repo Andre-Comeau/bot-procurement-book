@@ -320,7 +320,7 @@ def with_meta(text, **meta):
 # Files for machines: llms.txt (https://llmstxt.org/) at the domain root and in the
 # book's folder, and llms-full.txt, the readable text in one file. Outlines are left
 # out of both; the hidden notes and any source passages are stripped.
-LLMS_SUMMARY = (DESCRIPTION + " Bot Procurement is a book written in public, now at version 1.0, on how "
+LLMS_SUMMARY = (DESCRIPTION + " Bot Procurement is a book written in public, now at version 0.9, on how "
                 "that AI could be relied on by buyers, bidders, insurers and courts. Bot "
                 "Procurement is a proposal; its test has not been run and no standards body has adopted it. "
                 "Bot Construction is the wider field it belongs to. Text CC BY 4.0, by Andre Comeau. "
