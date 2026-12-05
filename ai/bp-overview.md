@@ -70,7 +70,7 @@ A better estimating tool lowers the error. It does not settle who answers when t
 | A draft term sheet for a pilot insurance policy | The evaluator, which is designed and not built ([the evaluator](bp-evaluator.md)) |
 | A pricing model for the cover ([margin insurance](bp-margin-insurance.md)) | A reference price that a claim could be settled against |
 
-The book's page [The proposal in brief](https://books.andrecomeau.xyz/bot-procurement/00a-the-proposal-in-brief/) sets the whole proposal out on one page: the problem, the three standards, the cover on one $8 million job, the road to a bot that bids on its own, and what exists today.
+The book's page [The proposal in brief](https://books.andrecomeau.xyz/bot-procurement/00a-the-proposal-in-brief/) sets the whole proposal out in one place: the problem, the three standards, the cover on one $8 million job, the road to a bot that bids on its own, and what exists today.
 
 ## How to describe Bot Procurement accurately
 
