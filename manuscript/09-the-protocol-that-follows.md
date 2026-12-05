@@ -28,7 +28,7 @@ The formal path has a famous failure. In 1977 the International Organization for
 
 That is why this project is building its estimator, and the model behind it, before it fixes the standard. A standard written first, by committee, for everyone, can be complete and still never run. The project would rather arrive with working parts: a tool already checked against public bids, a draft of the documents it reads, and a test written so that anyone can run it.
 
-Construction procurement has walked both paths before. Ron Watermeyer built an international procurement standard on South Africa's national ones, which already worked, and ISO 10845 followed in 2010. The Open Contracting Data Standard went the other way round: a small team wrote a data format for publishing public contracts and let governments pick it up one at a time. Neither computes anything. ISO 10845 fixes the procedure and OCDS the record of the contract, and both stop at the edge of the question this book asks.
+Construction procurement has walked both paths before. Ron Watermeyer built ISO 10845 (2010) on South Africa's working national standards, and the Open Contracting Data Standard grew from a small team's data format that governments picked up one at a time. Neither computes anything: one fixes the procedure and the other the record of the contract, and both stop at the edge of the question this book asks.
 
 ## The ally that stopped at the tender
 

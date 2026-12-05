@@ -8,7 +8,7 @@ summary: >
   tender, a named person confirms that the bot passed the test for that kind of work, that it read the
   version of the documents that governs, and that someone able to overrule it looked at what it found,
   then puts their name to the reading. It is a proposal; no profession or buyer has adopted it.
-updated: 2026-11-25
+updated: 2026-12-04
 audience: [buyers, bidders, designers, lawyers, insurers, standard writers]
 questions:
   - Who is responsible when someone relies on an AI's reading of a tender?
@@ -27,10 +27,10 @@ related:
   - {id: bp-tool-test, relation: see-also}
 sources:
   - {title: "Bot Procurement (book in draft), chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement (book in draft), chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
+  - {title: "Bot Procurement (book in draft), chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06c-the-blessing-of-the-legal-department/"}
   - {title: "Actuarial Standards Board, ASOP No. 56, Modeling"}
   - {title: "RICS, professional standard on the responsible use of AI in surveying practice (mandatory from 9 March 2026)"}
-book: [09-the-protocol-that-follows.md, 06e-the-underwriters-chapter.md]
+book: [09-the-protocol-that-follows.md, 06c-the-blessing-of-the-legal-department.md]
 terms: [Sign-off, Tool test, Template, Record, Keyholder]
 ---
 
