@@ -121,7 +121,7 @@ A common view in the software market is that nobody needs this. A tool that is r
 
 ### 3. How should the tails be covered?
 
-With careful measurements and validation, it should be possible to insure a product based on its own characteristics, but the coverage of the tails would be tricky. Should the risk be capped leaving the vendor and their client exposed in the case of a major failure? Should the insurance premium be increased making deals less likely to close?
+With careful measurements and validation, it should be possible to insure a product based on its own characteristics, but the coverage of the tails would be tricky. The model's answer is earlier in this chapter: a yearly cap, or a reinsurer that carries the worst years, makes the cover worth buying, where carrying the shared bad year on the insurer's own capital only just does. A cap hands part of a major failure back to the vendor and its clients. A reinsurer earns its place only if it charges well under five times what it expects to pay, and no reinsurer has yet been asked. Which of the two would an underwriter choose, and at what price?
 
 ### 4. Would a shared standard lower insurance premiums?
 
