@@ -6,9 +6,10 @@ status: draft
 summary: >
   Insurers already measure AI products one at a time, with custom validation each time. A shared
   reference standard, a proposal, would give them a baseline for measuring how far any estimating
-  product deviates, and the project proposes insuring margin across many tenders rather than any
-  single low bid.
-updated: 2026-11-28
+  product deviates. The project proposes insuring the shortfall in margin on a job won at a bot's
+  price, paying only the part the bot caused, measured against a published reference price on the
+  day of award.
+updated: 2026-12-05
 audience: [insurers, sureties, AI vendors]
 questions:
   - Would insurers cover AI construction estimating?
@@ -35,7 +36,7 @@ book: [06e-the-underwriters-chapter.md, 06f-the-insurers.md, app-e-pilot-term-sh
 
 - **Today:** insurers measure AI products one at a time, each with custom validation, which makes it hard for a vendor to shop for a better price. General liability insurers are adding exclusions for generative AI.
 - **The pitch:** a reference standard as a common baseline for measuring how far any estimating product deviates; a record that settles, after a loss, whether the bot or the bidder caused it.
-- **The product the project proposes:** [margin insurance](bp-margin-insurance.md), paid when a bot's bids keep falling short of a target margin across many completed contracts; one losing job is not a claim. The project's pricing model, for a bot at the 4.5 percent target, puts the lowest workable price at about 0.050 percent of the contract through a broker ($4,000 on an $8 million contract) and about 0.037 percent sold by the software vendor with its bot ($3,000). A draft term sheet exists for an underwriter to mark up.
+- **The product the project proposes:** [margin insurance](bp-margin-insurance.md). On the day of award the bid is set beside a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the cover pays 80 percent of the gap beyond that, never more than the job really lost. Two other designs, an average across a bidder's jobs and a guarantee across a vendor's clients, are kept for underwriters to weigh. The project's pricing model, for a bot at the 4.5 percent target, puts the lowest workable price at about 0.050 percent of the contract through a broker ($4,000 on an $8 million contract) and about 0.037 percent sold by the software vendor with its bot ($3,000). A draft term sheet exists for an underwriter to mark up.
 - **Bonding companies (sureties):** they guarantee the builder, not the price, and lose money mainly on firms that grow too fast; the project's one standing use case for bonding companies is the SBA guarantee program ([sureties](bp-sureties.md)).
 - **The base rate:** human prices run far below the market often (the low bid more than 20 percent under the engineer's estimate on one Texas highway contract in eight) and lose money less often ([estimate accuracy](bp-estimate-accuracy.md)).
 - **The base case for large buyers:** the buyer as its own insurer, with third-party cover essential for small buyers and marginal bidders ([buyer as insurer](bp-buyer-as-insurer.md)).
@@ -51,9 +52,19 @@ The adoption bottleneck for AI tools is the trial period. Munich Re's public mat
 3. A record fixed before bid close: the bid, the estimate file and the declared costs, time-stamped.
 4. A reference range in force on bid day that does not move afterwards.
 
+## Two questions for underwriters
+
+The first is what ranges an off-the-shelf policy would require: how far off a bot's price may be, how often, and how steady that must be before an insurer could sell a standard policy rather than a custom one. The project's starting values are in the draft term sheet ([margin insurance](bp-margin-insurance.md)), there to be marked up. The second is which of the three ways of measuring a shortfall an underwriter would rather write: job by job against a reference price, as an average across jobs, or as a guarantee across a vendor's clients.
+
+## A pilot, then a standard
+
+The book expects the ask to change in three steps. Once the project's estimator and Model are good enough, one insurer would write a small, capped policy on them, used by a few willing bidders on real tenders. The terms tried out in that pilot would then become the first requirements of an industry standard. With the standard in place, insurers could cover any product that passes the same public test, and the project's tools would stay only as the floor everyone is measured against. What the pilot teaches would go into an open standard, so an insurer would gain no proprietary product from it, but it would gain first-hand experience with the technology and the standard before anyone else.
+
+There is a lower-stakes place to start first. The [evaluator](bp-evaluator.md), which is designed and not built, would price change orders after a contract is awarded. No bid is at risk there, a named person signs each price, and a miss on one change is small beside a miss on a whole job, so an owner could try it with no policy at all. It would not replace the bid pilot, because it never tests a reference price for a whole job. What it would give an insurer is a signed record, change by change, of what the tool priced and what was paid.
+
 ## Who answers for the reading
 
-The book expects liability for what a bot reads to sit with the user of the bot, as it does for a human estimator: the buyer answers for its documents, and each bidder answers for its own reading of them. So the cover is the bidder's, for the bidder's own bot. The book also argues the buyer should not run a bot that answers bidders' questions, because answers that differ from one bidder to the next would each be a liability ([who is liable](bp-liability-gap.md)).
+The book expects liability for what a bot reads to sit with the user of the bot, as it does for a human estimator: the buyer answers for its documents, and each bidder answers for its own reading of them. So the cover is the bidder's, for the bidder's own bot. The book also argues the buyer should not run a bot that answers bidders' questions, because answers that differ from one bidder to the next would each be a liability ([who is liable](bp-liability-gap.md)). The buyer's [Listener](bp-glossary.md#listener) is a different thing: a bot that collects bidders' questions, so that each one is answered once, to every bidder, by a new version of the template.
 
 ## Aside: correlated failure
 

@@ -8,7 +8,7 @@ summary: >
   terms cap their liability and make checking the user's job, insurers are adding exclusions for
   generative AI, and the bot holds no assets. Without a measure of what a reasonable bot would have read,
   courts and insurers have nothing to compare a bot's reading with.
-updated: 2026-11-29
+updated: 2026-12-05
 audience: [lawyers, buyers, bidders, insurers, vendors]
 questions:
   - Who is liable when an AI estimate for a construction bid is wrong?
@@ -69,6 +69,8 @@ In Canada the bid also binds. In *Ron Engineering* (1981), the Supreme Court of 
 
 {{cite: liability-bid-binds}}
 
+American law is often kinder to a proven clerical slip: where it lets the bidder withdraw, the bonding company is released from the bid bond too ([sureties](bp-sureties.md)). A price that is plausible but wrong is not a slip, and it binds.
+
 A bidder that loses money this way has few routes to recover it from the bot's maker. Some legal scholars argue that the developer of an AI agent should pay for the harm it causes, with insurance alongside; Maarten Herbosch makes that case in a 2025 law review article. The book's reading is that the argument is built for injury and damaged property, and a price that is too low causes neither. It causes pure economic loss, which products liability does not cover and negligence rarely reaches. So the realistic routes are contract terms and insurance ([margin insurance](bp-margin-insurance.md)).
 
 ### Buyers and designers (Canada)
@@ -89,11 +91,11 @@ So a standard alone does not limit liability; contracts, insurance or legislatio
 
 ## Why this blocks the productivity gain
 
-If the user carries every loss, the rational user checks every number the bot produced, and the time saved by the bot is spent again on checking it. The book's opening question is how the gains from automating the administrative side of procurement can be realised if humans must always review the work of bots. Its answer is a shared measure of reasonable reading ([the reference bot](bp-reference-bot.md)) and an agreed party to stand behind it ([the buyer as its own insurer](bp-buyer-as-insurer.md)).
+If the user carries every loss, the rational user checks every number the bot produced, and the time saved by the bot is spent again on checking it. The book's opening question is how the gains from automating the administrative side of procurement can be realised if humans must always review the work of bots. Its answer is a shared measure of reasonable reading ([the standard bot](bp-reference-bot.md)) and an agreed party to stand behind it ([the buyer as its own insurer](bp-buyer-as-insurer.md)).
 
 ## Aside: the reasonable person, and why bots lack one
 
-Common-law systems resolve most disputes about conduct by asking what a reasonable person would have done. The fiction works because everyone has a rough idea of a reasonable person. Nobody has an idea of a reasonable bot: two models given the same tender can read it differently, and the same model can read it differently twice. The project's proposal is to give the fiction a concrete, rerunnable form, so a judge can ask what the reference bot read and compare.
+Common-law systems resolve most disputes about conduct by asking what a reasonable person would have done. The fiction works because everyone has a rough idea of a reasonable person. Nobody has an idea of a reasonable bot: two models given the same tender can read it differently, and the same model can read it differently twice. The project's proposal is to give the fiction a concrete, rerunnable form, so a judge can ask what the standard bot read and compare.
 
 ## Aside: why not make the bot a legal person
 

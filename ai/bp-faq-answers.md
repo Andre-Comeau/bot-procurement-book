@@ -7,7 +7,7 @@ summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-11-28
+updated: 2026-12-05
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -17,6 +17,7 @@ questions:
   - How was the project's estimator checked?
   - Does the evaluator only cut prices?
   - What is margin insurance for bidders?
+  - What is the standard bot?
   - Does Bot Procurement want to replace estimators or reviewers?
   - Can AI bid on a construction tender on its own?
   - Who would buy margin insurance for construction bids?
@@ -74,10 +75,10 @@ The cushion a system keeps so nobody has to know everything: long tender periods
 It will put a price on each line of a tender from what bidders have charged for the same items before, as a second opinion before the tender closes. It is in development. See [the estimator](bp-estimator.md).
 
 **How accurate is it so far?**
-On public Texas highway data, line by line, it missed the average of the three lowest bids by a median of 21 percent, against 29 percent for the state's own engineer's estimate. For a whole contract it typically missed by about 10 percent, level with the engineer's estimate. On the same lines the three lowest bidders disagreed with each other by a median of 50 percent. See [estimate accuracy](bp-estimate-accuracy.md).
+The version checked in October 2026, on public Texas highway data, missed the average of the three lowest bids by a median of 21 percent line by line, against 29 percent for the state's own engineer's estimate, and typically missed a whole contract by about 10 percent, level with the engineer's estimate. On the same lines the three lowest bidders disagreed with each other by a median of 50 percent. The version rebuilt in November, scored against the winning bid, typically misses by about 18 percent and leans about 8 percent high. The two were scored in different ways, so their numbers cannot be set side by side, and the estimator should not be bid from yet. See [the estimator](bp-estimator.md), and for how far human estimates miss, [estimate accuracy](bp-estimate-accuracy.md).
 
 **How was the project's estimator checked?**
-It learned from Texas contracts let before May 2026 and was scored on contracts let after, which it had not learned from. Three versions were scored on the same contracts, each built knowing how the last did, so the figures probably flatter it a little. A check on newer contracts, left alone so far, waits until there is a product and someone who wants the answer. See [the estimator](bp-estimator.md).
+The versions checked in October learned from Texas contracts let before May 2026 and were scored on contracts let after, which they had not learned from. Three versions were scored on the same contracts, each built knowing how the last did, so the figures probably flatter them a little. The version rebuilt in November was checked in a walk-forward test, which prices each contract using only records from before its own date. A check on newer contracts, left alone so far, waits until there is a product and someone who wants the answer. See [the estimator](bp-estimator.md).
 
 **What will the evaluator do?**
 It will check the price of a change after the contract is let: price each line from past tenders, cite every tender it used, flag items it has seen too rarely, and draft the fair-and-reasonable memo for a named person, the keyholder, to decide and sign. See [the evaluator](bp-evaluator.md).
@@ -106,21 +107,24 @@ No. Korea's and Brazil's tender-screening machines sat nearly unused because no 
 Today the bidder carries it. The book sorts AI failures into four kinds, by whether words or deeds went wrong and whether anyone meant it, and gives each a remedy; a published reading of the tender narrows all four. See [AI failure modes](bp-ai-failure-modes.md).
 
 **Who carries the risk under the proposal?**
-In the base case the buyer runs the published bot, publishes its number, and carries the loss if the number was wrong, so no insurer is needed. See [buyer as insurer](bp-buyer-as-insurer.md).
+In the base case the buyer has the standard bot read its tender and the Model price it, publishes that number as the reference price, and carries the loss if the number was wrong, so no insurer is needed. The rule that would govern the promise is not written yet, and the saving is not proven. See [buyer as insurer](bp-buyer-as-insurer.md).
 
 **What is margin insurance for bidders?**
-A proposed policy that would pay part of the shortfall when the average margin across a bidder's covered contracts falls below its target, so one losing job does not trigger it. No insurer offers it yet. See [margin insurance](bp-margin-insurance.md).
+A proposed policy that would pay part of the shortfall on a job won at a bot's price. On the day of award the bid is set beside a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the cover pays 80 percent of the gap beyond that, never more than the job really lost. A bid more than 15 percent below the reference price is not covered. No insurer offers it yet. See [margin insurance](bp-margin-insurance.md).
 
 **Who would buy margin insurance for construction bids?**
-In the project's pricing model, a firm that one bad year can hurt, buying the cover from the software vendor with its bot. For a bot at the 4.5 percent target the lowest workable price is about 0.037 percent of the contract sold by the vendor ($3,000 on an $8 million contract) and about 0.050 percent through a broker ($4,000). Through a broker, or for a firm with deep pockets, it is not worth buying. These are the analysis's figures, not quotes. See [margin insurance](bp-margin-insurance.md).
+In the project's pricing model, a firm that one bad year can hurt, buying the cover from the software vendor with its bot. For a bot at the 4.5 percent target the lowest workable price is about 0.037 percent of the contract sold by the vendor ($3,000 on an $8 million contract) and about 0.050 percent through a broker ($4,000). Through a broker, or for a firm with deep pockets, it is not worth buying. These are the analysis's figures, not quotes. The cover is most useful to a smaller firm reaching for a bigger job, but the book expects the first buyers to be large private firms that trade risk for profit, which may buy it to have the risk side handled for them. See [margin insurance](bp-margin-insurance.md).
 
 **Has any court looked at AI in a public tender?**
 Yes, once so far. In Trax v. United States (2026) a losing bidder challenged a US Army award; the court ordered the agency's AI evaluations into the record and let the award stand. See [the Trax case](bp-trax-case.md).
 
 **Could a shared reference price help bidders collude?**
-It could, which is why the project's rule is to check and record a price, never to set one. See [competition risk](bp-competition-risk.md).
+It could, which is why the project's rule is to check and record a price, never to set one. Each firm runs the check privately on its own bid, and nobody else sees the result before the bids are in. The book does not claim the question is settled. See [competition risk](bp-competition-risk.md).
 
 ## The standard and the road ahead
+
+**What is the standard bot?**
+A published bot, frozen at a named version, that reads a tender the way the standard says it should be read. Anyone can run it again on the same documents and find its readings within a published range, so a court, an insurer or a buyer has a reasonable reading to compare a bot's reading with. It reads; the price comes from the project's Model. Earlier versions of this edition called it the reference bot. See [the standard bot](bp-reference-bot.md).
 
 **Is there a standard yet?**
 No. There is a draft, and the project's plan is to bring something working to existing standards bodies rather than write a new one alone. See [existing standards](bp-existing-standards.md).

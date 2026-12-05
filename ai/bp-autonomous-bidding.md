@@ -9,7 +9,7 @@ summary: >
   person signs every bid a bot drafts, and the book treats that signature as a step on the way. What
   stands between the two is a public test of the bot, a public reference price, cover for the bot's
   errors, and tenders a bot can read without guessing.
-updated: 2026-11-28
+updated: 2026-12-05
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - Can AI bid on construction tenders on its own, without a person reviewing and signing the bid?
@@ -30,8 +30,8 @@ related:
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-overview, relation: see-also}
 sources: []
-book: [00b-prologue.md, 02-the-tender-is-the-api.md, 00c-introduction.md, 10-the-meta-goal.md, 06e-the-underwriters-chapter.md]
-terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template]
+book: [00a-the-proposal-in-brief.md, 00b-prologue.md, 02-the-tender-is-the-api.md, 00c-introduction.md, 10-the-meta-goal.md, 06e-the-underwriters-chapter.md]
+terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot, Reference price]
 ---
 
 # Autonomous AI bidding on construction tenders: the long-term goal, and what stands in the way
@@ -52,10 +52,23 @@ A person who must check every line of a bot's bid spends the hours the bot saved
 
 Its answer is to make the signature cheaper to give and safer to rely on, until it is no longer needed. In the book's words, the aim is a bot whose record, test and insurance answer for the draft, so that the person may still sign but no longer has to.
 
+## The rungs
+
+The book sets out four rungs between today's signer and a bot that bids on its own, each trusting the bot a little further. The version numbers count stages of the project, not editions of the book, and the project is working toward the first rung now.
+
+| Rung | Who signs | Who carries a miss | Reached when |
+|---|---|---|---|
+| Version 1.0, momentum | A person signs every line | The bidder carries every miss | The template is published for one trade, and every reading is signed |
+| Version 2.0, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, and a first tender goes out with the template beside the PDF |
+| Version 3.0, the working model | A person looks at what the test flags | Margin insurance covers checked bids | The tool test is built from the signed readings, and its range is published |
+| The goal, autonomous bidding | Signing is a choice, not a rule | The cover is sold with the bot | The tender meets the documents standard, the bot has passed the test, a reference price is published for it, and the cover is in force |
+
+For the third rung, the book's insurance primer puts the test record the cover would need at about 540 bids to measure a bot's typical miss, and about 4,300 to count its very large misses.
+
 ## Four things that have to exist first
 
 1. **A test of the bot.** A published miss rate, measured the same way for every vendor, so that anyone relying on the bot knows how far it can be wrong ([the tool test](bp-tool-test.md)).
-2. **A public reference price.** A reading of the tender that anyone can rerun, which gives a court or an insurer something to compare a bot's price with ([the reference bot](bp-reference-bot.md)).
+2. **A public reference price.** What the job should cost by a published method fed with published, dated prices, which gives a court or an insurer something to compare a bot's price with. In the book's base case the buyer has the [standard bot](bp-reference-bot.md) read the tender, a reading anyone can rerun, and the [Model](bp-model.md) price it.
 3. **Cover for the bot's errors.** In Canada a bid binds the bidder even when the price was a mistake, and the loss is of a kind that is hard to recover from a software vendor. Insurance is what lets a firm send a bid nobody checked line by line ([margin insurance](bp-margin-insurance.md)).
 4. **Tenders a bot can read without guessing.** The book argues most of this work is done. A public road tender in North America already comes with a schedule of items: a standard item number for each line, tied to the owner's standard specifications, with the quantities set by the buyer. Germany, Austria and Switzerland exchange bills of quantities as standard files. What is still loose is the edge of the tender: special provisions, addenda and drawings sent as PDFs ([the tender template](bp-tender-template.md)).
 

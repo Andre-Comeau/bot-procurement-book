@@ -8,13 +8,13 @@ summary: >
   pricing bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a
   published miss rate with a tolerance around it. It has not been run. Its tolerance waits for evidence
   from the project's own estimator, which would be only the first tool to sit it.
-updated: 2026-11-28
+updated: 2026-12-05
 audience: [AI vendors, bidders, buyers, insurers, standard writers]
 questions:
   - Is there a standard test for how accurate AI construction estimating software is?
   - How would you measure the accuracy of an AI bid pricing tool?
   - Why can no estimate match the winning construction bid to within two or three percent?
-  - What are the four prices in the project's pricing model?
+  - What are the four prices in the project's Model?
 related:
   - {id: bp-reference-bot, relation: part-of}
   - {id: bp-sign-off, relation: next}
@@ -29,7 +29,7 @@ sources:
   - {title: "AACE International, Recommended Practice 18R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
 book: [09-the-protocol-that-follows.md, 07-building-an-estimator-in-public.md]
-terms: [Tool test, Reference bot, Estimator (the project's), Bid spread]
+terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid spread]
 ---
 
 # A test for AI construction estimating tools: measuring how far a pricing bot misses
@@ -38,17 +38,18 @@ terms: [Tool test, Reference bot, Estimator (the project's), Bid spread]
 
 ## In short
 
-- **What it is:** the second of the book's three proposed standards. A public set of tenders the bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a published miss rate with a tolerance around it.
+- **What it is:** the second of the book's three proposed standards. A public set of tenders the bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a published miss rate with a tolerance around it. A bot that lands inside the tolerance on that set passes.
 - **Why it is needed:** software vendors publish no comparable accuracy figures, so a contractor, a buyer or an insurer has nothing to compare one pricing tool with another.
 - **Who sits it:** any vendor's bot. The project's own estimator would be only the first.
 - **What it does not have yet:** a tolerance. The book says that a tolerance written today would be a guess with a version number, so the standard is drafted now and its number is fixed when there is evidence.
+- **What sitting it would cost a vendor:** not known, because the test has not been run yet.
 - **Who uses the result:** the person who signs for a bot's reading ([the sign-off](bp-sign-off.md)), and an insurer pricing cover for the bot's misses ([margin insurance](bp-margin-insurance.md)).
 
 ## Why not "within two or three percent of the winning bid"
 
 No estimate can match the winning bid that closely, because bidders pricing the same drawings typically differ from each other by 5 to 8 percent. A test that asked a bot to hit the winning number would be asking it to predict which bidder happened to be hungriest that month.
 
-So the proposed test measures something a bot can be held to. The project's pricing model gives four prices for a job, not one:
+So the proposed test measures something a bot can be held to. The project's [Model](bp-model.md), its published estimate of what a job should cost, gives four prices for a job, not one:
 
 | Price | What it includes |
 |---|---|
@@ -60,6 +61,10 @@ So the proposed test measures something a bot can be held to. The project's pric
 A winning bid should sit above the band for a firm its size by about that firm's profit, which is a few percent. The test reports the share of contracts where it does.
 
 A winning bid below the floor gets a close look, but it counts against the Model first. Unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong, and the contract becomes a lesson for the next version. The book calls the bands a rough proxy, since the gap between a band and a bid mixes margin with bidders reading the job differently. A true cost check waits for records from finished jobs.
+
+## Why a range and not one answer
+
+The tolerance matters most to the buyer who evaluates bids, because tender rules ask for bids to be judged on objective criteria published in advance. A bot that reads tenders with a language model is probabilistic: asked twice, it may give two answers, and a bid it ranks first on one run may come second on the next. If that is left open, whoever picks the run or sets up the tool has a say in who wins, and every losing bidder has grounds for a claim. The test does not promise the same answer every time, which would throw away what probabilistic reasoning is good for. It publishes the range a reasonable bot's answers should fall within. A vendor's tool that lands inside that range on the test set can be deemed reasonable, and a choice made with it can stand. When two bids are so close that the [standard bot](bp-reference-bot.md) itself changes its mind between runs, the tender can settle the tie in advance: the first run counts, or the best of seven.
 
 ## A working cousin: how property assessors score their models
 

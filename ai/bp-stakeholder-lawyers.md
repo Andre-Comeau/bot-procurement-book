@@ -9,7 +9,7 @@ summary: >
   before a tribunal: a person must decide and be seen to decide, the reasons must stand without the
   tool, and what the tool contributed must be disclosed. Bot Procurement, a proposal, is built around
   that.
-updated: 2026-11-28
+updated: 2026-12-05
 audience: [lawyers, buyers, public owners]
 questions:
   - What does a legal department need before approving AI in procurement?
@@ -26,6 +26,8 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
 sources:
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
+  - {title: "American Institute of Architects, AIA Document A701-2018, Instructions to Bidders, section 3.2.1"}
+  - {title: "Triax Pacific, Inc. v. West, 130 F.3d 1469 (Fed. Cir. 1997)"}
 book: [06c-the-blessing-of-the-legal-department.md]
 terms: [Keyholder]
 allow_words: [conforming]
@@ -70,10 +72,18 @@ The Canada Evidence Act makes the same split in different words. For an electron
 Under today's law, a bidder whose bot prices a job too low carries its own loss. Three points in the book's legal chapter lead there.
 
 - **The loss is the wrong kind for a lawsuit.** Some legal scholars argue that the developer of an AI agent should pay for the harm it causes, with insurance alongside; Maarten Herbosch makes that case in a 2025 law review article. That argument is built for injury and damaged property. A price that is too low causes neither. It causes pure economic loss, which products liability does not cover and negligence rarely reaches.
-- **The bid binds.** In Canada a bidder is held to a price it did not mean, even when it tells the owner about the error before the contract is awarded ([the liability gap](bp-liability-gap.md)).
+- **The bid binds.** In Canada a bidder is held to a price it did not mean, even when it tells the owner about the error before the contract is awarded ([the liability gap](bp-liability-gap.md)). American law is often kinder to a proven clerical slip, and where it lets the bidder withdraw, the bonding company is released from the bid bond too ([sureties](bp-sureties.md)). A price that is plausible but wrong is not a slip.
 - **A well-informed user carries more.** The better a user knows a tool's risks, the more of the loss it is expected to carry, and a published test with known error rates makes a bidder very well informed. That is the project's own reading, and it is the reason a bidder would buy cover, not an argument against the test.
 
 So the realistic routes are contract terms and insurance, not a claim against the vendor. The vendor knows its own bot's error record better than anyone, which makes it the natural seller of the cover even when the bidder carries the loss ([margin insurance](bp-margin-insurance.md)). The book does not ask for the cover to be made mandatory: most of the benefit goes to the bidder and the buyer, and they can price it between themselves.
+
+## What the book leaves to counsel
+
+The book raises three questions here and leaves them to counsel.
+
+- **A sealed record and a duty to speak.** Some duties to speak already exist, and the book proposes no new one. The American Institute of Architects' standard instructions to bidders, A701, have the bidder notify the architect of the errors, inconsistencies or ambiguities it discovers. On American federal contracts, a patent ambiguity, one a reasonable bidder should have seen, is read against a contractor who did not ask about it before bidding (*Triax Pacific v. West*, 1997). A bot's record can show what the bidder discovered, and once a reasonable bidder's bot would have found an error, the error is patent. How a sealed record sits with a duty to report what was discovered is a question for the bidder's counsel.
+- **The signer's own cover.** Whether a signer's professional cover answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies being rewritten now. Each signer would have to ask their own insurer ([the sign-off](bp-sign-off.md)).
+- **Competition.** A reference that many bidders check their prices against could pull their bids toward one number. The book does not claim the question is settled: it is one for competition counsel, and one to put to a competition authority before any part of the standard goes beyond trial use ([the competition risk](bp-competition-risk.md)).
 
 ## What this means for the design
 

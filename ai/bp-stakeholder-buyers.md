@@ -6,9 +6,9 @@ status: draft
 summary: >
   Public and private construction buyers face more bids than eyes as AI makes bidding cheap, and they
   need decisions that survive a challenge. Bot Procurement, a proposal, would offer them a published
-  check that gives the same answer for the same bid, faster fair-and-reasonable reviews of changes,
-  and a record a legal department can defend.
-updated: 2026-11-19
+  check that keeps its answers on the same bid within a published range, faster fair-and-reasonable
+  reviews of changes, and a record a legal department can defend.
+updated: 2026-12-05
 audience: [buyers, public owners, lawyers]
 questions:
   - What does Bot Procurement offer a public construction buyer?
@@ -24,6 +24,7 @@ related:
   - {id: bp-stakeholder-designers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 7, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02b-the-buyers/"}
+  - {title: "Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement, Articles 58 and 69"}
 book: [02b-the-buyers.md]
 ---
 # Stakeholders: what construction buyers stand to gain
@@ -32,8 +33,8 @@ book: [02b-the-buyers.md]
 
 ## In short
 
-- **The pitch:** a published check that gives the same answer for the same bid, so more bids do not need more eyes; a second opinion on every change price; and a record a legal department can defend.
-- **The catch:** the buyer is the natural first insurer of the reference price ([buyer as insurer](bp-buyer-as-insurer.md)), and a public buyer must keep the door open to all qualified bidders.
+- **The pitch:** a published check that keeps its answers on the same bid within a published range, so more bids do not need more eyes; a second opinion on every change price; and a record a legal department can defend.
+- **The catch:** the buyer is the natural first insurer of the reference price, a proposal whose rule is not written and whose saving is not proven ([buyer as insurer](bp-buyer-as-insurer.md)), and a public buyer must keep the door open to all qualified bidders.
 
 ## Five buyers, five doors
 
@@ -52,6 +53,19 @@ book: [02b-the-buyers.md]
 - **The door kept open.** Trade law lets a public buyer ask for capacity that fits the job, not for a firm to be established; Europe caps the turnover a buyer may demand at twice the contract value, and a pending proposal would lower that and allow drawing lots among qualified firms.
 - **Faster change reviews** ([the change-pricing problem](bp-change-pricing-problem.md)).
 
+## When the check flags a bid
+
+The rule a person signs when the check flags a bid is not written yet, and a pilot would have to write it. The book has four pieces of it.
+
+- **The check flags and a person decides.** It never sets a price, and a person still signs the award.
+- **A flag needs an owner.** Brazil's tender-screening machine fell into disuse, and came back once critical alerts had to be analysed ([procurement machines](bp-procurement-machines.md)). The sign-off puts a name on every reading a buyer relies on ([the sign-off](bp-sign-off.md)).
+- **A low bid is first a question for the bidder.** Under the European Union's directive on public procurement, a buyer must ask the bidder to explain a bid that appears abnormally low, and may reject it only where the explanation does not account for the low price. A North American highway agency writes down its reasons when a bid looks odd.
+- **The check doubts itself before it doubts the bid.** In the [tool test](bp-tool-test.md), a winning bid below the floor, the lowest price the project's [Model](bp-model.md) gives a job, gets a close look, but it counts against the Model first. Unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong.
+
+## What the book asks of a buyer
+
+Three things, and a fourth for the base case: publish the bid tabulations under an open licence; issue the [template](bp-tender-template.md), the tender written as plain text that a bot can read without guessing, beside the PDF, and say which copy governs; answer any bot's question to every bidder; and, for the base case, publish a reference price for the job and stand behind it. A first step is one tender issued with the template beside the PDF, with every reading signed.
+
 ## Aside: a one-page ask to buyers (draft, not yet agreed)
 
-Run the [evaluator](bp-evaluator.md) beside your current fair-and-reasonable review on finished changes; compare its flags with what your reviewers found; and keep the record. Nothing changes in your process until the comparison says it should.
+Once the [evaluator](bp-evaluator.md) is built, run it beside your current fair-and-reasonable review on finished changes; compare its flags with what your reviewers found; and keep the record. Nothing changes in your process until the comparison says it should.

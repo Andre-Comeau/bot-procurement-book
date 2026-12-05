@@ -9,7 +9,7 @@ summary: >
   margin. Bidders would gain a check before the bid goes in, a way for managers to trust bids they did
   not build, and a fair hearing; they fear a record that proves what they knew and everyone leaning on
   the same bot.
-updated: 2026-11-28
+updated: 2026-12-05
 audience: [bidders, contractors, estimators, sureties]
 questions:
   - What does Bot Procurement offer construction bidders?
@@ -38,15 +38,17 @@ book: [02c-the-bidders.md]
 - On a typical public highway job the gap between the lowest and second-lowest bid is about 5 to 8 percent, about the same as a well-run contractor's profit after all costs. Bid 5 percent high and the job goes elsewhere; bid 5 percent low and the job pays nothing.
 - **The pitch:** a check before the bid goes in; trust between offices; fewer wasted bids; a fair, predictable hearing; and room to set the price their own way, since a check flags a line for the firm's review and never sets it.
 - **The long-term goal:** a bot that prices a tender and sends in the bid without a person checking every line, with a test, a reference price and insurance behind it ([autonomous bidding](bp-autonomous-bidding.md)). Today a named person signs every bid.
-- **Who would buy cover for a bot's misses:** on the project's model, firms with thin capital, and most firms if the software vendor sells it with the bot ([margin insurance](bp-margin-insurance.md)).
+- **Who would buy cover for a bot's misses:** the cover is most useful to the smaller firm reaching for a bigger job, since a firm with a handful of bids a year cannot carry its own misses. For a mid-sized firm, in the project's pricing model, it is worth about what it costs, and about a third more if a yearly cap or a reinsurer takes the worst years. The large private firm that trades risk for profit can carry its own misses, but may still buy, to have the risk side handled for it ([margin insurance](bp-margin-insurance.md)).
+- **Before the bid goes in:** the bidder runs the public standard on its own bid, privately, and nobody else sees the result before the bids are in. A price more than 15 percent below the reference price goes back to be priced by hand, and a bid sent in at that price anyway is not covered.
+- **None of this can be bought today:** no insurer sells the cover, the reference price is not built, and the project's own estimator should not be bid from yet ([the estimator](bp-estimator.md)).
 
 ## Who is racing
 
 | Bidder | What they need |
 |---|---|
 | **Small firm** (the whole picture fits in one head) | Nothing from a standard; an off-the-shelf AI already gives a bid to review. Not to be pressed into records it does not need. |
-| **Ambitious smaller firm** stretching to a bigger job | A respectable way to confirm its own hand calculation, since it cannot ask competitors. But estimating is only part of capacity; supervision, administration and accounting must grow too, and bonding companies know it. |
-| **Medium and large firm** | The market for the check: several estimating offices, managers who sign bids they did not build, bonding lines in the tens of millions. Needs trust between its own people, with a record of what was checked. |
+| **Ambitious smaller firm** stretching to a bigger job | A respectable way to confirm its own hand calculation, since it cannot ask competitors. But estimating is only part of capacity; supervision, administration and accounting must grow too, and bonding companies know it. The firm the system is built for. |
+| **Medium and large firm** | The market for the check: several estimating offices, managers who sign bids they did not build, bonding lines in the tens of millions. Needs trust between its own people, with a record of what was checked. Among them, the large private firm that trades risk for profit needs slack least, and is the likeliest early adopter. |
 | **Largest firms** | Speed without velocity: they bid and build a lot, but size and backlog plateau. |
 | **Surgical teams** (in Fred Brooks's sense) | The bidder the project is for in the long run: small teams that stay principals on larger projects, without the paperwork that growth usually demands. |
 | **New entrants** feeding sales material to bid-writing tools | A hearing on what they can build, not on how well their tool writes. |
@@ -55,7 +57,7 @@ book: [02c-the-bidders.md]
 
 - **The record proves what they knew.** A record that proves a clerical slip also proves the firm's bot saw an error in the drawings and the firm said nothing. Bidders will keep a record only if it is theirs and sealed, with the buyer keeping its own ([the reading record](bp-reading-record.md)).
 - **Everyone leaning on the same bot.** The winner's curse depends on independent errors; a shared bot correlates them ([the competition risk](bp-competition-risk.md)).
-- **Their data.** A firm's bid history is its memory; it will share the market's record, not its own.
+- **Their data.** A firm's bid history is its own record; it will share the market's, not its own.
 
 ## Aside: the bonding company
 
