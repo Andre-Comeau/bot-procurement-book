@@ -23,6 +23,7 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-sureties, relation: has-part}
   - {id: bp-estimate-accuracy, relation: see-also}
+  - {id: bp-margin-insurance-pricing, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/06e-the-underwriters-chapter/"}
   - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}

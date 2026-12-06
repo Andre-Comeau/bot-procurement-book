@@ -21,6 +21,7 @@ related:
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-margin-insurance-pricing, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 11, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
 book: [02d-the-vendors.md]

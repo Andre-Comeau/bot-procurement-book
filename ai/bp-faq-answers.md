@@ -27,6 +27,8 @@ related:
   - {id: bp-glossary, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
+  - {id: bp-margin-insurance-pricing, relation: see-also}
+  - {id: bp-glossary-insurance, relation: see-also}
 sources:
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, 15 February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
   - {title: "NPR, 'A sci-fi magazine has cut off submissions after a flood of AI-generated stories', 24 February 2023", url: "https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories"}
