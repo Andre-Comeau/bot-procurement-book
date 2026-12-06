@@ -27,6 +27,8 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-model, relation: see-also}
   - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-ai-frameworks, relation: see-also}
+  - {id: bp-existing-standards, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}

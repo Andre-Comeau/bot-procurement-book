@@ -237,6 +237,73 @@ sources:
     url: https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai
     kind: reserved
 
+  nist-ai-rmf:
+    title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1"
+    short: "NIST AI RMF"
+    also: ["NIST AI Risk Management Framework", "AI Risk Management Framework"]
+    by: National Institute of Standards and Technology
+    year: 2023
+    url: https://doi.org/10.6028/NIST.AI.100-1
+    kind: us-federal
+  texas-sb-1964:
+    title: "Texas S.B. 1964 (89th Legislature, 2025), adding sections 2054.702 and 2054.703 to the Government Code"
+    short: "S.B. 1964"
+    also: ["Texas S.B. 1964", "Senate Bill 1964"]
+    by: Texas Legislature
+    year: 2025
+    url: https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01964F.htm
+    kind: us-law
+  eu-ai-act-art-15:
+    title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 15, Accuracy, robustness and cybersecurity"
+    short: "Article 15"
+    also: ["EU AI Act", "AI Act"]
+    by: European Union
+    year: 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    kind: reserved
+  aiuc-1-standard:
+    title: "AIUC-1, the standard for AI agents"
+    short: "AIUC-1"
+    also: ["AIUC-1's home page"]
+    by: Artificial Intelligence Underwriting Company
+    url: https://standard.aiuc-1.com/
+    kind: restricted
+  elevenlabs-what-is-aiuc-1:
+    title: "What is AIUC-1?"
+    short: "ElevenLabs's explainer on AIUC-1"
+    by: ElevenLabs
+    url: https://elevenlabs.io/blog/what-is-aiuc-1
+    kind: reserved
+  florida-627-0628:
+    title: "Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology"
+    short: "section 627.0628"
+    also: ["Florida Statutes section 627.0628"]
+    by: Florida Legislature
+    url: https://m.flsenate.gov/Statutes/627.0628
+    kind: us-law
+  cfpb-avm-rule:
+    title: "Quality Control Standards for Automated Valuation Models, final rule page"
+    short: "CFPB"
+    also: ["Consumer Financial Protection Bureau"]
+    by: Consumer Financial Protection Bureau
+    year: 2024
+    url: https://www.consumerfinance.gov/rules-policy/final-rules/quality-control-standards-for-automated-valuation-models/
+    kind: us-federal
+  ocds:
+    title: "Open Contracting Data Standard, documentation"
+    short: "OCDS"
+    also: ["Open Contracting Data Standard"]
+    by: Open Contracting Partnership
+    url: https://standard.open-contracting.org/
+    kind: open-licence
+    licence: "Apache License 2.0, as the site's footer states"
+  gaeb-cert:
+    title: "GAEB, Zertifizierung (certification of data-exchange software)"
+    short: "GAEB"
+    by: GAEB, with the BVBS
+    url: https://www.gaeb.de/de/produkte/gaeb-datenaustausch/zertifizierung/
+    kind: reserved
+
 cites:
   lawyers-officer-decided:
     source: haghshenas
@@ -415,4 +482,52 @@ cites:
     source: rics-ai-standard
     pin: "clauses 4.1 and 4.3"
     says: "Clause 4.1 asks a firm that is considering an AI system to ask its supplier in writing about, among other things, the type and extent of the liability the supplier accepts. Clause 4.3 asks the firm's terms of engagement to state, where the cover is available, how far its professional indemnity insurance extends to the firm's use of AI. The standard is mandatory from 9 March 2026."
+    read: 2026-12-06
+  frameworks-nist-core:
+    source: nist-ai-rmf
+    pin: "section 5 and tables 1 to 4"
+    quote: "voluntary, rights-preserving, non-sector-specific, and use-case agnostic"
+    says: "The Core has four functions: Govern, Map, Measure and Manage. The categories and subcategories listed in the four tables add up to 19 and 72 (the document does not state the totals itself). The Framework describes itself as voluntary and not specific to a sector or a use case."
+    read: 2026-12-06
+  frameworks-texas-nist:
+    source: texas-sb-1964
+    pin: "section 5 of the bill, adding Government Code sections 2054.702 and 2054.703"
+    says: "Section 2054.702 asks state agencies and local governments that procure, develop, deploy or use AI systems to adopt an AI code of ethics that aligns with the AI RMF 1.0. Section 2054.703 has the Department of Information Resources set minimum standards, consistent with the AI RMF 1.0, for AI systems that need heightened scrutiny, and state agencies and local governments adopt them. The act takes effect on 1 September 2025. Read in the enrolled version."
+    read: 2026-12-06
+  frameworks-eu-article-15:
+    source: eu-ai-act-art-15
+    pin: "Article 15, paragraphs 1 and 3"
+    quote: "shall be declared in the accompanying instructions of use"
+    says: "Paragraph 1 asks that high-risk AI systems achieve an appropriate level of accuracy, robustness and cybersecurity and perform consistently in those respects over their lifecycle. Paragraph 3 says the levels of accuracy and the relevant accuracy metrics of high-risk systems are declared in the instructions of use. The text was read on the European Commission's AI Act Service Desk page for Article 15, which reproduces the Regulation."
+    read: 2026-12-06
+  frameworks-aiuc-areas:
+    source: aiuc-1-standard
+    pin: "the home page"
+    says: "The page names six areas: data and privacy, security, safety, reliability, accountability and society. An agent must pass all applicable requirements as validated by an accredited auditor, and the page says the standard requires annual re-certification and is updated each quarter. It gives no accuracy metrics or pass thresholds."
+    read: 2026-12-06
+  frameworks-aiuc-cycle:
+    source: elevenlabs-what-is-aiuc-1
+    pin: "the opening explanation"
+    says: "The page says the framework has 51 requirements and 130 controls, that the certification is valid for 12 months, that technical tests run on AI agents quarterly and that all full technical and legal controls are re-audited annually."
+    read: 2026-12-06
+  checks-florida-commission:
+    source: florida-627-0628
+    pin: "subsections (1) to (3), and the history line"
+    says: "The section creates a 12-member commission under the State Board of Administration. It considers actuarial methods and models and adopts findings on their accuracy or reliability. Insurers filing rates use methods the commission has found accurate or reliable, and may employ a model in a rate filing until 120 days after the commission's acceptance of it expires. The earliest entry in the history line is chapter 95-276, which points to 1995; the page does not say so itself, and it does not describe how the commission accepts a model."
+    read: 2026-12-06
+  checks-avm-rule:
+    source: cfpb-avm-rule
+    pin: "the summary of the final rule"
+    quote: "seek to avoid conflicts of interest"
+    says: "The CFPB, OCC, Federal Reserve Board, FDIC, NCUA and FHFA adopted the rule. The CFPB issued it on 24 June 2024, it was published in the Federal Register on 7 August 2024 and it takes effect on 1 October 2025. It covers mortgage originators and secondary market issuers. The five standards are summarised as a high level of confidence in the estimates, protection against manipulation of data, efforts to avoid conflicts of interest, random sample testing and reviews, and compliance with nondiscrimination laws. The page sets no numeric accuracy threshold and does not say whether the rule applies when a third party runs the model."
+    read: 2026-12-06
+  standards-ocds-scope:
+    source: ocds
+    pin: "the documentation's home page"
+    says: "The documentation says the standard enables disclosure of data and documents at all stages of the contracting process by defining a common data model. The home page does not show the schema, so it does not settle how much of a tender's items, quantities and unit prices the model carries."
+    read: 2026-12-06
+  standards-gaeb-cert:
+    source: gaeb-cert
+    pin: "the certification page"
+    says: "The page lists GAEB DA XML versions 3.3, 3.2 and 3.1. It says each certificate is limited to five years from the date of issue, that a certification refers to a specific software version, and that the BVBS (Bundesverband Software und Digitalisierung im Bauwesen) carries out the certifications. It does not give the test criteria."
     read: 2026-12-06

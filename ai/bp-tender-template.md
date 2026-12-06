@@ -27,6 +27,7 @@ related:
   - {id: bp-sign-off, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
+  - {id: bp-standards-map, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, chapter 5, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}

@@ -29,6 +29,7 @@ related:
   - {id: bp-two-names, relation: see-also}
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-overview, relation: see-also}
+  - {id: bp-standards-map, relation: see-also}
 sources: []
 book: [00a-the-proposal-in-brief.md, 00b-prologue.md, 02-the-tender-is-the-api.md, 00c-introduction.md, 10-the-meta-goal.md, 06e-the-underwriters-chapter.md]
 terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot, Reference price]

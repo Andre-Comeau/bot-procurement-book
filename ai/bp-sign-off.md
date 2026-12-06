@@ -25,6 +25,9 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
+  - {id: bp-ai-frameworks, relation: see-also}
+  - {id: bp-model-checks-elsewhere, relation: see-also}
+  - {id: bp-standards-map, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}

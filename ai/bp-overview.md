@@ -32,6 +32,7 @@ related:
   - {id: bp-tool-test, relation: has-part}
   - {id: bp-autonomous-bidding, relation: has-part}
   - {id: bp-margin-insurance, relation: has-part}
+  - {id: bp-standards-map, relation: see-also}
 sources:
   - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
 book: [00a-the-proposal-in-brief.md, 00b-prologue.md, 09-the-protocol-that-follows.md]
