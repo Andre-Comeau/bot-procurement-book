@@ -31,7 +31,7 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-why-not-existing-software, relation: see-also}
 sources:
-  - {title: "AACE International, Recommended Practice 18R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
+  - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
 book: [09-the-protocol-that-follows.md, 07-building-an-estimator-in-public.md]
 terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid spread]

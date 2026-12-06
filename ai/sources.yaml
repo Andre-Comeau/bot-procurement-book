@@ -304,6 +304,30 @@ sources:
     url: https://www.gaeb.de/de/produkte/gaeb-datenaustausch/zertifizierung/
     kind: reserved
 
+  rocha-alice:
+    title: "Alice: desafios, resultados e perspectivas..."
+    short: "Rocha, Rezende and Oliveira"
+    also: ["Revista da CGU"]
+    by: Rocha, Rezende and Oliveira, Revista da CGU 14(26)
+    year: 2022
+    url: https://revista.cgu.gov.br/Revista_da_CGU/article/download/530/357
+    kind: reserved
+  opsi-alice:
+    title: "Robot Alice: bid, contract and notice analyser"
+    short: "OECD OPSI"
+    also: ["OECD's Observatory of Public Sector Innovation", "the OPSI page"]
+    by: OECD Observatory of Public Sector Innovation
+    url: https://oecd-opsi.org/innovations/robot-alice-bid-contract-and-notice-analyser
+    kind: reserved
+  oecd-korea-brias:
+    title: "Note by Korea, DAF/COMP/WP3/WD(2022)31"
+    short: "OECD note by Korea"
+    also: ["note by Korea", "Korea's note to the OECD"]
+    by: Korea, for the OECD Competition Committee
+    year: 2022
+    url: https://one.oecd.org/document/DAF/COMP/WP3/WD(2022)31/en/pdf
+    kind: reserved
+
 cites:
   lawyers-officer-decided:
     source: haghshenas
@@ -530,4 +554,20 @@ cites:
     source: gaeb-cert
     pin: "the certification page"
     says: "The page lists GAEB DA XML versions 3.3, 3.2 and 3.1. It says each certificate is limited to five years from the date of issue, that a certification refers to a specific software version, and that the BVBS (Bundesverband Software und Digitalisierung im Bauwesen) carries out the certifications. It does not give the test criteria."
+    read: 2026-12-06
+  machines-alice-disuse:
+    source: rocha-alice
+    pin: "sections 2, 2.1 and 3.5, and figure 2"
+    quote: "a Alice estava em desuso na CGU"
+    says: "Section 3.5 says that in 2018 Alice was found to be in disuse at the CGU, and that the diagnosis was that the technological part was adequate but there was no formalised and standardised process that every area had to follow. The authors say the CGU built the system in 2014 and handed it to the federal audit court in 2016, that it runs 40 risk evaluations, and that 447 users receive its daily reports. They credit its return after 2018 to a redesigned process, AI classification of purchases, integration with the CGU's audit system (figure 2 labels it mandatory analysis of critical alerts) and, in 2022, a group of procurement specialists called the Comissao Alice. The article does not say how well the AI classification performs."
+    read: 2026-12-06
+  machines-alice-opsi:
+    source: opsi-alice
+    pin: "the case page and its timeline"
+    says: "The OPSI page lists the project under the year 2015 and says Alice was shared with the federal audit court in 2016. It says data analysis consolidates around 40 risk typologies, and that personalised alerts go to more than 500 users at the CGU, other executive bodies, the judiciary, prosecutors and state and municipal comptrollers. In 2021 the CGU partnered with the Ministry of Management to integrate Alice into the federal purchasing portal and issue alerts to managers during procurement planning, though another passage speaks of making alerts available to managers in the future. Results such as R$9.7 billion in bids suspended or cancelled between 2019 and 2022 come from Alice's own records; the page gives no error rates and no independent evaluation."
+    read: 2026-12-06
+  machines-korea-brias:
+    source: oecd-korea-brias
+    pin: "the description of the system and its 2018 advancement project"
+    says: "The note says the Korea Fair Trade Commission launched an online system in January 2006, replacing one from 1997 in which suspicious bids were assessed by hand with limited time and staff. Each bid gets a collusion score out of 100 from several parameters. Bids scoring more than 85 are analysed further, and a final score, weighted 70 percent to the bid's own score and 30 percent to the further analysis, sets one of three monitoring levels. A monitored market is not investigated automatically: an officer decides after adding qualitative information. The note gives bids scoring 85 or more as 1,227 in 2017 and 297 in 2021, says the National Assembly's audit of state affairs in 2015 raised concerns about the system, and says the commission completed an advancement project in January 2018."
     read: 2026-12-06

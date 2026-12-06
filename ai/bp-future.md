@@ -50,7 +50,7 @@ The book borrows a term from skyscraper economics. A tower stops paying at its e
 
 ## The open question: one door or many
 
-The project takes one interface, the tender, as given ([the tender as the interface](bp-tender-as-interface.md)). A general contractor already prices the work from trades' quotes. Once machines can read the documents, could a buyer reach the trades directly, and who would stand behind each piece and behind how the pieces fit? The book asks this as a question about the field, not as a plan to split anyone's margin. The evidence is mixed: New York has required separate trade contracts on many public buildings for more than a century (the Wicks Law), and studies of its cost disagree. It is one of six bigger ideas the book sets aside for now ([the ideas the project set aside](bp-set-aside-ideas.md)).
+The project takes one interface, the tender, as given ([the tender as the interface](bp-tender-as-interface.md)). A general contractor already prices the work from trades' quotes. Once machines can read the documents, could a buyer reach the trades directly, and who would stand behind each piece and behind how the pieces fit? The book asks this as a question about the field, not as a plan to split anyone's margin. The evidence is mixed: New York has required separate trade contracts on many public buildings for more than a century (the Wicks Law), and studies of its cost disagree. It is one of five bigger ideas the book sets aside for now ([the ideas the project set aside](bp-set-aside-ideas.md)).
 
 ## The end state: the jigbot, and what it gives people
 

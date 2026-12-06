@@ -66,6 +66,8 @@ The book expects the ask to change in three steps. Once the project's estimator 
 
 Barker is a working example of the pilot, for a different kind of price. It values hard assets such as watches, jets and GPU servers and warrants its valuations: if an asset later sells for less, Barker pays the difference, or part of it, and Munich Re's aiSure policy reimburses Barker for what it owes its customers, up to 50 percent of any shortfall. The wording and the price of the cover are not public, and the project found no public standard or outside test behind it. It is a private arrangement between one vendor and one insurer, with the vendor as the insured, which is the lead structure in the draft term sheet. Barker settles a claim against the price an asset later sells for. A bid has no sale to settle against, so the reference price and the public test would have to serve that purpose, and a second vendor would have to negotiate the same terms alone ([who insures AI today](bp-insurance-who-insures-ai.md)).
 
+{{cite: insurers-barker-50}}
+
 There is a lower-stakes place to start first. The [evaluator](bp-evaluator.md), which is designed and not built, would price change orders after a contract is awarded. No bid is at risk there, a named person signs each price, and a miss on one change is small beside a miss on a whole job, so an owner could try it with no policy at all. It would not replace the bid pilot, because it never tests a reference price for a whole job. What it would give an insurer is a signed record, change by change, of what the tool priced and what was paid.
 
 ## Who answers for the reading

@@ -24,6 +24,7 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-procurement-loop, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}

@@ -72,3 +72,5 @@ A court can work with the documents and the sign-off long before anyone agrees o
 ## An open question: the signer's own cover
 
 Whether a signer's own professional cover answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies that are being rewritten now. The book cannot answer it. Each signer would have to ask their own insurer, and a professional body would want it answered before writing the sign-off into its practice standard. RICS takes a narrower step: its standard asks a firm to say in its terms of engagement how far its professional indemnity cover reaches its use of AI, and does not say whether the cover answers.
+
+{{cite: insurers-rics-cover}}

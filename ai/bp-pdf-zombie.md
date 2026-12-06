@@ -22,6 +22,7 @@ related:
   - {id: bp-why-not-change-contract-type, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-stakeholder-trades, relation: see-also}
+  - {id: bp-procurement-loop, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/00c-introduction/"}
   - {title: "William H. Sewell Jr., 'Three Temporalities: Toward an Eventful Sociology', in Logics of History (2005)"}

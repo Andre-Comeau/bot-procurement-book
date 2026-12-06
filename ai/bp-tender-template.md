@@ -72,6 +72,10 @@ Nothing in it is new technology. A bidder's bot can read it without guessing, a 
 - **Austria.** Its format, ÖNORM A 2063, is a national standard that costs about €430 for its two parts, while the words that go in it are free: the federal ministry publishes standard item texts for building and building services, and a bill built on them prices each item twice, once for labour and once for everything else.
 - **ISO 19650.** The international standard for managing building information puts the client's information requirements into the tender documents and asks that they be readable by people and by technology. The book reads a bot-readable tender as an information requirement for the bid itself ([existing standards](bp-existing-standards.md)).
 
+{{cite: standards-ocds-scope}}
+
+{{cite: standards-gaeb-cert}}
+
 ## Where the template would attach
 
 The pay-item names need a shared list, and the lists already exist: a civil engineering method of measurement such as CESMM4, or a state transportation department's catalogue of pay items. The template needs a published crosswalk to them, not a new method. The requirement identifiers could tie to the design model through IFC 4.3 and buildingSMART's Information Delivery Specification, which lets a designer state requirements a program can check. In Canada, CCDC 23 could carry a note on issuing the template beside the PDF and naming which one governs ([where the three standards would attach](bp-standards-map.md)).
