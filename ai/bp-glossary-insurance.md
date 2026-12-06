@@ -20,6 +20,11 @@ related:
   - {id: bp-glossary, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-faq-answers, relation: see-also}
+  - {id: bp-insurance-crop-model, relation: see-also}
+  - {id: bp-insurance-how-it-prices, relation: see-also}
+  - {id: bp-insurance-measuring-error, relation: see-also}
+  - {id: bp-insurance-shared-errors, relation: see-also}
+  - {id: bp-key-numbers, relation: see-also}
 sources:
   - {title: "Bot Procurement, companion 'AI insurance: a primer', glossary", url: "https://books.andrecomeau.xyz/bot-procurement/companion-ai-insurance-primer/"}
 book: [app-c-glossary.md, companion-ai-insurance-primer.md]

@@ -180,6 +180,63 @@ sources:
     url: https://eprints.lancs.ac.uk/id/eprint/52461
     kind: reserved
 
+  munich-re-faq:
+    title: "Insure AI: Frequently Asked Questions"
+    short: "Munich Re"
+    by: Munich Re
+    year: 2026
+    url: https://www.munichre.com/en/solutions/for-industry-clients/insure-ai/faq.html
+    kind: reserved
+  munich-re-barkr:
+    title: "Insure AI case study: Barkr (best practices)"
+    short: "Munich Re"
+    by: Munich Re
+    year: 2026
+    url: https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/AI-Barkr-Best-Practices-Case-Study.pdf
+    kind: reserved
+  armilla-25m:
+    title: "Armilla AI Raises Lloyd's-Backed Coverage to $25M as Traditional Insurers Retreat from AI Risk"
+    short: "Armilla"
+    by: Armilla AI
+    year: 2026
+    url: https://www.armilla.ai/resources/armilla-ai-raises-lloyds-backed-coverage-to-25m-as-traditional-insurers-retreat-from-ai-risk
+    kind: reserved
+  elevenlabs-aiuc:
+    title: "ElevenLabs secures first-of-its-kind AI Agent insurance"
+    short: "ElevenLabs"
+    by: ElevenLabs (Marco Mancini and Rune Kvist)
+    year: 2026
+    url: https://elevenlabs.io/blog/aiuc-announcement
+    kind: reserved
+  barker-docs:
+    title: "Barker Price Warranty, documentation: overview"
+    short: "Barker"
+    by: Barker
+    url: https://barker-valuation-services.gitbook.io/barker-price-warranty/
+    kind: reserved
+  barker-business-wire:
+    title: "Barker Secures $3.5 Million to Scale Warrantied AI Valuations for Asset-Backed Lending"
+    short: "Barker"
+    by: Barker, through Business Wire
+    year: 2025
+    url: https://www.businesswire.com/news/home/20251118349552/en
+    kind: reserved
+  usd-ai-barkr:
+    title: "USD.AI and Barkr Add Residual Value Protection to GPU Loans"
+    short: "USD.AI"
+    by: USD.AI Team
+    year: 2026
+    url: https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage
+    kind: reserved
+  rics-ai-standard:
+    title: "Responsible Use of Artificial Intelligence in Surveying Practice, RICS professional standard, 1st edition"
+    short: "RICS"
+    also: ["Royal Institution of Chartered Surveyors"]
+    by: Royal Institution of Chartered Surveyors
+    year: 2025
+    url: https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai
+    kind: reserved
+
 cites:
   lawyers-officer-decided:
     source: haghshenas
@@ -308,3 +365,54 @@ cites:
     pin: "abstract"
     says: "After Oklahoma began publishing its engineer's estimate, the average bid fell relative to Texas and the spread of bids within each auction narrowed. The size of the fall is in the body of the paper, which was not read for this note."
     read: 2026-11-29
+  insurers-munich-re-2018:
+    source: munich-re-faq
+    pin: "answer to 'Which industries can benefit from aiSure?'"
+    says: "Munich Re's FAQ says it has been insuring AI since it issued its first AI policy, for an anti-fraud model, in 2018, and describes its AI performance cover under the name aiSure. The page gives no dollar limits, no time for its checks and no share of applicants offered a policy."
+    read: 2026-12-06
+  insurers-armilla:
+    source: armilla-25m
+    pin: "the opening paragraphs"
+    says: "Armilla says it expanded its standalone AI liability policy to limits of up to $25 million per organization, underwritten by certain underwriters at Lloyd's. It says it launched the standalone product in April 2025, became the first Lloyd's coverholder dedicated exclusively to AI liability in 2024, and provides AI software performance warranties. The page's header is dated 21 January 2026 and its first line 21 January 2025."
+    read: 2026-12-06
+  insurers-armilla-exclusions:
+    source: armilla-25m
+    pin: "the opening paragraphs"
+    quote: "increasingly exclude or restrict AI-related risks"
+    says: "The page says the expansion comes as traditional insurers are doing this across their portfolios."
+    read: 2026-12-06
+  insurers-aiuc-elevenlabs:
+    source: elevenlabs-aiuc
+    pin: "the opening paragraphs"
+    quote: "5,835 technical tests across 14 risk categories"
+    says: "The certification comes from the Artificial Intelligence Underwriting Company under AIUC-1, and ElevenLabs says it has rolled out an AI insurance policy enabled by that certification. The post is dated 12 February 2026 and does not name the insurer."
+    read: 2026-12-06
+  insurers-barker-docs:
+    source: barker-docs
+    pin: "the Overview page"
+    quote: "Should that asset sell for less than our valuation, we will pay the difference."
+    says: "The page describes the Barker Price as a warranty-backed valuation. It gives no price to compare with, no time window and no exclusions."
+    read: 2026-12-06
+  insurers-barker-release:
+    source: barker-business-wire
+    pin: "the opening paragraphs"
+    quote: "Barker has conducted $2 Billion in valuations"
+    says: "Barker says it raised $3.5 million in a round led by Walkabout VC. It says its valuations are warrantied through Munich Re's aiSure performance guarantee insurance, so that if an asset sells for less than the AI predicted, the error gap is covered. The release gives no percentage or limit, and nothing in it checks the company's own figures."
+    read: 2026-12-06
+  insurers-barker-50:
+    source: munich-re-barkr
+    pin: "the 'solution' section"
+    quote: "up to 50% of any shortfall"
+    says: "The case study says that if Barkr's valuation was wrong, Munich Re's aiSure reimburses Barkr for its liabilities to its customers. It gives the percentage and nothing else: no settlement price, no timing, no threshold and no word on market-wide shocks. Munich Re spells the company Barkr."
+    read: 2026-12-06
+  insurers-barker-shock:
+    source: usd-ai-barkr
+    pin: "the passage on the warranty's conditions"
+    quote: "including suspension during a market-wide shock"
+    says: "The post says that if the servers are sold below an agreed floor, Barkr covers part of the shortfall, subject to the warranty's conditions. It says the warranty is backed by an A-rated institutional reinsurer and does not name it. The post is dated 6 February 2026 and was revised in October 2026."
+    read: 2026-12-06
+  insurers-rics-cover:
+    source: rics-ai-standard
+    pin: "clauses 4.1 and 4.3"
+    says: "Clause 4.1 asks a firm that is considering an AI system to ask its supplier in writing about, among other things, the type and extent of the liability the supplier accepts. Clause 4.3 asks the firm's terms of engagement to state, where the cover is available, how far its professional indemnity insurance extends to the firm's use of AI. The standard is mandatory from 9 March 2026."
+    read: 2026-12-06

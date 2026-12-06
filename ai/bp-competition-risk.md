@@ -21,6 +21,7 @@ related:
   - {id: bp-buyer-as-insurer, relation: see-also}
   - {id: bp-ai-failure-modes, relation: see-also}
   - {id: bp-stakeholder-bidders, relation: see-also}
+  - {id: bp-insurance-shared-errors, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
   - {title: "Bot Procurement, chapter 8, 'The bidders: what a check and cover change'", url: "https://books.andrecomeau.xyz/bot-procurement/02c-the-bidders/"}

@@ -24,6 +24,9 @@ related:
   - {id: bp-stakeholder-vendors, relation: see-also}
   - {id: bp-estimator, relation: see-also}
   - {id: bp-faq-answers, relation: see-also}
+  - {id: bp-insurance-how-it-prices, relation: see-also}
+  - {id: bp-insurance-shared-errors, relation: see-also}
+  - {id: bp-key-numbers, relation: see-also}
 sources:
   - {title: "Kenneth J. Arrow, 'Uncertainty and the Welfare Economics of Medical Care', American Economic Review 53, no. 5 (1963): 941-973"}
   - {title: "Jan Mossin, 'Aspects of Rational Insurance Purchasing', Journal of Political Economy 76, no. 4 (1968): 553-568"}

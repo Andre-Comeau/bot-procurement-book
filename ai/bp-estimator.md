@@ -28,6 +28,8 @@ related:
   - {id: bp-ai-strengths, relation: see-also}
   - {id: bp-cases, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
+  - {id: bp-insurance-measuring-error, relation: see-also}
+  - {id: bp-key-numbers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Texas Department of Transportation, public bid tabulations"}

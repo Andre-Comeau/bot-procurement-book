@@ -25,6 +25,7 @@ related:
   - {id: bp-margin-insurance, relation: supports}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-overview, relation: see-also}
+  - {id: bp-insurance-measuring-error, relation: see-also}
 sources:
   - {title: "AACE International, Recommended Practice 18R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}

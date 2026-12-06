@@ -33,6 +33,8 @@ related:
   - {id: bp-margin-insurance-pricing, relation: next}
   - {id: bp-overview, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
+  - {id: bp-insurance-crop-model, relation: see-also}
+  - {id: bp-insurance-who-insures-ai, relation: see-also}
 sources: []
 book: [06e-the-underwriters-chapter.md, app-e-pilot-term-sheet.md, app-h-ai-insurance-primer.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
