@@ -7,7 +7,7 @@ summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -101,6 +101,9 @@ It wants to end the line-by-line check, not the person. Today every design in th
 
 **Can AI bid on a construction tender on its own?**
 Not yet. Today a named person signs every bid a bot drafts. The book names four things that have to exist first: a published test of the bot, a public reference price, cover for the bot's errors, and tenders a bot can read without guessing. It gives no date. See [autonomous bidding](bp-autonomous-bidding.md).
+
+**What are the strongest objections to AI bidding on its own?**
+Four, drawn from a software vendor's published guides: tender data is not structured enough for a machine to decide on, language models give fluent wrong answers that people trust, pricing stays with people and the rules in the firm's own systems, and a public client may ask how a price was built. The book grants part of each and answers the rest with a published test, a public reference price and cover for the bot's errors. See [the case against autonomous bidding](bp-case-against-autonomy.md).
 
 **Does a bot's flag change anything if nobody has to act on it?**
 No. Korea's and Brazil's tender-screening machines sat nearly unused because no one was obliged to act on their flags. A flag needs a named person whose job is to answer it. See [procurement machines](bp-procurement-machines.md).

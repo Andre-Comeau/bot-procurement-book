@@ -327,6 +327,72 @@ sources:
     year: 2022
     url: https://one.oecd.org/document/DAF/COMP/WP3/WD(2022)31/en/pdf
     kind: reserved
+  scalera-home:
+    title: "Scalera, home page"
+    short: "Scalera's home page"
+    also: ["the home page of Scalera"]
+    by: Scalera
+    url: https://www.scalera.ai/en/
+    kind: reserved
+  scalera-bq-pdf:
+    title: "Bill of quantities from PDF and scan: clean positions without a GAEB file"
+    short: "Scalera's guide on bills of quantities from PDFs and scans"
+    also: ["the guide on bills of quantities from PDFs and scans"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/bill-of-quantities-from-pdf-scan
+    kind: reserved
+  scalera-chatgpt:
+    title: "ChatGPT for Bills of Quantities and Quotes: What Works and What Doesn't"
+    short: "Scalera's guide to ChatGPT for bills of quantities"
+    also: ["the guide to ChatGPT for bills of quantities"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/chatgpt-bill-of-quantities-quotes
+    kind: reserved
+  scalera-excel:
+    title: "Excel or quoting AI? How to price bills of quantities"
+    short: "Scalera's guide to pricing bills of quantities with Excel or AI"
+    also: ["the guide to pricing bills of quantities with Excel or AI"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/excel-or-quoting-ai-bill-of-quantities
+    kind: reserved
+  scalera-low-bids:
+    title: "Bid tabulation review: spotting outliers and low prices"
+    short: "Scalera's guide to reviewing bid tabulations"
+    also: ["the guide to reviewing bid tabulations"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/bid-tabulation-outliers-abnormally-low-bids
+    kind: reserved
+  ftc-everalbum-release:
+    title: "FTC Finalizes Settlement with Photo App Developer Related to Misuse of Facial Recognition Technology"
+    short: "press release of 7 May 2021"
+    also: ["FTC's press release of 7 May 2021"]
+    by: Federal Trade Commission
+    year: 2021
+    url: https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology
+    kind: us-federal
+  ftc-kurbo-release:
+    title: "FTC Takes Action Against Company Formerly Known as Weight Watchers for Illegally Collecting Kids' Sensitive Health Data"
+    short: "press release of 4 March 2022"
+    also: ["FTC's press release of 4 March 2022"]
+    by: Federal Trade Commission
+    year: 2022
+    url: https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive
+    kind: us-federal
+  rao-ride-brain:
+    title: "On Learning to Ride Your Brain"
+    short: "Venkatesh Rao"
+    also: ["Rao's essay"]
+    by: Venkatesh Rao, Contraptions (newsletter)
+    year: 2026
+    url: https://contraptions.venkateshrao.com/p/on-learning-to-ride-your-brain
+    kind: reserved
+  ec-industry-5-0:
+    title: "Industry 5.0, European Commission, Research and innovation"
+    short: "the European Commission's Industry 5.0 page"
+    also: ["the Commission's Industry 5.0 page"]
+    by: European Commission, Directorate-General for Research and Innovation
+    url: https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/industry-50_en
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -571,3 +637,56 @@ cites:
     pin: "the description of the system and its 2018 advancement project"
     says: "The note says the Korea Fair Trade Commission launched an online system in January 2006, replacing one from 1997 in which suspicious bids were assessed by hand with limited time and staff. Each bid gets a collusion score out of 100 from several parameters. Bids scoring more than 85 are analysed further, and a final score, weighted 70 percent to the bid's own score and 30 percent to the further analysis, sets one of three monitoring levels. A monitored market is not investigated automatically: an officer decides after adding qualitative information. The note gives bids scoring 85 or more as 1,227 in 2017 and 297 in 2021, says the National Assembly's audit of state affairs in 2015 raised concerns about the system, and says the commission completed an advancement project in January 2018."
     read: 2026-12-06
+  case-scalera-home:
+    source: scalera-home
+    pin: "the product section and the paragraphs on how the team works with the AI"
+    says: "The page describes software that reads tenders and reaches out to suppliers by email. It says users simply validate the AI's recommendations and that price calculations remain in the firm's own ERP or CRM system, and it describes Scalera's products as being for contractors and suppliers."
+    read: 2026-12-06
+  case-pdf-guide:
+    source: scalera-bq-pdf
+    pin: "the introduction and the sections on page breaks, tables, scans and the check before product matching"
+    says: "The guide says a bill of quantities is typeset for printing, not for further processing, that tables created automatically from a PDF are not always correct and should be checked, that text in scanned tables is hard to recognise without custom layout analysis, and that uncertain item numbers and quantities should be flagged and not guessed. It describes a spot check of five to ten positions against the original, and says suggestions are reviewed and approved by experienced staff."
+    read: 2026-12-06
+  case-chatgpt-bsi:
+    source: scalera-chatgpt
+    pin: "the key points and the section on why wrong answers sound so convincing"
+    says: "The guide says language models also produce wrong content that sounds credible. It describes automation bias, citing the BSI, as users adopting outputs without checking them, says the BSI recommends reviewing outputs with potentially critical effects and finalising them manually before use, and says a quote with binding prices falls into that category."
+    read: 2026-12-06
+  case-chatgpt-prices:
+    source: scalera-chatgpt
+    pin: "the answer to the question whether ChatGPT can calculate prices for a quote"
+    says: "The guide says prices in a quote should come from the firm's ERP or pricing logic, not from a chat answer, and that a chatbot does not know the firm's terms, discounts or stock levels."
+    read: 2026-12-06
+  case-excel-60:
+    source: scalera-excel
+    pin: "the section on why version risks appear, and the introduction's statistics"
+    says: "The guide says that in experiments inspectors caught only about 60% of the errors present, and attributes the figure to Ray Panko's audits of operational spreadsheets. The figure concerns spreadsheets, not tender pricing."
+    read: 2026-12-06
+  case-low-bids:
+    source: scalera-low-bids
+    pin: "the summary and the section on what the procurement rules in Germany, Austria and Switzerland require"
+    says: "The guide says public clients have to clarify abnormally low prices and names section 60 of the German VgV, section 137 of the Austrian BVergG 2018 and article 38 of the Swiss federal act on public procurement. It says that in Germany the client should reject the tender if the low level cannot be satisfactorily explained, and that in Austria the client may exclude the tender only if the prices still cannot be explained in business terms. It states no rejection rule for Switzerland."
+    read: 2026-12-06
+  deleting-everalbum:
+    source: ftc-everalbum-release
+    pin: "the paragraph on what the order requires and the paragraph on the Commission's vote"
+    quote: "the models and algorithms it developed by using the photos and videos uploaded by its users"
+    says: "The release is dated 7 May 2021. It says the order requires Everalbum, Inc., the company behind the Ever photo app, to delete those models and algorithms and also the photos and videos of users who deactivated their accounts, and that the Commission voted 4-0 to finalize the settlement."
+    read: 2026-12-06
+  deleting-kurbo:
+    source: ftc-kurbo-release
+    pin: "the paragraph on what the order requires and the paragraph on court approval"
+    quote: "destroy any algorithms derived from the data"
+    says: "The release is dated 4 March 2022. It says the order requires WW International, Inc. (formerly Weight Watchers) and its subsidiary Kurbo, Inc. to delete personal information illegally collected from children under 13, destroy any algorithms derived from that data and pay a $1.5 million penalty, and that the court approved the order on 3 March 2022."
+    read: 2026-12-06
+  future-industry-5:
+    source: ec-industry-5-0
+    pin: "the page's description of human-centricity"
+    says: "The page describes human-centricity as placing the wellbeing, skills and empowerment of workers at the centre of production systems, and speaks of a human-centric approach to digital technologies including artificial intelligence."
+    read: 2026-12-06
+  future-rao-bicycle:
+    source: rao-ride-brain
+    pin: "the essay's opening argument"
+    says: "Rao, writing on 24 October 2026, says the human brain is already a combination of rider and bicycle and that using AI is like riding a powered two-wheeler such as a motorcycle or scooter. The book's reading is that learning to ride AI extends a skill people already have."
+    read: 2026-12-06
+    reading: true

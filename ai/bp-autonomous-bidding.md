@@ -9,7 +9,7 @@ summary: >
   person signs every bid a bot drafts, and the book treats that signature as a step on the way. What
   stands between the two is a public test of the bot, a public reference price, cover for the bot's
   errors, and tenders a bot can read without guessing.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - Can AI bid on construction tenders on its own, without a person reviewing and signing the bid?
@@ -30,6 +30,7 @@ related:
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-overview, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
+  - {id: bp-case-against-autonomy, relation: has-part}
 sources: []
 book: [00a-the-proposal-in-brief.md, 00b-prologue.md, 02-the-tender-is-the-api.md, 00c-introduction.md, 10-the-meta-goal.md, 06e-the-underwriters-chapter.md]
 terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot, Reference price]
@@ -45,7 +46,7 @@ terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot
 - **Today's step:** a named person, the keyholder, signs every bid a bot drafts and gives a reason. The book calls that signature a step on the way, not the destination.
 - **What has to exist first:** a published test of the bot, a public reference price, cover for the bot's errors, and tenders written so that a bot can read them without guessing.
 - **What changes for the person:** they may still sign, and many will want to, but they will not have to. What stays with them is deciding what to bid on, changing a price when they disagree, and appealing what was decided.
-- **The objection:** some software vendors call autonomous bidding hype. The book takes the objection seriously enough to answer it.
+- **The objection:** some software vendors call autonomous bidding hype. The book takes the objection seriously enough to answer it point by point ([the case against autonomous bidding](bp-case-against-autonomy.md)).
 
 ## Why the signature is a step and not the end
 
@@ -77,7 +78,7 @@ For the third rung, the book's insurance primer puts the test record the cover w
 
 A common view in the software market is that a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut. And checkers miss things too, more so when every firm runs similar models and the misses line up across bids. Those two costs are what insurance prices, and paying for them is what lets the person stop checking every line.
 
-The book also grants the critics two weak points in its own case. North American tenders are messier than a schedule of items suggests. And a bot can only price from a firm's own costs if the firm has kept records of them.
+The book also grants the critics two weak points in its own case. North American tenders are messier than a schedule of items suggests. And a bot can only price from a firm's own costs if the firm has kept records of them. The four objections and the book's answers to each are on their own page ([the case against autonomous bidding](bp-case-against-autonomy.md)).
 
 ## What does not change
 

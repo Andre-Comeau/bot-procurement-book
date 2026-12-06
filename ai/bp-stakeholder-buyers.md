@@ -8,7 +8,7 @@ summary: >
   need decisions that survive a challenge. Bot Procurement, a proposal, would offer them a published
   check that keeps its answers on the same bid within a published range, faster fair-and-reasonable
   reviews of changes, and a record a legal department can defend.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [buyers, public owners, lawyers]
 questions:
   - What does Bot Procurement offer a public construction buyer?
@@ -22,6 +22,7 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-stakeholder-lawyers, relation: see-also}
   - {id: bp-stakeholder-designers, relation: see-also}
+  - {id: bp-case-against-autonomy, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 7, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/02b-the-buyers/"}
   - {title: "Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement, Articles 58 and 69"}

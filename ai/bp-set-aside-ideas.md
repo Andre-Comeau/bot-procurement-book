@@ -25,6 +25,7 @@ related:
   - {id: bp-why-not-change-contract-type, relation: see-also}
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-tender-as-interface, relation: see-also}
+  - {id: bp-deleting-a-failed-bot, relation: see-also}
 sources:
   - {title: "Jha and others, 's3: Simple Scaling of Swarms via Cooperative Multi-agent RL', arXiv:2611.08615, 5 November 2026"}
   - {title: "City Journal, 'Politics and the Wicks Law'", url: "https://www.city-journal.org/article/politics-and-the-wicks-law"}
