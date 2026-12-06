@@ -9,7 +9,7 @@ summary: >
   low. The project's view is that a price check adds little to what sureties already do with the bid
   spread; its one standing use case, a proposal, is the US Small Business Administration's surety bond
   guarantee program, which could ask for a recorded check on the small contractors' bids it backs.
-updated: 2026-11-29
+updated: 2026-12-06
 audience: [sureties, insurers, buyers, bidders, researchers]
 questions:
   - What does a construction surety do with a bid price?

@@ -27,6 +27,9 @@ related:
   - {id: bp-ai-frameworks, relation: see-also}
   - {id: bp-model-checks-elsewhere, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-pdf-zombie, relation: see-also}
+  - {id: bp-evaluator, relation: see-also}
+  - {id: bp-reading-record, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/app-f-who-to-talk-to-first/"}

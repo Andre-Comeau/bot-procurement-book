@@ -9,7 +9,7 @@ summary: >
   to a half (national review) of jobs, and contractors' own bids for one job typically spread about 6
   percent around their average. Any AI price check has to be judged against these figures, not against
   an exact answer.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [researchers, estimators, buyers, insurers, standard writers]
 questions:
   - How accurate are engineer's estimates on highway projects?
@@ -83,7 +83,16 @@ Cost-engineering ranges such as AACE's estimate classes compare an estimate with
 
 ## How the project's estimator compares
 
-On the project's own checks, an early version came within about 10 percent on whole contracts, level with the state engineer's estimate, and missed by a median of 21 percent line by line ([the estimator](bp-estimator.md)). Those are the project's own figures; nobody outside has rerun them.
+The project has scored two versions of its estimator, in different ways, so their numbers cannot be set side by side ([the estimator](bp-estimator.md)).
+
+| | The October version | The estimator rebuilt in November |
+|---|---|---|
+| Checked on | Texas contracts let from May 2026, which it had not learned from | 224 Texas contracts of $5 million or more, let March 2025 to April 2026, each priced only from older records |
+| Scored against | The average of the three lowest bids | The winning bid |
+| Miss on a whole contract | Typically about 10 percent, level with the engineer's estimate; a median of 21 percent line by line, against 29 percent for the engineer's estimate | A typical miss of about 18 percent: two contracts in three land within 18 percent of the middle one |
+| Lean | Low: under the three lowest bids on 64 percent of contracts, against 41 percent for the engineer's estimate | High: the middle contract about 8 percent above the winner, and about 10 percent above on smaller contracts; the engineer's estimate about 15 percent above |
+
+The book's own words for these are the project's own checks, not an independent test. Nobody outside the project has rerun them. Its chapter 3 figure of a typical miss of 18 percent belongs to the second column.
 
 ## Aside: what courts have called a reasonable margin
 

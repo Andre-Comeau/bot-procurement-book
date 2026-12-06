@@ -9,7 +9,7 @@ summary: >
   user. A published check, a proposal, would give them a target to build to, a source of demand from
   users who must show a bonding company or owner their numbers were checked, and protection from general-
   purpose models.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [AI vendors, software vendors, bidders]
 questions:
   - Do construction software vendors publish how accurate their AI estimates are?
@@ -45,7 +45,7 @@ allow_words: [certified]
 1. **A target to build to.** A strict, public format lets a new tool compete on equal terms; a published check does the same for a bot.
 2. **Demand.** Each tool sold creates a user who relies on numbers under terms that leave the risk with them, and who will want a check they can show a bonding company or owner. Email authentication is the precedent: when the big mail providers required it, about two million domains adopted the standard in a year.
 3. **Protection from general models.** Insurance on outputs, and the ability to use numbers without being solely responsible for them, would favour tools that pass a published check ([margin insurance](bp-margin-insurance.md)).
-4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. In the project's pricing model the cover costs less sold this way: about 0.037 percent of the contract against about 0.050 percent through a broker, which is about $3,000 against $4,000 on an $8 million contract. The same vendor would hold the declared costs of firms that bid against each other, so it would have to keep each firm's estimate file from every other client, as a bonding company already does with the books of contractors who compete.
+4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. In the project's pricing model the cover costs less sold this way: about 0.037 percent of the contract against about 0.050 percent through a broker, which is about $3,000 against $4,000 on an $8 million contract. The same vendor would hold the declared costs of firms that bid against each other, so it would have to keep each firm's estimate file from every other client, as a bonding company already does with the books of contractors who compete. A precedent exists on the job side: Procore, one of the largest construction management platforms, set up its own licensed insurance brokerage, Procore Risk Advisors, in 2023, and offers builder's risk and liability programs to its own customers, backed by large insurers. The book says that is every piece of the route it proposes except one: Procore insures the job, and the proposal insures the price. A vendor acting as agent for its own bot could also settle claims from the record its software already keeps and let the bidder choose how much of a miss to keep through the estimator's settings. As AI makes software cheaper to copy, the cover may be what a vendor keeps that a copy cannot.
 
 ## What the standard asks of a vendor
 

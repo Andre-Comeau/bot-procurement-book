@@ -85,7 +85,7 @@ A common view in the software market is that nobody needs this cover: a tool tha
 
 | Term | Draft |
 |---|---|
-| Insured | The software vendor whose bot prepares the bids; each bidder an additional insured, with recovery from a bidder who breaks a condition. Alternative: each bidder holds its own policy, bought through the vendor as the insurer's licensed agent |
+| Insured | The software vendor whose bot prepares the bids; each bidder an additional insured, with recovery from a bidder who breaks a condition. Precedent for the vendor as the insured: Barker, which warrants asset valuations, is insured by Munich Re for what it owes its customers under that warranty ([who insures AI today](bp-insurance-who-insures-ai.md)). Alternative: each bidder holds its own policy, bought through the vendor as the insurer's licensed agent |
 | Insured event | A shortfall in margin on a contract won with a bid the bot prepared, as far as the bot's price caused it |
 | Trigger | The bid sits more than [x] percent of the contract price below the reference price on award day, and the contract goes on to lose money. Alternative: the average margin across the vendor's covered contracts falls more than [x] points below target |
 | Measurement | The gap is fixed on award day; contracts are followed to completion, up to [number] months after the policy period |
@@ -104,6 +104,14 @@ The project does not sell insurance and has no stake in the terms an insurer cho
 2. Could insurance speed up adoption by replacing long trial periods? (Munich Re's public material makes this argument for AI cover generally.)
 3. How should the tails be covered: capped, leaving vendor and client exposed, or priced in, making deals harder to close?
 4. Would a shared reference standard lower premiums, by giving every product the same baseline to be measured against?
+
+## Aside: the trigger has precedents
+
+A trigger that pays for the AI's own error, and not for what the market did, is not the project's invention. The mortgage policy in the book's insurance primer was described in the same terms: it pays for "excess errors" in the AI, and not for what interest rates or the housing market did. Another case is the warranty that Barker, a company that values hard assets, gives on loans secured by GPU servers. Its lending partner USD.AI says the warranty is suspended during a market-wide shock.
+
+{{cite: insurers-barker-shock}}
+
+What is new here is the benchmark. Those policies measure the AI against something that happened, such as a loan that defaulted. This one measures it against another estimate. If the reference price is itself wrong, the claim is wrong by the same amount. The primer calls that basis risk, and it is the main open question in the design.
 
 ## Aside: why a market-tracking score is not enough
 

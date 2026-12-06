@@ -8,7 +8,7 @@ summary: >
   Alice (from 2015) and Korea's bid-rigging screen (from 2006). Their lesson for Bot Procurement is
   about flags: a flag is worth something only when it is rare enough to read and someone is obliged to
   act on it. The project keeps a card for each machine on its Procurement Machines site.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [buyers, auditors, researchers, standard writers]
 questions:
   - Do governments already use AI to screen public tenders?
@@ -20,6 +20,7 @@ related:
   - {id: bp-evaluator, relation: see-also}
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-cases, relation: see-also}
+  - {id: bp-trax-case, relation: see-also}
 sources:
   - {title: "Rocha, Rezende and Oliveira, 'Alice: desafios, resultados e perspectivas...', Revista da CGU 14(26), 2022", url: "https://revista.cgu.gov.br/Revista_da_CGU/article/download/530/357"}
   - {title: "Etoday, 19 October 2017 (Korean; KFTC screening figures released in the National Assembly)", url: "https://www.etoday.co.kr/news/view/1551080"}

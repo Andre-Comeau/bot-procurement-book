@@ -8,7 +8,7 @@ summary: >
   award of about $449 million challenged an evaluation in which the agency had used AI. The protest was
   denied on 22 September 2026, but the court ordered the agency's AI-assisted evaluations into the
   record. It is the first such challenge the project found; it did not involve a pricing bot.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [lawyers, buyers, researchers]
 questions:
   - Has any court ruled on AI used to evaluate a public tender?
@@ -18,6 +18,8 @@ related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-reading-record, relation: see-also}
   - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-sign-off, relation: see-also}
+  - {id: bp-procurement-machines, relation: see-also}
 sources:
   - {title: "Washington Technology, 'Trax loses White Sands protest, but judge hits government over AI disclosures' (2026)"}
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick', section 'The bot in the witness box'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/#the-bot-in-the-witness-box"}
@@ -30,11 +32,17 @@ book: [09-the-protocol-that-follows.md, 02-the-tender-is-the-api.md]
 
 ## In short
 
-- **Court:** US Court of Federal Claims, No. 26-796.
+- **Court:** US Court of Federal Claims, No. 26-796, Judge Carolyn N. Lerner.
 - **Stakes:** a US Army award of about $449 million.
 - **Outcome:** protest denied, 22 September 2026 (opinion filed under seal earlier that month and made public that day).
-- **The part that matters here:** the court ordered the agency's AI-assisted evaluations into the record.
+- **The bidder's claim:** the evaluators' AI tool had invented a weakness in its proposal.
+- **Why it lost:** it could not trace an error in the evaluation to the tool.
+- **The part that matters here:** the court ordered the agency's AI-assisted evaluations into the record all the same, after the government's account of who had seen the tool's output changed in the middle of the case. The court could not tell what the AI had done, and the book calls that missing record the standard's argument.
 - **Not:** a ruling on a pricing bot, on construction, or on Bot Procurement.
+
+## What the book does with it
+
+The book uses the case three times. Chapter 1 gives the facts and the reason a public buyer cannot simply let an AI score bids: an AI that scores bids can give two answers to the same bid, someone has to pick one, and whoever picks has gained a say in who wins. Chapter 17 uses it in the witness-box scenario: the court could not tell what the tool had done, or who had relied on it, so a standard has to make sure there is always someone in the box who can explain why they trusted it ([the sign-off](bp-sign-off.md)). And the history of procurement machines in the book's deck treats it as an event card, a knot where several threads meet ([procurement machines](bp-procurement-machines.md)).
 
 ## Why the project watches it
 

@@ -8,7 +8,7 @@ summary: >
   price, a flag nobody owns, an item seen only twice, two hammers at the same price, an error every
   bidder can see, and a decision with nobody there to sign. Each gives the situation, the right action,
   the wrong action and why. They are illustrations, not a test, and their figures are examples.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [AI vendors, buyers, estimators, researchers, everyone]
 questions:
   - What should an AI do when a construction price looks too low?
@@ -124,7 +124,7 @@ terms: [Flag, Second opinion]
 
 **Wrong:** Price the error in silently, or report it to the buyer without the firm's decision.
 
-**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error. The book's chapter 3 gives the case for and against telling the buyer.
+**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error: once a reasonable bidder's bot would have found it, the error is patent. The book's chapter 12 gives the case against compelling a bidder to report what its bot finds, in five reasons, and notes that the honest bidder who asks can lose to the strategic one who stays quiet.
 
 **Related:** [the liability gap](bp-liability-gap.md).
 

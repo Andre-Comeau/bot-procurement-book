@@ -8,7 +8,7 @@ summary: >
   after award, every change is bought from the builder already on site, a supplier of one, so the buyer
   must justify each price in writing without a market. The review is slow and costly, and a slow
   review gives a builder reasons to claim.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [buyers, consultants, bidders, auditors]
 questions:
   - Why is pricing construction change orders hard?
