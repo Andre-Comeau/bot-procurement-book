@@ -8,7 +8,7 @@ summary: >
   tender, a named person confirms that the bot passed the test for that kind of work, that it read the
   version of the documents that governs, and that someone able to overrule it looked at what it found,
   then puts their name to the reading. It is a proposal; no profession or buyer has adopted it.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [buyers, bidders, designers, lawyers, insurers, standard writers]
 questions:
   - Who is responsible when someone relies on an AI's reading of a tender?
@@ -25,9 +25,13 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
+  - {id: bp-ai-frameworks, relation: see-also}
+  - {id: bp-model-checks-elsewhere, relation: see-also}
+  - {id: bp-standards-map, relation: see-also}
+  - {id: bp-trax-case, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06c-the-blessing-of-the-legal-department/"}
+  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
   - {title: "Actuarial Standards Board, ASOP No. 56, Modeling"}
   - {title: "RICS, professional standard on the responsible use of AI in surveying practice (mandatory from 9 March 2026)"}
 book: [09-the-protocol-that-follows.md, 06c-the-blessing-of-the-legal-department.md]
@@ -52,7 +56,7 @@ A testing body measures the product; it does not tell the person using it what t
 ## Professions that already work this way
 
 - **Actuaries.** In the United States, the Actuarial Standards Board writes standards of practice through public exposure drafts. ASOP 56 covers models: what an actuary must understand, check and disclose before relying on one, including a model somebody else built. An actuary who skips it answers to the profession.
-- **Surveyors.** Since 9 March 2026, members of the Royal Institution of Chartered Surveyors must decide, by name, whether an AI output is reliable enough to use.
+- **Surveyors.** Since 9 March 2026, members of the Royal Institution of Chartered Surveyors must decide, by name, whether an AI output is reliable enough to use. The standard also has members keep a register of the AI they use, ask a supplier in writing what liability it accepts before buying an AI system, and state in their terms of engagement, where the cover is available, how far their professional indemnity insurance extends to their use of AI ([AI frameworks](bp-ai-frameworks.md)).
 - **Engineers.** Engineers already seal drawings, and a highway engineer signs a written justification when a bid looks odd.
 
 The book suggests that engineering regulators and estimating societies could write the same duty into their own practice standards, by public exposure drafts as the actuaries do.
@@ -67,4 +71,6 @@ A court can work with the documents and the sign-off long before anyone agrees o
 
 ## An open question: the signer's own cover
 
-Whether a signer's own professional cover answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies that are being rewritten now. The book cannot answer it. Each signer would have to ask their own insurer, and a professional body would want it answered before writing the sign-off into its practice standard.
+Whether a signer's own professional cover answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies that are being rewritten now. The book cannot answer it. Each signer would have to ask their own insurer, and a professional body would want it answered before writing the sign-off into its practice standard. RICS takes a narrower step: its standard asks a firm to say in its terms of engagement how far its professional indemnity cover reaches its use of AI, and does not say whether the cover answers.
+
+{{cite: insurers-rics-cover}}

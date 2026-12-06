@@ -180,6 +180,220 @@ sources:
     url: https://eprints.lancs.ac.uk/id/eprint/52461
     kind: reserved
 
+  munich-re-faq:
+    title: "Insure AI: Frequently Asked Questions"
+    short: "Munich Re"
+    by: Munich Re
+    year: 2026
+    url: https://www.munichre.com/en/solutions/for-industry-clients/insure-ai/faq.html
+    kind: reserved
+  munich-re-barkr:
+    title: "Insure AI case study: Barkr (best practices)"
+    short: "Munich Re"
+    by: Munich Re
+    year: 2026
+    url: https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/AI-Barkr-Best-Practices-Case-Study.pdf
+    kind: reserved
+  armilla-25m:
+    title: "Armilla AI Raises Lloyd's-Backed Coverage to $25M as Traditional Insurers Retreat from AI Risk"
+    short: "Armilla"
+    by: Armilla AI
+    year: 2026
+    url: https://www.armilla.ai/resources/armilla-ai-raises-lloyds-backed-coverage-to-25m-as-traditional-insurers-retreat-from-ai-risk
+    kind: reserved
+  elevenlabs-aiuc:
+    title: "ElevenLabs secures first-of-its-kind AI Agent insurance"
+    short: "ElevenLabs"
+    by: ElevenLabs (Marco Mancini and Rune Kvist)
+    year: 2026
+    url: https://elevenlabs.io/blog/aiuc-announcement
+    kind: reserved
+  barker-docs:
+    title: "Barker Price Warranty, documentation: overview"
+    short: "Barker"
+    by: Barker
+    url: https://barker-valuation-services.gitbook.io/barker-price-warranty/
+    kind: reserved
+  barker-business-wire:
+    title: "Barker Secures $3.5 Million to Scale Warrantied AI Valuations for Asset-Backed Lending"
+    short: "Barker"
+    by: Barker, through Business Wire
+    year: 2025
+    url: https://www.businesswire.com/news/home/20251118349552/en
+    kind: reserved
+  usd-ai-barkr:
+    title: "USD.AI and Barkr Add Residual Value Protection to GPU Loans"
+    short: "USD.AI"
+    by: USD.AI Team
+    year: 2026
+    url: https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage
+    kind: reserved
+  rics-ai-standard:
+    title: "Responsible Use of Artificial Intelligence in Surveying Practice, RICS professional standard, 1st edition"
+    short: "RICS"
+    also: ["Royal Institution of Chartered Surveyors"]
+    by: Royal Institution of Chartered Surveyors
+    year: 2025
+    url: https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai
+    kind: reserved
+
+  nist-ai-rmf:
+    title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1"
+    short: "NIST AI RMF"
+    also: ["NIST AI Risk Management Framework", "AI Risk Management Framework"]
+    by: National Institute of Standards and Technology
+    year: 2023
+    url: https://doi.org/10.6028/NIST.AI.100-1
+    kind: us-federal
+  texas-sb-1964:
+    title: "Texas S.B. 1964 (89th Legislature, 2025), adding sections 2054.702 and 2054.703 to the Government Code"
+    short: "S.B. 1964"
+    also: ["Texas S.B. 1964", "Senate Bill 1964"]
+    by: Texas Legislature
+    year: 2025
+    url: https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01964F.htm
+    kind: us-law
+  eu-ai-act-art-15:
+    title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 15, Accuracy, robustness and cybersecurity"
+    short: "Article 15"
+    also: ["EU AI Act", "AI Act"]
+    by: European Union
+    year: 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    kind: reserved
+  aiuc-1-standard:
+    title: "AIUC-1, the standard for AI agents"
+    short: "AIUC-1"
+    also: ["AIUC-1's home page"]
+    by: Artificial Intelligence Underwriting Company
+    url: https://standard.aiuc-1.com/
+    kind: restricted
+  elevenlabs-what-is-aiuc-1:
+    title: "What is AIUC-1?"
+    short: "ElevenLabs's explainer on AIUC-1"
+    by: ElevenLabs
+    url: https://elevenlabs.io/blog/what-is-aiuc-1
+    kind: reserved
+  florida-627-0628:
+    title: "Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology"
+    short: "section 627.0628"
+    also: ["Florida Statutes section 627.0628"]
+    by: Florida Legislature
+    url: https://m.flsenate.gov/Statutes/627.0628
+    kind: us-law
+  cfpb-avm-rule:
+    title: "Quality Control Standards for Automated Valuation Models, final rule page"
+    short: "CFPB"
+    also: ["Consumer Financial Protection Bureau"]
+    by: Consumer Financial Protection Bureau
+    year: 2024
+    url: https://www.consumerfinance.gov/rules-policy/final-rules/quality-control-standards-for-automated-valuation-models/
+    kind: us-federal
+  ocds:
+    title: "Open Contracting Data Standard, documentation"
+    short: "OCDS"
+    also: ["Open Contracting Data Standard"]
+    by: Open Contracting Partnership
+    url: https://standard.open-contracting.org/
+    kind: open-licence
+    licence: "Apache License 2.0, as the site's footer states"
+  gaeb-cert:
+    title: "GAEB, Zertifizierung (certification of data-exchange software)"
+    short: "GAEB"
+    by: GAEB, with the BVBS
+    url: https://www.gaeb.de/de/produkte/gaeb-datenaustausch/zertifizierung/
+    kind: reserved
+
+  rocha-alice:
+    title: "Alice: desafios, resultados e perspectivas..."
+    short: "Rocha, Rezende and Oliveira"
+    also: ["Revista da CGU"]
+    by: Rocha, Rezende and Oliveira, Revista da CGU 14(26)
+    year: 2022
+    url: https://revista.cgu.gov.br/Revista_da_CGU/article/download/530/357
+    kind: reserved
+  opsi-alice:
+    title: "Robot Alice: bid, contract and notice analyser"
+    short: "OECD OPSI"
+    also: ["OECD's Observatory of Public Sector Innovation", "the OPSI page"]
+    by: OECD Observatory of Public Sector Innovation
+    url: https://oecd-opsi.org/innovations/robot-alice-bid-contract-and-notice-analyser
+    kind: reserved
+  oecd-korea-brias:
+    title: "Note by Korea, DAF/COMP/WP3/WD(2022)31"
+    short: "OECD note by Korea"
+    also: ["note by Korea", "Korea's note to the OECD"]
+    by: Korea, for the OECD Competition Committee
+    year: 2022
+    url: https://one.oecd.org/document/DAF/COMP/WP3/WD(2022)31/en/pdf
+    kind: reserved
+  scalera-home:
+    title: "Scalera, home page"
+    short: "Scalera's home page"
+    also: ["the home page of Scalera"]
+    by: Scalera
+    url: https://www.scalera.ai/en/
+    kind: reserved
+  scalera-bq-pdf:
+    title: "Bill of quantities from PDF and scan: clean positions without a GAEB file"
+    short: "Scalera's guide on bills of quantities from PDFs and scans"
+    also: ["the guide on bills of quantities from PDFs and scans"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/bill-of-quantities-from-pdf-scan
+    kind: reserved
+  scalera-chatgpt:
+    title: "ChatGPT for Bills of Quantities and Quotes: What Works and What Doesn't"
+    short: "Scalera's guide to ChatGPT for bills of quantities"
+    also: ["the guide to ChatGPT for bills of quantities"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/chatgpt-bill-of-quantities-quotes
+    kind: reserved
+  scalera-excel:
+    title: "Excel or quoting AI? How to price bills of quantities"
+    short: "Scalera's guide to pricing bills of quantities with Excel or AI"
+    also: ["the guide to pricing bills of quantities with Excel or AI"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/excel-or-quoting-ai-bill-of-quantities
+    kind: reserved
+  scalera-low-bids:
+    title: "Bid tabulation review: spotting outliers and low prices"
+    short: "Scalera's guide to reviewing bid tabulations"
+    also: ["the guide to reviewing bid tabulations"]
+    by: Scalera
+    url: https://www.scalera.ai/en/resources/bid-tabulation-outliers-abnormally-low-bids
+    kind: reserved
+  ftc-everalbum-release:
+    title: "FTC Finalizes Settlement with Photo App Developer Related to Misuse of Facial Recognition Technology"
+    short: "press release of 7 May 2021"
+    also: ["FTC's press release of 7 May 2021"]
+    by: Federal Trade Commission
+    year: 2021
+    url: https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology
+    kind: us-federal
+  ftc-kurbo-release:
+    title: "FTC Takes Action Against Company Formerly Known as Weight Watchers for Illegally Collecting Kids' Sensitive Health Data"
+    short: "press release of 4 March 2022"
+    also: ["FTC's press release of 4 March 2022"]
+    by: Federal Trade Commission
+    year: 2022
+    url: https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive
+    kind: us-federal
+  rao-ride-brain:
+    title: "On Learning to Ride Your Brain"
+    short: "Venkatesh Rao"
+    also: ["Rao's essay"]
+    by: Venkatesh Rao, Contraptions (newsletter)
+    year: 2026
+    url: https://contraptions.venkateshrao.com/p/on-learning-to-ride-your-brain
+    kind: reserved
+  ec-industry-5-0:
+    title: "Industry 5.0, European Commission, Research and innovation"
+    short: "the European Commission's Industry 5.0 page"
+    also: ["the Commission's Industry 5.0 page"]
+    by: European Commission, Directorate-General for Research and Innovation
+    url: https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/industry-50_en
+    kind: reserved
+
 cites:
   lawyers-officer-decided:
     source: haghshenas
@@ -308,3 +522,171 @@ cites:
     pin: "abstract"
     says: "After Oklahoma began publishing its engineer's estimate, the average bid fell relative to Texas and the spread of bids within each auction narrowed. The size of the fall is in the body of the paper, which was not read for this note."
     read: 2026-11-29
+  insurers-munich-re-2018:
+    source: munich-re-faq
+    pin: "answer to 'Which industries can benefit from aiSure?'"
+    says: "Munich Re's FAQ says it has been insuring AI since it issued its first AI policy, for an anti-fraud model, in 2018, and describes its AI performance cover under the name aiSure. The page gives no dollar limits, no time for its checks and no share of applicants offered a policy."
+    read: 2026-12-06
+  insurers-armilla:
+    source: armilla-25m
+    pin: "the opening paragraphs"
+    says: "Armilla says it expanded its standalone AI liability policy to limits of up to $25 million per organization, underwritten by certain underwriters at Lloyd's. It says it launched the standalone product in April 2025, became the first Lloyd's coverholder dedicated exclusively to AI liability in 2024, and provides AI software performance warranties. The page's header is dated 21 January 2026 and its first line 21 January 2025."
+    read: 2026-12-06
+  insurers-armilla-exclusions:
+    source: armilla-25m
+    pin: "the opening paragraphs"
+    quote: "increasingly exclude or restrict AI-related risks"
+    says: "The page says the expansion comes as traditional insurers are doing this across their portfolios."
+    read: 2026-12-06
+  insurers-aiuc-elevenlabs:
+    source: elevenlabs-aiuc
+    pin: "the opening paragraphs"
+    quote: "5,835 technical tests across 14 risk categories"
+    says: "The certification comes from the Artificial Intelligence Underwriting Company under AIUC-1, and ElevenLabs says it has rolled out an AI insurance policy enabled by that certification. The post is dated 12 February 2026 and does not name the insurer."
+    read: 2026-12-06
+  insurers-barker-docs:
+    source: barker-docs
+    pin: "the Overview page"
+    quote: "Should that asset sell for less than our valuation, we will pay the difference."
+    says: "The page describes the Barker Price as a warranty-backed valuation. It gives no price to compare with, no time window and no exclusions."
+    read: 2026-12-06
+  insurers-barker-release:
+    source: barker-business-wire
+    pin: "the opening paragraphs"
+    quote: "Barker has conducted $2 Billion in valuations"
+    says: "Barker says it raised $3.5 million in a round led by Walkabout VC. It says its valuations are warrantied through Munich Re's aiSure performance guarantee insurance, so that if an asset sells for less than the AI predicted, the error gap is covered. The release gives no percentage or limit, and nothing in it checks the company's own figures."
+    read: 2026-12-06
+  insurers-barker-50:
+    source: munich-re-barkr
+    pin: "the 'solution' section"
+    quote: "up to 50% of any shortfall"
+    says: "The case study says that if Barkr's valuation was wrong, Munich Re's aiSure reimburses Barkr for its liabilities to its customers. It gives the percentage and nothing else: no settlement price, no timing, no threshold and no word on market-wide shocks. Munich Re spells the company Barkr."
+    read: 2026-12-06
+  insurers-barker-shock:
+    source: usd-ai-barkr
+    pin: "the passage on the warranty's conditions"
+    quote: "including suspension during a market-wide shock"
+    says: "The post says that if the servers are sold below an agreed floor, Barkr covers part of the shortfall, subject to the warranty's conditions. It says the warranty is backed by an A-rated institutional reinsurer and does not name it. The post is dated 6 February 2026 and was revised in October 2026."
+    read: 2026-12-06
+  insurers-rics-cover:
+    source: rics-ai-standard
+    pin: "clauses 4.1 and 4.3"
+    says: "Clause 4.1 asks a firm that is considering an AI system to ask its supplier in writing about, among other things, the type and extent of the liability the supplier accepts. Clause 4.3 asks the firm's terms of engagement to state, where the cover is available, how far its professional indemnity insurance extends to the firm's use of AI. The standard is mandatory from 9 March 2026."
+    read: 2026-12-06
+  frameworks-nist-core:
+    source: nist-ai-rmf
+    pin: "section 5 and tables 1 to 4"
+    quote: "voluntary, rights-preserving, non-sector-specific, and use-case agnostic"
+    says: "The Core has four functions: Govern, Map, Measure and Manage. The categories and subcategories listed in the four tables add up to 19 and 72 (the document does not state the totals itself). The Framework describes itself as voluntary and not specific to a sector or a use case."
+    read: 2026-12-06
+  frameworks-texas-nist:
+    source: texas-sb-1964
+    pin: "section 5 of the bill, adding Government Code sections 2054.702 and 2054.703"
+    says: "Section 2054.702 asks state agencies and local governments that procure, develop, deploy or use AI systems to adopt an AI code of ethics that aligns with the AI RMF 1.0. Section 2054.703 has the Department of Information Resources set minimum standards, consistent with the AI RMF 1.0, for AI systems that need heightened scrutiny, and state agencies and local governments adopt them. The act takes effect on 1 September 2025. Read in the enrolled version."
+    read: 2026-12-06
+  frameworks-eu-article-15:
+    source: eu-ai-act-art-15
+    pin: "Article 15, paragraphs 1 and 3"
+    quote: "shall be declared in the accompanying instructions of use"
+    says: "Paragraph 1 asks that high-risk AI systems achieve an appropriate level of accuracy, robustness and cybersecurity and perform consistently in those respects over their lifecycle. Paragraph 3 says the levels of accuracy and the relevant accuracy metrics of high-risk systems are declared in the instructions of use. The text was read on the European Commission's AI Act Service Desk page for Article 15, which reproduces the Regulation."
+    read: 2026-12-06
+  frameworks-aiuc-areas:
+    source: aiuc-1-standard
+    pin: "the home page"
+    says: "The page names six areas: data and privacy, security, safety, reliability, accountability and society. An agent must pass all applicable requirements as validated by an accredited auditor, and the page says the standard requires annual re-certification and is updated each quarter. It gives no accuracy metrics or pass thresholds."
+    read: 2026-12-06
+  frameworks-aiuc-cycle:
+    source: elevenlabs-what-is-aiuc-1
+    pin: "the opening explanation"
+    says: "The page says the framework has 51 requirements and 130 controls, that the certification is valid for 12 months, that technical tests run on AI agents quarterly and that all full technical and legal controls are re-audited annually."
+    read: 2026-12-06
+  checks-florida-commission:
+    source: florida-627-0628
+    pin: "subsections (1) to (3), and the history line"
+    says: "The section creates a 12-member commission under the State Board of Administration. It considers actuarial methods and models and adopts findings on their accuracy or reliability. Insurers filing rates use methods the commission has found accurate or reliable, and may employ a model in a rate filing until 120 days after the commission's acceptance of it expires. The earliest entry in the history line is chapter 95-276, which points to 1995; the page does not say so itself, and it does not describe how the commission accepts a model."
+    read: 2026-12-06
+  checks-avm-rule:
+    source: cfpb-avm-rule
+    pin: "the summary of the final rule"
+    quote: "seek to avoid conflicts of interest"
+    says: "The CFPB, OCC, Federal Reserve Board, FDIC, NCUA and FHFA adopted the rule. The CFPB issued it on 24 June 2024, it was published in the Federal Register on 7 August 2024 and it takes effect on 1 October 2025. It covers mortgage originators and secondary market issuers. The five standards are summarised as a high level of confidence in the estimates, protection against manipulation of data, efforts to avoid conflicts of interest, random sample testing and reviews, and compliance with nondiscrimination laws. The page sets no numeric accuracy threshold and does not say whether the rule applies when a third party runs the model."
+    read: 2026-12-06
+  standards-ocds-scope:
+    source: ocds
+    pin: "the documentation's home page"
+    says: "The documentation says the standard enables disclosure of data and documents at all stages of the contracting process by defining a common data model. The home page does not show the schema, so it does not settle how much of a tender's items, quantities and unit prices the model carries."
+    read: 2026-12-06
+  standards-gaeb-cert:
+    source: gaeb-cert
+    pin: "the certification page"
+    says: "The page lists GAEB DA XML versions 3.3, 3.2 and 3.1. It says each certificate is limited to five years from the date of issue, that a certification refers to a specific software version, and that the BVBS (Bundesverband Software und Digitalisierung im Bauwesen) carries out the certifications. It does not give the test criteria."
+    read: 2026-12-06
+  machines-alice-disuse:
+    source: rocha-alice
+    pin: "sections 2, 2.1 and 3.5, and figure 2"
+    quote: "a Alice estava em desuso na CGU"
+    says: "Section 3.5 says that in 2018 Alice was found to be in disuse at the CGU, and that the diagnosis was that the technological part was adequate but there was no formalised and standardised process that every area had to follow. The authors say the CGU built the system in 2014 and handed it to the federal audit court in 2016, that it runs 40 risk evaluations, and that 447 users receive its daily reports. They credit its return after 2018 to a redesigned process, AI classification of purchases, integration with the CGU's audit system (figure 2 labels it mandatory analysis of critical alerts) and, in 2022, a group of procurement specialists called the Comissao Alice. The article does not say how well the AI classification performs."
+    read: 2026-12-06
+  machines-alice-opsi:
+    source: opsi-alice
+    pin: "the case page and its timeline"
+    says: "The OPSI page lists the project under the year 2015 and says Alice was shared with the federal audit court in 2016. It says data analysis consolidates around 40 risk typologies, and that personalised alerts go to more than 500 users at the CGU, other executive bodies, the judiciary, prosecutors and state and municipal comptrollers. In 2021 the CGU partnered with the Ministry of Management to integrate Alice into the federal purchasing portal and issue alerts to managers during procurement planning, though another passage speaks of making alerts available to managers in the future. Results such as R$9.7 billion in bids suspended or cancelled between 2019 and 2022 come from Alice's own records; the page gives no error rates and no independent evaluation."
+    read: 2026-12-06
+  machines-korea-brias:
+    source: oecd-korea-brias
+    pin: "the description of the system and its 2018 advancement project"
+    says: "The note says the Korea Fair Trade Commission launched an online system in January 2006, replacing one from 1997 in which suspicious bids were assessed by hand with limited time and staff. Each bid gets a collusion score out of 100 from several parameters. Bids scoring more than 85 are analysed further, and a final score, weighted 70 percent to the bid's own score and 30 percent to the further analysis, sets one of three monitoring levels. A monitored market is not investigated automatically: an officer decides after adding qualitative information. The note gives bids scoring 85 or more as 1,227 in 2017 and 297 in 2021, says the National Assembly's audit of state affairs in 2015 raised concerns about the system, and says the commission completed an advancement project in January 2018."
+    read: 2026-12-06
+  case-scalera-home:
+    source: scalera-home
+    pin: "the product section and the paragraphs on how the team works with the AI"
+    says: "The page describes software that reads tenders and reaches out to suppliers by email. It says users simply validate the AI's recommendations and that price calculations remain in the firm's own ERP or CRM system, and it describes Scalera's products as being for contractors and suppliers."
+    read: 2026-12-06
+  case-pdf-guide:
+    source: scalera-bq-pdf
+    pin: "the introduction and the sections on page breaks, tables, scans and the check before product matching"
+    says: "The guide says a bill of quantities is typeset for printing, not for further processing, that tables created automatically from a PDF are not always correct and should be checked, that text in scanned tables is hard to recognise without custom layout analysis, and that uncertain item numbers and quantities should be flagged and not guessed. It describes a spot check of five to ten positions against the original, and says suggestions are reviewed and approved by experienced staff."
+    read: 2026-12-06
+  case-chatgpt-bsi:
+    source: scalera-chatgpt
+    pin: "the key points and the section on why wrong answers sound so convincing"
+    says: "The guide says language models also produce wrong content that sounds credible. It describes automation bias, citing the BSI, as users adopting outputs without checking them, says the BSI recommends reviewing outputs with potentially critical effects and finalising them manually before use, and says a quote with binding prices falls into that category."
+    read: 2026-12-06
+  case-chatgpt-prices:
+    source: scalera-chatgpt
+    pin: "the answer to the question whether ChatGPT can calculate prices for a quote"
+    says: "The guide says prices in a quote should come from the firm's ERP or pricing logic, not from a chat answer, and that a chatbot does not know the firm's terms, discounts or stock levels."
+    read: 2026-12-06
+  case-excel-60:
+    source: scalera-excel
+    pin: "the section on why version risks appear, and the introduction's statistics"
+    says: "The guide says that in experiments inspectors caught only about 60% of the errors present, and attributes the figure to Ray Panko's audits of operational spreadsheets. The figure concerns spreadsheets, not tender pricing."
+    read: 2026-12-06
+  case-low-bids:
+    source: scalera-low-bids
+    pin: "the summary and the section on what the procurement rules in Germany, Austria and Switzerland require"
+    says: "The guide says public clients have to clarify abnormally low prices and names section 60 of the German VgV, section 137 of the Austrian BVergG 2018 and article 38 of the Swiss federal act on public procurement. It says that in Germany the client should reject the tender if the low level cannot be satisfactorily explained, and that in Austria the client may exclude the tender only if the prices still cannot be explained in business terms. It states no rejection rule for Switzerland."
+    read: 2026-12-06
+  deleting-everalbum:
+    source: ftc-everalbum-release
+    pin: "the paragraph on what the order requires and the paragraph on the Commission's vote"
+    quote: "the models and algorithms it developed by using the photos and videos uploaded by its users"
+    says: "The release is dated 7 May 2021. It says the order requires Everalbum, Inc., the company behind the Ever photo app, to delete those models and algorithms and also the photos and videos of users who deactivated their accounts, and that the Commission voted 4-0 to finalize the settlement."
+    read: 2026-12-06
+  deleting-kurbo:
+    source: ftc-kurbo-release
+    pin: "the paragraph on what the order requires and the paragraph on court approval"
+    quote: "destroy any algorithms derived from the data"
+    says: "The release is dated 4 March 2022. It says the order requires WW International, Inc. (formerly Weight Watchers) and its subsidiary Kurbo, Inc. to delete personal information illegally collected from children under 13, destroy any algorithms derived from that data and pay a $1.5 million penalty, and that the court approved the order on 3 March 2022."
+    read: 2026-12-06
+  future-industry-5:
+    source: ec-industry-5-0
+    pin: "the page's description of human-centricity"
+    says: "The page describes human-centricity as placing the wellbeing, skills and empowerment of workers at the centre of production systems, and speaks of a human-centric approach to digital technologies including artificial intelligence."
+    read: 2026-12-06
+  future-rao-bicycle:
+    source: rao-ride-brain
+    pin: "the essay's opening argument"
+    says: "Rao, writing on 24 October 2026, says the human brain is already a combination of rider and bicycle and that using AI is like riding a powered two-wheeler such as a motorcycle or scooter. The book's reading is that learning to ride AI extends a skill people already have."
+    read: 2026-12-06
+    reading: true

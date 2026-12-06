@@ -9,7 +9,7 @@ summary: >
   product deviates. The project proposes insuring the shortfall in margin on a job won at a bot's
   price, paying only the part the bot caused, measured against a published reference price on the
   day of award.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [insurers, sureties, AI vendors]
 questions:
   - Would insurers cover AI construction estimating?
@@ -23,9 +23,13 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-sureties, relation: has-part}
   - {id: bp-estimate-accuracy, relation: see-also}
+  - {id: bp-margin-insurance-pricing, relation: see-also}
+  - {id: bp-insurance-how-it-prices, relation: see-also}
+  - {id: bp-insurance-who-insures-ai, relation: see-also}
+  - {id: bp-ai-frameworks, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06e-the-underwriters-chapter/"}
-  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06f-the-insurers/"}
+  - {title: "Bot Procurement, chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/06e-the-underwriters-chapter/"}
+  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
 book: [06e-the-underwriters-chapter.md, 06f-the-insurers.md, app-e-pilot-term-sheet.md]
 ---
 # Stakeholders: what insurers stand to gain
@@ -59,6 +63,10 @@ The first is what ranges an off-the-shelf policy would require: how far off a bo
 ## A pilot, then a standard
 
 The book expects the ask to change in three steps. Once the project's estimator and Model are good enough, one insurer would write a small, capped policy on them, used by a few willing bidders on real tenders. The terms tried out in that pilot would then become the first requirements of an industry standard. With the standard in place, insurers could cover any product that passes the same public test, and the project's tools would stay only as the floor everyone is measured against. What the pilot teaches would go into an open standard, so an insurer would gain no proprietary product from it, but it would gain first-hand experience with the technology and the standard before anyone else.
+
+Barker is a working example of the pilot, for a different kind of price. It values hard assets such as watches, jets and GPU servers and warrants its valuations: if an asset later sells for less, Barker pays the difference, or part of it, and Munich Re's aiSure policy reimburses Barker for what it owes its customers, up to 50 percent of any shortfall. The wording and the price of the cover are not public, and the project found no public standard or outside test behind it. It is a private arrangement between one vendor and one insurer, with the vendor as the insured, which is the lead structure in the draft term sheet. Barker settles a claim against the price an asset later sells for. A bid has no sale to settle against, so the reference price and the public test would have to serve that purpose, and a second vendor would have to negotiate the same terms alone ([who insures AI today](bp-insurance-who-insures-ai.md)).
+
+{{cite: insurers-barker-50}}
 
 There is a lower-stakes place to start first. The [evaluator](bp-evaluator.md), which is designed and not built, would price change orders after a contract is awarded. No bid is at risk there, a named person signs each price, and a miss on one change is small beside a miss on a whole job, so an owner could try it with no policy at all. It would not replace the bid pilot, because it never tests a reference price for a whole job. What it would give an insurer is a signed record, change by change, of what the tool priced and what was paid.
 

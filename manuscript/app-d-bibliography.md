@@ -22,6 +22,10 @@ ASTM International. "The History of ASTM International." https://about.astm.org/
 
 Auditor General of Ontario. *Annual Report 2024*, chapter "Procurement and Delivery of Selected Infrastructure Projects". Toronto: Office of the Auditor General of Ontario, 2024. https://www.auditor.on.ca/en/content/annualreports/arreports/en24/pa_infrastructureON_en24.pdf. (Chapter 1.)
 
+Barker. *Barker Price Warranty*, the company's documentation: its products, watch appraisal process and pricing pages. https://barker-valuation-services.gitbook.io/barker-price-warranty/. (The valuation warranty, first for watches; chapter 13.)
+
+Barker. "Barker Secures $3.5 Million to Scale Warrantied AI Valuations for Asset-Backed Lending." Press release, Business Wire, 18 November 2025. https://www.businesswire.com/news/home/20251118349552/en. (The funding, the partnership with Munich Re and the $2 billion of valuations the company reports; chapter 13.)
+
 Bhat, Achintya S., Erik A. Poirier and Sheryl Staub-French. "Investigating the Potential of BIM to Address Project Delivery Issues." Canadian Society for Civil Engineering conference *Leadership in Sustainable Infrastructure*, Vancouver, 31 May to 3 June 2017. https://legacy.csce.ca/elf/apps/CONFERENCEVIEWER/conferences/2017/pdfs/CONSPEC/FinalPaper_190.pdf. (About 1,400 construction messages on one public building in Edmonton, sorted by cause; chapter 10.)
 
 Black, Jared. "Investigating the Cause of Requests for Information (RFIs) in Civil Construction Projects." Honours dissertation, Bachelor of Civil Engineering, University of Southern Queensland, 2017. https://sear.unisq.edu.au/40892/. (Where the questions asked during construction come from, on four building projects and on civil works; chapter 10.)
@@ -65,6 +69,8 @@ Congressional Research Service. *SBA Surety Bond Guarantee Program.* Report R420
 Constructing Excellence. "Bid Cost Survey Blog 1 – Bid Cost as % of Project Value." Blog post by Philip Collard, 28 January 2016, on a MarketingWorks survey of bids made in 2014. https://constructingexcellence.org.uk/4015-2/. (The cost of preparing a bid, about 0.57% of the project's value; chapter 5.)
 
 Construction Financial Management Association and Industry Insights. "CFMA's 2024 Construction Financial Benchmarker Executive Summary." https://beta.cfma.org/articles/cfma-s-2-24-construction-financial-benchmarker-executive-summary. (Contractors' net income before taxes, 6.3% of revenue in 2023 and 5.0% in 2022; chapter 8.)
+
+Consumer Financial Protection Bureau. "Quality Control Standards for Automated Valuation Models." Final rule page, and *Fast Facts*, July 2024. https://www.consumerfinance.gov/rules-policy/final-rules/quality-control-standards-for-automated-valuation-models/. Issued with five other federal regulators and published in the *Federal Register*, 7 August 2024: https://www.federalregister.gov/documents/2024/08/07/2024-16197/quality-control-standards-for-automated-valuation-models. (The five quality-control standards, in force 1 October 2025; chapter 17.)
 
 Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they are evaluated. *Silicon Republic*, 26 May 2026. https://www.siliconrepublic.com/business/opinion-ai-transforming-how-tenders-are-written-but-not-how-theyre-evaluated. (Chapters 1 and 8.)
 
@@ -180,6 +186,8 @@ Mossin, Jan. "Aspects of Rational Insurance Purchasing." *Journal of Political E
 
 Munich Re. "Insure AI" and its FAQ. https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html. (Insuring the performance of AI models; chapter 13.)
 
+Munich Re. Insure AI case studies on Barkr (documents 2026-019 and 2025-074, revised June 2026). https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/2026-019-AI-Case-Study-Barkr.pdf and https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/AI-Barkr-Best-Practices-Case-Study.pdf. (Munich Re spells the company Barkr. The reimbursement of up to 50% of any shortfall; chapter 13.)
+
 National Bureau of Standards (United States). *A Cost Analysis/Cost Synthesis System.* NBS Report 9691, prepared for the Veterans Administration, about 1969. https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport9691.pdf. (The takeoffs for one $5 million building, about $540,000 in all; chapters 5 and 15.)
 
 National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1. Gaithersburg, MD: NIST, January 2023. https://doi.org/10.6028/NIST.AI.100-1. (Chapter 17.)
@@ -218,7 +226,7 @@ Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March
 
 Royal Institution of Chartered Surveyors. *Cost Prediction.* RICS professional standard, 1st ed. London: RICS, 2020; effective 1 July 2021. https://www.rics.org/. (Chapter 17.)
 
-Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapter 17.)
+Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapters 12 and 17.)
 
 Royal Institution of Chartered Surveyors. *RICS Data Standard* (v3.3.3, MIT licence). https://www.isurv.com/homepage/945/rics_data_standards_and_schema. (Chapter 17.)
 
@@ -275,6 +283,8 @@ United States. Federal Acquisition Regulation, 48 CFR 15.404-1, "Proposal Analys
 United States Department of Agriculture, Risk Management Agency. "Margin Protection: Frequently Asked Questions." 2023. https://www.rma.usda.gov/about-crop-insurance/frequently-asked-questions/margin-protection. (Cover settled on a county's average can leave a farm's own loss unpaid; chapter 3.)
 
 United States Department of Justice. Press release on the proposed RealPage settlement ("Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information"), 24 November 2025. https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and. (Pricing software that competitors share; chapter 8.)
+
+USD.AI Team. "USD.AI and Barkr Add Residual Value Protection to GPU Loans." Blog post, 6 February 2026, revised October 2026. https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage. (Barker's warranty on GPU-backed loans, suspended during a market-wide shock; Appendix H.)
 
 Vals AI. *VLAIR – Legal Research*, October 2025, as reported by LawNext, 23 October 2025. https://www.lawnext.com/2025/10/vals-ais-latest-benchmark-finds-legal-and-general-ai-now-outperform-lawyers-in-legal-research-accuracy.html. (Chapter 11.)
 

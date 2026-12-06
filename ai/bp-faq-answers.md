@@ -7,7 +7,7 @@ summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -27,12 +27,14 @@ related:
   - {id: bp-glossary, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
+  - {id: bp-margin-insurance-pricing, relation: see-also}
+  - {id: bp-glossary-insurance, relation: see-also}
 sources:
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, 15 February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
   - {title: "NPR, 'A sci-fi magazine has cut off submissions after a flood of AI-generated stories', 24 February 2023", url: "https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories"}
   - {title: "European Court of Auditors, Special Report 28/2023, Public procurement in the EU", url: "https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2023-28/en/body.html"}
   - {title: "Auditor General of Ontario, Annual Report 2024, 'Procurement and Delivery of Selected Infrastructure Projects'", url: "https://www.auditor.on.ca/en/content/annualreports/arreports/en24/pa_infrastructureON_en24.pdf"}
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price' (the project's own checks on public Texas data; the review-cost figures are the author's experience)", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price' (the project's own checks on public Texas data; the review-cost figures are the author's experience)", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Rocha, Rezende and Oliveira, 'Alice: desafios, resultados e perspectivas...', Revista da CGU 14(26), 2022", url: "https://revista.cgu.gov.br/Revista_da_CGU/article/download/530/357"}
   - {title: "OECD, DAF/COMP/WP3/WD(2022)31, note by Korea", url: "https://one.oecd.org/document/DAF/COMP/WP3/WD(2022)31/en/pdf"}
   - {title: "Washington Technology, 'Trax loses White Sands protest, but judge hits government over AI disclosures', September 2026", url: "https://www.washingtontechnology.com/contracts/2026/09/trax-loses-white-sands-protest-judge-hits-government-over-ai-disclosures/416334/"}
@@ -43,7 +45,7 @@ sources:
   - {title: "ISO 10845-1:2020, Construction procurement, Part 1: Processes, methods and procedures (first published 2010)", url: "https://www.iso.org/standard/72467.html"}
   - {title: "buildingSMART, IFC schema specifications (IFC 4.3 ADD2 = ISO 16739-1:2024)", url: "https://technical.buildingsmart.org/standards/ifc/ifc-schema-specifications/"}
   - {title: "buildingSMART, 'Information Delivery Specification (IDS) v1.0 is approved as a final standard', 4 June 2024", url: "https://www.buildingsmart.org/information-delivery-specification-ids-v1-0-is-approved-as-a-final-standard/"}
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick' (the 2035 test is the project's own forecast)", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick' (the 2035 test is the project's own forecast)", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
 book: [00b-prologue.md, 02-the-tender-is-the-api.md, 06e-the-underwriters-chapter.md, 07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md]
 terms: [Bot Procurement, Estimator (the project's), Fair and Reasonable Evaluator, Keyholder, Margin insurance, Buyer as its own insurer]
 ---
@@ -99,6 +101,9 @@ It wants to end the line-by-line check, not the person. Today every design in th
 
 **Can AI bid on a construction tender on its own?**
 Not yet. Today a named person signs every bid a bot drafts. The book names four things that have to exist first: a published test of the bot, a public reference price, cover for the bot's errors, and tenders a bot can read without guessing. It gives no date. See [autonomous bidding](bp-autonomous-bidding.md).
+
+**What are the strongest objections to AI bidding on its own?**
+Four, drawn from a software vendor's published guides: tender data is not structured enough for a machine to decide on, language models give fluent wrong answers that people trust, pricing stays with people and the rules in the firm's own systems, and a public client may ask how a price was built. The book grants part of each and answers the rest with a published test, a public reference price and cover for the bot's errors. See [the case against autonomous bidding](bp-case-against-autonomy.md).
 
 **Does a bot's flag change anything if nobody has to act on it?**
 No. Korea's and Brazil's tender-screening machines sat nearly unused because no one was obliged to act on their flags. A flag needs a named person whose job is to answer it. See [procurement machines](bp-procurement-machines.md).

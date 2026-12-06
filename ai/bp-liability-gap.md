@@ -8,7 +8,7 @@ summary: >
   terms cap their liability and make checking the user's job, insurers are adding exclusions for
   generative AI, and the bot holds no assets. Without a measure of what a reasonable bot would have read,
   courts and insurers have nothing to compare a bot's reading with.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [lawyers, buyers, bidders, insurers, vendors]
 questions:
   - Who is liable when an AI estimate for a construction bid is wrong?
@@ -29,6 +29,10 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
+  - {id: bp-insurance-who-insures-ai, relation: see-also}
+  - {id: bp-model-checks-elsewhere, relation: see-also}
+  - {id: bp-future, relation: see-also}
+  - {id: bp-deleting-a-failed-bot, relation: see-also}
 sources:
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}

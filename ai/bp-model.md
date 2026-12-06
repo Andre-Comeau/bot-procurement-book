@@ -11,7 +11,7 @@ summary: >
   contract in eight. Its pricing step is an ordinary statistical model, and the reading steps run
   offline on open-weight software whose weights do not change, so that any reading can be run again
   later. Technical details and a how-to guide will follow as an appendix.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [researchers, AI vendors, estimators, insurers]
 questions:
   - What model does the Bot Procurement estimator use?
@@ -23,8 +23,10 @@ related:
   - {id: bp-evaluator, relation: supports}
   - {id: bp-reading-record, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
+  - {id: bp-key-numbers, relation: see-also}
+  - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
 book: [07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md]
 terms: [Model, Reference price, Standard bot, Estimator (the project's), Fair and Reasonable Evaluator]
 ---

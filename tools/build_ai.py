@@ -344,11 +344,16 @@ def check(mods, glossary_terms, lib=None):
 
 
 def glossary(mods):
-    g = mods.get("bp-glossary")
-    if not g:
+    """Every term defined in a glossary module: bp-glossary, and any module whose id starts
+    with bp-glossary (the insurance glossary is its own page)."""
+    pages = [m for stem, m in mods.items() if stem == "bp-glossary" or stem.startswith("bp-glossary-")]
+    if not pages:
         return None
-    return set(re.findall(r"^### (.+?)\s*\{#", g["body"], flags=re.M)) | \
-        set(re.findall(r"^### (.+?)\s*$", g["body"], flags=re.M))
+    terms = set()
+    for g in pages:
+        terms |= set(re.findall(r"^### (.+?)\s*\{#", g["body"], flags=re.M))
+        terms |= set(re.findall(r"^### (.+?)\s*$", g["body"], flags=re.M))
+    return terms
 
 
 def entry(m):

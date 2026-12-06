@@ -8,7 +8,7 @@ summary: >
   (by fingerprint), the bot and its version, its settings, what it found, when, and who chose to rely
   on it. After a loss, only the record can settle whether the bot's price was wrong or the work went
   badly. It is a proposal.
-updated: 2026-11-25
+updated: 2026-12-06
 audience: [lawyers, insurers, buyers, bidders, auditors, standard writers]
 questions:
   - What should be recorded when an AI prices or checks a construction bid?
@@ -27,9 +27,12 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-model, relation: see-also}
   - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-ai-frameworks, relation: see-also}
+  - {id: bp-existing-standards, relation: see-also}
+  - {id: bp-standards-map, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/working/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
 book: [07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md]
 terms: [Record, Keyholder, Witness and Oracle]
 ---
@@ -49,6 +52,14 @@ terms: [Record, Keyholder, Witness and Oracle]
 ## Why it matters more than accuracy
 
 An accurate bot without a record cannot defend a single number after the fact. A less accurate bot with a record can show exactly what it read and what it said, and a court can rerun it. The project's legal research points the same way: in the first US challenge over an agency's AI-assisted evaluation, the court ordered the AI evaluations into the record ([the Trax case](bp-trax-case.md)). Considered AI output is becoming part of the procurement record whether anyone designed for it or not.
+
+## What a court would ask for
+
+Chapter 17 of the book imagines a case that has not happened yet: a tender with an excavation line twice what the ground needs, three bidders' bots reading it, one bidder pricing the line cheap and saying nothing, and a losing bidder who sues. To answer, the book says, a court needs four things: a reasonable reader, a published version of the standard bot that anyone can rerun ([the standard bot](bp-reference-bot.md)); how often that reader is wrong, measured on contracts it never saw ([the tool test](bp-tool-test.md)); a trail showing who read which version of the tender, and when, which is this record; and a person who chose to rely on the reading and signed ([the sign-off](bp-sign-off.md)). A hosted AI that changes underneath its users cannot be rerun, and a bot with pinned weights can, which is why the project's first version runs on an offline model whose weights do not change.
+
+## Where the record could be kept
+
+Two existing standards offer a home. An extension to the Open Contracting Data Standard for signed readings would put them beside the contract data governments already publish. The ISO 19650 common data environment gives each file a status, a revision and an approval, and the book maps the bid as sent onto its published state and the record a court or insurer reads later onto its archived one ([existing standards](bp-existing-standards.md), [where the standards would attach](bp-standards-map.md)).
 
 ## What the evaluator records
 

@@ -9,7 +9,7 @@ summary: >
   bots each build their own model of the project from the tender documents. Where the models agree, the
   documents say one thing. Where they differ, a bidder would have asked a question or priced a risk.
   Today's bots cannot do the full version.
-updated: 2026-11-28
+updated: 2026-12-06
 audience: [designers, architects, engineers, consultants, testers]
 questions:
   - What would Bot Procurement offer architects and engineers?
@@ -41,7 +41,7 @@ terms: [Tender, Bill of quantities]
 
 Design is often billed by the hour, so a firm that designs faster earns less. Administration usually sits inside a fixed or capped fee, so a firm that administers less keeps the difference.
 
-The book gives the scale from published sources. The fee guide of the Royal Architectural Institute of Canada gives a typical split of 2.5 percent of the architect's fee for bidding and 22.5 percent for contract administration. A 2013 study of 1,362 projects, most of them in Australia and New Zealand, found an average of 796 requests for information on each project, about ten for every million dollars of construction, and each took about a working day to review and answer.
+The book gives the scale from published sources. The fee guide of the Royal Architectural Institute of Canada gives a typical split of 2.5 percent of the architect's fee for bidding and 22.5 percent for contract administration. A 2013 study of 1,362 projects, most of them in Australia and New Zealand, found an average of 796 requests for information on each project, about ten for every million dollars of construction, and each took about a working day to review and answer. The median reply took almost ten days, and a study cited there classed about one request in eight as unnecessary, such as a question the documents already answered.
 
 The book also says what is not known: no study shows what share of that administration a check before tender would remove. The offer is a direction, not a number.
 
@@ -54,6 +54,8 @@ Designers already trust this logic in other forms: a checking engineer whose ana
 A failed reading has two possible causes, weak documents or a weak bot. So each bot would first sit a set of reference projects where the right model is known, and only bots that pass would count as readers. Bots from different makers can share one blind spot if they run on the same underlying model, so "independent" needs a written meaning.
 
 ## What each group needs
+
+The book cites two small studies of where the questions come from. In four Queensland building projects, most questions came from inconsistencies, errors or omissions in the documentation, but on civil works in the same study only about a third came from missing, unclear or wrong information, so "fewer questions" is the weaker line for engineers. In one public building in Edmonton, about 1,400 construction messages were sorted: more than half concerned design revisions, more than a quarter of them from coordination between disciplines.
 
 | Group | What they need | What the check does |
 |---|---|---|

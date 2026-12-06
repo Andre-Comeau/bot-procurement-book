@@ -9,7 +9,7 @@ summary: >
   more where quantities are uncertain; cost plus pays every cost; open books help only if someone can
   read them. The author's view that the lump sum can act as a forcing function is still to be written.
   Bot Procurement is a proposal; this module is an outline.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [buyers, lawyers, estimators, researchers]
 questions:
   - Why not use lump-sum contracts instead of unit prices?
@@ -21,8 +21,10 @@ related:
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-tender-template, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
+  - {id: bp-pdf-zombie, relation: see-also}
+  - {id: bp-procurement-loop, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 4, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/working/03-how-a-price-is-judged-today/"}
+  - {title: "Bot Procurement, chapter 4, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/03-how-a-price-is-judged-today/"}
   - {title: "Bolotnyy and Vasserman, Econometrica, 2023 (model of 440 Massachusetts bridge projects, 1998 to 2015)"}
   - {title: "Ellis et al., University of Florida, study of lump-sum and unit-price contracts for the Florida Department of Transportation, 2007"}
 book: [03-how-a-price-is-judged-today.md, 08b-the-zombie-lost-to-a-file-format.md]
@@ -45,6 +47,14 @@ terms: [Change (change order), Engineer's estimate]
 - **Where quantities are uncertain, a lump sum costs more,** because each bidder carries the quantity risk and prices it like an insurer. A model of 440 Massachusetts bridge projects (1998 to 2015) estimated that asking for lump sums instead of unit prices would have raised the department's spending by 133 percent on average and 85 percent on the middle project (Bolotnyy and Vasserman, 2023).
 - **On simple, well-defined work the gap shrinks and can reverse.** Florida keeps lump sums for work such as fencing, signs and resurfacing. A 2007 study of about 2,400 of its contracts found lump sums about four points dearer at award than unit-price contracts, measured against the department's estimate, and about two and a half points cheaper by the end, because they grew far less during construction.
 - **Unit prices move the reading risk to the owner without removing it.** In the Massachusetts data, bidders priced higher on items whose quantities later overran, by about 0.085 percent for each 1 percent of overrun.
+
+## Who measures: the owner or each bidder
+
+In Germany and other countries that bid from a bill of quantities, the owner measures the design once, before the tender, and every bidder prices the same list. A North American building is bid as one lump sum, and every bidder measures the same drawings for itself, a job the trade calls the takeoff. The book dates this to the 1870s, when general contracting took hold in the United States. A British productivity team that toured the United States in 1949 found no quantity surveyors, and at a meeting of British surveyors the following year one speaker put the difference in a sentence: in America, "the contractor took the responsibility for the accuracy of the tender information".
+
+Around 1969 the US National Bureau of Standards tried to put a price on the duplication. For one $5 million government office building it reckoned that the takeoffs of every general contractor, subcontractor and supplier bidding on it cost about $540,000 in all, roughly 11 percent of the building's value. It proposed giving every bidder the same quantities, and nothing seems to have come of it. The book calls the duplication the cost of the North American way and the misreadings its risk, and a bidder's bot inherits both ([the PDF zombie](bp-pdf-zombie.md)).
+
+A bill is not free either. Someone has to measure the design before the tender, which needs a finished design and a paid measurer; Germany's fee scale gives the designer a tenth of its fee for preparing the tender, the quantities and the bill included. A 2014 survey of British contractors put the cost of preparing a bid at about 0.57 percent of the project's value, without saying whether a bill came with it, and the book notes that nobody seems to have measured what a bill saves the bidders. Germany polices the unit-price game with rules: a unit price can be reset when its quantity moves by more than 10 percent, and unless the contract says otherwise the new price follows the actual cost plus a reasonable markup, not the bid ([tenders as data in other countries](bp-existing-standards.md)).
 
 ## To write
 

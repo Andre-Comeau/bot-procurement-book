@@ -10,7 +10,7 @@ This folder is the edition of *Bot Procurement* written for AI assistants, searc
 
 - [INDEX.md](INDEX.md) lists every module by type, with a one-line summary. [INDEX.json](INDEX.json) holds the same list as data.
 - [FAQ.md](FAQ.md) answers common questions in a few sentences each and links to the module that answers them in full.
-- Start with [bp-overview.md](bp-overview.md) for the whole argument in one page, and [bp-glossary.md](bp-glossary.md) for the terms.
+- Start with [bp-overview.md](bp-overview.md) for the whole argument in one page, and [bp-glossary.md](bp-glossary.md) for the terms, with [bp-glossary-insurance.md](bp-glossary-insurance.md) for the insurance terms.
 - [SOURCES.md](SOURCES.md) lists every source once, with the claims that rest on it and the words quoted.
 - `llms-full.txt` holds every module in one file; `modules.jsonl` holds one module per line, for loading as a data set.
 

@@ -496,7 +496,7 @@ def build_ai(docs):
         # Each page's own summary becomes its meta description (search snippets, link previews,
         # JSON-LD); without it every page shares the site's description.
         extra = {"description": " ".join(str(meta.get("summary", "")).split())}
-        if meta["id"] == "bp-glossary":
+        if meta["id"] == "bp-glossary" or meta["id"].startswith("bp-glossary-"):
             # Terms for the DefinedTermSet block in theme/overrides/main.html.
             extra["defined_terms"] = [
                 {"name": n.strip(), "anchor": a, "description": " ".join(d.split())}
