@@ -22,7 +22,7 @@ related:
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-two-names, relation: see-also}
 sources:
-  - {title: "Bot Procurement, appendix C, 'Glossary'", url: "https://books.andrecomeau.xyz/bot-procurement/working/app-c-glossary/"}
+  - {title: "Bot Procurement, appendix C, 'Glossary'", url: "https://books.andrecomeau.xyz/bot-procurement/app-c-glossary/"}
 book: [app-c-glossary.md]
 ---
 

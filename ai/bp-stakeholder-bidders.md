@@ -25,7 +25,7 @@ related:
   - {id: bp-sureties, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 8, 'The bidders: what a check and cover change'", url: "https://books.andrecomeau.xyz/bot-procurement/working/02c-the-bidders/"}
+  - {title: "Bot Procurement, chapter 8, 'The bidders: what a check and cover change'", url: "https://books.andrecomeau.xyz/bot-procurement/02c-the-bidders/"}
 book: [02c-the-bidders.md]
 ---
 # Stakeholders: what bidders stand to gain

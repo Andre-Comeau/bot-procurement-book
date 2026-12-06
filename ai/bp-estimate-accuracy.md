@@ -29,7 +29,7 @@ sources:
   - {title: "FHWA, National Review of State Cost Estimation Practice, February 2015", url: "https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf"}
   - {title: "Okere (2017), Construction Economics and Building 17(2): 92-114 (4,062 Washington State DOT projects, 1992-2016)", url: "https://epress.lib.uts.edu.au/journals/index.php/AJCEB/article/view/5348"}
   - {title: "Pearl, Akintoye, Bowen and Hardcastle (2003), on bias and consistency in South African and UK estimating", url: "https://journals.ufs.ac.za/index.php/as/article/download/1991/1959/3838"}
-  - {title: "TxDOT letting archive of bid tabulations (2017 to 2024) and Caltrans bid summaries (2000 to 2008), counted by the project", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
+  - {title: "TxDOT letting archive of bid tabulations (2017 to 2024) and Caltrans bid summaries (2000 to 2008), counted by the project", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Hinze, Selstead and Mahoney (1992), Cost Overruns on State of Washington Construction Contracts, Transportation Research Record 1351", url: "https://onlinepubs.trb.org/Onlinepubs/trr/1992/1351/1351-013.pdf"}
   - {title: "Dyer, Kagel and Levin (1989), Economic Journal 99: 108-115, experienced construction bidders in common value auctions", url: "https://core.ac.uk/download/357544725.pdf"}
   - {title: "Dyer and Kagel (1996), Management Science 42(10): 1463-1475, how the construction industry corrects for the winner's curse", url: "https://doi.org/10.1287/mnsc.42.10.1463"}

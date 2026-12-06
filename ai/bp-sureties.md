@@ -25,7 +25,7 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-margin-insurance, relation: contrasts}
 sources:
-  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06f-the-insurers/"}
+  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
   - {title: "Surety & Fidelity Association of America, Surety Results 2023Y (preliminary)", url: "https://mbasurety.com/wp-content/uploads/2024/04/SFAA-Surety-Results_2023Y.pdf"}
   - {title: "AM Best special report on US surety, 19 January 2026 (summary)", url: "https://www.businesswire.com/news/home/20260119512086/en/"}
   - {title: "Old Republic Surety, Can you explain your bid spread?", url: "https://orsurety.com/blog/can-you-explain-your-bid-spread"}
