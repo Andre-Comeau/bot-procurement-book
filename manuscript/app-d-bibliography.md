@@ -44,7 +44,7 @@ Canada. *Canada Evidence Act*, R.S.C. 1985, c. C-5, section 31.2(1)(a). https://
 
 Canada. *Canadian International Trade Tribunal Procurement Inquiry Regulations*, SOR/93-602, sections 6 and 7. https://laws-lois.justice.gc.ca/eng/regulations/sor-93-602/page-2.html. (Ten working days to complain, and five for the tribunal to decide whether the complaint goes ahead; chapter 12.)
 
-Canadian Construction Documents Committee. *CCDC 23 – 2018: A Guide to Calling Bids and Awarding Construction Contracts.* Ottawa: CCDC, 2018. (Chapter 17.)
+Canadian Construction Documents Committee. *CCDC 23 – 2018: A Guide to Calling Bids and Awarding Construction Contracts.* Ottawa: CCDC, 2018. (Chapters 1 and 17.)
 
 Canadian Free Trade Agreement. Chapter Five, "Government Procurement", Article 509, "Technical Specifications". https://www.cfta-alec.ca/cfta-agreement/chapter-five-government-procurement. (A buyer that names a brand must consider equivalents; chapter 12.)
 
@@ -235,8 +235,6 @@ Scalera (RA Scale AG). Guides on AI for tenders and quotes, including "ChatGPT f
 Scholz, Lauren Henry. "Algorithmic Contracts." *Stanford Technology Law Review* 20 (2017): 128. https://law.stanford.edu/wp-content/uploads/2018/03/3_SCHOLZ-FINAL_Formatted_Mar18.pdf. (Insurance beside a human approval as a way to show intent to be bound, p. 167; chapter 12.)
 
 Scitovsky, Tibor. "The Benefits of Asymmetric Markets." *Journal of Economic Perspectives* 4, no. 1 (1990): 135–148. (Appendix B.)
-
-Sewell, William H., Jr. "Three Temporalities: Toward an Eventful Sociology." In *The Historic Turn in the Human Sciences*, edited by Terrence J. McDonald, 245–280. Ann Arbor: University of Michigan Press, 1996. (Chapter 1.)
 
 Solicitors Regulation Authority. "SRA approves first AI-driven law firm." Press release, 6 May 2025. https://www.sra.org.uk/sra/news/press/garfield-ai-authorised/. (Chapter 11.)
 
