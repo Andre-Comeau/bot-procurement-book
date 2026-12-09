@@ -93,7 +93,7 @@ The project's pricing model (28 November 2026) tries the cover on a medium Texas
 
 - **Thin margin on the insurer's own capital;** about a third more worth than cost with a yearly cap or a fairly priced reinsurer.
 - **Not worth buying** through a broker, or for a firm that can carry twice the risk (until its bot misses by about 7 percent).
-- **A band:** on the insurer's own capital, below a typical miss of 4.0 to 4.5 percent (depending on the run) the cover costs more than it is worth (mostly capital for the shared bad year), so the 4.5 percent target sits at the edge of the band; above about 8 percent the bot no longer beats estimating by hand.
+- **A band:** below a typical miss of 4.0 to 4.5 percent the cover costs more than it is worth (mostly capital for the shared bad year); above about 8 percent the bot no longer beats estimating by hand.
 - **Most of the gain is cheaper estimating,** about 1.6 percent of the work won, not the cover.
 - **Most useful is not the same as first to buy.** The system is designed for public buyers and for small firms reaching for capacity, but the likeliest early adopters are large firms that trade risk for profit: they need slack least, treat a bot as a capacity tool, and want the risk side of it handled for them ([stakeholders: bidders](bp-stakeholder-bidders.md)).
 
