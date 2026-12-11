@@ -8,7 +8,7 @@ The estimating specialists sell to bidders. Their agents draft a first estimate 
 
 The startups price straight from PDF plans with a general model and a supplier's price list. This is very close to our approach. If done cheaply and well, bidders could use it without needing a new standard. None of them publishes how far its prices miss, which is the sentence this chapter keeps coming back to.
 
-The bid platform is a species of one. In the United States, a single company sits on both sides of nearly every state highway letting: the agency's estimate, the bid file, the encrypted bid, the results and the analysis afterwards. It sells the states' own bid data back to the industry under licence. It does not price a tender. It owns the memory.
+The bid platform is a species of one. In the United States, a single company sits on both sides of nearly every state highway letting: the agency's estimate, the bid file, the encrypted bid, the results and the analysis afterwards. It sells the states' own bid data back to the industry under licence. It does not price a tender. It owns the record.
 
 Germany's vendors live in a different climate, the one chapter 5 describes: tenders travel as data files and the programs that write them are certified. Nobody there publishes a price error either, but the referee's whistle, at least, exists.
 

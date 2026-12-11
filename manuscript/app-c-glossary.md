@@ -34,6 +34,8 @@
 
 **Cap.** One of the four answers to a flood of requests: a limit on how many anyone may send. Construction's cap is the shortlist (chapter 1).
 
+**Capital.** Money an insurer holds beyond the premiums it expects to pay out, so that it can survive a bad year. Its owners want a return on it, and that return is part of every premium (Appendix H).
+
 **Change order.** A signed change to the work after the contract is let, with its price. Every change is a purchase from a supplier of one, because only the builder already on site can do it (chapter 16).
 
 **Construction Manager.** A builder hired early, for its qualifications, to advise on the design and then manage the building of it, usually at a price agreed with open books (chapter 4).
@@ -66,6 +68,8 @@
 
 **General Contractor.** The builder that holds the contract with the owner and hires the trade contractors who do most of the work (chapter 4).
 
+**Gross miss.** A price that is wildly wrong because the bot misread the task or skipped a page, not because the work is hard to price. A test counts gross misses apart from the typical miss, because a few of them can cost more than all the rest together (the full primer published beside the book).
+
 **Hard bid.** A tender won on price alone, usually a lump sum, by the lowest bidder that meets the terms (chapter 4).
 
 **Jig, jigbot.** A jig holds the work and the tool in the right relation so a hard cut can be made again, safely, by anyone on the crew. A jigbot is what a tradesperson will build when they set up and teach a robot for the task at hand, the way they would build a jig (chapter 9).
@@ -82,6 +86,8 @@
 
 **Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall on a job won at a bot's price, when the bid sat more than 5% of the contract price below a published reference price on the day of award. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendices E and H).
 
+**Margin Protection.** A US crop insurance plan that pays a farmer when the expected margin per acre in the county, worked out from published yields and futures prices, falls below a trigger. The farm's own results do not set the payment. Margin insurance for construction bids borrows its shape (Appendix H).
+
 **Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first (chapters 17 and 19).
 
 **Moral hazard.** Being insured can make a customer less careful; a deductible, and a share of the rest kept by the customer, are the usual repair (Appendix H).
@@ -91,6 +97,10 @@
 **Patent and latent errors.** A patent error is one a careful bidder should have spotted in the tender; a latent one could not have been seen. A bidder who should have seen a patent error and did not ask usually cannot charge for it later (chapter 17).
 
 **PDF zombie.** The tender document that died as a technology but kept walking as a protocol, because it carries the seal and the signatures the law still asks for (chapters 1, 5 and 15).
+
+**Pooling.** Many customers each paying a small premium into one fund that pays the few who have a loss. It works because their losses do not all come at once; one bot wrong for every customer in the same year is the risk that does not pool (Appendix H).
+
+**Premium.** The price of a policy. In the book's design it is paid on each job won, as a share of the contract, the way a bond premium is, and it covers the expected payments, the cost of running the policy and a return on the insurer's capital (chapter 3, Appendix H).
 
 **Prequalification.** Checking that a bidder has the capacity and record for the work before it may bid (chapters 1 and 7).
 

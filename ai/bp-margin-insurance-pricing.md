@@ -47,7 +47,7 @@ terms: [Margin insurance, Reference price, Typical miss, Deductible]
 - **What is priced:** a proposal. On the day a contract is awarded, the bid is set beside a published reference price for the same job. The bidder keeps the first 5 percent of the contract price, the cover pays 80 percent of the gap beyond that, and it never pays more than the job really lost. [Margin insurance: how the cover would work](bp-margin-insurance.md) gives the design.
 - **The premium:** for a bot that typically misses by 4.5 percent, about 0.037 percent of the contract when the software vendor sells the cover with its bot ($3,000 on an $8 million job). With a yearly cap on what the insurer pays it falls to about 0.025 percent, and through a broker it rises to about 0.050 percent.
 - **The buyer the model tries:** a medium Texas highway bidder, 31 bids a year on jobs of about $8 million, winning about one in six. The cover is worth about what it costs from the vendor, about a third more than it costs with a yearly cap, and less than it costs through a broker.
-- **A band:** below a typical miss of about 4 percent the cover costs more than it is worth; above about 8 percent the bot no longer beats estimating by hand.
+- **A band:** below a typical miss of 4.0 to 4.5 percent the cover costs more than it is worth; above about 8 percent the bot no longer beats estimating by hand.
 - **Where the gain is:** most of it is cheaper estimating, about 1.6 percent of the work won, and not the cover.
 - **Where the project's own estimator stands:** its typical miss is about 18 percent, measured against winning bids, so it should not be bid from yet, with or without cover.
 - **Four old results from the economics of insurance** carry over: keep the small losses, large firms need cover less, prevention is often worth more than cover, and the winner's curse returns when every bidder shares a bot's errors.
@@ -64,7 +64,7 @@ The project's pricing model (28 November 2026) tries the cover on a medium Texas
 
 - **Thin margin on the insurer's own capital;** about a third more worth than cost with a yearly cap or a fairly priced reinsurer.
 - **Not worth buying** through a broker, or for a firm that can carry twice the risk (until its bot misses by about 7 percent).
-- **A band:** below a typical miss of about 4 percent the cover costs more than it is worth (mostly capital for the shared bad year); above about 8 percent the bot no longer beats estimating by hand.
+- **A band:** below a typical miss of 4.0 to 4.5 percent the cover costs more than it is worth (mostly capital for the shared bad year); above about 8 percent the bot no longer beats estimating by hand.
 - **Most of the gain is cheaper estimating,** about 1.6 percent of the work won, not the cover.
 - **Most useful is not the same as first to buy.** The system is designed for public buyers and for small firms reaching for capacity, but the likeliest early adopters are large firms that trade risk for profit: they need slack least, treat a bot as a capacity tool, and want the risk side of it handled for them ([stakeholders: bidders](bp-stakeholder-bidders.md)).
 

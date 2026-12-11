@@ -98,7 +98,7 @@ These are starting values from the project's pricing model, not terms any insure
 | Typical miss about 18 percent, the prototype as measured | About $188,000 | 2.3 percent |
 | If the Model could price every contract | About $26,000 | 0.32 percent |
 
-All are model outputs, not quotes. At the 4.5 percent target about a third of the premium is there because one model serves every customer, and the cover is worth about what it costs to the medium bidder when the insurer carries the shared bad year on its own capital. The cover earns its place in a band: below a typical miss of about 4 percent it costs more than it is worth on the insurer's own capital, and above about 8 percent the bot no longer beats estimating by hand. Most of the contractor's gain in the model is cheaper estimating, about 1.6 percent of the work won ([what it might cost and who would buy it](bp-margin-insurance-pricing.md)).
+All are model outputs, not quotes. At the 4.5 percent target about a third of the premium is there because one model serves every customer, and the cover is worth about what it costs to the medium bidder when the insurer carries the shared bad year on its own capital. The cover earns its place in a band: below a typical miss of 4.0 to 4.5 percent it costs more than it is worth on the insurer's own capital, and above about 8 percent the bot no longer beats estimating by hand. Most of the contractor's gain in the model is cheaper estimating, about 1.6 percent of the work won ([what it might cost and who would buy it](bp-margin-insurance-pricing.md)).
 
 ## How much record a test needs
 
