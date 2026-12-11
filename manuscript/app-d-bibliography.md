@@ -220,6 +220,10 @@ Rao, Venkatesh. Note on margin and product velocity ("I think a basic thing peop
 
 Rao, Venkatesh. "New Nature: Contours of Can't-Be-Evil Futures." *Contraptions* (newsletter), 16 January 2026. https://contraptions.venkateshrao.com/p/new-nature. (Prologue and chapter 19.)
 
+Rao, Venkatesh, ed. *The Protocol Reader.* Summer of Protocols, Ethereum Foundation, 2025. Open access. (Rao's introduction, with Tim Beiko's "engineered agreement"; chapter 1.)
+
+Rao, Venkatesh, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue. "The Unreasonable Sufficiency of Protocols." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Hard and soft protocols; chapter 17.)
+
 Red Green (Steve Smith). *How to Do Everything: From the Man Who Should Know.* Toronto: Anchor Canada, 2011. Paperback. (Self-performance; chapter 4.)
 
 Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March 2026. https://protocolized.io/p/a-government-guide-to-open-protocols. (Chapter 17.)

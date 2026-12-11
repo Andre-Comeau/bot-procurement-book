@@ -29,6 +29,7 @@ related:
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
   - {id: bp-competition-risk, relation: see-also}
+  - {id: bp-protocol-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
@@ -54,6 +55,14 @@ terms: [The tender as the interface, Tender]
 ## The Amazon mandate, in construction
 
 The book borrows the 2002 Amazon mandate as told by Steve Yegge: every team exposes its data and functions through a service interface, and no team reaches into another's code. In construction the teams are a design consultant and a builder, and the interface is the tender package. Exposing one's own workings to strangers invites exploitation, so neither side wants to.
+
+## Where the software metaphor stops
+
+The book says plainly where its own metaphor fails. An API returns the same answer to the same call. A tender returns a different price from every bidder, and that difference is the information the buyer paid for. The metaphor holds at the door and fails at the answer. Chapter 1 takes two phrases from The Protocol Reader, a collection of essays edited by Venkatesh Rao, to name the difference: an API is an engineered agreement, in Tim Beiko's phrase, and a protocol is an engineered argument. One party sets an agreement, and no one party settles an argument. The tender is the buyer's agreement, and the bids are the argument, which is why the standard the project asks for is a check on the call and not a bot that answers it ([ideas from The Protocol Reader](bp-protocol-ideas.md)).
+
+{{cite: reader-engineered-argument}}
+
+{{cite: reader-engineered-agreement}}
 
 ## An untested interface
 

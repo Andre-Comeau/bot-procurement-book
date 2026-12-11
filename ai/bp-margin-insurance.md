@@ -9,7 +9,7 @@ summary: >
   first 5 percent of the contract price, and the policy pays 80 percent of the gap beyond that, never
   more than the job really lost. It is a proposal; no insurer offers it, the reference price is not
   built, and a draft term sheet exists for an underwriter to mark up.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [insurers, AI vendors, bidders, sureties]
 questions:
   - Can you insure an AI construction estimating tool?
@@ -35,6 +35,7 @@ related:
   - {id: bp-glossary-insurance, relation: see-also}
   - {id: bp-insurance-crop-model, relation: see-also}
   - {id: bp-insurance-who-insures-ai, relation: see-also}
+  - {id: bp-protocol-ideas, relation: see-also}
 sources: []
 book: [06e-the-underwriters-chapter.md, app-e-pilot-term-sheet.md, app-h-ai-insurance-primer.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]

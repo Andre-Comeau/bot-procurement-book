@@ -8,7 +8,7 @@ summary: >
   and did anyone mean it? That gives four failure modes, miscommunication, misadventure, manipulation and
   malice, each with its own remedy. A standard bot helps most against miscommunication, helps against
   misadventure, needs bonds and escrow against manipulation, and has nothing to offer against malice.
-updated: 2026-12-05
+updated: 2026-12-11
 audience: [everyone, lawyers, researchers, AI vendors, buyers]
 questions:
   - What are the risks of using AI in construction procurement?
@@ -20,6 +20,7 @@ related:
   - {id: bp-ai-strengths, relation: contrasts}
   - {id: bp-competition-risk, relation: see-also}
   - {id: bp-cases, relation: see-also}
+  - {id: bp-protocol-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 14, 'How AI fails, and a remedy for each'", url: "https://books.andrecomeau.xyz/bot-procurement/03b-what-do-we-do-with-a-drunken-sailor/"}
 book: [03b-what-do-we-do-with-a-drunken-sailor.md]
@@ -60,6 +61,12 @@ When words fail, force follows. AI has neither intent nor a body yet; when it ha
 ## Aside: why the human comparison matters
 
 The chapter opens on a point the project returns to often: public debate worries about misbehaving bots while forgetting misbehaving people. Every failure mode above has a long human history, and procurement already has institutions for each (tender law, bonds, debarment, audit). The question is not whether bots fail, but which existing remedy fits each failure and what is missing, which for misreading is a shared reference.
+
+## Aside: managing bears, not exterminating wolves
+
+The chapter's choice to live with monsters at the edge of meaning, rather than clear them all, matches an image in Venkatesh Rao's introduction to The Protocol Reader. Retelling the designer Frank Chimero, Rao contrasts the near-extermination of the gray wolf, which destabilized an ecosystem, with the later management of bears, and finds attempts to solve problems once and for all the usual mistake. On the project's reading, the book takes the bears' side: it measures a bot's misses, signs for the readings that are relied on, and covers the tails ([ideas from The Protocol Reader](bp-protocol-ideas.md#managing-bears-not-exterminating-wolves)).
+
+{{cite: reader-bears}}
 
 ## Aside: lessons the book keeps from bots
 
