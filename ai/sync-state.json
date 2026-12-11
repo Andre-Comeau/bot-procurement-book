@@ -123,7 +123,7 @@
   }
  },
  "02-the-tender-is-the-api.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "03453adcb1": "## What cuts the number of bids",
    "041d80c8b9": "The organization theorist Jay Galbraith wrote, in the late 1960s and the 1970s, that an or",
@@ -132,46 +132,50 @@
    "0b1a102ffb": "Each of the first three helps one party at another's expense. The buyer gets less to read,",
    "0fc0028d5c": "![Illustration of four doors in a row, titled \"Four ways to answer a flooded door\". Each d",
    "1ac7a479f7": "Keys. A key says who sent the request, not whether it is right. arXiv tightened who may vo",
-   "24220e77bf": "William Sewell, in \"Three Temporalities\", writes some good prose about the Paris workers' ",
    "2c40d094ba": "## A point of convergence",
-   "2dca11a19e": "What the thicket cannot fake is the forest floor. A market's memory is its record of what ",
-   "2e3d23e273": "Picture the oak pruned, not felled. The tender still stands: the lump sum, the bond and th",
    "2ec53a8c39": "One honest paragraph before moving on. Whether redescribing procurement as software develo",
+   "2f5bcf1199": "A thicket does not stay a thicket. Something thins it. In a forest it is the first plants ",
    "359a96a781": "Software has met this flood before, and it has four answers to a flooded interface. It can",
    "3ab053bbaa": "Caps. Clarkesworld's closed door was a cap, and it turned away seven hundred real stories ",
+   "3b4398499e": "Every interface has a cost per call, even when nobody writes it down. For a tender, the co",
    "3eb0a93f68": "Think of that cost as a large oak. For a century it stood over the market and shaded out e",
+   "4477802241": "A single interface has a second virtue, and it is the one a court cares about. One door me",
    "4571cd7a31": "## The oak is pruned",
    "48f2aaae2f": "The virtue of an interface is that nobody has to read the other side's source code. The de",
    "4c2017f6fe": "Then AI made the call nearly free.",
-   "5ecf8ee0a0": "The oak still stands, and the limb will not grow back. The question is who gets the light.",
    "67a202ce5d": "Even the third needs upkeep. The economists who costed spam warned that every proposal fai",
-   "7099c577f7": "The design side is no better tested. BIM modelling, AI review and licensed professionals h",
    "71af778e94": "## Four ways to answer a flooded door",
    "71eeec4f88": "The interface, though, is a stack of PDFs. They are enormous files that machines read unre",
    "75627fbdea": "The standard is the other option, Galbraith's improved capacity. The same check, applied t",
    "7715f22043": "Fees. Making the sender pay is the oldest idea in the fight against junk mail, proposed in",
    "79725d75d8": "Highway construction, as it happens, already has all four answers in rough form: prequalif",
-   "7babe210f7": "Public buyers wrote the price up themselves, with reason. A public body cannot profit from",
-   "82670c0c6b": "![Schematic chart, not data, titled \"Slack, and the other option\". Time runs left to right",
+   "7e0582c57f": "The oak still stands, and the limb will not grow back. The question is who gets the light.",
    "8599690bf5": "Standard paper sizes let printers, copiers and fax machines agree on one final sheet, and ",
-   "8c0467cbc0": "A public buyer cannot simply hire more readers. More bidders are what the public wants fro",
+   "8e49c68b70": "The flood arrived first where the door was smallest. Clarkesworld was February 2023. By 20",
    "914eb30835": "## The cost of a call",
+   "943401a9e6": "Construction has usually chosen slack. The long wait is in the design, which tries to sett",
    "9458ae1566": "# The tender and the flood of AI bids",
-   "a3b9eab832": "A single interface has a second virtue, and it is the one a court cares about. One door me",
+   "9573dc1e2b": "Public buyers made bidding cost more than it does on private work, and they had good reaso",
+   "a30840c2cd": "So the thicket asks for two things the old forest never needed. One is AI that reads every",
+   "a59e13773f": "A buyer who relies on price alone takes on a risk of its own. Up to a point, a low price i",
    "a91156bcfd": "![Two-panel illustration titled \"The oak is pruned\". Left, \"For a century\": a large oak wh",
+   "a96ce97fe6": "![Schematic chart, not data, titled \"Slack, and the other option\". Time runs left to right",
    "b21e502379": "![Diagram titled \"One door between two rooms\". On the left, the design room: an engineer b",
    "b57991adff": "Perhaps the procurement process for construction should be redescribed in terms of softwar",
    "b709241398": "## Slack, and the other option",
-   "b8e9476adf": "Construction has always chosen slack. The tender period is long. The bid carries a cushion",
    "bb21e566a0": "The PDF is an undead protocol. As a technology it died with the fax machine, but as a prot",
-   "c51e0d0a07": "A thicket does not stay a thicket. Something thins it. In a forest it is the first plants ",
+   "c06d93b66d": "Other buyers, private ones especially, can often change their process to suit the market. ",
    "c5f2ee306d": "The gap is where small firms get their chance. For a century the oak's shade kept them out",
+   "ca5061d8e2": "Picture the oak pruned, not felled. The tender still stands: the lump sum, the bond and th",
    "cb1a16595c": "A bot that bids on its own needs a tender it can read without guessing. That sounds like a",
    "cd18d680eb": "In February 2023 the editor of a science fiction magazine closed his door. Clarkesworld ha",
-   "cdd7017543": "The flood arrived first where the door was smallest. Clarkesworld was February 2023. By 20",
+   "cd972db7a6": "Not every firm leans on slack to the same degree. Some small firms go the other way and bu",
+   "cfe5ee6b6d": "The design side is no better tested. BIM modelling, AI review and licensed professionals h",
+   "cff3617b5c": "The record has to stay public and plural: open for anyone to read, and read by more than o",
    "d2a7d0bb9e": "A magazine is a small door. A public tender is a bigger one, and the same crowd is on its ",
-   "ee39daceb9": "Part IV takes the parties one at a time, from the buyers to the insurers. The buyers' door",
-   "f97358b843": "Every interface has a price per call, even when nobody writes it down. For a tender, the p"
+   "df23956913": "Spotting such a price in time takes a market's record of what this kind of work has cost, ",
+   "ee382f3749": "What the thicket cannot fake is the price. It still tells a buyer who can do the work, bec",
+   "ee39daceb9": "Part IV takes the parties one at a time, from the buyers to the insurers. The buyers' door"
   }
  },
  "02a-how-high-the-bots-can-climb.md": {
@@ -186,10 +190,9 @@
   }
  },
  "02b-the-buyers.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "09dbb91946": "And on the largest jobs they need capacity of a kind no hiring can supply. Multi-billion d",
-   "1a2d72c338": "![Infographic of three panels side by side, titled \"Three parties at the door\", with a ban",
    "204fcedace": "This is a proposal, and the rule that would govern it is not written. A buyer's lawyer wou",
    "21950fa44a": "The private owner gains the same check as an option and keeps its freedom to narrow the do",
    "3cdb060534": "AI makes bids cheap to write, so more of them arrive, they look alike, and every small dif",
@@ -201,6 +204,7 @@
    "54b9142553": "# The buyers: more bids than they can read",
    "571f3cbac2": "It keeps the door open without a cap, a key or a fee. The buyer that can check a thousand ",
    "578f068ce1": "Chapter 3 gives the outline of the first four: the rule is fixed before the bids open, the",
+   "5a8583af44": "The buyers' part of the convergence is the one they will like least. The market's record i",
    "65cf209a19": "The check flags and a person decides. It never sets a price (chapter 8), and a person stil",
    "69b493e730": "And the check doubts itself before it doubts the bid. In the tool test of chapter 17, a wi",
    "6ab92417be": "## What they need",
@@ -210,6 +214,7 @@
    "7566fcdfea": "Chapter 3 names a base case that needs no insurer. The buyer has the standard bot read its",
    "76dc0d7d60": "1. What decides, before the bids open, when the number counts as wrong, and what the buyer",
    "7ec8373910": "## When the check flags a bid",
+   "883585d487": "![Infographic of three panels side by side, titled \"Three parties at the door\", with a ban",
    "8ab085f65c": "The check does not stop at the award. Once the contract is signed the market leaves the ro",
    "8e1bd99cd5": "The case for it is the buyer's own arithmetic. A reliable number draws the bids closer tog",
    "8fb23214c3": "A flag needs an owner. Chapter 16 tells how Brazil's machine for screening tenders sat nea",
@@ -217,7 +222,6 @@
    "958220d530": "A published check turns the probabilistic objection of chapter 1 around. A tool that can g",
    "9b7d54cd4c": "## What it asks of a buyer",
    "9bb2584a94": "## What a standard does for them",
-   "9be5f40d9b": "The buyers' part of the convergence is the one they will like least. The market's memory i",
    "9f87b94a48": "It gives time back in the order the budget feels it: a shorter tender, an earlier award, f",
    "a507514239": "It checks claims against evidence rather than prose. A statement of experience points at a",
    "abe26c8820": "A low bid is first a question for the bidder. Under the European Union's directive on publ",
@@ -275,14 +279,14 @@
   }
  },
  "02d-the-vendors.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "220c60df12": "Their moat, kept. The vendors' real moat is data, service, habit and compatibility, and a ",
    "2872eee49c": "A target to build to. The internet's engineers learned that when a format tolerates malfor",
    "3ac5adb56c": "Demand. The software vendors offering estimation are not actual competition. They are a so",
+   "3bbcc17cd0": "The bid platform is a species of one. In the United States, a single company sits on both ",
    "5ab281a3e7": "What the standard asks of a vendor is short. Sit the test in public, with a version of the",
    "5c94d55020": "The newest species is not a vendor at all. It is the general model with a chosen level of ",
-   "66466eafcb": "The bid platform is a species of one. In the United States, a single company sits on both ",
    "695e2c1ce1": "The startups price straight from PDF plans with a general model and a supplier's price lis",
    "6ab92417be": "## What they need",
    "7fed5d91aa": "The vendor can also sell the cover itself. Procore, one of the largest construction manage",
@@ -400,7 +404,7 @@
   }
  },
  "03b-what-do-we-do-with-a-drunken-sailor.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "045f66ca70": "| The failure | What it looks like in a tender | What answers it | |---|---|---| | Miscomm",
    "1ff992f270": "There is nothing new under the sun, and that includes the manipulator. After nearly four t",
@@ -421,10 +425,10 @@
    "6bc86ae6b5": "A standard bot can stand guard the same way. It is a middle-class bot, an Agent with Princ",
    "718ce0046d": "## Miscommunication: \"Who's on First?\"",
    "8d6a5a0356": "If malice is stopped by strength, misadventure is controlled by consequences, and it is th",
+   "93a7ef3c1c": "![Stained-glass window in four panes, titled \"How words and deeds go wrong\". The rows ask ",
    "97cc0a94f6": "A standard bot can start small: a frozen letter for one trade, written down so that everyo",
    "9b9808c0a6": "If you strip away the rules about leprosy and the beard-trimming regulations, the Bible de",
    "ae4319463a": "In our fallen state, perfect communication through complex symbols is beyond us, and beyon",
-   "b96b1d3ec8": "*How words and deeds go wrong. Each pane names its character and its remedy; the standard ",
    "bbe80c0b1a": "In the garden, the Serpent worked with words. He promised Eve that she would be as the god",
    "c03c499098": "## The banana peel",
    "c6f1323600": "Like wetware, AI can lose its way, and two questions are enough to sort out how: did it go",
@@ -437,7 +441,7 @@
    "eb7dae6029": "In a tender, the four failures and their answers look like this.",
    "efaa954d6b": "Every child knows the song that asks what to do with a drunken sailor, and every answer it",
    "f072a59ceb": "Abbott and Costello built a whole routine on two men who agree on every word and understan",
-   "fdf7af3bf3": "![Stained-glass window in four panes, titled \"How words and deeds go wrong\". The rows ask "
+   "fb2026c868": "*How words and deeds go wrong. Each pane names its character and its remedy; the standard "
   }
  },
  "04-two-centuries-of-one-loop.md": {
@@ -590,7 +594,7 @@
   }
  },
  "06e-the-underwriters-chapter.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "000883c107": "With careful measurements and validation, it should be possible to insure a product based ",
    "005de66c63": "Who answers for a bot's reading of the tender, the bidder who ran it or the buyer who wrot",
@@ -604,6 +608,7 @@
    "169d202736": "So the base rate an insurer would start from is not zero, and it is not one number. Human ",
    "17aee5ef91": "*The project's pricing model of 28 November 2026, beside the figures for United States pro",
    "1b6f01e048": "## How the numbers would be checked",
+   "1be70ff6da": "The answer also changes with the bot's accuracy. On the insurer's own capital the cover co",
    "1d531f7d10": "On one $8 million bid, the rules work out as follows.",
    "1e3fce886f": "Margin insurance is the bidder's cover, and it needs an insurer that does not exist yet. T",
    "1f44b863b1": "As a probabilistic technology, bringing an AI-powered pricing bot's error to zero would lo",
@@ -617,7 +622,6 @@
    "405079c7fb": "### 4. Would a shared standard lower insurance premiums?",
    "47234c512b": "Whether the cover is worth buying depends on how much a bad year would hurt the firm, and ",
    "4b81a272a4": "## Four open questions",
-   "4cae1e6af6": "The answer also changes with the bot's accuracy. On the insurer's own capital the cover co",
    "4e9418cbc6": "## What economists already know",
    "502b4d9eb2": "The fourth is the oldest warning in bidding. In 1971 Ed Capen and two colleagues at Atlant",
    "50fd5be4af": "None of this is news to an underwriter. It may be news to an estimator.",
@@ -671,7 +675,7 @@
   }
  },
  "06f-the-insurers.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "077e2ffaa6": "1. Once the reference Estimator and Model are good enough, the next step is a pilot with a",
    "092e52f496": "A surety is closer to a lender than to an insurer. The contractor, and usually its owners,",
@@ -691,7 +695,6 @@
    "76afddd3f9": "Which of these would an underwriter change first? And which of chapter 3's three ways of m",
    "8ed4266f91": "Chapter 3 asked what an insurer would need to measure before it could cover an estimating ",
    "92145f3bec": "The ask will change as the tools improve, roughly in three steps.",
-   "9310ed66e1": "As of late 2026 the market for insuring AI comes in four kinds. Guarantees pay when an AI'",
    "9473f0685c": "The ask for sureties is narrow. What would a bid file need to show for a reading like this",
    "9d1933e8ae": "Where the check could matter is the public backstop. The US Small Business Administration ",
    "9efd555fc6": "Sureties are what the rest of this book calls bonding companies. Surety is the industry's ",
@@ -699,6 +702,7 @@
    "b11f6d6ccc": "| Term | Starting value | On an $8 million contract | |---|---|---| | What the bidder keep",
    "ba45cb887f": "Munich Re and Armilla. One of the world's largest reinsurers, the companies that insure in",
    "c27d3a4b27": "Not every bidder needs this, as chapter 8 explains: the small firm that holds its whole pi",
+   "c564ea652e": "As of late 2026 the market for insuring AI comes in four kinds. Guarantees pay when an AI'",
    "dcfe3dd980": "## What we need now: the ranges an off-the-shelf policy would require",
    "e24437af1c": "AIUC. The Artificial Intelligence Underwriting Company is a venture-funded firm founded in",
    "e26ef11ce1": "## What we need later: a pilot, then a standard",
@@ -1052,7 +1056,7 @@
   }
  },
  "app-c-glossary.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "0264d60cce": "**Typical miss.** The book's one number for how widely a bot's prices scatter: about two p",
    "064c5f1ced": "**Surety.** The industry's word for a bonding company: a company that guarantees a builder",
@@ -1066,7 +1070,9 @@
    "1981c7c36a": "**Bot Procurement.** This book, and the proposal inside it: the part of Bot Construction k",
    "1e46e46319": "**Bonding company.** The book's plain word for a surety: the company that issues a builder",
    "233dc52d8d": "**Basis risk.** The gap between what a policy that pays on published numbers pays and what",
+   "26e419c9f9": "**Slack.** Time, money and cushion kept between the parts of a system so that nobody has t",
    "27b04d487f": "**Listener.** The buyer's bot that collects bidders' questions during a tender, from peopl",
+   "2fa548be8b": "**Capital.** Money an insurer holds beyond the premiums it expects to pay out, so that it ",
    "31c59783de": "**Bid cushion.** The money a bidder adds to cover what it could not check in the time it h",
    "323e5b649a": "**Second opinion.** What the estimator and the evaluator will offer: a price drawn from pa",
    "358242724d": "**Three standards.** The book's proposal for the documents a bot reads (the template), the",
@@ -1102,13 +1108,13 @@
    "92269f5192": "**Tender.** The package a buyer issues to invite priced offers for construction work, and ",
    "9793b52c6e": "**Deductible.** The first part of a loss, which the customer pays; in the book's design, t",
    "9bb2aabde0": "**Bot Construction.** The wider field: construction arranged, priced, run and eventually b",
-   "a0f1f51a2d": "**Slack.** Time, money and cushion kept between the parts of a system so that nobody has t",
    "a228df8c18": "**Floor.** The lowest of the Model's four prices: what the work would cost if every item c",
    "a619764008": "*Each term names the chapter where it is used most.*",
    "a8ab38ccff": "**Cost plus.** A contract that pays the builder what the work costs plus a fee, instead of",
    "b0e4a79a1c": "**New Nature.** Venkatesh Rao's name for laws made by technology that are nearly as hard t",
    "b15e8564fb": "**Adverse selection.** The firms keenest to buy a policy tend to be the ones most likely t",
    "b361560f86": "**Hard bid.** A tender won on price alone, usually a lump sum, by the lowest bidder that m",
+   "b3bcd2142f": "**Pooling.** Many customers each paying a small premium into one fund that pays the few wh",
    "b3ccb9aa86": "## Acronyms",
    "b784ead363": "**Record.** What is kept each time a bot's reading is relied on: the tender, the version o",
    "b9f663da68": "**Buyer as insurer.** The base case of the book's plan: the buyer has the standard bot rea",
@@ -1119,12 +1125,15 @@
    "c43040283e": "**Spread.** How widely a bot's prices scatter around their own middle. The typical miss is",
    "cac9b91527": "**Pure economic loss.** A loss of money with no injury to anyone and no damage to property",
    "cae655bc73": "**Bid depository.** An office that receives trade contractors' sealed prices on bid day, s",
+   "cd4b78d01e": "**Margin Protection.** A US crop insurance plan that pays a farmer when the expected margi",
    "d0177fc8af": "**Lump sum.** One price for the whole of the work, or for a few large parts, instead of a ",
    "d14bb418ef": "**Autonomous bidding.** A bot that prices and sends a bid with nobody checking each line. ",
+   "d863a36448": "**Gross miss.** A price that is wildly wrong because the bot misread the task or skipped a",
    "dced1a0ab3": "**Model.** The project's published estimate of what a job should cost, given as four price",
    "ddc10c572d": "**Reasonable bot.** The bot a judge would compare others against when asking what a carefu",
    "df948253f0": "**Change order.** A signed change to the work after the contract is let, with its price. E",
    "e314c28e57": "**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part ",
+   "e33729590a": "**Premium.** The price of a policy. In the book's design it is paid on each job won, as a ",
    "e3752573a5": "**Key.** One of the four answers to a flood of requests: deciding who may send one. Constr",
    "ee16c28870": "**Bid bond.** A guarantee, usually from a bonding company, that a bidder who wins will sig",
    "ee246c80eb": "**Construction Manager.** A builder hired early, for its qualifications, to advise on the ",
@@ -1136,7 +1145,7 @@
   }
  },
  "app-d-bibliography.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "02f230ce8f": "Competition Bureau Canada. *Algorithmic Pricing and Competition: Discussion Paper.* June 2",
    "0324ccd932": "Dwork, Cynthia, and Moni Naor. \"Pricing via Processing or Combatting Junk Mail.\" In *Advan",
@@ -1146,7 +1155,6 @@
    "05419697cd": "International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City:",
    "07e4106725": "Federal Highway Administration. *Alternative Contracting Method Performance in U.S. Highwa",
    "0a0e08ae42": "*R. v. Mohan*, [1994] 2 S.C.R. 9. Supreme Court of Canada. (Admissibility of expert eviden",
-   "0a8bf83985": "Sewell, William H., Jr. \"Three Temporalities: Toward an Eventful Sociology.\" In *The Histo",
    "0ac8fea20e": "De Silva, Dakshina G., Timothy Dunne, Anuruddha Kankanamge and Georgia Kosmopoulou. \"The I",
    "0b84201776": "Rao, Venkatesh. Note on margin and product velocity (\"I think a basic thing people don't g",
    "0c2e07261a": "Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the ",
@@ -1234,7 +1242,6 @@
    "86105f986a": "Ontario. *Crown Liability and Proceedings Act, 2019*, S.O. 2019, c. 7, Sched. 17, section ",
    "88602f25b0": "*R. v. Ron Engineering & Construction (Eastern) Ltd.*, [1981] 1 S.C.R. 111. Supreme Court ",
    "88f409a771": "AM Best. *Best's Special Report: Infrastructure Projects Spur Growth and Help Fuel Profits",
-   "89d926d488": "Canadian Construction Documents Committee. *CCDC 23 – 2018: A Guide to Calling Bids and Aw",
    "8a025332ea": "UNCITRAL. *Guide to Enactment of the UNCITRAL Model Law on Public Procurement.* New York: ",
    "910ead8731": "*Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993). Supreme Court of the ",
    "93479611e1": "Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they ",
@@ -1276,6 +1283,7 @@
    "cbf61fae5e": "Bowman, Tom. \"Changing Course to Get It Right: The Advisory Committee Reviews Its AI Evide",
    "cc065a4a32": "*Ryan v. Victoria (City)*, [1999] 1 S.C.R. 201. Supreme Court of Canada. (Following a stan",
    "ceaa657412": "Herbosch, Maarten. \"Liability for AI Agents.\" *North Carolina Journal of Law & Technology*",
+   "cedccda2ca": "Canadian Construction Documents Committee. *CCDC 23 – 2018: A Guide to Calling Bids and Aw",
    "d0792527fd": "Barker. *Barker Price Warranty*, the company's documentation: its products, watch appraisa",
    "d0bfd60bda": "Scholz, Lauren Henry. \"Algorithmic Contracts.\" *Stanford Technology Law Review* 20 (2017):",
    "d0d066f943": "USD.AI Team. \"USD.AI and Barkr Add Residual Value Protection to GPU Loans.\" Blog post, 6 F",
@@ -1348,33 +1356,33 @@
   }
  },
  "app-f-who-to-talk-to-first.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "0ed66e922c": "The order matters. The first conversations are the ones that can prove the project wrong c",
    "306dcfe1c9": "## Third: the bodies that would carry the standards",
    "328a26df73": "## First: the data and the test",
    "464fc1add1": "| Who | Which standard | The ask | |---|---|---| | The Canadian Construction Documents Com",
+   "4957ac18bf": "| Who | Why first | The ask | |---|---|---| | A state transportation department that publi",
    "509d973f58": "| Who | Why | The ask | |---|---|---| | A reinsurer already insuring AI performance, such ",
    "7639bda9c0": "Each conversation needs the same three things: the book, the estimator's rehearsal scores ",
    "8a240054e6": "# Appendix F. Who to talk to first",
    "8fd4320678": "## What to bring",
    "929493df4a": "This appendix goes with the stakeholder chapters, 7 to 13. It names the kinds of people an",
-   "b4b78f4ec0": "| Who | Why first | The ask | |---|---|---| | A state transportation department that publi",
    "dcd875b4e8": "An answer is welcome from anyone, asked or not. The public way to send one is an issue in ",
    "ea57546723": "## Second: the people who would price the risk"
   }
  },
  "app-g-one-pagers.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "0341032dc8": "## For insurers, bonding companies and brokers",
    "1d51d6e907": "## For bidders and estimators",
    "1f2e80329b": "**The problem.** More people now manage the work than do it. Paperwork, not skill, decides",
    "22b1f16407": "**The problem.** A wrong price causes pure economic loss, which products liability does no",
-   "233f6626cf": "**What it asks of you.** Publish your bid tabulations under an open licence: they are the ",
    "25cf3071bf": "**What the standard gives you.** A record of what the bot read, when and in which version,",
    "273bcf39f4": "Each page below is a summary of one stakeholder chapter, for a reader who wants the case o",
    "2ad6fd54d4": "**What the standard gives you.** One public test and reference standard that every product",
+   "372f9b482d": "**What it asks of you.** Publish your bid tabulations under an open licence: they are the ",
    "375bac7464": "**First step.** A small pilot on a few bidders, reporting claims, near misses and the spre",
    "3cbe45baa8": "**First step.** Run the estimator beside your own estimate on live tenders and compare.",
    "3e96543931": "## For software vendors",
@@ -1510,7 +1518,7 @@
   }
  },
  "companion-ai-insurance-primer.md": {
-  "marked": "2026-12-06",
+  "marked": "2026-12-11",
   "paragraphs": {
    "003eadedee": "Only some of the costs can move. Fuel, fertilizer and interest are priced again in the spr",
    "022e259a70": "This is the **law of large numbers**, and it is the engine of all insurance. The bigger th",
@@ -1564,7 +1572,6 @@
    "27f1ca3a27": "Take the solid line first. It is the policy as priced above, with the insurer carrying the",
    "2894684eac": "| What is measured | The question it answers | Where it shows up | | --- | --- | --- | | L",
    "28dddbda16": "**What the guarantee sellers ask for.** Munich Re publishes a process and not a pass mark.",
-   "292906628e": "**The record in two numbers.** In the terms used above, the prototype leans about 8% high ",
    "299f634e38": "### The insurer's side of the table",
    "2c0860a2c2": "*Source: USDA Risk Management Agency. Ten-year totals for the crop years 2014 to 2023.*",
    "2d28bbb617": "Munich Re's own researchers found the same pattern in a simpler setting. They trained thre",
@@ -1679,6 +1686,7 @@
    "7fe316d8ed": "**Part 3: Insuring an AI product**",
    "812a5b4c46": "Averaged over a very long time, fire costs you $1,000 a year, which is $200,000 divided by",
    "812ec6f7b4": "It is written for readers who have never thought about insurance beyond renewing a policy.",
+   "817084025f": "1. Insurance swaps a small certain cost for protection from a large uncertain one. People ",
    "8328f681cb": "| The condition | What the design calls for | Where the estimator stands today | | --- | -",
    "846869e5cd": "**The short answer.** An AI product's mistakes can be insured when four things hold. Its e",
    "84fd4d509a": "For some AI products the answer today is yes, on conditions. This part covers what such a ",
@@ -1717,6 +1725,7 @@
    "a339f414a8": "*This project's pricing model of 28 November 2026, at the 4.5% target, run again for this ",
    "a3679de49c": "A 2024 study took five language models and set each one to be as repeatable as its setting",
    "a3fb8c0843": "*A simulation with made-up numbers. Both rows have a typical miss of 4.5% and a policy tha",
+   "a4eeac19b4": "The last row is priced from the prototype's measured misses as they stand, lean and gross ",
    "a5be9f0d7b": "**Drift.** A house does not change its fire risk overnight. An AI product can change its e",
    "a6528e2ce5": "An AI product produces outputs: an answer, a label, a forecast, a price. The risk is that ",
    "a6bca1fb0f": "The answer borrowed from crop insurance is a **reference price**. It is what the job shoul",
@@ -1772,7 +1781,6 @@
    "c9603c8cf8": "The hardest question in the design is this one. When a job loses money, how much of the lo",
    "c96af467bb": "The premium is charged on each job won, as a share of the contract price, in the way a con",
    "c99fe52e0d": "The standard counts claims and not customers. An AI that fails on 2 cases in 100 would nee",
-   "caa3f8dc87": "1. Insurance swaps a small certain cost for protection from a large uncertain one. People ",
    "cb0c0a72eb": "*A made-up claim on an $8 million contract.*",
    "cb7cb5b64c": "**Liability policies.** Armilla launched its standalone AI liability policy in April 2025.",
    "cbbda579ca": "The answer changes with the estimator's accuracy. For this primer the model was run again ",
@@ -1792,6 +1800,7 @@
    "d79f9ca1a1": "# AI insurance: a primer",
    "d83ffbff48": "Running each case several times shows something else. An AI's scatter has two layers. One ",
    "d95e6a5fb9": "Take a $25,000 loss on the policy in the figure. You pay the first $5,000. The remaining $",
+   "d9ee790544": "**The record in two numbers.** In the terms used above, the prototype leans about 8% high ",
    "da6ecf2c36": "## Part 1: How insurance works",
    "db02e3e9ff": "Set in date order, the events in this section show how new the market is.",
    "dc3f19a7b6": "- The **deductible** is the first part of any loss, and you pay it yourself. With a $5,000",
@@ -1847,8 +1856,7 @@
    "faad0e604a": "The market is small. The only published forecast this project found is Deloitte's from 202",
    "fb050cd5f8": "Steve Jobs called the computer a bicycle for the mind, and the writer Venkatesh Rao has ca",
    "fc384f0ded": "> **For an AI product.** The same ladder exists for AI. A policy can insure the output its",
-   "fe47b1da23": "*This project's own arithmetic on its test record. One random split is shown.*",
-   "ff54cff8a0": "The last row is priced from the prototype's measured misses as they stand, lean and wild m"
+   "fe47b1da23": "*This project's own arithmetic on its test record. One random split is shown.*"
   }
  }
 }

@@ -7,7 +7,7 @@ summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -69,7 +69,7 @@ Because AI makes preparing a bid nearly free. A science-fiction magazine closed 
 Software has four: a cap on how many anyone may send, a key that decides who may send, a fee for each request, and a published check that tests every request against rules everyone can read. Construction already has a twin for each (the shortlist, prequalification, the bid bond and bid reviews with written reasons). Bot Procurement builds on the published check, because the other three shut out honest bidders too. See [the glossary](bp-glossary.md#four-answers).
 
 **What is slack in construction bidding?**
-The cushion a system keeps so nobody has to know everything: long tender periods, a bidder's allowance for errors in the drawings, the contingency. The book argues for more capacity to read the documents instead of more slack. See [the glossary](bp-glossary.md#slack).
+The time, money and cushion a system keeps so that nobody has to know everything. In construction the long wait is in the design, which tries to settle every question before anyone bids; the tender itself is short, often about three weeks on private work. The buyer's long requirements and risk-shifting contract terms come back as a higher price in two parts, cost for the extra work and margin for the shifted risk, and they thin the field to a short list a committee can read. The book argues for more capacity to read the documents instead of more slack. See [the glossary](bp-glossary.md#slack).
 
 ## The tools
 
@@ -122,6 +122,9 @@ In the project's pricing model, a firm that one bad year can hurt, buying the co
 
 **Has any court looked at AI in a public tender?**
 Yes, once so far. In Trax v. United States (2026) a losing bidder challenged a US Army award; the court ordered the agency's AI evaluations into the record and let the award stand. See [the Trax case](bp-trax-case.md).
+
+**Why can't a public buyer just let AI evaluate the bids?**
+Public tender rules ask for bids to be judged on objective criteria published in advance, and an AI asked twice can give two answers to the same bid. Whoever decides which run counts, or chooses the tool, its settings and its instructions, gains a say in who wins, and a losing bidder would always have grounds for a claim. The book's answer is a standard that does not promise the same answer every time but sets the range a reasonable bot's answers should fall within, the way courts use the reasonable person. See [the tool test](bp-tool-test.md#why-a-range-and-not-one-answer) and [the Trax case](bp-trax-case.md).
 
 **Could a shared reference price help bidders collude?**
 It could, which is why the project's rule is to check and record a price, never to set one. Each firm runs the check privately on its own bid, and nobody else sees the result before the bids are in. The book does not claim the question is settled. See [competition risk](bp-competition-risk.md).

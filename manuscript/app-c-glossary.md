@@ -126,7 +126,7 @@
 
 **Sign-off.** The third of the book's three standards: before relying on a bot's reading of a tender, a named person confirms the bot passed the test for that kind of work, read the version of the documents that governs, and had what it found looked at by someone able to overrule it, then puts their name to the reading (chapter 17).
 
-**Slack.** Time, money and cushion kept between the parts of a system so that nobody has to know everything. Construction has always chosen slack; the book asks for more capacity to read instead (chapter 1).
+**Slack.** Time, money and cushion kept between the parts of a system so that nobody has to know everything. Construction has usually chosen slack; the book asks for more capacity to read instead (chapter 1).
 
 **Spread.** How widely a bot's prices scatter around their own middle. The typical miss is the book's number for it. The bid spread is a different thing (chapter 16).
 

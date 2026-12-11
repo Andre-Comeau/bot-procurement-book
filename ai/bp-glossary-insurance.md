@@ -7,7 +7,7 @@ summary: >
   The insurance and risk terms used across the Bot Procurement modules on margin insurance and on insuring
   AI products, each with one meaning: the premium and its parts, the dials that split a loss, shared risk and
   capital, and the measures of an AI's error. Margin insurance is a proposal; no insurer offers it.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [insurers, AI vendors, actuaries, researchers, everyone]
 questions:
   - What do deductible, basis risk and aggregate limit mean for AI insurance?
@@ -16,6 +16,7 @@ questions:
   - What are moral hazard and adverse selection?
   - What is a tolerance band, and what is a failure rate?
   - What is accumulation in AI insurance?
+  - What is pooling, and which AI risks do not pool?
 related:
   - {id: bp-glossary, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
@@ -61,7 +62,7 @@ A loss of money with no injury to anyone and no damage to property, which is wha
 The average loss over a very long run: the size of the loss multiplied by its chance. A house worth $200,000 with a one-in-200 chance of burning each year has an expected loss of $1,000 a year.
 
 ### Premium {#premium}
-The price of a policy.
+The price of a policy. In the book's design for margin insurance it is paid on each job won, as a share of the contract, the way a bond premium is, and it covers the expected payments, the cost of running the policy and a return on the insurer's capital.
 
 ### Loading {#loading}
 The part of a premium above the expected loss. It pays the insurer's costs and its return, including the return on the capital it holds.
@@ -99,6 +100,9 @@ How large a swing in profit a firm can carry without real harm. The less it can 
 ### Underwriter {#underwriter}
 The person at an insurer who decides which risks to take and at what price.
 
+### Pooling {#pooling}
+Many customers each paying a small premium into one fund that pays the few who have a loss. It works because their losses do not all come at once; one bot wrong for every customer in the same year is the risk that does not pool.
+
 ### Correlated risk {#correlated-risk}
 Losses that tend to arrive together, such as houses on one coast in a hurricane, or customers of one AI model on the day the model is wrong. The pool then stops averaging out.
 
@@ -126,6 +130,9 @@ A published number that decides whether a policy pays, and that no customer can 
 ### Basis risk {#basis-risk}
 The gap between what a policy that pays on published numbers pays and what the customer actually lost.
 
+### Margin Protection {#margin-protection}
+A US crop insurance plan that pays a farmer when the expected margin per acre in the county, worked out from published yields and futures prices, falls below a trigger. The farm's own results do not set the payment. Margin insurance for construction bids borrows its shape ([the crop model](bp-insurance-crop-model.md)).
+
 ### Tolerance band {#tolerance-band}
 The margin of error the customer agrees to live with. A miss inside the band does not count as a failure.
 
@@ -144,7 +151,7 @@ The book's one number for how widely a bot's prices scatter: about two prices in
 The median miss that the estimator's line-by-line results report is a different measure: half the misses are smaller than it.
 
 ### Gross miss {#gross-miss}
-A rare answer that is wildly wrong, as opposed to everyday scatter. A test has to count gross misses separately from the typical miss.
+A rare answer that is wildly wrong, as opposed to everyday scatter: for a pricing bot, a price that is wrong because the bot misread the task or skipped a page, not because the work is hard to price. A test has to count gross misses separately from the typical miss, because a few of them can cost more than all the rest together.
 
 ### Calibrated {#calibrated}
 An AI is calibrated when its stated confidence matches how often it is right: of the answers it gives with 90% confidence, about 90 in 100 turn out right.
