@@ -8,13 +8,14 @@ summary: >
   tender, a named person confirms that the bot passed the test for that kind of work, that it read the
   version of the documents that governs, and that someone able to overrule it looked at what it found,
   then puts their name to the reading. It is a proposal; no profession or buyer has adopted it.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [buyers, bidders, designers, lawyers, insurers, standard writers]
 questions:
   - Who is responsible when someone relies on an AI's reading of a tender?
   - What should a person check before relying on an AI estimate or bid check?
   - Are there professional standards for relying on AI or on someone else's model?
   - Why does Bot Procurement propose three standards?
+  - Who can be sued when a free AI tool gets a construction price wrong?
 related:
   - {id: bp-overview, relation: part-of}
   - {id: bp-reference-bot, relation: see-also}
@@ -34,6 +35,7 @@ sources:
   - {title: "Bot Procurement, chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
   - {title: "Actuarial Standards Board, ASOP No. 56, Modeling"}
   - {title: "RICS, professional standard on the responsible use of AI in surveying practice (mandatory from 9 March 2026)"}
+  - {title: "Trent Van Epps, 'Capital and Enclosure in Software Commons: Linux and Ethereum', in The Protocol Reader (2025)"}
 book: [09-the-protocol-that-follows.md, 06c-the-blessing-of-the-legal-department.md]
 terms: [Sign-off, Tool test, Template, Record, Keyholder, Standard bot]
 ---
@@ -52,6 +54,14 @@ terms: [Sign-off, Tool test, Template, Record, Keyholder, Standard bot]
 ## Why a test alone is not enough
 
 A testing body measures the product; it does not tell the person using it what to check before relying on it. That takes the kind of standard a profession writes for its own members. The book's example is the railroad: a testing society measures the rail, and the engineer who lays it signs for using it.
+
+## Someone to answer in court
+
+The book's witness-box case in chapter 17 ends with the keyholder, the person who chose to rely on the reading and signed. In the Army case the court could not tell what the tool had done, or who had relied on it ([the Trax case](bp-trax-case.md)). The book adds that buyers of free software have met the same gap. Trent Van Epps, writing in The Protocol Reader about the companies built around Linux, notes that enterprise buyers want contractually obligated long-term support, or an entity to serve suits to. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
+
+{{cite: reader-entity-to-sue}}
+
+The project's reading: the template, the test and the estimator are meant to be free, as Linux is, and what a vendor or an insurer would sell beside them is an answerable party ([margin insurance](bp-margin-insurance.md)). Van Epps's essay is mostly a warning about companies that enclose the commons they build on, which is the capture the book also guards against by keeping the template and the test free ([the competition risk](bp-competition-risk.md)).
 
 ## Professions that already work this way
 

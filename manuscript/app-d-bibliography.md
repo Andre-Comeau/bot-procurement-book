@@ -94,7 +94,7 @@ Dyer, Douglas, and John H. Kagel. "Bidding in Common Value Auctions: How the Com
 
 Dyer, Douglas, John H. Kagel and Dan Levin. "A Comparison of Naive and Experienced Bidders in Common Value Offer Auctions: A Laboratory Analysis." *Economic Journal* 99, no. 394 (1989): 108–115. (Chapter 3.)
 
-Eghbal, Nadia. *Working in Public: The Making and Maintenance of Open Source Software.* San Francisco: Stripe Press, 2020. (Chapter 17.)
+Eghbal, Nadia (now Nadia Asparouhova). *Working in Public: The Making and Maintenance of Open Source Software.* San Francisco: Stripe Press, 2020. (Chapter 17.)
 
 Ehrlich, Isaac, and Gary S. Becker. "Market Insurance, Self-Insurance, and Self-Protection." *Journal of Political Economy* 80, no. 4 (1972): 623–648. (Chapter 3.)
 
@@ -121,6 +121,8 @@ Federal Highway Administration. *Performance-Based Contractor Prequalification a
 Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology. https://m.flsenate.gov/Statutes/627.0628. (Private hurricane models accepted against published standards; chapter 17.)
 
 Freedberg, Sydney J., Jr. "The Myth of the $600 Hammer." *Government Executive*, 7 December 1998. https://www.govexec.com/federal-news/1998/12/the-myth-of-the-600-hammer/5271/. (Chapter 4.)
+
+Friend, Sarah. "Good Death." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Whether the losers keep faith in the process; chapter 7.)
 
 Galbraith, J. R. *Achieving Integration through Information Systems.* Working paper 364-68. Cambridge, MA: MIT Sloan School of Management, December 1968. (Chapter 1.)
 
@@ -194,6 +196,8 @@ National Institute of Standards and Technology. *Artificial Intelligence Risk Ma
 
 Nithyanantham, Bharathi Kannan, Clemens Kujat, Tobias Sesterhenn, et al. "BIM-Edit: Benchmarking Large Language Models for IFC-Based Building Information Modeling." arXiv:2606.20146, June 2026. https://arxiv.org/abs/2606.20146. (Chapter 10.)
 
+Noujaim, Alice. "The Death and the Death of Orkut." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Orkut's good death and its archive's bad one; chapter 19.)
+
 NPR. "A sci-fi magazine has cut off submissions after a flood of AI-generated stories." 24 February 2023. https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories. (The count of real and machine-written stories when Clarkesworld closed; chapter 1.)
 
 Old Republic Surety. "Can You Explain Your Bid Spread?" Blog post, undated. https://orsurety.com/blog/can-you-explain-your-bid-spread. (Chapters 3 and 13.)
@@ -222,7 +226,7 @@ Rao, Venkatesh. "New Nature: Contours of Can't-Be-Evil Futures." *Contraptions* 
 
 Rao, Venkatesh, ed. *The Protocol Reader.* Summer of Protocols, Ethereum Foundation, 2025. Open access. (Rao's introduction, with Tim Beiko's "engineered agreement"; chapter 1.)
 
-Rao, Venkatesh, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue. "The Unreasonable Sufficiency of Protocols." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Hard and soft protocols; chapter 17.)
+Rao, Venkatesh, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue. "The Unreasonable Sufficiency of Protocols." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Spam and the "de facto oligarchy" of email, chapter 1; hard and soft protocols, chapter 17.)
 
 Red Green (Steve Smith). *How to Do Everything: From the Man Who Should Know.* Toronto: Anchor Canada, 2011. Paperback. (Self-performance; chapter 4.)
 
@@ -262,6 +266,8 @@ Surety & Fidelity Association of America. *Surety Results 2023Y* (preliminary). 
 
 Surety Information Office. Article on why contractors fail. *Modern Contractor Solutions*, October 2007, 42–43, reporting an SFAA review of 86 claims. https://suretyinfo.org/pdf/WhyContractorsFailMCS.pdf. (Chapter 13.)
 
+Tay, Janna. "A Phenomenology of Protocols." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Lon Fuller on a protocol that changes every day, and a stable process of change; chapter 17.)
+
 Texas Administrative Code, title 43, section 9.2, "Contract Claim Procedure". https://www.law.cornell.edu/regulations/texas/43-Tex-Admin-Code-SS-9-2. (A certified claim to the transportation department's Contract Claim Committee before an administrative hearing; chapter 12.)
 
 Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapter 16.)
@@ -289,6 +295,8 @@ United States Department of Justice. Press release on the proposed RealPage sett
 USD.AI Team. "USD.AI and Barkr Add Residual Value Protection to GPU Loans." Blog post, 6 February 2026, revised October 2026. https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage. (Barker's warranty on GPU-backed loans, suspended during a market-wide shock; Appendix H.)
 
 Vals AI. *VLAIR – Legal Research*, October 2025, as reported by LawNext, 23 October 2025. https://www.lawnext.com/2025/10/vals-ais-latest-benchmark-finds-legal-and-general-ai-now-outperform-lawyers-in-legal-research-accuracy.html. (Chapter 11.)
+
+Van Epps, Trent. "Capital and Enclosure in Software Commons: Linux and Ethereum." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Enterprise buyers want "an entity to serve suits to"; chapter 17.)
 
 Vermont Statutes Annotated, title 12, section 1913, "Blockchain enabling", subsection (b)(4). https://legislature.vermont.gov/statutes/section/12/081/01913. (A record verified on a blockchain is presumed authentic, not true; chapter 12.)
 

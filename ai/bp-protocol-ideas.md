@@ -36,7 +36,7 @@ terms: [Tool test, Template, Sign-off, Margin insurance]
 
 # Ideas from The Protocol Reader that help explain Bot Procurement
 
-> Five ideas from a book about protocols, and where each meets the project. The book uses two of them; the other three are the project's reading.
+> Five ideas from a book about protocols, and where each meets the project. The book uses two of them; the other three are the project's reading. A list at the end points to the other pages that draw on the Reader.
 
 ## In short
 
@@ -47,7 +47,7 @@ terms: [Tool test, Template, Sign-off, Margin insurance]
 - **Three purposes of standards:** safety, interoperability and performance. The documents standard serves interoperability and the tool test serves performance; the sign-off fits less cleanly (the project's reading).
 - **Managing bears, not exterminating wolves:** trying to solve a problem once and for all is the usual mistake. The project plans to measure a bot's misses, sign for them and cover them, instead of waiting for a bot that never misses (the project's reading).
 
-The quotes below come from the text of the Reader. The Reader is licensed CC BY-NC 4.0, and its front matter says the contributions pass to CC BY 4.0 after 13 December 2026.
+Other essays in the Reader are used on other pages, listed at the end. The quotes below come from the text of the Reader. The Reader is licensed CC BY-NC 4.0, and its front matter says the contributions pass to CC BY 4.0 after 13 December 2026.
 
 ## An engineered agreement and an engineered argument
 
@@ -102,3 +102,23 @@ Josh Stark's essay "Atoms, Institutions, Blockchains" in The Protocol Reader def
 {{cite: reader-hardness}}
 
 The project's reading: a bid is a promise about the future, that the work can be done for the price, and margin cover is a way to make that promise harder. The premium prices the chance that a bot's price breaks it, and the payout is part of the cost of breaking it, measured against a published reference price on the day of award ([margin insurance](bp-margin-insurance.md)).
+
+Stark's essay also describes a pattern the book puts in its own words in chapter 1. New technology removes a limit that nature used to set, and an institution takes its place. In the early 1800s, news in North America travelled no faster than a pigeon, so results from the east could not sway voting in the west; once technology broke that limit, Canada made it law not to report results before a set time. On the project's reading, AI has removed two such limits in a tender, the cost of preparing a bid and the cost of reading one, and the standard is the institution meant to take their place ([the tender as interface](bp-tender-as-interface.md)).
+
+{{cite: reader-pigeon}}
+
+## Where else the project uses the Reader
+
+Other essays in The Protocol Reader feed other pages. Each is marked as the book's use or the project's reading.
+
+- **Email's answer to spam, and its price** (Rao and co-authors, "The Unreasonable Sufficiency of Protocols"): spam left email to a few large providers. The book calls the published check the answer that shuts out the fewest, not one that shuts out nobody. The book, chapter 1; [the tender as interface](bp-tender-as-interface.md).
+- **Do the losers keep faith?** (Sarah Friend, "Good Death"): a way of deciding is robust when its losers keep faith in the process. The book, chapter 7; [buyers](bp-stakeholder-buyers.md).
+- **An entity to serve suits to** (Trent Van Epps): buyers of free software pay for someone answerable. The book, chapter 17; [the sign-off](bp-sign-off.md).
+- **A stable process of change** (Janna Tay, after Lon Fuller): a standard that must change needs a fixed way of changing. The book, chapter 17; [the tool test](bp-tool-test.md#keeping-the-tolerance-current).
+- **A good death** (Alice Noujaim, on Orkut): a retired bot stays runnable until the last claim on it is closed. The book, chapter 19; [deleting a failed bot](bp-deleting-a-failed-bot.md).
+- **The Kafka Index** (Nadia Asparouhova) and **unaware participants** (Angela Walch): how an AI evaluator without a standard looks to a bidder. The project's reading; [bidders](bp-stakeholder-bidders.md).
+- **Nested killswitches** (Alston, Killian and David): switches of different reach, each with a named holder. The project's reading; [deleting a failed bot](bp-deleting-a-failed-bot.md).
+- **A referee, the difficulty bomb, and the engine, not the camera** (Alston, Killian and David; Friend; Steve Powers quoting Donald MacKenzie): keeping a published check current as bidders learn it. The project's reading; [the tool test](bp-tool-test.md).
+- **A failure of the commons to materialize, the SAFE, and a hardened commons** (David Lang; Rao's afterword): why nobody has written the standard yet, and a model for a free cover clause. The project's reading; [the standards map](bp-standards-map.md).
+- **A protocol that serves its seller, and food that seems to come from somewhere else** (Shreeda Segan; Chenoe Hart): whose interest a vendor's bot serves, and naming the bot's maker in the record. The project's reading; [vendors](bp-stakeholder-vendors.md).
+- **Links that break and floors that go missing** (Dorian Taylor; Chenoe Hart): requirement numbers that are never reused. The project's reading; [the tender template](bp-tender-template.md).

@@ -10,14 +10,18 @@ summary: >
   videos, and in 2022 a court approved an order requiring the companies behind a children's weight-loss
   app to destroy algorithms derived from children's data that the FTC said had been collected illegally. The book keeps the rule as
   a possible place to start but does not rely on it, because deleting a bot punishes its owner and not the
-  bot, and a brand can be rebuilt overnight as a twin.
-updated: 2026-12-06
+  bot, a brand can be rebuilt overnight as a twin, and deleting the weights would delete the rerun a
+  court needs. It proposes a good death instead: notice, the record kept, and the retired version left
+  runnable until the last claim on its readings is closed.
+updated: 2026-12-11
 audience: [lawyers, regulators, vendors, insurers, researchers]
 questions:
   - Should a bot that causes harm be deleted?
   - Can a regulator or a court order an AI model to be deleted?
   - What did the FTC order in the Everalbum and Kurbo cases?
   - Why does the book not rely on deleting a failed bot?
+  - How should a failed AI model be retired?
+  - Who should be able to switch off a bot used in tenders?
 related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
@@ -26,6 +30,8 @@ sources:
   - {title: "Bot Procurement, chapter 19, 'The goal: more autonomy for the people who build', section 'Deleting a bot that fails'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
   - {title: "Federal Trade Commission, press release of 7 May 2021 on the Everalbum settlement", url: "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology"}
   - {title: "Federal Trade Commission, press release of 4 March 2022 on WW International and Kurbo", url: "https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive"}
+  - {title: "Alice Noujaim, 'The Death and the Death of Orkut', in The Protocol Reader (2025)"}
+  - {title: "Eric Alston, Seth Killian and Garrette David, 'Killswitch Protocols, or On Engineering Recursive Safety', in The Protocol Reader (2025)"}
 book: [10-the-meta-goal.md]
 terms: [Liability]
 ---
@@ -40,6 +46,7 @@ terms: [Liability]
 - **A version exists:** in 2021 the US Federal Trade Commission finalized an order requiring Everalbum, the maker of the Ever photo app, to delete the models and algorithms it had built from users' photos and videos. In 2022 a federal court approved an order requiring WW International and its subsidiary Kurbo, a weight-loss app for children, to destroy algorithms derived from children's data that the FTC said had been collected illegally.
 - **Why the book does not rely on it:** deleting a bot punishes nothing in the bot. It punishes whoever owned it, and a brand can be rebuilt overnight as a twin.
 - **A second worry:** a rule that makes the destruction of intelligence routine may leak into how people treat each other.
+- **Deletion also deletes evidence:** a court needs a version of the bot that anyone can run again. The book proposes a good death instead: notice, the record kept, and the retired version left runnable until the last claim on its readings is closed.
 - **What the book chooses:** a standard. It says that keeping no standards and no consequences would teach the machines the fastest, and that choosing a standard means choosing to learn more slowly and more safely.
 
 ## The rule and its precedents
@@ -61,3 +68,21 @@ Both cases concerned data collected from people, and neither concerned a price.
 The book gives three reasons. Deleting a bot punishes nothing in the bot: it punishes whoever owned it. A brand can be rebuilt overnight as a twin, so a sentence passed on the brand can be avoided. And a rule that makes the destruction of intelligence routine may leak into how people treat each other.
 
 The book's own choice is the other road. It says that keeping no standards and no consequences would teach the machines the fastest, and that choosing a standard means choosing to learn more slowly and more safely. For a wrong price, the book's route is a published measure of what a reasonable bot would have read, and cover for the bot's misses ([the liability gap](bp-liability-gap.md), [margin insurance](bp-margin-insurance.md)).
+
+## Deletion also deletes the evidence
+
+The book adds a fourth reason. The witness-box case in chapter 17 needs a version of the bot that anyone can run again ([the standard bot](bp-reference-bot.md)), and once the weights are gone, the rerun goes with them. The book takes its contrast from Alice Noujaim's essay on Orkut in The Protocol Reader. Google gave the social network's users two years to export their data, but shut the archive of its communities, which it had said was for eternity, on two weeks' notice. In Noujaim's words, Orkut had a good death and its archive had a bad one.
+
+{{cite: reader-orkut-death}}
+
+A good death for a bot, in the book's words, would be notice, the record kept, and the retired version left runnable until the last claim on its readings is closed ([the reading record](bp-reading-record.md)).
+
+## Aside: switches by reach, and who holds them
+
+The project's reading, not the book's. The killswitch essay in The Protocol Reader, by Eric Alston, Seth Killian and Garrette David, notes that killswitches can be nested, so that specific functions or the whole system can be overridden, depending on the trigger. Its example is a stock exchange that halts trading and a government that closes the markets.
+
+{{cite: reader-nested-killswitch}}
+
+A standard for bots could name three switches of different reach: withdraw one version of one bot, suspend reliance on bots in one tender, or suspend the standard itself. For each, the standard would have to say who holds it, because, as the killswitch essay puts it bluntly, whoever controls the killswitch also controls the system's survival.
+
+{{cite: reader-killswitch-control}}

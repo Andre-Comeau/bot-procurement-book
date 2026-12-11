@@ -437,6 +437,110 @@ sources:
     year: 2025
     kind: open-licence
     licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-van-epps:
+    title: "Trent Van Epps, 'Capital and Enclosure in Software Commons: Linux and Ethereum', in The Protocol Reader (2025)"
+    short: "Van Epps"
+    also: ["Capital and Enclosure in Software Commons", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-friend:
+    title: "Sarah Friend, 'Good Death', in The Protocol Reader (2025)"
+    short: "Friend"
+    also: ["Good Death", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-noujaim:
+    title: "Alice Noujaim, 'The Death and the Death of Orkut', in The Protocol Reader (2025)"
+    short: "Noujaim"
+    also: ["The Death and the Death of Orkut", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-tay:
+    title: "Janna Tay, 'A Phenomenology of Protocols', in The Protocol Reader (2025)"
+    short: "Tay"
+    also: ["A Phenomenology of Protocols", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-killswitch:
+    title: "Eric Alston, Seth Killian and Garrette David, 'Killswitch Protocols, or On Engineering Recursive Safety', in The Protocol Reader (2025)"
+    short: "Killswitch Protocols"
+    also: ["killswitch essay", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-asparouhova:
+    title: "Nadia Asparouhova, 'Dangerous Protocols', in The Protocol Reader (2025)"
+    short: "Asparouhova"
+    also: ["Kafka Index", "Dangerous Protocols", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-kittel-shorin:
+    title: "Kara Kittel and Toby Shorin, 'Unprotocolized Knowledge', in The Protocol Reader (2025)"
+    short: "Kittel and Shorin"
+    also: ["Unprotocolized Knowledge", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-powers:
+    title: "Steve Powers, 'Protocolized Economics', in The Protocol Reader (2025)"
+    short: "Powers"
+    also: ["Protocolized Economics", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-rao-afterword:
+    title: "Venkatesh Rao, 'Afterword', The Protocol Reader (2025)"
+    short: "Rao's afterword"
+    also: ["afterword", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-segan:
+    title: "Shreeda Segan, 'Dangerous Dating Protocols', in The Protocol Reader (2025)"
+    short: "Segan"
+    also: ["Dangerous Dating Protocols", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-hart:
+    title: "Chenoe Hart, 'Addressable Space', in The Protocol Reader (2025)"
+    short: "Hart"
+    also: ["Addressable Space", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-taylor:
+    title: "Dorian Taylor, 'Retrofitting the Web', in The Protocol Reader (2025)"
+    short: "Taylor"
+    also: ["Retrofitting the Web", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-walch:
+    title: "Angela Walch, 'The Protocol System Experience', in The Protocol Reader (2025)"
+    short: "Walch"
+    also: ["The Protocol System Experience", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
 
 cites:
   lawyers-officer-decided:
@@ -780,3 +884,145 @@ cites:
     quote: "Hardness is defined as the capacity of a system to make something very likely to be true in the future."
     says: "Stark measures hardness in two ways: the probability that the promise holds, and what it would cost to make it false."
     read: 2026-12-11
+  reader-email-oligarchy:
+    source: reader-sufficiency
+    pin: "section 4.1, 'Concentration effects in email services' (text of the Reader)"
+    quote: "But as the email protocol has aged and scaled, it has become effectively impossible for all but the largest organizations to provision email services. This is primarily because the growing problem of spam, over the years, drove the largest public email providers, such as Gmail and Outlook, to create a de facto oligarchy of spam-resistant email service provisioning."
+    says: "The essay adds that a protocol once open and relatively decentralized is now heavily centralized, and that email is in an increasingly fragile condition."
+    read: 2026-12-11
+  reader-entity-to-sue:
+    source: reader-van-epps
+    pin: "section 'Linux enclosure' (text of the Reader)"
+    quote: "Enterprise software purchasers want certain guarantees when purchasing software: contractually obligated long-term support, or an entity to serve suits to."
+    says: "Van Epps adds that it may be harder for a commons to provide these guarantees, and the essay goes on to a case study of Red Hat as a company that enclosed parts of the Linux commons."
+    read: 2026-12-11
+  reader-losers-faith:
+    source: reader-friend
+    pin: "near the end of the essay, on who decides a protocol's death (text of the Reader)"
+    quote: "A decision-making process can be assessed by whether it is sufficiently robust that the “losers” of any governance outcome retain faith in the decision-making process itself."
+    read: 2026-12-11
+  reader-watching-work:
+    source: reader-kittel-shorin
+    pin: "section 'Desiderata for a Protocol Evolution' (text of the Reader)"
+    quote: "With a participatory process, we can tolerate more epistemic doubt because we are watching the work happen in real time."
+    says: "The essay draws the point from the public attempts in 2023 to replicate the LK-99 superconductor claim, in which amateurs and professionals took part."
+    read: 2026-12-11
+    reading: true
+  reader-fuller-change:
+    source: reader-tay
+    pin: "section 'Stability' (text of the Reader; footnote marker left out)"
+    quote: "Protocols must be stable in order to exist and dictate action—to paraphrase the legal philosopher, Lon Fuller, a protocol that changes every day is worse than no protocol at all. To continually change a protocol is to remove the ability for participants to follow it. Stability, therefore, is a necessary requirement for participants to act in accordance with the protocol. If the protocol is designed to change, there should be a stable process of change that itself remains the same."
+    read: 2026-12-11
+  reader-difficulty-bomb:
+    source: reader-friend
+    pin: "the passage on Ethereum's difficulty bomb (text of the Reader)"
+    quote: "the difficulty bomb is uniquely positioned as a case study: a recurring reminder of death in a living world."
+    says: "Friend describes the difficulty bomb as a feature written into Ethereum's protocol that, from a set point in time, made mining under the old proof-of-work system exponentially harder. It had to be postponed five times as the switch to proof of stake took longer than expected, and it became an occasion to renegotiate mining rewards and other protocol updates."
+    read: 2026-12-11
+    reading: true
+  reader-orkut-death:
+    source: reader-noujaim
+    pin: "section 'Orkut's Second Death' (text of the Reader)"
+    quote: "Orkut had a good death—its archive had a bad one."
+    says: "Noujaim reports that when Google announced Orkut's closure in 2014, users had two years to export their data, and that in 2017 Google shut the archive of Orkut's communities, which it had earlier said was for eternity, announcing it only two weeks in advance and offering no way to take the contents elsewhere."
+    read: 2026-12-11
+  reader-nested-killswitch:
+    source: reader-killswitch
+    pin: "section 'Overriding Independent Agents' (text of the Reader)"
+    quote: "Together these abilities display a characteristic noteworthy of nested killswitches: specific functions or the whole system can be subject to an override, depending on the trigger."
+    says: "The essay's example is financial markets: an exchange can suspend all trading in extraordinary circumstances, and a government can further intervene and close markets."
+    read: 2026-12-11
+    reading: true
+  reader-killswitch-control:
+    source: reader-killswitch
+    pin: "section 'What Can Our Killswitches Teach Us?' (text of the Reader)"
+    quote: "Who controls the killswitch also controls the system’s survival, to put it most bluntly."
+    read: 2026-12-11
+    reading: true
+  reader-tournament-why:
+    source: reader-killswitch
+    pin: "section 'Overriding Independent Agents' (text of the Reader)"
+    quote: "Even for a video game tournament (with increasingly large sums of money at stake), the rules tend to include motivations—the why in addition to the how."
+    says: "The essay says a tournament director or general manager is trusted to judge violations the code of the game cannot define, such as collusion, and may disqualify a player who wins by playing around the rules rather than within them."
+    read: 2026-12-11
+    reading: true
+  reader-cheat-like:
+    source: reader-killswitch
+    pin: "section 'Overriding Independent Agents' (text of the Reader)"
+    quote: "Cheat-like behavior is very hard to distinguish from excellence."
+    read: 2026-12-11
+    reading: true
+  reader-kafka-index:
+    source: reader-asparouhova
+    pin: "table 'Kafka Index' at the end of the essay (text of the Reader)"
+    quote: "Outcomes succeed or fail inexplicably, even when all inputs appear to be the same"
+    says: "The Kafka Index is the essay's table of evaluative criteria for identifying bad protocols. This line explains its entry 'Success outcomes are randomized or ambiguously defined'. The table also lists, among others, no (or hidden) feedback loop, outcomes that aren't visible to participants, outcomes that can't be debugged or explained retrospectively by participants, and no market or alternatives."
+    read: 2026-12-11
+    reading: true
+  reader-not-aware:
+    source: reader-walch
+    pin: "section 'Opportunities for Agency' (text of the Reader)"
+    quote: "may not even be aware that they are engaging with (or participating in) a protocol system"
+    says: "The essay's example participant, Pip, may also lack insight into how power works inside the system."
+    read: 2026-12-11
+    reading: true
+  reader-engine-camera:
+    source: reader-powers
+    pin: "the essay's opening section (text of the Reader; footnote marker left out)"
+    quote: "As Donald MacKenzie observed, models are not the camera, they are the engine."
+    says: "The note cites MacKenzie's book An Engine, Not a Camera: How Financial Models Shape Markets (MIT Press), which the project has not read."
+    read: 2026-12-11
+    reading: true
+  reader-commons-fail:
+    source: reader-lang-standards
+    pin: "section 'A Standard Taxonomy' (text of the Reader)"
+    quote: "Standards problems often manifest in this form, not as a tragedy of the commons, but as a failure of the commons to materialize in the first place. The economic forces placed on individual actors create just enough friction to leave the problem unsolved, even though addressing the issue would benefit everyone."
+    read: 2026-12-11
+    reading: true
+  reader-safe-note:
+    source: reader-lang-standards
+    pin: "section 'A Standard Taxonomy' (text of the Reader)"
+    quote: "They released it for free and open use by Y Combinator companies and beyond, and quickly reshaped the norms of startup investing."
+    says: "Lang's example is the Simple Agreement for Future Equity (SAFE), a standard document Y Combinator wrote to simplify early-stage investment terms. He calls it one of a genre of contractual standards that are almost but not exactly interoperability or performance standards."
+    read: 2026-12-11
+    reading: true
+  reader-hardened-commons:
+    source: reader-rao-afterword
+    pin: "the afterword (text of the Reader)"
+    quote: "The goal of the program, in other words, is to create a hardened commons around the art and science of protocols, and then stop."
+    read: 2026-12-11
+    reading: true
+  reader-pigeon:
+    source: reader-stark-hardness
+    pin: "section 'Atoms' (text of the Reader)"
+    quote: "New technology sometimes undermines atom hardness completely, dissolving casts that we took for granted. Often, we then use institution hardness as a substitute."
+    says: "Stark's example: in the early 1800s in North America, news could travel no faster than a pigeon, so results from the east could not influence voting in the west; when technology broke that limit, Canada made it law not to report results or exit polls before a set time. In his section on institutions he adds that mass surveillance was once impossible because there were not enough FBI agents to read everyone's communications."
+    read: 2026-12-11
+    reading: true
+  reader-dating-incentive:
+    source: reader-segan
+    pin: "section 'Swiping now occupies a dysfunctional “protocol monopoly”' (text of the Reader)"
+    quote: "The incentives of dating apps actively discourage building algorithms that show compatible matches, since finding a compatible match means you no longer need their product."
+    says: "Later in the essay Segan calls this a standard principal-agent problem, in which venture-backed businesses acting as agents have incentives at odds with the interests of their users."
+    read: 2026-12-11
+    reading: true
+  reader-ghost-kitchen:
+    source: reader-hart
+    pin: "section 'Duplicate Places' (text of the Reader)"
+    quote: "The food was being ordered and delivered as though it had come from somewhere else."
+    says: "Hart's example is Pasqually's Pizza, which appeared on delivery apps in 2020 looking like a local business; its pizzas were made in the kitchens of the chain Chuck E. Cheese."
+    read: 2026-12-11
+    reading: true
+  reader-floor-numbers:
+    source: reader-hart
+    pin: "section 'Hidden Floors' (text of the Reader; footnote marker left out)"
+    quote: "While the building was under construction in 2015, the city banned developers from omitting any floor numbers from their buildings, after fire safety concerns were raised about the potential confusion introduced by such alternative labeling schemes."
+    says: "The building is One Burrard Place in Vancouver, described as 60 storeys with 54 physical floors, because its developers skipped floor numbers ending in four, and 13."
+    read: 2026-12-11
+    reading: true
+  reader-links-break:
+    source: reader-taylor
+    pin: "section 'Okay, so how do you do that?' (text of the Reader)"
+    quote: "Because it’s very cheap to rename files—and thus their URLs—and very expensive, if not impossible, to update all the places a given URL is referenced, they tend to be extremely brittle."
+    read: 2026-12-11
+    reading: true

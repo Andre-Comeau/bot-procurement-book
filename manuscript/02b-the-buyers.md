@@ -36,6 +36,8 @@ And on the largest jobs they need capacity of a kind no hiring can supply. Multi
 
 A published check turns the probabilistic objection of chapter 1 around. A tool that can give two answers to the same bid brings discretion back. A check that is published, keeps its answers on the same bid within a published range, settles near-ties by rules set in the tender, and carries a measured miss rate stays on the rules' side of the line. The person still signs the award, as a highway engineer signs the written justification today, but what they sign is a rule applied, not a judgment made.
 
+Sarah Friend, in *The Protocol Reader*, gives a plain test for any way of deciding: whether it is "sufficiently robust that the 'losers' of any governance outcome retain faith in the decision-making process itself". In a tender the losers are every bidder but one. A losing bidder who can run the same check and get the same range has less reason to protest.
+
 It keeps the door open without a cap, a key or a fee. The buyer that can check a thousand bids the same way does not need to limit who may send one, which is the only answer the law was going to allow anyway.
 
 It checks claims against evidence rather than prose. A statement of experience points at a contract that exists; a price points at the market's record of what the work has cost. Polish stops mattering, which is the point. The book works out the price half of that check. It does not yet say how a written claim would be traced to its evidence.

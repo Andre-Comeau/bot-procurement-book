@@ -18,6 +18,7 @@ questions:
   - Are construction tenders already machine-readable?
   - What can a buyer still trust when AI writes every bid?
   - Why should the record of past construction prices stay public?
+  - Did email's answer to spam shut anyone out?
 related:
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: has-part}
@@ -34,6 +35,7 @@ sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
   - {title: "Canadian Construction Documents Committee, CCDC 23 (2018), A Guide to Calling Bids and Awarding Construction Contracts"}
+  - {title: "Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue, 'The Unreasonable Sufficiency of Protocols', in The Protocol Reader (2025)", url: "https://venkatesh-rao.gitbook.io/summer-of-protocols"}
   - {title: "Jiannan Xu, Gujie Li and Jane Yi Jiang, 'AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights', arXiv:2509.00462 (2025)", url: "https://arxiv.org/abs/2509.00462"}
 book: [02-the-tender-is-the-api.md, 02b-the-buyers.md, 02c-the-bidders.md, 02d-the-vendors.md]
 terms: [The tender as the interface, Tender]
@@ -91,3 +93,9 @@ A bot that bids on its own needs a tender it can read without guessing ([autonom
 ## Aside: four ways software handles a flooded interface
 
 Software has four answers to too many calls: rate limits, keys, fees, and checking each request against a published format. Construction already uses keys (prequalification) and fees (bonds, document charges). Its cap is the shortlist, which trade law allows only when it is announced in advance with the criteria stated. The missing piece is the fourth, a published check: AI reading every bid against the public record under a standard anyone can read, keeping its answers on the same bid within a published range, with its miss rate measured and public. The [standard bot](bp-reference-bot.md) would set the baseline every other reading is measured against.
+
+Email is the book's proof that a published check works, and the book also gives its price. From 2024 the largest mail providers required bulk senders to authenticate under public standards, and unauthenticated mail fell by about 65 percent with no fee charged to honest senders. Over the longer run, an essay in The Protocol Reader, "The Unreasonable Sufficiency of Protocols" by Venkatesh Rao and five co-authors, says that spam drove the largest providers, such as Gmail and Outlook, to create what it calls a de facto oligarchy of spam-resistant email service, so that running a mail service of your own has become effectively impossible for all but the largest organizations.
+
+{{cite: reader-email-oligarchy}}
+
+The book's reading is that the rules for authenticating mail are public, but the filters that decide what gets delivered belong to the few firms that hold most of the inboxes. So it calls the published check the answer that shuts out the fewest callers, not one that shuts out nobody, and says a check on bids keeps the door open only if it is run in the open as well, by many bots and by nobody who sells bids.
