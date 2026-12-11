@@ -9,12 +9,13 @@ summary: >
   user. A published check, a proposal, would give them a target to build to, a source of demand from
   users who must show a bonding company or owner their numbers were checked, and protection from general-
   purpose models.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [AI vendors, software vendors, bidders]
 questions:
   - Do construction software vendors publish how accurate their AI estimates are?
   - Why would a software vendor want a public standard?
   - Will general AI models replace specialist construction estimating tools?
+  - Whose interest does an AI bidding tool serve, the vendor's or the contractor's?
 related:
   - {id: bp-tender-as-interface, relation: part-of}
   - {id: bp-liability-gap, relation: see-also}
@@ -24,6 +25,8 @@ related:
   - {id: bp-margin-insurance-pricing, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 11, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
+  - {title: "Shreeda Segan, 'Dangerous Dating Protocols', in The Protocol Reader (2025)"}
+  - {title: "Chenoe Hart, 'Addressable Space', in The Protocol Reader (2025)"}
 book: [02d-the-vendors.md]
 allow_words: [certified]
 ---
@@ -43,7 +46,7 @@ allow_words: [certified]
 ## What a published check gives them
 
 1. **A target to build to.** A strict, public format lets a new tool compete on equal terms; a published check does the same for a bot.
-2. **Demand.** Each tool sold creates a user who relies on numbers under terms that leave the risk with them, and who will want a check they can show a bonding company or owner. Email authentication is the precedent: when the big mail providers required it, about two million domains adopted the standard in a year.
+2. **Demand.** Each tool sold creates a user who relies on numbers under terms that leave the risk with them, and who will want a check they can show a bonding company or owner. Email authentication is the precedent: when the big mail providers required it, about two million domains adopted the standard in a year. The same history carries a warning about who runs the check: spam also left email to a few large providers ([the tender as interface](bp-tender-as-interface.md)).
 3. **Protection from general models.** Insurance on outputs, and the ability to use numbers without being solely responsible for them, would favour tools that pass a published check ([margin insurance](bp-margin-insurance.md)).
 4. **Something to sell beside the software.** The book expects the vendor to be the natural seller of cover for its own bot's misses, because the vendor knows its own tool's error better than anyone else. In the project's pricing model the cover costs less sold this way: about 0.037 percent of the contract against about 0.050 percent through a broker, which is about $3,000 against $4,000 on an $8 million contract. The same vendor would hold the declared costs of firms that bid against each other, so it would have to keep each firm's estimate file from every other client, as a bonding company already does with the books of contractors who compete. A precedent exists on the job side: Procore, one of the largest construction management platforms, set up its own licensed insurance brokerage, Procore Risk Advisors, in 2023, and offers builder's risk and liability programs to its own customers, backed by large insurers. The book says that is every piece of the route it proposes except one: Procore insures the job, and the proposal insures the price. A vendor acting as agent for its own bot could also settle claims from the record its software already keeps and let the bidder choose how much of a miss to keep through the estimator's settings. As AI makes software cheaper to copy, the cover may be what a vendor keeps that a copy cannot.
 
@@ -58,3 +61,15 @@ Some vendors hold that a tool right nine times in ten is good enough, as long as
 ## Aside: the data was the moat
 
 The one head-to-head the project found comes from legal research: in 2025 a general model scored level with specialised tools on accuracy, both beat lawyers, and the specialists kept a small edge on citing the right authority from their own databases. The writing was not the moat; the data was.
+
+## Aside: whose interest a vendor's bot serves
+
+The project's reading, not the book's. Two essays in The Protocol Reader describe products that end up serving their seller rather than their user. Shreeda Segan, writing on dating apps, says their incentives discourage showing compatible matches, because a user who finds one no longer needs the app, and she calls it a standard principal-agent problem.
+
+{{cite: reader-dating-incentive}}
+
+A bidding bot sold on the number of bids it sends could drift the same way, toward more bids rather than better margins for the contractor. Cover that makes the vendor pay for its own bot's misses, the route the book expects vendors to take, puts the two interests back in line.
+
+Chenoe Hart's essay "Addressable Space" describes a pizza brand that appeared on delivery apps in 2020 as if it were a local business, while its pizzas were made in a national chain's kitchens. On the project's reading, the record of a reading should name the bot's maker and version, and not only the brand that resold it ([the reading record](bp-reading-record.md)).
+
+{{cite: reader-ghost-kitchen}}

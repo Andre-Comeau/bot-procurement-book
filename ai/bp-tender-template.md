@@ -8,13 +8,14 @@ summary: >
   the parts people read, JSON for the parts machines count, an identifier on every requirement, a shared
   name for every pay item, and a new version of the file for every addendum, while the engineer still
   certifies the canonical copy. It is a proposal; no buyer issues tenders this way yet.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [buyers, designers, standard writers, AI vendors, bidders]
 questions:
   - What would a machine-readable construction tender look like?
   - Why are PDF tender documents a problem for AI?
   - How would a tender template fit with the Open Contracting Data Standard?
   - Does a machine-readable tender replace the sealed drawings?
+  - Should requirement numbers in a tender ever be reused?
 related:
   - {id: bp-overview, relation: part-of}
   - {id: bp-pdf-zombie, relation: answers}
@@ -33,6 +34,8 @@ sources:
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, chapter 5, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
   - {title: "GAEB, certification of data-exchange software", url: "https://www.gaeb.de/de/produkte/gaeb-datenaustausch/zertifizierung/"}
+  - {title: "Dorian Taylor, 'Retrofitting the Web', in The Protocol Reader (2025)"}
+  - {title: "Chenoe Hart, 'Addressable Space', in The Protocol Reader (2025)"}
 book: [09-the-protocol-that-follows.md, 08b-the-zombie-lost-to-a-file-format.md, 00c-introduction.md]
 terms: [Template, PDF zombie (the zombie garden), Tender]
 allow_words: [certified, certifies]
@@ -86,6 +89,16 @@ The design side is moving too. The next version of IFC is planned as small recor
 ## Who pays for it
 
 The designer carries more cost and more risk, because paper can be checked by eye more easily than a model. The book's answer is that the template is cheap (plain text), that buyers can phase it in item by item starting with pay items, and that a richer building model could later become the specification itself.
+
+## Aside: requirement numbers that never change meaning
+
+The project's reading, not the book's. Every requirement in the template carries an identifier, and two essays in The Protocol Reader suggest a rule the book does not state: an identifier is never reused, and an addendum that retires one keeps a record of the old number and what replaced it. Dorian Taylor, in "Retrofitting the Web", explains why web links break: renaming a file is cheap, and updating every place that points to it is expensive, if not impossible.
+
+{{cite: reader-links-break}}
+
+Chenoe Hart's essay "Addressable Space" has a building case. One Burrard Place in Vancouver was sold as a 60-storey tower with 54 physical floors, because its developers skipped unlucky floor numbers, and while it was under construction in 2015 the city banned omitted floor numbers after fire-safety concerns about the confusion they could cause. A requirement number that comes to mean something else after an addendum is the tender's version of a missing floor: a bidder, a bot or a court can follow it to the wrong place.
+
+{{cite: reader-floor-numbers}}
 
 ## Aside: the zombie that lost to a file format
 

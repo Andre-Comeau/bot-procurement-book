@@ -9,12 +9,13 @@ summary: >
   margin. Bidders would gain a check before the bid goes in, a way for managers to trust bids they did
   not build, and a fair hearing; they fear a record that proves what they knew and everyone leaning on
   the same bot.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [bidders, contractors, estimators, sureties]
 questions:
   - What does Bot Procurement offer construction bidders?
   - Which contractors would use an AI bid check?
   - What do contractors fear about AI records?
+  - What does a bid evaluation by AI look like to the bidder?
 related:
   - {id: bp-tender-as-interface, relation: part-of}
   - {id: bp-competition-risk, relation: see-also}
@@ -28,6 +29,8 @@ related:
   - {id: bp-future, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 8, 'The bidders: what a check and cover change'", url: "https://books.andrecomeau.xyz/bot-procurement/02c-the-bidders/"}
+  - {title: "Nadia Asparouhova, 'Dangerous Protocols', in The Protocol Reader (2025)"}
+  - {title: "Angela Walch, 'The Protocol System Experience', in The Protocol Reader (2025)"}
 book: [02c-the-bidders.md]
 ---
 # Stakeholders: what bidders stand to gain
@@ -60,6 +63,18 @@ book: [02c-the-bidders.md]
 - **The record proves what they knew.** A record that proves a clerical slip also proves the firm's bot saw an error in the drawings and the firm said nothing. Bidders will keep a record only if it is theirs and sealed, with the buyer keeping its own ([the reading record](bp-reading-record.md)).
 - **Everyone leaning on the same bot.** The winner's curse depends on independent errors; a shared bot correlates them ([the competition risk](bp-competition-risk.md)).
 - **Their data.** A firm's bid history is its own record; it will share the market's, not its own.
+
+## Aside: read by a machine they cannot see into
+
+The project's reading, not the book's. Nadia Asparouhova's essay "Dangerous Protocols" in The Protocol Reader ends with the Kafka Index, a table of marks that identify a bad protocol. Four of them describe how an AI evaluator used without a standard would look to a bidder. Its outcomes are not visible to the participants. They succeed or fail inexplicably even when all the inputs appear to be the same, because a second run can rank the bids differently. They cannot be explained afterwards by the participants, as in the Army case ([the Trax case](bp-trax-case.md)). And a firm that lives on public work has no other market to turn to.
+
+{{cite: reader-kafka-index}}
+
+The book's three standards answer the first three marks. The published range answers the randomness ([the tool test](bp-tool-test.md)), the record makes each reading visible and rerunnable ([the reading record](bp-reading-record.md)), and the sign-off puts a name and a reason on it ([the sign-off](bp-sign-off.md)). Nothing in the book changes the fourth: a firm that bids public work cannot choose its buyer's evaluator.
+
+Angela Walch's essay "The Protocol System Experience" in the same collection adds a fear the book does not name. A participant may not even be aware that they are taking part in a protocol system. A bidder whose bid is read by a bot it was never told about is in that position. The book does not say that a tender must state when a bot reads the bids, and on the project's reading Walch's point is an argument that it should.
+
+{{cite: reader-not-aware}}
 
 ## Aside: the bonding company
 

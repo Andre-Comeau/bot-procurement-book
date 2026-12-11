@@ -45,7 +45,7 @@ COLS = [
     dict(name="Published check", sub="check every call against rules anyone can read",
          online="From 2024, bulk mail must authenticate under public standards. Unauthenticated mail fell by about 65 percent.",
          constr="The price read against the market's record, and claims pointed at evidence.",
-         verdict="The only answer that scales without shutting anyone out.", good=True),
+         verdict="The answer that shuts out the fewest.", good=True),
 ]
 DY0, DY1 = 290, 610
 for i, c in enumerate(COLS):

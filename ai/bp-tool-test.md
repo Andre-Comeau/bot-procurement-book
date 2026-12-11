@@ -15,6 +15,7 @@ questions:
   - How would you measure the accuracy of an AI bid pricing tool?
   - Why can no estimate match the winning construction bid to within two or three percent?
   - What are the four prices in the project's Model?
+  - How often should the tolerance for an AI pricing tool be reviewed?
 related:
   - {id: bp-reference-bot, relation: part-of}
   - {id: bp-sign-off, relation: next}
@@ -35,6 +36,10 @@ related:
 sources:
   - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
+  - {title: "Janna Tay, 'A Phenomenology of Protocols', in The Protocol Reader (2025)"}
+  - {title: "Sarah Friend, 'Good Death', in The Protocol Reader (2025)"}
+  - {title: "Steve Powers, 'Protocolized Economics', in The Protocol Reader (2025)"}
+  - {title: "Eric Alston, Seth Killian and Garrette David, 'Killswitch Protocols, or On Engineering Recursive Safety', in The Protocol Reader (2025)"}
 book: [09-the-protocol-that-follows.md, 07-building-an-estimator-in-public.md]
 terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid spread]
 ---
@@ -77,6 +82,22 @@ The book puts the same point in the terms of The Protocol Reader. An essay there
 
 {{cite: reader-hard-soft}}
 
+## Keeping the tolerance current
+
+The book says the tolerance cannot stay fixed forever. Bidders will learn any check that is published, which is the point of publishing it, and the check's miss rate has to be measured again as they do. A court, on the other hand, needs the standard to still be there, unchanged, when a claim arrives years later. The book reconciles the two with Janna Tay's essay "A Phenomenology of Protocols" in The Protocol Reader, which paraphrases the legal philosopher Lon Fuller: a protocol that changes every day is worse than no protocol at all, so a protocol designed to change needs a stable process of change that itself stays the same.
+
+{{cite: reader-fuller-change}}
+
+For the tool test, the book says that could mean a tolerance with a review date written on it, a fixed way of renewing it on evidence, and every past version kept, so that a claim is judged by the version in force when the bid went in.
+
+The project's reading adds a harder form of the review date. Sarah Friend's essay "Good Death" in the same collection describes Ethereum's difficulty bomb, a deadline written into the protocol that forced an upgrade the community might otherwise have put off. It was postponed five times, and each postponement became an occasion to renegotiate other terms. A tolerance with an expiry date would force its review the same way, and the bomb's history shows that such a deadline can still be pushed back.
+
+{{cite: reader-difficulty-bomb}}
+
+Steve Powers's essay "Protocolized Economics" in the Reader gives one more reason the measuring never ends. He quotes the sociologist Donald MacKenzie: models are not the camera, they are the engine. On the project's reading, a published range for a reasonable bot will pull bidders' prices toward it, so the range describes a market it is also shaping, and has to be measured again for that reason as well.
+
+{{cite: reader-engine-camera}}
+
 ## A working cousin: how property assessors score their models
 
 Property assessors price every house in a district with a model, and their international association publishes how to score such a model against the sales that follow. It asks three questions, each with a published threshold: is the model right on the whole, how widely do its prices scatter, and does it price the expensive houses low? The book borrows the third question directly, because it would catch a bot that underprices the largest contracts.
@@ -96,3 +117,13 @@ A test can only be rerun if someone recorded which version of the bot read which
 ## Aside: why the test comes last of the three
 
 A court can work with the other two standards long before anyone agrees on a tolerance. The documents show what was asked, and the sign-off shows who relied on the answer and what they checked. The test, when it comes, adds the known error rate. The book's order is therefore the documents now, the sign-off as soon as anyone relies on a bot, and the test when there is evidence to set its number.
+
+## Aside: a referee for a check bidders will learn
+
+The project's reading, not the book's. The killswitch essay in The Protocol Reader, by Eric Alston, Seth Killian and Garrette David, describes game tournaments with money at stake. Their rules state the why as well as the how, so that a tournament director can disqualify a player who wins by playing around the rules rather than within them.
+
+{{cite: reader-tournament-why}}
+
+The killswitch essay also warns that cheat-like behaviour is very hard to distinguish from excellence. A bidder that learns the published check is doing what publishing it invites, and a bidder that games it can look the same at first. A tender leaves less room for a referee's discretion than a tournament does, because tender rules exist to remove discretion. So on the project's reading the check would state its purpose beside each rule, and the referee would act between versions, through the stable process of change the book asks for, rather than on a single bid.
+
+{{cite: reader-cheat-like}}

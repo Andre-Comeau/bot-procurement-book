@@ -8,12 +8,13 @@ summary: >
   need decisions that survive a challenge. Bot Procurement, a proposal, would offer them a published
   check that keeps its answers on the same bid within a published range, faster fair-and-reasonable
   reviews of changes, and a record a legal department can defend.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [buyers, public owners, lawyers]
 questions:
   - What does Bot Procurement offer a public construction buyer?
   - How will AI-written bids affect public tenders?
   - Which buyers are most exposed to a flood of AI bids?
+  - How can a buyer tell whether losing bidders trust a tender read by AI?
 related:
   - {id: bp-tender-as-interface, relation: part-of}
   - {id: bp-change-pricing-problem, relation: see-also}
@@ -25,6 +26,8 @@ related:
   - {id: bp-case-against-autonomy, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 7, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/02b-the-buyers/"}
+  - {title: "Sarah Friend, 'Good Death', in The Protocol Reader (2025)"}
+  - {title: "Kara Kittel and Toby Shorin, 'Unprotocolized Knowledge', in The Protocol Reader (2025)"}
   - {title: "Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement, Articles 58 and 69"}
 book: [02b-the-buyers.md]
 ---
@@ -53,6 +56,16 @@ book: [02b-the-buyers.md]
 - **Decisions that survive a challenge.** In US protest law, a protester who shows two substantively indistinguishable proposals were scored differently can win; AI makes proposals alike, so small scoring differences matter more. AI may be more essential as a back-checker of claims than as a writer of them.
 - **The door kept open.** Trade law lets a public buyer ask for capacity that fits the job, not for a firm to be established; Europe caps the turnover a buyer may demand at twice the contract value, and a pending proposal would lower that and allow drawing lots among qualified firms.
 - **Faster change reviews** ([the change-pricing problem](bp-change-pricing-problem.md)).
+
+## Do the losing bidders keep faith?
+
+The book borrows a plain test from Sarah Friend's essay "Good Death" in The Protocol Reader: a way of deciding is robust when the losers of an outcome keep faith in the process itself. In a tender the losers are every bidder but one. The book's reading is that a losing bidder who can run the same check and get the same range has less reason to protest.
+
+{{cite: reader-losers-faith}}
+
+The project's reading adds the mechanism from another essay in The Protocol Reader. Kara Kittel and Toby Shorin, writing about the public attempts in 2023 to replicate a claimed superconductor, say that people can tolerate more doubt when they watch the work happen in real time. A check that every bidder can run before sending its bid, and that a court can run afterwards, lets the losers watch the work. For a buyer the test is countable: protests and claims from losing bidders, before and after its tenders are read by a published check.
+
+{{cite: reader-watching-work}}
 
 ## When the check flags a bid
 

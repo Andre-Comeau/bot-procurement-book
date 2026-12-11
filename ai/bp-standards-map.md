@@ -36,6 +36,7 @@ sources:
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/app-f-who-to-talk-to-first/"}
   - {title: "David Lang, 'Standards Make the World', essay for the Summer of Protocols"}
+  - {title: "Venkatesh Rao, 'Afterword', The Protocol Reader (2025)"}
 book: [09-the-protocol-that-follows.md, app-f-who-to-talk-to-first.md]
 terms: [Three standards, Documents standard, Template, Tool test, Sign-off, Listener]
 ---
@@ -100,7 +101,21 @@ Sticking means waiting. The courts will not lean on a standard that does not exi
 
 The book takes five points from Lang's checklist. Name the thing enthusiastically and define it hesitantly, so that "the reasonable bot" can grow into its test set (Bot Construction is the enthusiastic name and Bot Procurement the hesitant one). Make artifacts: the estimator, the template and the book. Recruit keystone people: someone who has sat on a standards committee, a construction lawyer who has argued over a reading, and owner's staff who defend change-order prices in disputes. Beware capture by a platform vendor whose own format becomes the standard by default, which is the book's strongest reason to keep the template and the test free. Find the economic flywheel, here the evaluator's savings, the claims never started and the reviews never paid for.
 
-Upkeep is the other risk. A project with many users and few maintainers is what the writer Nadia Eghbal calls a stadium, and its lasting cost is attention, not the first build. The estimator has one maintainer. A liability standard is most fragile at that stage, because a court needs it to be there, unchanged, when a claim arrives years later. The way out is a consortium or standards body where those who rely on the standard share its upkeep. IFC, the open format for building models, shows how long the road can be: it began in 1994 as a club of twelve companies invited by one software vendor, became a neutral alliance in 1996, was not required on UK central government projects until 2016, and its version for roads and bridges became an ISO standard in 2024.
+Upkeep is the other risk. A project with many users and few maintainers is what the writer Nadia Eghbal (now Nadia Asparouhova) calls a stadium, and its lasting cost is attention, not the first build. The estimator has one maintainer. A liability standard is most fragile at that stage, because a court needs it to be there, unchanged, when a claim arrives years later. It also has to change as bidders learn the check, so the book asks for a stable process of change: a review date on the tolerance, a fixed way of renewing it, and every past version kept ([keeping the tolerance current](bp-tool-test.md#keeping-the-tolerance-current)). The way out is a consortium or standards body where those who rely on the standard share its upkeep. IFC, the open format for building models, shows how long the road can be: it began in 1994 as a club of twelve companies invited by one software vendor, became a neutral alliance in 1996, was not required on UK central government projects until 2016, and its version for roads and bridges became an ISO standard in 2024.
+
+## Aside: why nobody has written it yet
+
+The project's reading, not the book's. The book's account of why sticking means waiting fits a pattern David Lang names in "Standards Make the World": standards problems often show up not as a tragedy of the commons but as a failure of the commons to materialize in the first place, where each party meets just enough friction to leave the problem unsolved even though solving it would benefit everyone.
+
+{{cite: reader-commons-fail}}
+
+Lang's essay also gives a model for a free contract standard. Y Combinator wrote the SAFE, a standard document for early-stage investment, released it for free and open use, and it quickly reshaped the norms of startup investing. On the project's reading, a free standard clause for margin cover, written once and usable by any buyer or bidder, could do the same for insuring a bot's misses ([margin insurance](bp-margin-insurance.md)).
+
+{{cite: reader-safe-note}}
+
+Venkatesh Rao's afterword to The Protocol Reader states the aim of the program behind it: to create a hardened commons around the art and science of protocols, and then stop. On the project's reading, the book's move into a consortium or standards body has the same aim, so that the standards do not depend on their first maintainer.
+
+{{cite: reader-hardened-commons}}
 
 ## Aside: what each standard is for
 
