@@ -1,0 +1,106 @@
+---
+id: bp-standards-map
+title: "Where the book's three standards could attach: eight existing standards and a new part of ISO 10845"
+type: proposal
+status: draft
+summary: >
+  A proposal for where Bot Procurement's three standards (the documents a bot reads, the tool test and the
+  sign-off) could attach to standards that already exist: OCDS, IFC and IDS, a method of measurement,
+  professions' practice standards, CCDC 23, ISO 10845-3, AACE's estimate classes and IEEE 3119, with a new
+  part of ISO 10845 to hold a public test set and tolerance. No body named here has agreed to carry any of
+  it, and none has been approached. The first steps need nobody's permission; the last needs a national
+  standards body and years.
+updated: 2026-12-06
+audience: [standard writers, buyers, designers, lawyers, insurers, researchers]
+questions:
+  - Which existing standards could carry the book's proposals?
+  - Who would the project approach first about a construction AI standard?
+  - Where would the tool test for AI estimating bots live?
+  - How would a standard like this get adopted, and what would make it fail?
+  - How would the proposal be proved wrong?
+related:
+  - {id: bp-overview, relation: part-of}
+  - {id: bp-tender-template, relation: see-also}
+  - {id: bp-tool-test, relation: see-also}
+  - {id: bp-sign-off, relation: see-also}
+  - {id: bp-existing-standards, relation: see-also}
+  - {id: bp-ai-frameworks, relation: see-also}
+  - {id: bp-model-checks-elsewhere, relation: see-also}
+  - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-pdf-zombie, relation: see-also}
+  - {id: bp-evaluator, relation: see-also}
+  - {id: bp-reading-record, relation: see-also}
+  - {id: bp-future, relation: see-also}
+sources:
+  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/app-f-who-to-talk-to-first/"}
+  - {title: "David Lang, 'Standards Make the World', essay for the Summer of Protocols"}
+book: [09-the-protocol-that-follows.md, app-f-who-to-talk-to-first.md]
+terms: [Three standards, Documents standard, Template, Tool test, Sign-off, Listener]
+---
+
+# Where the book's three standards could attach: eight existing standards and a new part of ISO 10845
+
+> A proposal. None of the bodies named here has been approached, and none endorses it.
+
+## In short
+
+- **Nothing new to start with.** Each of the three standards (the documents a bot reads, the tool test, the sign-off) can ride on an existing standard kept by people who already meet.
+- **The order is the plan.** An extension to the Open Contracting Data Standard, a crosswalk to a pay-item list and a profession's practice note need nobody's permission. Guide notes and profiles need a membership and a committee. The last step, a new part of ISO 10845 that holds a public test set and tolerance, needs a national standards body and years. Each step gives the next one something already running.
+- **Why attach at all.** A standard written first, by committee, for everyone, can be complete and still never run, so the project builds working parts first and goes looking for a home second.
+
+## The map
+
+The book draws the route as a map of nine levels and a castle. Eight of the levels are standards that already exist.
+
+| Level | What already exists | The standard it would carry | The change asked |
+|---|---|---|---|
+| 2-1 | Nothing yet: this level is building the field | None of the three | Name it loudly, define it slowly, gather a small group |
+| 2-2 | Open Contracting Data Standard (OCDS) and its infrastructure version | The sign-off | An extension for signed readings, beside the contract data |
+| 2-3 | IFC 4.3 and the Information Delivery Specification (IDS), from buildingSMART | The documents | Requirements a bot can check before the bid, not after |
+| 2-4 | A method of measurement such as CESMM4, or a state transportation department's catalogue of pay items | The documents | A published crosswalk, so that each pay item has one name and prices can be compared |
+| 2-5 | The professions' practice standards, such as the one RICS wrote on AI | The sign-off | A named person signs for what the bot read and found |
+| 2-6 | CCDC 23, the Canadian industry's guide to calling bids | The documents | A note on issuing the template beside the PDF, and on which one governs |
+| 2-7 | ISO 10845-3, the standard conditions of tender | The documents | A question from any bidder's bot is answered to every bidder |
+| 2-8 | AACE's five estimate classes | The tool test | A conformance class beside them |
+| 2-9 | IEEE 3119, on how a buyer procures AI | The tool test | A construction profile requiring that any bot the buyer relies on has passed the test |
+| The castle | Nothing yet: a new part of ISO 10845 | The tool test | A public test set, a tolerance and a required record |
+
+## Where the documents go
+
+The pay-item names need a shared list, and the lists already exist: a civil engineering method of measurement like CESMM4, or a state transportation department's catalogue of pay items. The template needs a published crosswalk to them, not a new method ([the tender template](bp-tender-template.md)). On the cost side, RICS publishes a free data standard, in JSON and XML, that already carries the international cost classification, so the template can borrow its names. On the design side, IFC 4.3 already covers roads, rail and bridges, and IDS lets a designer state requirements a program can check, which would tie the template's requirement identifiers to the model. In Canada, CCDC 23 could carry a note on issuing the template beside the PDF and naming which one governs. ISO 10845-3 could add the rule the book gives the buyer's Listener, the bot that collects bidders' questions: a question raised by any bidder's bot is answered to every bidder, by a new version of the template. The standards these would sit beside are described in [existing standards](bp-existing-standards.md).
+
+## Where the test goes
+
+AACE's estimate classes say how accurate an estimate can be expected to be at each stage of design. A conformance class beside them would measure a bot against the bids it is meant to check ([the tool test](bp-tool-test.md)). IEEE 3119 could gain a construction profile requiring that any bot a buyer relies on has passed the test. The castle is a new part of ISO 10845 holding the public test set and the tolerance, reached through a national standards body. Whether Canada sits on the ISO subcommittee for construction procurement is the first thing the book says to find out.
+
+## Where the sign-off goes
+
+Professions already sign. Engineers seal drawings, and a highway engineer signs a written justification when a bid looks odd. RICS has written the AI duty for surveyors, and engineering regulators and estimating societies could write the same duty into their own practice standards, by public exposure drafts as the actuaries do ([the sign-off](bp-sign-off.md), [how other fields check a model](bp-model-checks-elsewhere.md)). Anyone may write an extension to OCDS, starting from the Open Contracting Partnership's template and registry, so one for signed readings needs nobody's permission, only work. Past all three is the courthouse, where expert evidence needs a method that can be put to the test and a known error rate, as the cases that follow Daubert in the United States and Mohan in Canada ask.
+
+## Whom the project would ask first
+
+Appendix F of the book names the kinds of bodies, not people, and says none has been approached. For the standards themselves it lists six asks.
+
+| Who | Which standard | The ask |
+|---|---|---|
+| The Canadian Construction Documents Committee | Documents | A note in CCDC 23 on issuing the template beside the PDF, and which governs |
+| buildingSMART International | Documents | How the template's requirement identifiers could tie to IDS and IFC 4.3 |
+| The Open Contracting Partnership | Sign-off | An extension for signed readings, beside the contract data governments publish |
+| ISO TC 59/SC 18, through the Standards Council of Canada | Tool test | Whether a part of ISO 10845 could hold a public test set and tolerance |
+| RICS, and engineering regulators | Sign-off | Whether their AI practice duties could name a reading signed against the tool test |
+| A public owner willing to pilot | All three | One tender issued with the template beside the PDF, with every reading signed |
+
+## What would make the standards stick
+
+The book quotes David Lang, who borrows a line from the standards veteran Carl Cargill: most efforts fail before the committee, when nobody launches them, or after it, when the finished standard finds no one who wants it. Lang's words are that "the danger zone for standards is sometimes in the starting but always in the sticking."
+
+Sticking means waiting. The courts will not lean on a standard that does not exist yet, a standards body will not write one without a pilot, and a buyer will not fund a pilot without a return it can count. The book's way out is a benefit one of them can capture now, the evaluator's savings, which arrive before any standard does. That is also why the first two standards are small: a template and a signature cost a buyer little, and they pile up the evidence the test will need.
+
+The book takes five points from Lang's checklist. Name the thing enthusiastically and define it hesitantly, so that "the reasonable bot" can grow into its test set (Bot Construction is the enthusiastic name and Bot Procurement the hesitant one). Make artifacts: the estimator, the template and the book. Recruit keystone people: someone who has sat on a standards committee, a construction lawyer who has argued over a reading, and owner's staff who defend change-order prices in disputes. Beware capture by a platform vendor whose own format becomes the standard by default, which is the book's strongest reason to keep the template and the test free. Find the economic flywheel, here the evaluator's savings, the claims never started and the reviews never paid for.
+
+Upkeep is the other risk. A project with many users and few maintainers is what the writer Nadia Eghbal calls a stadium, and its lasting cost is attention, not the first build. The estimator has one maintainer. A liability standard is most fragile at that stage, because a court needs it to be there, unchanged, when a claim arrives years later. The way out is a consortium or standards body where those who rely on the standard share its upkeep. IFC, the open format for building models, shows how long the road can be: it began in 1994 as a club of twelve companies invited by one software vendor, became a neutral alliance in 1996, was not required on UK central government projects until 2016, and its version for roads and bridges became an ISO standard in 2024.
+
+## How the book says it could be proved wrong
+
+The book gives the forecast a date. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed. The standard itself is further out, in the ten to fifteen years the CubeSat suggests, and its first court challenge will probably come before it, from a dispute fought under the old rules. How the three standards line up with the project's versions 1.0 to 3.0 is in [autonomous bidding](bp-autonomous-bidding.md).

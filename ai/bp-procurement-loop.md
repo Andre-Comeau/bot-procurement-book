@@ -1,0 +1,79 @@
+---
+id: bp-procurement-loop
+title: "Two centuries of one loop: how construction pricing has been run, and where it is fraying"
+type: history
+status: draft
+summary: >
+  Pricing building work has run on one loop for about two centuries: someone measures the design,
+  rivals price it in sealed envelopes, the lowest responsible bid wins, and the opened bids become next
+  year's price book and the owner's next estimate. The book traces the loop back to Hammurabi's builder,
+  names six joints where it is fraying, and says two newer machines grew in the gaps, open bid data and
+  alternative delivery. The machine that does not exist yet is the bot-first tender.
+updated: 2026-12-06
+audience: [researchers, buyers, standard writers, lawyers, everyone]
+questions:
+  - How has construction procurement worked for the last two centuries?
+  - What is the procurement loop?
+  - Where is the sealed-bid system fraying?
+  - What grew in the gaps of the sealed-bid loop?
+  - Why does the book call a tender system a machine?
+related:
+  - {id: bp-procurement-machines, relation: see-also}
+  - {id: bp-overview, relation: part-of}
+  - {id: bp-tender-as-interface, relation: see-also}
+  - {id: bp-why-not-change-contract-type, relation: see-also}
+  - {id: bp-trax-case, relation: see-also}
+  - {id: bp-pdf-zombie, relation: see-also}
+sources:
+  - {title: "Bot Procurement, chapter 18, 'Two centuries of tendering'", url: "https://books.andrecomeau.xyz/bot-procurement/04-two-centuries-of-one-loop/"}
+  - {title: "Bot Procurement, appendix A, 'Procurement Machines: the cards'", url: "https://books.andrecomeau.xyz/bot-procurement/app-a-the-cards/"}
+  - {title: "Procurement Machines cards", url: "https://machines.andrecomeau.xyz/"}
+book: [04-two-centuries-of-one-loop.md, app-a-the-cards.md]
+terms: [Bill of quantities, Hard bid, Bid depository]
+---
+
+# Two centuries of one loop: how construction pricing has been run, and where it is fraying
+
+> The book's history is a claim about structure: one loop, three institutions that keep it fair, and a set of older machines that each moved some of the builder's answerability somewhere else.
+
+## In short
+
+- **The loop:** someone measures the design into quantities; rivals price those quantities in sealed envelopes opened at a fixed hour; the lowest responsible bid wins; the opened envelopes become a tabulation, and the tabulations become next year's price book and the owner's next estimate. Then the loop turns again.
+- **Three institutions keep it fair:** a standard form of contract fixes who carries which risk, a plan room makes sure every bidder saw the same documents, and a standards body fixes what each item is called and how it is measured.
+- **It is fraying at every joint:** measuring, the sealed bid's own law, the price book, the standard forms, the plan room and the standards bodies each face a new pressure.
+- **Two newer machines grew in the gaps:** open bid data and alternative delivery.
+- **The machine that does not exist yet:** the bot-first tender, documents written for machines to read, a standard bot to read them, and people who sign for what they rely on.
+
+## The older machines
+
+The loop is younger than the problem it solves. The book's prologue begins with Hammurabi, whose builder answered for what fell down and could not appeal. Every machine since has moved some of that answer somewhere else.
+
+- **About 495 BCE:** Rome let the building of a temple to contractors, the first such letting on record. Guarantors and a public record followed over the next centuries, in Athens and in the work of Rome's censors. What could be appealed moved from the builder's body to the file.
+- **1809:** the United States Congress required federal purchases to be advertised for proposals. That procedure became the sealed bid, and the open call took the choice of supplier out of the official's hands.
+- **1873:** the first edition of a builders' price book gave the owner a number before the market spoke. It is the forerunner of the engineer's estimate, the number a pricing bot is now compared with ([how accurate estimates are](bp-estimate-accuracy.md)).
+- **1921:** the bid protest and the record: an award could be checked against the file the agency made at the time.
+
+The book adds a rule of thumb of the author's: a procurement machine takes a few centuries to build, runs for about four more, and fades over two after that. Machines do die. The Roman concession, the medieval building lodges and the crown's right to buy at its own price each lived for centuries and are gone. The cards for these are described in [procurement machines](bp-procurement-machines.md).
+
+## Where the loop is fraying
+
+- **Measuring.** It needs a complete design before the tender, and design-build and construction management remove that. By one industry forecast the book cites, design-build alone will soon be close to half of spending in the parts of the US market it studies. Building models and AI takeoff are removing the person who measures.
+- **The sealed bid's own law.** Price only, and a bid once opened is binding, is being bypassed by best-value selection and the other forms of alternative delivery.
+- **The price book.** It is splitting between sold databases and free bid tabulations, which an agency now publishes line by line for anyone to read.
+- **The standard forms of contract.** They are sold, locked by copyright, and silent on building models and automated tools.
+- **The plan room.** It is being hollowed out into owner portals, and the bid depositories survive mostly where their use is mandatory.
+- **The standards bodies.** They license their vocabulary, while the machines that now read it want versioned, open schemas.
+
+## What grew out of the fraying
+
+**Open bid data** is the tabulation as a dataset. It began in 1982 with a vendor's bid analysis system for one state highway agency, grown out of bid-rigging cases, and gained an open data standard in 2014. Since 2025 Texas publishes every bidder's price for every line. That record is what the project's estimator learns from ([the estimator](bp-estimator.md)).
+
+**Alternative delivery** is the family of ways around the sealed bid. It is plural, negotiated and shaped by data, as the loop's own machines were not. It has not replaced the loop: the market-rate check built into a competitive tender keeps a value that integrated approaches find hard to copy, which is the book's reason the hard bid survives ([why not change the contract type](bp-why-not-change-contract-type.md)).
+
+Between the machines sit contraptions, quick assemblies built by a few people around one gap. Most collapse because they grow complicated faster than they grow structure, and a few find structure and become machines. The first machines to take part in the loop itself were the auditors' screens that read public tenders and flagged the suspicious ones, which fell out of use wherever nobody had to act on a flag.
+
+## The next turn
+
+In 2026 an agency's AI reached a court for the first time, in the Army case ([the Trax case](bp-trax-case.md)). The book calls it a small event, and the cards treat it as a knot in the grain, where several of these threads meet in one place.
+
+The machine that does not exist yet is the bot-first tender: documents written for machines to read ([the tender template](bp-tender-template.md)), a standard bot to read them ([the standard bot](bp-reference-bot.md)), and people who sign for what they rely on ([the sign-off](bp-sign-off.md)). It would keep the loop's oldest promise, that every bidder prices the same thing, in a form the newest readers can use.

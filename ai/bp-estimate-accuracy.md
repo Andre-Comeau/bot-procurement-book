@@ -9,7 +9,7 @@ summary: >
   to a half (national review) of jobs, and contractors' own bids for one job typically spread about 6
   percent around their average. Any AI price check has to be judged against these figures, not against
   an exact answer.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [researchers, estimators, buyers, insurers, standard writers]
 questions:
   - How accurate are engineer's estimates on highway projects?
@@ -25,11 +25,13 @@ related:
   - {id: bp-sureties, relation: see-also}
   - {id: bp-stakeholder-insurers, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
+  - {id: bp-insurance-measuring-error, relation: see-also}
+  - {id: bp-key-numbers, relation: see-also}
 sources:
   - {title: "FHWA, National Review of State Cost Estimation Practice, February 2015", url: "https://www.fhwa.dot.gov/construction/contracts/2014cost.pdf"}
   - {title: "Okere (2017), Construction Economics and Building 17(2): 92-114 (4,062 Washington State DOT projects, 1992-2016)", url: "https://epress.lib.uts.edu.au/journals/index.php/AJCEB/article/view/5348"}
   - {title: "Pearl, Akintoye, Bowen and Hardcastle (2003), on bias and consistency in South African and UK estimating", url: "https://journals.ufs.ac.za/index.php/as/article/download/1991/1959/3838"}
-  - {title: "TxDOT letting archive of bid tabulations (2017 to 2024) and Caltrans bid summaries (2000 to 2008), counted by the project", url: "https://books.andrecomeau.xyz/bot-procurement/working/07-building-an-estimator-in-public/"}
+  - {title: "TxDOT letting archive of bid tabulations (2017 to 2024) and Caltrans bid summaries (2000 to 2008), counted by the project", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Hinze, Selstead and Mahoney (1992), Cost Overruns on State of Washington Construction Contracts, Transportation Research Record 1351", url: "https://onlinepubs.trb.org/Onlinepubs/trr/1992/1351/1351-013.pdf"}
   - {title: "Dyer, Kagel and Levin (1989), Economic Journal 99: 108-115, experienced construction bidders in common value auctions", url: "https://core.ac.uk/download/357544725.pdf"}
   - {title: "Dyer and Kagel (1996), Management Science 42(10): 1463-1475, how the construction industry corrects for the winner's curse", url: "https://doi.org/10.1287/mnsc.42.10.1463"}
@@ -81,7 +83,16 @@ Cost-engineering ranges such as AACE's estimate classes compare an estimate with
 
 ## How the project's estimator compares
 
-On the project's own checks, an early version came within about 10 percent on whole contracts, level with the state engineer's estimate, and missed by a median of 21 percent line by line ([the estimator](bp-estimator.md)). Those are the project's own figures; nobody outside has rerun them.
+The project has scored two versions of its estimator, in different ways, so their numbers cannot be set side by side ([the estimator](bp-estimator.md)).
+
+| | The October version | The estimator rebuilt in November |
+|---|---|---|
+| Checked on | Texas contracts let from May 2026, which it had not learned from | 224 Texas contracts of $5 million or more, let March 2025 to April 2026, each priced only from older records |
+| Scored against | The average of the three lowest bids | The winning bid |
+| Miss on a whole contract | Typically about 10 percent, level with the engineer's estimate; a median of 21 percent line by line, against 29 percent for the engineer's estimate | A typical miss of about 18 percent: two contracts in three land within 18 percent of the middle one |
+| Lean | Low: under the three lowest bids on 64 percent of contracts, against 41 percent for the engineer's estimate | High: the middle contract about 8 percent above the winner, and about 10 percent above on smaller contracts; the engineer's estimate about 15 percent above |
+
+The book's own words for these are the project's own checks, not an independent test. Nobody outside the project has rerun them. Its chapter 3 figure of a typical miss of 18 percent belongs to the second column.
 
 ## Aside: what courts have called a reasonable margin
 

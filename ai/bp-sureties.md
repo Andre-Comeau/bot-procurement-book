@@ -9,7 +9,7 @@ summary: >
   low. The project's view is that a price check adds little to what sureties already do with the bid
   spread; its one standing use case, a proposal, is the US Small Business Administration's surety bond
   guarantee program, which could ask for a recorded check on the small contractors' bids it backs.
-updated: 2026-11-29
+updated: 2026-12-06
 audience: [sureties, insurers, buyers, bidders, researchers]
 questions:
   - What does a construction surety do with a bid price?
@@ -25,7 +25,7 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-margin-insurance, relation: contrasts}
 sources:
-  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/working/06f-the-insurers/"}
+  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
   - {title: "Surety & Fidelity Association of America, Surety Results 2023Y (preliminary)", url: "https://mbasurety.com/wp-content/uploads/2024/04/SFAA-Surety-Results_2023Y.pdf"}
   - {title: "AM Best special report on US surety, 19 January 2026 (summary)", url: "https://www.businesswire.com/news/home/20260119512086/en/"}
   - {title: "Old Republic Surety, Can you explain your bid spread?", url: "https://orsurety.com/blog/can-you-explain-your-bid-spread"}

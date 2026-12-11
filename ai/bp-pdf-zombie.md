@@ -8,7 +8,7 @@ summary: >
   place in law: it is the frozen copy a court reads. The book calls it an undead protocol, safe but
   without liveness, and the practices built around it a walled garden. Bots read it unreliably, which
   is why the project proposes a machine-readable copy beside it.
-updated: 2026-11-19
+updated: 2026-12-06
 audience: [everyone, buyers, designers, AI vendors]
 questions:
   - Why do construction tenders still use PDF documents?
@@ -19,8 +19,12 @@ related:
   - {id: bp-tender-as-interface, relation: see-also}
   - {id: bp-glossary, relation: see-also}
   - {id: bp-why-not-existing-software, relation: see-also}
+  - {id: bp-why-not-change-contract-type, relation: see-also}
+  - {id: bp-standards-map, relation: see-also}
+  - {id: bp-stakeholder-trades, relation: see-also}
+  - {id: bp-procurement-loop, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 15, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/working/00c-introduction/"}
+  - {title: "Bot Procurement, chapter 15, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/00c-introduction/"}
   - {title: "William H. Sewell Jr., 'Three Temporalities: Toward an Eventful Sociology', in Logics of History (2005)"}
 book: [00c-introduction.md]
 terms: [PDF zombie (the zombie garden)]
@@ -49,6 +53,19 @@ The garden is slow, but it moves information between buyers and bidders reliably
 
 The book borrows William Sewell's idea that social mechanisms are best explained by the order of events. The PDF's dominance in contracting is a relic of past events (paper standards, fax machines, the seal), not the result of anyone's design or experiment. That matters for strategy: a relic falls to a new event, such as a court upholding a buyer's demand for data files, as happened in Germany in 2023 ([the tender template](bp-tender-template.md#aside-the-zombie-that-lost-to-a-file-format)).
 
+## What can go wrong
+
+The book's danger is old technology crushing innovation, as maintaining the system becomes a rent-seeking enterprise. Meanwhile the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort comes back as overhead in the next bid, and the buyers pay for it in the end. One measure from chapter 5: around 1969, the US National Bureau of Standards reckoned that the takeoffs of everyone bidding on one $5 million building cost about $540,000 in all, roughly 11 percent of its value ([why not change the contract type](bp-why-not-change-contract-type.md)).
+
+## The plan
+
+The book's plan is a documentation system built bot-first: specifications that machines cannot misread and that adjust to the display, whether a phone, a computer or a robot's instructions. That specification would be the first living document in the garden. The technology exists, but designers' reasonable fears of liability will keep them from adopting it unless standards fix the appropriate techniques and standards of care. Once the PDF is dead it has to stay dead, and the documentation standard only starts that. A standard bot would check the documents for machine reading, so that designers can confirm that an AI interprets their documents correctly. When the designers sign off on its outputs, a baseline exists, and custom bots can be supplied to the market for the bidders' different strategies. The book turns the plan into three standards: the documents, the test of the bot and the sign-off ([where each would attach](bp-standards-map.md)).
+
 ## Aside: the treasure
 
-The book's list of what killing the zombie would release: productivity in construction, lower costs and wider options; certainty when reviewing a bidder's sealed alternate, because a standard bot reads the alternate the same way the buyer does; and above all the release of people from documentation to exploration, creation and community building.
+The book's list of what killing the zombie would release:
+
+- **Productivity and options.** Improved productivity in construction, lower costs and wider options.
+- **Sealed alternates.** Alternative bids are hard to judge, because the selection criteria cannot be written in advance without knowing the value engineering. A working, open-source estimator makes the method itself the criterion disclosed in the tender, so bidders can model their proposals on their own copy before closing and the buyer judges them the same way afterwards. The same file always gets the same price, whoever runs it, because the pricing step is an ordinary statistical model that repeats exactly. The steps where an AI reads the documents can vary from run to run, and the standard keeps them within a published range. A person still reviews each alternative, since it may conflict with a need the tender never stated. The tender can say up front that alternatives pass or fail on the engineer's technical review, with written reasons, and that a back-up lowest-cost bid applies if none is suitable.
+- **People.** Above all, the release of people from documentation and administration to exploration, creation and community building.
+- **The model and the robots.** BIM modelling has existed long enough that its absence from the tender and the contract should be considered structural, and standards for bots could grow to include it. Robots that now need data translated between formats could one day program themselves from the documents the bidders priced, and a tradesperson could teach a better jigbot ([the trades](bp-stakeholder-trades.md)).

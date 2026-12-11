@@ -8,7 +8,7 @@ summary: >
   pricing bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a
   published miss rate with a tolerance around it. It has not been run. Its tolerance waits for evidence
   from the project's own estimator, which would be only the first tool to sit it.
-updated: 2026-12-05
+updated: 2026-12-06
 audience: [AI vendors, bidders, buyers, insurers, standard writers]
 questions:
   - Is there a standard test for how accurate AI construction estimating software is?
@@ -25,8 +25,14 @@ related:
   - {id: bp-margin-insurance, relation: supports}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-overview, relation: see-also}
+  - {id: bp-insurance-measuring-error, relation: see-also}
+  - {id: bp-ai-frameworks, relation: see-also}
+  - {id: bp-model-checks-elsewhere, relation: see-also}
+  - {id: bp-standards-map, relation: see-also}
+  - {id: bp-why-not-existing-software, relation: see-also}
+  - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "AACE International, Recommended Practice 18R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
+  - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
 book: [09-the-protocol-that-follows.md, 07-building-an-estimator-in-public.md]
 terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid spread]
