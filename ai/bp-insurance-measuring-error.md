@@ -78,7 +78,7 @@ The project's prototype estimator priced 224 Texas highway contracts worth $5 mi
 
 - The prototype landed within 10 percent of the winning bid on 34 contracts in 100, and the engineers on 33 in 100. Both lean high: the middle contract was 8 percent high for the prototype and 15 percent high for the engineers.
 - For an insurer the two tails are not equal. A bid that is too high loses the job and costs the bidder nothing more. A bid that is too low wins the job and then loses money on it. The prototype was more than 10 percent low on 20 contracts in 100, and the engineers on 5 in 100.
-- The prototype's typical miss around its lean is about 18 percent. On 14 of the 224 contracts it was more than 50 percent away from the winning bid, and a standard deviation worked out from the whole record, wild misses included, comes to about 31 percent.
+- The prototype's typical miss around its lean is about 18 percent. On 14 of the 224 contracts it was more than 50 percent away from the winning bid, and a standard deviation worked out from the whole record, gross misses included, comes to about 31 percent.
 
 The primer gives three cautions. The benchmark is the winning bid, which is only the lowest of several prices and not the true cost of the work. The test was run by the people who built the tool. And although the project's notes describe a walk-forward test, in which each contract is priced using only records from before its own date, the builders could still adjust the tool after seeing how it scored on these same contracts. An insurer would want an independent test against a better benchmark, on contracts that neither the tool nor its builders have seen.
 

@@ -167,8 +167,8 @@ o.append(f'<circle cx="{XM}" cy="{YM}" r="{RR}" fill="#ffffff" stroke="{LEAD}" s
 o.append(f'<circle cx="{XM}" cy="{YM}" r="{RR-18}" fill="none" stroke="{LEAD}" stroke-width="2"/>')
 o.append(t(XM, YM - 30, "The standard", "rose", LEAD, "middle"))
 o.append(t(XM, YM + 12, "bot", "rose", LEAD, "middle"))
-o.append(t(XM, YM + 52, "reads every tender", "rose-s", C["action_p"], "middle"))
-o.append(t(XM, YM + 80, "the same way", "rose-s", C["action_p"], "middle"))
+o.append(t(XM, YM + 52, "sets the reasonable", "rose-s", C["action_p"], "middle"))
+o.append(t(XM, YM + 80, "baseline", "rose-s", C["action_p"], "middle"))
 
 # axes, outside the window
 o.append(t(WX0 - 26, TOPY + BH / 2 - 6, "WORDS", "axis", C["ink2"], "end"))
