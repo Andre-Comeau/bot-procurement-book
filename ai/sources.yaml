@@ -394,6 +394,50 @@ sources:
     url: https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/industry-50_en
     kind: reserved
 
+  reader-rao-intro:
+    title: "Venkatesh Rao, 'Introduction', The Protocol Reader (Summer of Protocols, Ethereum Foundation, 2025)"
+    short: "The Protocol Reader"
+    also: ["Venkatesh Rao", "Rao's introduction"]
+    by: Venkatesh Rao, editor; Summer of Protocols, Ethereum Foundation
+    year: 2025
+    url: https://summerofprotocols.com/wp-content/uploads/2024/11/Introduction-to-the-Protocol-Reader-Venkatesh-Rao.pdf
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-sufficiency:
+    title: "Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue, 'The Unreasonable Sufficiency of Protocols', in The Protocol Reader (2025)"
+    short: "The Unreasonable Sufficiency of Protocols"
+    also: ["The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    url: https://venkatesh-rao.gitbook.io/summer-of-protocols
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-safe-new-world:
+    title: "Timber Stinson-Schroff, 'Safe New World', in The Protocol Reader (2025)"
+    short: "Stinson-Schroff"
+    also: ["Safe New World", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-lang-standards:
+    title: "David Lang, 'Standards Make the World', Summer of Protocols, December 2023; also in The Protocol Reader (2025)"
+    short: "Lang"
+    also: ["Standards Make the World", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2023
+    url: https://summerofprotocols.com/standards-make-the-world-web
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+  reader-stark-hardness:
+    title: "Josh Stark, 'Atoms, Institutions, Blockchains', in The Protocol Reader (2025)"
+    short: "Stark"
+    also: ["Atoms, Institutions, Blockchains", "The Protocol Reader"]
+    by: Summer of Protocols, Ethereum Foundation
+    year: 2025
+    kind: open-licence
+    licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
+
 cites:
   lawyers-officer-decided:
     source: haghshenas
@@ -690,3 +734,49 @@ cites:
     says: "Rao, writing on 24 October 2026, says the human brain is already a combination of rider and bicycle and that using AI is like riding a powered two-wheeler such as a motorcycle or scooter. The book's reading is that learning to ride AI extends a skill people already have."
     read: 2026-12-06
     reading: true
+  reader-engineered-argument:
+    source: reader-rao-intro
+    pin: "section 'From Tradeoffs to Tensions' (text of the Reader)"
+    quote: "A protocol is an engineered argument."
+    says: "The introduction presents this as a definition the program arrived at through its own arguments, inspired by Tim Beiko's definition of a tension as a tradeoff plus a conflict. It adds that protocols evolve through structured arguments that no one actor can dominate."
+    read: 2026-12-11
+  reader-engineered-agreement:
+    source: reader-rao-intro
+    pin: "section 'From Tradeoffs to Tensions' (text of the Reader; footnote marker left out)"
+    quote: "definition of an API suggested by Tim Beiko: an engineered agreement"
+    says: "The introduction says an API, unlike a protocol, usually comes from a single dominant actor that aims to solve a problem once and for all."
+    read: 2026-12-11
+  reader-hard-soft:
+    source: reader-sufficiency
+    pin: "section 2, 'What is a protocol?' (text of the Reader)"
+    quote: "Loosely speaking, a hard protocol is one with relatively inflexible expectations, with small deviations causing errors. Traditional computer protocols are typically hard in this sense, but ones capable of sustaining more forgiving interactions, using AI elements for example, can be soft. A soft protocol on the other hand, accommodates a wide range of behaviors."
+    read: 2026-12-11
+  reader-dynamic-non-event:
+    source: reader-safe-new-world
+    pin: "section 'Safety as a Dynamic Non-Event' (text of the Reader)"
+    quote: "Safety is a dynamic non-event. Talking about safety (and health) is difficult because it is a sustained absence of events, not an event itself."
+    says: "The essay's note on the first sentence cites Karl E. Weick, 'Organizational Culture as a Source of High Reliability', California Management Review 29, no. 2 (1987). Its figure is Erik Hollnagel's outcome-value framework."
+    read: 2026-12-11
+  reader-aware-when-fail:
+    source: reader-rao-intro
+    pin: "section 'Protocol Phenomenology' (text of the Reader)"
+    quote: "we only become aware of the vast majority of protocols when they fail"
+    read: 2026-12-11
+  reader-three-purposes:
+    source: reader-lang-standards
+    pin: "section 'A Standard Taxonomy' (text of the Reader)"
+    quote: "According to Yates and Murphy, the early standards worked for three main purposes: safety, interoperability, and performance."
+    says: "Lang's examples, from JoAnne Yates and Craig Murphy's history Engineering Rules, are steam boilers for safety, screw threads for interoperability and steel rails for performance. Lang adds that the categories are not perfect, and that the first question in making a standard is which of the three it is for."
+    read: 2026-12-11
+  reader-bears:
+    source: reader-rao-intro
+    pin: "section 'From Tradeoffs to Tensions' (text of the Reader)"
+    quote: "Misguided attempts to solve problems “once and for all” are the default."
+    says: "The introduction retells the designer Frank Chimero's 2014 commencement address 'Only Openings': park rangers nearly exterminated the gray wolf in the American West at the behest of ranchers, which destabilized the ecosystem, and later managed the tensions with bears instead of trying to solve the bear problem once and for all. The program's own 2024 projects found the wolf approach far more common."
+    read: 2026-12-11
+  reader-hardness:
+    source: reader-stark-hardness
+    pin: "section 2 (text of the Reader)"
+    quote: "Hardness is defined as the capacity of a system to make something very likely to be true in the future."
+    says: "Stark measures hardness in two ways: the probability that the promise holds, and what it would cost to make it false."
+    read: 2026-12-11

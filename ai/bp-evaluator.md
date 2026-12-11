@@ -8,7 +8,7 @@ summary: >
   change against what the market has paid, cite the past tenders behind each price, flag lines that are
   unusually high or low, and draft the fair-and-reasonable memo for a named person to decide and sign.
   It is in development.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [buyers, consultants, auditors, bidders]
 questions:
   - Can AI check whether a change order price is fair and reasonable?
@@ -24,6 +24,7 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-model, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
+  - {id: bp-protocol-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
 book: [07-building-an-estimator-in-public.md]
@@ -59,6 +60,12 @@ Reviewing changes costs a buyer, on the author's working figures, $7,500 to $20,
 The book gives each version of the project its own job. Version 1.0 builds momentum by being something people can use. Version 2.0 is proof of work, and that is the evaluator's job, because the benefits a buyer can count, the claims never started and the reviews not paid for, arrive after the tender. A builder can count some too: a change approved in days instead of weeks is paid sooner and carries less overhead. Version 3.0 is a working model from which the first standard can be reverse-engineered ([where the standards would attach](bp-standards-map.md)).
 
 The book adds that none of this is free for the builder. The evaluator narrows what a builder could once make up on changes after award, and whether margins shrink at all depends on the market: with many bidders chasing every job the owner gains leverage, and with two or three it mostly gains information.
+
+## Aside: counting the claims that never started
+
+Of the two benefits the book says a buyer can count, the reviews not paid for show on the books, and the claims never started do not. Timber Stinson-Schroff's essay in The Protocol Reader, following Karl Weick, calls safety a dynamic non-event: a sustained absence of events that nobody notices or counts. On the project's reading, a buyer that wants to show the evaluator's largest saving has to count it against a baseline, such as disputes per change order before and after the evaluator, with the signed memos giving the count of changes checked ([ideas from The Protocol Reader](bp-protocol-ideas.md#safety-as-a-dynamic-non-event)).
+
+{{cite: reader-dynamic-non-event}}
 
 ## Built for buyers, not bidders
 

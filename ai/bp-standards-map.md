@@ -10,7 +10,7 @@ summary: >
   part of ISO 10845 to hold a public test set and tolerance. No body named here has agreed to carry any of
   it, and none has been approached. The first steps need nobody's permission; the last needs a national
   standards body and years.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [standard writers, buyers, designers, lawyers, insurers, researchers]
 questions:
   - Which existing standards could carry the book's proposals?
@@ -31,6 +31,7 @@ related:
   - {id: bp-evaluator, relation: see-also}
   - {id: bp-reading-record, relation: see-also}
   - {id: bp-future, relation: see-also}
+  - {id: bp-protocol-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/app-f-who-to-talk-to-first/"}
@@ -100,6 +101,12 @@ Sticking means waiting. The courts will not lean on a standard that does not exi
 The book takes five points from Lang's checklist. Name the thing enthusiastically and define it hesitantly, so that "the reasonable bot" can grow into its test set (Bot Construction is the enthusiastic name and Bot Procurement the hesitant one). Make artifacts: the estimator, the template and the book. Recruit keystone people: someone who has sat on a standards committee, a construction lawyer who has argued over a reading, and owner's staff who defend change-order prices in disputes. Beware capture by a platform vendor whose own format becomes the standard by default, which is the book's strongest reason to keep the template and the test free. Find the economic flywheel, here the evaluator's savings, the claims never started and the reviews never paid for.
 
 Upkeep is the other risk. A project with many users and few maintainers is what the writer Nadia Eghbal calls a stadium, and its lasting cost is attention, not the first build. The estimator has one maintainer. A liability standard is most fragile at that stage, because a court needs it to be there, unchanged, when a claim arrives years later. The way out is a consortium or standards body where those who rely on the standard share its upkeep. IFC, the open format for building models, shows how long the road can be: it began in 1994 as a club of twelve companies invited by one software vendor, became a neutral alliance in 1996, was not required on UK central government projects until 2016, and its version for roads and bridges became an ISO standard in 2024.
+
+## Aside: what each standard is for
+
+David Lang's essay "Standards Make the World", which the book draws on for its advice on getting standards to stick, takes from the historians JoAnne Yates and Craig Murphy three purposes the early standards served: safety (steam boilers), interoperability (screw threads) and performance (steel rails). On the project's reading, the documents standard is for interoperability and the tool test for performance. The sign-off fits less cleanly: it is closest to safety, but it binds a person rather than a product, as a profession's standard of practice does ([ideas from The Protocol Reader](bp-protocol-ideas.md#what-standards-are-for)).
+
+{{cite: reader-three-purposes}}
 
 ## How the book says it could be proved wrong
 

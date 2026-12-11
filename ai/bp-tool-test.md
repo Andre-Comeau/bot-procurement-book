@@ -8,7 +8,7 @@ summary: >
   pricing bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a
   published miss rate with a tolerance around it. It has not been run. Its tolerance waits for evidence
   from the project's own estimator, which would be only the first tool to sit it.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [AI vendors, bidders, buyers, insurers, standard writers]
 questions:
   - Is there a standard test for how accurate AI construction estimating software is?
@@ -31,6 +31,7 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
+  - {id: bp-protocol-ideas, relation: see-also}
 sources:
   - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
@@ -71,6 +72,10 @@ A winning bid below the floor gets a close look, but it counts against the Model
 ## Why a range and not one answer
 
 The tolerance matters most to the buyer who evaluates bids, because tender rules ask for bids to be judged on objective criteria published in advance. A bot that reads tenders with a language model is probabilistic: asked twice, it may give two answers, and a bid it ranks first on one run may come second on the next. If that is left open, whoever picks the run or sets up the tool has a say in who wins, and every losing bidder has grounds for a claim. The test does not promise the same answer every time, which would throw away what probabilistic reasoning is good for. It publishes the range a reasonable bot's answers should fall within. A vendor's tool that lands inside that range on the test set can be deemed reasonable, and a choice made with it can stand. When two bids are so close that the [standard bot](bp-reference-bot.md) itself changes its mind between runs, the tender can settle the tie in advance: the first run counts, or the best of seven.
+
+The book puts the same point in the terms of The Protocol Reader. An essay there by Venkatesh Rao and five co-authors calls a protocol hard when a small deviation causes an error, and soft when it accommodates a wide range of behaviours, as protocols with AI in them can. Tender rules were written for hard protocols, and the published range lets a soft one meet them ([ideas from The Protocol Reader](bp-protocol-ideas.md#hard-and-soft-protocols)).
+
+{{cite: reader-hard-soft}}
 
 ## A working cousin: how property assessors score their models
 
