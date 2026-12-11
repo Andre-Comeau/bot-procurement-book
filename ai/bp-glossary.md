@@ -7,7 +7,7 @@ summary: >
   The terms used across the Bot Procurement modules for tenders, bids, the proposed standards and the project's tools, each with one meaning.
   Where a module uses one of these terms, it means what this glossary says. The insurance and risk terms are in a second glossary.
   Bot Procurement itself is a proposal; its test has not been run.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [everyone]
 questions:
   - What does a term used in Bot Procurement mean?
@@ -139,7 +139,7 @@ A tender won on price alone, usually as a lump sum, by the lowest bidder that me
 One price for the whole of the work, or for a few large parts, instead of a price for each line. A lump-sum contract gives a price check no line prices to compare, so the check first has to break the work into parts it has seen before.
 
 ### Slack {#slack}
-Time, money and cushion kept between the parts of a system so that nobody has to know everything: the long tender period, the bidder's cushion for errors in the drawings, the contingency. The book argues for more capacity to read instead of more slack.
+Time, money and cushion kept between the parts of a system so that nobody has to know everything: the long design that tries to settle every question before anyone bids, the bidder's cushion for errors in the drawings and for the risks the contract shifts onto it, the contingency, and the short list that keeps the stack of bids small enough to read. Construction has usually chosen slack. The book argues for more capacity to read instead.
 
 ### Cap, key, fee and published check {#four-answers}
 The four ways software handles a flood of requests, used in the book for a flood of AI-written bids: a cap limits how many anyone may send (construction's shortlist), a key decides who may send (prequalification), a fee makes each sender pay (the bid bond and the cost of bidding), and a published check tests every request against rules everyone can read. Bot Procurement builds on the published check.

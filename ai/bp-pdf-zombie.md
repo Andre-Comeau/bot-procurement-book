@@ -8,7 +8,7 @@ summary: >
   place in law: it is the frozen copy a court reads. The book calls it an undead protocol, safe but
   without liveness, and the practices built around it a walled garden. Bots read it unreliably, which
   is why the project proposes a machine-readable copy beside it.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [everyone, buyers, designers, AI vendors]
 questions:
   - Why do construction tenders still use PDF documents?
@@ -24,9 +24,10 @@ related:
   - {id: bp-stakeholder-trades, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
 sources:
+  - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
+  - {title: "Bot Procurement, chapter 5, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
   - {title: "Bot Procurement, chapter 15, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/00c-introduction/"}
-  - {title: "William H. Sewell Jr., 'Three Temporalities: Toward an Eventful Sociology', in Logics of History (2005)"}
-book: [00c-introduction.md]
+book: [02-the-tender-is-the-api.md, 08b-the-zombie-lost-to-a-file-format.md, 00c-introduction.md]
 terms: [PDF zombie (the zombie garden)]
 ---
 
@@ -49,9 +50,9 @@ Every drawing, specification and addendum is a file that needs zooming on a phon
 
 The garden is slow, but it moves information between buyers and bidders reliably, and the courts have settled most of its disputes. Anyone proposing to replace it has to keep what it guarantees: one frozen, sealed, citable copy. The project's answer keeps the sealed copy and adds a machine-readable one tied to it by fingerprint ([the tender template](bp-tender-template.md)).
 
-## Aside: an eventful explanation
+## Aside: what would retire it
 
-The book borrows William Sewell's idea that social mechanisms are best explained by the order of events. The PDF's dominance in contracting is a relic of past events (paper standards, fax machines, the seal), not the result of anyone's design or experiment. That matters for strategy: a relic falls to a new event, such as a court upholding a buyer's demand for data files, as happened in Germany in 2023 ([the tender template](bp-tender-template.md#aside-the-zombie-that-lost-to-a-file-format)).
+Nobody would choose the PDF for a digital industry today, the book says, and yet it rules, because the file holds the stamped paper's place in law. So a better format is not enough on its own. Chapter 5 of the book follows a German case where a data file won. A buyer asked for the priced bill as a data file and excluded the cheapest bid, which came as PDFs. In 2023 the Federal Court of Justice held that the electronic means a buyer asks for are part of a bid's form, as much as a signature, and in 2024 the court in Cologne found the exclusion lawful, because the format and the programs to fill it in were generally available and the buyer offered bidders a free one ([the tender template](bp-tender-template.md#aside-the-zombie-that-lost-to-a-file-format)). Until buyers can require a data file and courts uphold the requirement, the contract stays written, in the book's software terms, on the one medium the compiler cannot open.
 
 ## What can go wrong
 

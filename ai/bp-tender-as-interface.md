@@ -7,14 +7,17 @@ summary: >
   The book redescribes construction procurement as software: the design, the tender as the interface
   (API), and construction as the compilation. One interface means one builder answers for everything
   behind it, usually with a bonding company behind the builder. But the interface is a stack of PDFs, called once
-  by each bidder, and AI is about to flood it with cheap bids.
-updated: 2026-12-05
+  by each bidder, and AI is about to flood it with cheap bids. The book's answer is a check anyone can run:
+  AI to read every bid against the market's public record, a standard that says how, and cover for the times it misses.
+updated: 2026-12-11
 audience: [everyone, buyers, bidders, AI vendors, researchers]
 questions:
   - How is a construction tender like a software API?
   - Why does a single point of responsibility matter in construction?
   - What happens to public tenders when AI makes bidding cheap?
   - Are construction tenders already machine-readable?
+  - What can a buyer still trust when AI writes every bid?
+  - Why should the record of past construction prices stay public?
 related:
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: has-part}
@@ -25,9 +28,12 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
+  - {id: bp-competition-risk, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
+  - {title: "Canadian Construction Documents Committee, CCDC 23 (2018), A Guide to Calling Bids and Awarding Construction Contracts"}
+  - {title: "Jiannan Xu, Gujie Li and Jane Yi Jiang, 'AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights', arXiv:2509.00462 (2025)", url: "https://arxiv.org/abs/2509.00462"}
 book: [02-the-tender-is-the-api.md, 02b-the-buyers.md, 02c-the-bidders.md, 02d-the-vendors.md]
 terms: [The tender as the interface, Tender]
 ---
@@ -40,9 +46,10 @@ terms: [The tender as the interface, Tender]
 
 - **Three components:** the design; the tender, which is the interface; and construction, which compiles the design. The builder agrees, in an auction, to provide everything needed to compile it.
 - **The virtue of an interface:** neither side reads the other's source code. The designer need not know how the builder schedules crews; the builder need not know why the engineer chose that beam.
-- **The second virtue:** one door means one builder answers for everything behind it, and on most North American public work a bonding company stands behind that builder. Hiring a construction manager to buy from the trades for you trades that accountability away.
+- **The second virtue:** one door means one builder answers for everything behind it, and on most North American public work a bonding company stands behind that builder.
 - **The flaw:** the interface is a stack of PDFs, and unlike software interfaces it is called once per bidder, in a few weeks, with its errors found by the people least placed to say so.
 - **The threat:** when writing a bid becomes nearly free, the door floods.
+- **What still counts:** the price, read against the market's public record by more than one bot, under a standard that nobody owns.
 
 ## The Amazon mandate, in construction
 
@@ -60,10 +67,18 @@ In February 2023 the science-fiction magazine Clarkesworld closed submissions. I
 
 {{cite: flood-clarkesworld-why}}
 
+## What the thicket cannot fake
+
+When writing a bid costs almost nothing, a polished bid stops proving anything. What still tells a buyer who can do the work, the book argues, is the price, because a price has to come from knowing what the work costs, and the bidder who wins lives with it. A price can also be too low. Past a point, a bidder heading for bankruptcy tends to slow down, cut corners and claim, and nobody can tell which side of that point a bid is on by reading it. When a low price is a genuine mistake, Canada's guide to calling bids, CCDC 23 (2018), advises the buyer not to accept the bid and not to penalize the bidder. Spotting such a price in time takes the market's record of what this kind of work has cost, much of it already public in the prices of past bids. With AI to read it, checking a thousand bids against the record costs little more than checking three.
+
+The book asks for the record to stay public and plural: open for anyone to read, and read by more than one bot. It gives three reasons. A bot tends to favour its own writing: in a 2025 study of hiring by Xu, Li and Jiang, an AI screening tool shortlisted résumés written by the same AI up to 60 percent more often. A company that owns the record, and sells one bot that reads for the buyer and another that writes for the bidders, sits on both sides of every tender. And when every bidder prices with the same program, the prices move together, which can look like collusion even when nobody agreed to anything ([competition risk](bp-competition-risk.md)).
+
+So the standard the book proposes is not one bot, and nobody owns it. Like a standard bolt size, it fixes in the open what is checked and how, so that many bots from many makers can do the reading and each can be checked against the others.
+
 ## How much of a tender a machine can already read
 
 A bot that bids on its own needs a tender it can read without guessing ([autonomous bidding](bp-autonomous-bidding.md)). The book argues that most of that work is done. A public road tender in North America already comes with a schedule of items: a standard item number for each line, tied to the owner's standard specifications, with the quantities set by the buyer. Germany, Austria and Switzerland exchange bills of quantities as standard files. What is still loose is the edge of the tender: special provisions, addenda and drawings sent as PDFs. Bringing that edge into the same structure is the step the standard asks of buyers ([the tender template](bp-tender-template.md)).
 
 ## Aside: four ways software handles a flooded interface
 
-Software has four answers to too many calls: rate limits, keys, fees, and checking each request against a published format. Construction already uses keys (prequalification) and fees (bonds, document charges). Caps mostly fail public procurement's proportionality rules. The missing piece is the fourth: a published check that keeps its answers on the same bid within a published range, which the [standard bot](bp-reference-bot.md) would make possible.
+Software has four answers to too many calls: rate limits, keys, fees, and checking each request against a published format. Construction already uses keys (prequalification) and fees (bonds, document charges). Its cap is the shortlist, which trade law allows only when it is announced in advance with the criteria stated. The missing piece is the fourth, a published check: AI reading every bid against the public record under a standard anyone can read, keeping its answers on the same bid within a published range, with its miss rate measured and public. The [standard bot](bp-reference-bot.md) would set the baseline every other reading is measured against.

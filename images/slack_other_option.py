@@ -58,7 +58,7 @@ o.append(t(400, 870, "slack", "lab", D["sec"], "middle"))
 o.append(t(400, 898, "the oak kept the stack of bids", "note", C["ink"], "middle"))
 o.append(t(400, 923, "small enough for a committee to read;", "note", C["ink"], "middle"))
 o.append(t(400, 948, "under it, the cushion, the contingency,", "note", C["ink"], "middle"))
-o.append(t(400, 973, "the long tender, the margin that eats the error", "note", C["ink"], "middle"))
+o.append(t(400, 973, "the long design, the margin that eats the error", "note", C["ink"], "middle"))
 o.append(t(880, 560, "the thicket", "lab", D["acc"], "end"))
 o.append(t(880, 588, "slack released without", "note", C["ink"], "end"))
 o.append(t(880, 614, "the capacity to meet it", "note", C["ink"], "end"))
@@ -71,11 +71,11 @@ o.append(t(X0 + 46, Y0 + 10, "bids per tender", "legend", C["ink2"]))
 o.append(f'<line x1="{X0+230}" y1="{Y0+4}" x2="{X0+266}" y2="{Y0+4}" stroke="{C["action"]}" stroke-width="3.5"/>')
 o.append(t(X0 + 276, Y0 + 10, "eyes to read them", "legend", C["ink2"]))
 # ---- the two choices, with where the book finds each
-RX = 1040
+RX = 1000
 o.append(t(RX, 334, "Two kinds of answer, through the book", "lab", C["ink"]))
 boxes = [
     (360, "Add slack", D["ink2"], C["hair"],
-     ["A bid cushion for the drawings' errors", "A long tender, a plan room, a committee", "The oak: five bids in six lost, as overhead",
+     ["A bid cushion for the drawings' errors", "A long design, a plan room, a committee", "The oak: five bids in six lost, as overhead",
       "A contingency for the rest", "Changes bought from a supplier of one", "Reviews by whoever has time",
       "The margin eats the error; the bonding company waits", "Taylorism and the largest firms plateau"],
      "Construction's habit. It no longer works: AI removed the slack and left the attention needed exactly where it was."),

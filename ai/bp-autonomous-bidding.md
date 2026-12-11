@@ -9,13 +9,14 @@ summary: >
   person signs every bid a bot drafts, and the book treats that signature as a step on the way. What
   stands between the two is a public test of the bot, a public reference price, cover for the bot's
   errors, and tenders a bot can read without guessing.
-updated: 2026-12-06
+updated: 2026-12-11
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - Can AI bid on construction tenders on its own, without a person reviewing and signing the bid?
   - What has to exist before AI can bid on construction work autonomously?
   - Is autonomous AI bidding just hype?
   - Will a person still sign construction bids when AI prepares them?
+  - Which construction firms are likely to adopt autonomous AI bidding first?
 related:
   - {id: bp-sign-off, relation: depends-on}
   - {id: bp-tool-test, relation: depends-on}
@@ -46,6 +47,7 @@ terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot
 - **Today's step:** a named person, the keyholder, signs every bid a bot drafts and gives a reason. The book calls that signature a step on the way, not the destination.
 - **What has to exist first:** a published test of the bot, a public reference price, cover for the bot's errors, and tenders written so that a bot can read them without guessing.
 - **What changes for the person:** they may still sign, and many will want to, but they will not have to. What stays with them is deciding what to bid on, changing a price when they disagree, and appealing what was decided.
+- **Who moves first:** by the book's reckoning, larger private firms that trade risk for profit. The system is designed for public buyers and small firms, but the large firms are the likeliest to want it first.
 - **The objection:** some software vendors call autonomous bidding hype. The book takes the objection seriously enough to answer it point by point ([the case against autonomous bidding](bp-case-against-autonomy.md)).
 
 ## Why the signature is a step and not the end
@@ -79,6 +81,12 @@ For the third rung, the book's insurance primer puts the test record the cover w
 A common view in the software market is that a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut. And checkers miss things too, more so when every firm runs similar models and the misses line up across bids. Those two costs are what insurance prices, and paying for them is what lets the person stop checking every line.
 
 The book also grants the critics two weak points in its own case. North American tenders are messier than a schedule of items suggests. And a bot can only price from a firm's own costs if the firm has kept records of them. The four objections and the book's answers to each are on their own page ([the case against autonomous bidding](bp-case-against-autonomy.md)).
+
+## Who is likely to move first
+
+Chapter 1 sorts firms by how much they lean on slack: the cushion of time, money and margin that construction has usually kept so that nobody has to know everything. Some larger private firms trade risk for profit, or invest heavily in their own capacity. They need slack least, and for them autonomous bidding would be one more capacity tool, with risks to manage. The book calls them the likeliest early adopters, wanting it as a turnkey way to manage the risk side of a bid.
+
+Some small firms build on technology from the start and aim at capacity rather than cushion. The book says this is often how construction improves, but a slow road: bonding limits how much work a young firm can carry, and the tools that raise capacity often spread across the market faster than any one firm can grow. The system is designed to work for public buyers and for small firms looking to stretch their capacity, even though the large firms are the ones most likely to want it first.
 
 ## What does not change
 
