@@ -652,6 +652,13 @@ sources:
     by: State of California
     url: https://california.public.law/codes/public_contract_code_section_5103
     kind: us-law
+  herbosch-agents:
+    title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"
+    short: "Herbosch"
+    by: North Carolina Journal of Law & Technology
+    year: 2025
+    url: https://journals.law.unc.edu/ncjolt/articles/liability-for-ai-agents/
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1303,4 +1310,10 @@ cites:
     pin: "paragraph (d)"
     quote: "The mistake was made in filling out the bid and not due to error in judgment"
     says: "The paragraph goes on to rule out carelessness in inspecting the site or in reading the plans or specifications. It is one of four things a bidder must establish to a court to be relieved of its bid. The others are that a mistake was made, that the bidder gave the public body written notice within five working days of the bid opening, and that the mistake made the bid materially different from what the bidder intended."
+    read: 2026-12-12
+  herbosch-achievable:
+    source: herbosch-agents
+    pin: "page 420"
+    quote: "the outcomes reasonably achievable with AI systems and agents"
+    says: "Herbosch writes that harm should be assessed not only by comparing the situation with one that has no AI agent, but also with these outcomes. The sentence is part of his argument about strict liability towards third parties. It is a scholar's proposal and not a court's holding."
     read: 2026-12-12
