@@ -15,6 +15,7 @@ questions:
   - How will AI-written bids affect public tenders?
   - Which buyers are most exposed to a flood of AI bids?
   - How can a buyer tell whether losing bidders trust a tender read by AI?
+  - What should a buyer do when a tender draws only a few bids and all of them are high?
 related:
   - {id: bp-tender-as-interface, relation: part-of}
   - {id: bp-change-pricing-problem, relation: see-also}
@@ -70,11 +71,12 @@ The project's reading adds the mechanism from another essay in The Protocol Read
 
 ## When the check flags a bid
 
-The rule a person signs when the check flags a bid is not written yet, and a pilot would have to write it. The book has four pieces of it.
+The rule a person signs when the check flags a bid is not written yet, and a pilot would have to write it. The book has five pieces of it.
 
 - **The check flags and a person decides.** It never sets a price, and a person still signs the award.
 - **A flag needs an owner.** Brazil's tender-screening machine fell into disuse, and came back once critical alerts had to be analysed ([procurement machines](bp-procurement-machines.md)). The sign-off puts a name on every reading a buyer relies on ([the sign-off](bp-sign-off.md)).
 - **A low bid is first a question for the bidder.** Under the European Union's directive on public procurement, a buyer must ask the bidder to explain a bid that appears abnormally low, and may reject it only where the explanation does not account for the low price. A North American highway agency writes down its reasons when a bid looks odd.
+- **A few high bids are a question for the buyer.** When a tender draws only two or three bidders and every bid sits well above the highest of the [Model](bp-model.md)'s four prices for the job, the Model is wrong about today's price, because the market is short of interested bidders. The gap is still a clue for the buyer: the work is overpriced, and tendering again later may be worth the cost of the delay, where the tender's terms allow it. The check does not decide that. It gives the buyer a number to set beside the bids, and the award or the wait is still a person's decision.
 - **The check doubts itself before it doubts the bid.** In the [tool test](bp-tool-test.md), a winning bid below the floor, the lowest price the project's [Model](bp-model.md) gives a job, gets a close look, but it counts against the Model first. Unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong.
 
 ## What the book asks of a buyer
