@@ -14,15 +14,15 @@ A shortfall in margin can be measured in three ways. The project has looked at e
 
 **For each job, against a reference price.** A reference price is what the job should cost by a published method fed with published, dated prices. On the day the contract is awarded, the bid is compared with the reference price for the same job on the same dates. The gap between the two is treated as the bot's error, and it is fixed that day. Whatever happens to prices afterwards stays with the bidder, as it does now. The job's real cost enters the claim in one way only, as a ceiling: the policy never pays more than the job really lost, so a low bid on a job that turned out well pays nothing. That ceiling is where the bidder's books come in, and it is why the insurer keeps its right to audit them. Appendix H works this design through on one $8 million bid.
 
-**As an average across jobs.** This was the project's first design. The margin on each completed job is measured against a cost breakdown built from the costs declared on bid day. Costs on site never enter the claim, so inflating them gains nothing. The software would be deemed in default when its margins keep falling short across a broad spectrum of tenders, not when one job loses money. The figure below shows this design, and Appendix E keeps it as the alternative trigger.
+![A horizontal bar showing one job in three prices. The bid was $8.0 million. The reference price on award day was $8.8 million. The job cost $9.3 million to build. The $1.3 million shortfall splits into the bot's error of $800,000 and price rises of $500,000. A second bar shows who pays: the contractor keeps the first $400,000, the policy pays $320,000, the contractor's 20% share is $80,000, and the contractor carries the $500,000 of price rises as it does today.](../images/ai-insurance/trigger-split.png)
+
+*A made-up claim on an $8 million contract. The job cost $1.3 million more than the bid. The policy looks only at the $800,000 that the bot caused, and the $500,000 of price rises after the bid stays with the bidder.*
+
+**As an average across jobs.** This was the project's first design. The margin on each completed job is measured against a cost breakdown built from the costs declared on bid day. Costs on site never enter the claim, so inflating them gains nothing. The software would be deemed in default when its margins keep falling short across a broad spectrum of tenders, not when one job loses money. Appendix E keeps it as the alternative trigger.
 
 **As a guarantee across a vendor's clients.** This is the form insurers already sell for other AI products. The vendor promises its customers that the bot performs to an agreed level, an insurer stands behind the vendor, and the shortfall is measured across all of the vendor's clients. Chapter 13 describes the insurers who sell it.
 
 The project's analysis measures each job's miss on its own, so every figure in this chapter belongs to the first design. An underwriter may prefer one of the others, and chapter 13 asks.
-
-![Schematic, not data, titled "One losing job is not a claim". Each mug is a completed job, filled to the margin it made against the costs declared on bid day. Two lines run across the mugs: the target margin and, a little lower, the trigger. Top row, a normal year: eight mugs, six full and steaming and two short. Poured together into one large mug, the average sits above the trigger, so there is no payment, and the losses on single jobs stay with the bidder. Bottom row, a bad year: seven of the eight mugs fall short and only one is full. The average sinks below the trigger, and the policy pays: in the large mug, the gap below the trigger is filled in blue for the insurer's share, with a thin grey band for the bidder's own share. The policy only looks at the average across a broad spectrum of tenders.](../images/one-losing-job.png)
-
-*The second design, an average across jobs. Under the first, each job is measured on its own against a published reference price, and Appendix H works it through.*
 
 ## The buyer stands behind its number
 
@@ -105,20 +105,7 @@ The answer also changes with the bot's accuracy. On the insurer's own capital th
 
 The check matters as much as the policy. Sending the lowest prices back to a person caps what the insurer can pay on any one contract at about 10% of the contract price, $810,000 on the $8 million job. It also catches the bot's wildest misses before they become bids, which protects the bidder better than any payment would. And most of the bidder's gain does not come from the insurance at all. It comes from cheaper estimating: about 1.6% of the work it wins, against pricing everything by hand.
 
-The results rest on inputs that nobody has measured yet. The table lists the main ones, and what changes if each is wrong.
-
-| The analysis assumes | Its value | If it is wrong (premiums are for an $8 million job) |
-|---|---|---|
-| The cost of a careful estimate by hand | Half a percent of the bid, $40,000 on an $8 million job | At half that cost, the bot stops beating a person at a typical miss of 6% to 7%, not 8% |
-| What the bot saves | Half of that cost | Most of the gain of 1.6% of work won is this saving, so a smaller saving means a smaller gain |
-| The typical miss of an estimate made by hand | 5% | The bot at 4.5% is being compared with a careful person, not a careless one |
-| How far firms' costs differ from one another | About 11% | A reference price that knew nothing about the bidder sends back 10 bids in 100, not 2 |
-| The shared bad year | One year in 15, with every version 6% low, caught after a quarter of the year's bids | At 9% low the premium is about $4,800; if the fault ran all year, about $6,500 |
-| The insurer's return on its capital | 15% a year after tax | At 22% the premium is about $3,600 |
-| How much risk the bidder can carry | A risk tolerance of $1.4 million | A firm that can carry twice the risk gains nothing from the policy until its bot misses by about 7% |
-| A reinsurer's price | Twice what it expects to pay | At five times, it does no better than the insurer's own capital. No reinsurer has been asked |
-
-These figures rest on assumptions that a real bidder's books would replace. Appendix H works them through in full.
+The results rest on inputs that nobody has measured yet. The main ones are what a careful estimate by hand costs (taken as half a percent of the bid, $40,000 on an $8 million job), how far firms' costs differ from one another (about 11%), how often every bot misses together (one year in 15) and the return an insurer wants on its capital (15% a year after tax). A real bidder's books and a real insurer's terms would replace them. Appendix H names the assumptions behind the price, and [the primer published beside the book](companion-ai-insurance-primer.md) shows how the answer moves when each one changes.
 
 ## How the numbers would be checked
 
