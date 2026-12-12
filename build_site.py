@@ -75,7 +75,7 @@ DESCRIPTIONS = {
     "app-d-bibliography.md": "Bibliography of Bot Procurement: the works the book draws on, on construction tendering, "
                              "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
     "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator: one $8 million construction bid, "
-                                    "the trigger, the dials, the price and whether the cover is worth buying.",
+                                    "the trigger, the dials, the price and whether the insurance is worth buying.",
     "companion-ai-insurance-primer.md": "How insurance works and how it could cover an AI product: a primer for "
                                         "builders of AI construction estimating tools and the bidders who use them.",
 }
@@ -137,7 +137,7 @@ PARTS = [
     ("Part IV. What do the stakeholders stand to gain?", [
         ("02a-how-high-the-bots-can-climb.md", "How high the bots can climb"),
         ("02b-the-buyers.md", "7. The buyers: more bids than they can read"),
-        ("02c-the-bidders.md", "8. The bidders: what a check and cover change"),
+        ("02c-the-bidders.md", "8. The bidders: what a check and insurance change"),
         ("09a-the-trades-who-holds-the-jig.md", "9. The trades: who sets up the machines"),
         ("02e-the-designers.md", "10. The designers and consultants: checking the documents before issue"),
         ("02d-the-vendors.md", "11. The software vendors: why a shared test suits them"),

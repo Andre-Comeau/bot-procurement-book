@@ -6,7 +6,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Overview. Why do we need a standard?
 
-**The proposal in brief.** The problem in three places, the three standards, the cover on one $8 million job, the rungs to a bot that bids on its own, what exists today, and what each party is asked to do.
+**The proposal in brief.** The problem in three places, the three standards, the insurance on one $8 million job, the rungs to a bot that bids on its own, what exists today, and what each party is asked to do.
 
 **Prologue.** Why liability, and not arithmetic, is the hard part once a bot can price a tender: from Hammurabi's builder to the reasonable person, and the reasonable bot that has to follow. The long-term goal, and the two names, Bot Construction and Bot Procurement.
 
@@ -34,7 +34,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, what each needs when bids multiply, what a published check does when it flags a bid and after the award, and what a buyer's lawyer would ask before standing behind a reference price.
 
-**8. The bidders: what a check and cover change.** The bidder's stake, the kinds of firm set side by side, one $8 million bid followed through the check and the cover, and what a standard and insurance would change for them.
+**8. The bidders: what a check and insurance change.** The bidder's stake, the kinds of firm set side by side, one $8 million bid followed through the check and the insurance, and what a standard and insurance would change for them.
 
 **9. The trades: who sets up the machines.** What changes for the trades when bots price and robots build, and why the people who set up the tools should own them.
 
@@ -44,7 +44,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **12. What a legal department needs before relying on a bot.** What a legal department, and the court behind it, needs before it can rely on a bot's reading: admissible is not the same as reliable. Also who answers when a bot misreads a tender, why a bidder should not be forced to report what its bot finds, what one shared reference means for competition, and what changes when a bot bids on its own.
 
-**13. The insurers: a pilot, then a standard.** Who already insures AI, the cover's starting values for an underwriter to mark up, and three steps from a pilot to a standard.
+**13. The insurers: a pilot, then a standard.** Who already insures AI, the policy's starting values for an underwriter to mark up, and three steps from a pilot to a standard.
 
 ## Part V. How are we going to get there?
 
@@ -80,6 +80,6 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **G. One page for each stakeholder.** The book's case, one page per reader.
 
-**H. Insuring an AI estimator: a worked example.** One AI estimator pricing an $8 million bid, from the test record to the premium, and where the design strains.
+**H. Insuring an AI estimator: a worked example.** One AI estimator pricing an $8 million bid, from the test record to the premium, and where the design strains. A shortened copy of the companion primer's fourth part.
 
-**Companion. AI insurance: a primer.** The full illustrated primer: how insurance works, what crop insurance teaches, who insures AI today, and the worked example of Appendix H.
+**Companion. AI insurance: a primer.** The full illustrated primer: how insurance works, what crop insurance teaches, who insures AI today, and the worked example of Appendix H in full, with the simulation behind its price.

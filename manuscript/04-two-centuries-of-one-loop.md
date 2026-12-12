@@ -8,7 +8,7 @@ Three institutions stand around the loop and keep it fair. A standard form of co
 
 The loop is younger than the problem it solves. The prologue began with Hammurabi, whose builder answered for what fell down and could not appeal. Every machine since has moved some of that answer somewhere else.
 
-About 495 BCE, Rome let the building of a temple to contractors, the first such letting on record. Guarantors and a public record followed over the next centuries, in Athens and in the work of Rome's censors. What could be appealed moved from the builder's body to the file.
+About 495 BCE, Rome put the building of a temple out to contractors, the first such contract on record. Guarantors and a public record followed over the next centuries, in Athens and in the work of Rome's censors. What could be appealed moved from the builder's body to the file.
 
 In 1809, the United States Congress required federal purchases to be advertised for proposals. That procedure became the sealed bid, and the open call took the choice of supplier out of the official's hands.
 
@@ -22,7 +22,7 @@ The cards in Appendix A follow a rule of thumb of mine. A procurement machine ta
 
 The loop is fraying at every joint, and the threads are worth naming one at a time.
 
-The measuring needs a complete design before the tender, and design-build and construction management remove that. By one industry forecast, design-build alone will soon be close to half of spending in the parts of the US market it studies. Building models and AI take-off are removing the person who measures.
+The measuring needs a complete design before the tender, and design-build and construction management remove that. By one industry forecast, design-build alone will soon be close to half of spending in the parts of the US market it studies. Building models and AI takeoff are removing the person who measures.
 
 The sealed bid's own law, price only and a bid once opened is binding, is being bypassed by best-value selection and the other forms of alternative delivery.
 
@@ -32,7 +32,7 @@ The standard forms of contract are sold, locked by copyright, and silent on buil
 
 The plan room is being hollowed out into owner portals. The bid depositories survive mostly where their use is mandatory.
 
-The standards bodies license their vocabulary, while the machines that now read it want versioned, open schemas.
+The standards bodies license their vocabulary, while the machines that now read it want open, versioned data formats.
 
 ## What grew out of the fraying
 
