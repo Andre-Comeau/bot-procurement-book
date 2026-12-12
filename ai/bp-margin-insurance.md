@@ -16,6 +16,7 @@ questions:
   - Why not insure a low bid directly?
   - What is the insurable event for a pricing bot?
   - How would margin insurance stop a bidder inflating costs?
+  - Is it fair to call the gap between a bid and the reference price the AI's error?
 related:
   - {id: bp-buyer-as-insurer, relation: contrasts}
   - {id: bp-stakeholder-insurers, relation: part-of}
@@ -116,6 +117,16 @@ A trigger that pays for the AI's own error, and not for what the market did, is 
 
 What is new here is the benchmark. Those policies measure the AI against something that happened, such as a loan that defaulted. This one measures it against another estimate. If the reference price is itself wrong, the claim is wrong by the same amount. The primer calls that basis risk, and it is the main open question in the design.
 
+## Aside: a loss has no single cause
+
+The trigger treats the gap between the bid and the reference price as the bot's error, as if each dollar of a loss had one cause. Cook, a physician who studied how complex systems fail, argued in his short treatise "How Complex Systems Fail" that this is the wrong picture of any failure.
+
+{{cite: insurance-cook-root-cause}}
+
+His reason is plain once stated. Small faults are common in any complicated job, and nearly all of them are caught. A real failure needs several at once, each one necessary and none of them enough alone. Take any one away and nothing fails, so afterwards any one of them can be called the cause. A losing job is like that: a low price, an unclear drawing, a decision to bid anyway, a price rise, a slow crew.
+
+The book's insurance primer lists this among the design's weak points and gives its answer. The design does not look for the true cause. It pays on a number fixed on award day and calls that number the bot's error by agreement, the way a crop policy treats the county's result as the farm's ([crop insurance as the model](bp-insurance-crop-model.md)). That is why a claim is quick to settle, and why, for any one job, a payment can be too large or too small.
+
 ## Aside: title insurance, an old precedent for keeping a rule crisp
 
 The book's chapter 11 compares margin insurance with title insurance, using Carol Rose's essay "Crystals and Mud in Property Law". Once courts began asking what a buyer of land should have known, a title came to be judged by whether it was open to reasonable doubt, and a title insurance industry grew up to carry that doubt for buyers.
@@ -131,6 +142,8 @@ In a reverse auction the winning bid is often the one that most underestimated t
 ## Aside: why a bid below the range is not covered
 
 The standard would be public, so a bidder could run it on its own bid before the tender closes and see a claim coming. Each firm would do so privately, and nobody else would see the result before the bids are in. Without the rule, a bidder could bid below that range on purpose to win the job and leave the insurer to pay for the gap. A bidder who prices below the range is free to do so, but that bid is not covered. The range in force on bid day governs, even if the standard changes later.
+
+The check has to come before the bid is sealed, because that is the last moment a wrong price costs nothing to change. Once the bids are opened, a bidder whose bot priced the job far too low can only build the job at a loss, or refuse to sign and forfeit its bid bond ([sureties](bp-sureties.md)).
 
 ## Aside: the two other designs
 

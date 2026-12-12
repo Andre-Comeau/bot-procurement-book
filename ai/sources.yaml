@@ -645,6 +645,66 @@ sources:
     year: 2018
     url: https://arxiv.org/abs/1804.04268
     kind: reserved
+  ca-pcc-5103:
+    title: "California Public Contract Code, section 5103 (relief of bidders: what the bidder must establish)"
+    short: "California's Public Contract Code"
+    also: ["California"]
+    by: State of California
+    url: https://california.public.law/codes/public_contract_code_section_5103
+    kind: us-law
+  herbosch-agents:
+    title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"
+    short: "Herbosch"
+    by: North Carolina Journal of Law & Technology
+    year: 2025
+    url: https://journals.law.unc.edu/ncjolt/articles/liability-for-ai-agents/
+    kind: reserved
+  canadabuys-procura:
+    title: "Procura Chatbot (Beta), CanadaBuys"
+    short: "CanadaBuys"
+    also: ["Procura"]
+    by: Public Services and Procurement Canada
+    year: 2026
+    url: https://canadabuys.canada.ca/en/procura-chatbot-beta
+    kind: reserved
+  iso-cg-00-01:
+    title: "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 12 07 (sample copy)"
+    short: "CG 00 01"
+    by: Insurance Services Office (ISO Properties)
+    year: 2006
+    url: https://services.usli.com/FormsLib/cg-00-01-12-07.pdf
+    kind: paid-standard
+  cna-contractors-pl:
+    title: "CNA, Contractors Professional Liability Policy, form G-115692, edition 02-11 (sample copy)"
+    short: "CNA's form"
+    also: ["CNA"]
+    by: CNA
+    year: 2011
+    url: https://www.victorinsurance.com/content/dam/victor/victor2/documents/victor-us/contractors/policy-forms/US-contractors-policy-form-monoline-pl.pdf
+    kind: reserved
+  bsi-generative-ai:
+    title: "Federal Office for Information Security (BSI), Germany, Generative AI Models: Opportunities and Risks for Industry and Authorities, version 2.0, 17 January 2025"
+    short: "the BSI's paper"
+    also: ["BSI"]
+    by: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    year: 2025
+    url: https://arxiv.org/abs/2406.04734
+    kind: reserved
+  elish-crumple:
+    title: "Madeleine Clare Elish, 'Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction', Engaging Science, Technology, and Society 5 (2019): 40-60"
+    short: "Elish"
+    by: Engaging Science, Technology, and Society
+    year: 2019
+    url: https://doi.org/10.17351/ests2019.260
+    kind: reserved
+  cook-complex-systems:
+    title: "Richard I. Cook, 'How Complex Systems Fail', Cognitive Technologies Laboratory, University of Chicago, 1998 (revision D, 2000)"
+    short: "Cook"
+    also: ["How Complex Systems Fail"]
+    by: Richard I. Cook
+    year: 2000
+    url: https://how.complexsystems.fail/
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1290,4 +1350,75 @@ cites:
     source: fortune-dao-hack
     pin: "the article's account of the open letter"
     says: "Fortune reports an open letter attributed to the attacker, which argued that the ether had been taken through a feature of the DAO's code and so had been rightfully claimed; the article does not adopt that view. It quotes Ethereum's creator, Vitalik Buterin, calling the flaw a recursive calling vulnerability."
+    read: 2026-12-12
+  sureties-judgment-california:
+    source: ca-pcc-5103
+    pin: "paragraph (d)"
+    quote: "The mistake was made in filling out the bid and not due to error in judgment"
+    says: "The paragraph goes on to rule out carelessness in inspecting the site or in reading the plans or specifications. It is one of four things a bidder must establish to a court to be relieved of its bid. The others are that a mistake was made, that the bidder gave the public body written notice within five working days of the bid opening, and that the mistake made the bid materially different from what the bidder intended."
+    read: 2026-12-12
+  herbosch-achievable:
+    source: herbosch-agents
+    pin: "page 420"
+    quote: "the outcomes reasonably achievable with AI systems and agents"
+    says: "Herbosch writes that harm should be assessed not only by comparing the situation with one that has no AI agent, but also with these outcomes. The sentence is part of his argument about strict liability towards third parties. It is a scholar's proposal and not a court's holding."
+    read: 2026-12-12
+  liability-procura-disclaimer:
+    source: canadabuys-procura
+    pin: "the page's notices on what the tool does and on liability"
+    quote: "is not responsible for the content generated"
+    says: "The page describes a beta tool that helps suppliers find general information about the federal procurement process, drawn from official Government of Canada web pages. It says the tool gives generic responses only and cannot provide information that applies to a user's particular circumstances, that it can make mistakes, that its answers are not professional or legal advice, and that the Crown is not responsible for the content generated or for the consequences of using it."
+    read: 2026-11-21
+  liability-cgl-insuring:
+    source: iso-cg-00-01
+    pin: "Section I, Coverage A, the insuring agreement; Section V, the definitions of bodily injury and property damage"
+    says: "Coverage A pays the sums the insured becomes legally obligated to pay as damages because of bodily injury or property damage to which the insurance applies. Property damage is defined as physical injury to tangible property, or loss of use of tangible property that has not been physically injured."
+    read: 2026-12-12
+  liability-cna-bid-inaccuracies:
+    source: cna-contractors-pl
+    pin: "the exclusion headed 'Timely Completion of a Project/Costs Estimates/Bid Inaccuracies', page 7"
+    quote: "any bid inaccuracies"
+    says: "The same exclusion names any cost estimate being exceeded. It does not apply where the claim directly results from a wrongful act in preparing drawings and specifications, or from construction management services under a written contract where the insured and its subcontractors do not perform the physical work. The form's insuring agreement pays amounts the insured becomes legally obligated to pay because of a wrongful act in its professional services that results in a claim made against it."
+    read: 2026-12-12
+  autonomy-bsi-risks:
+    source: bsi-generative-ai
+    pin: "section 4.1, risks R4 (lack of output quality) and R8 (automation bias)"
+    quote: "users may develop an excessive trust in the outputs of the models"
+    says: "That is the paper's description of automation bias, which it says could lead users to draw incorrect conclusions or to use outputs without scrutiny. Of output quality it says that generative AI models offer no guarantees regarding the quality of their outputs."
+    read: 2026-12-12
+  autonomy-bsi-review:
+    source: bsi-generative-ai
+    pin: "countermeasure M20, auditing and post-processing of outputs"
+    quote: "finalised through manual post-processing before further use"
+    says: "The measure applies where the implications could be critical. Outputs should be reviewed, cross-referenced with information from additional sources if necessary and, if required, finalised in this way. The paper marks the measure as one for users, and says it matters particularly where outputs are used for purposes with external impact."
+    read: 2026-12-12
+  autonomy-bsi-selection:
+    source: bsi-generative-ai
+    pin: "countermeasure M1, selection of model and operator"
+    quote: "How was the model evaluated? What test data and benchmarks were used?"
+    says: "The same list of questions asks how versioning is handled and what provisions apply regarding potential liability issues."
+    read: 2026-12-12
+  autonomy-bsi-table:
+    source: bsi-generative-ai
+    pin: "table 1, the cross-reference of countermeasures to risks, and countermeasure M16"
+    says: "The table sets automation bias (R8) beside two countermeasures: M2, ensuring explainability, and M16, raising awareness and informing about usage risks. It does not set it beside M20. M16 says users should be empowered to question the outputs critically, adjust them and limit their further use, and it refers to M20."
+    reading: true
+    read: 2026-12-12
+  autonomy-alert-fatigue:
+    source: herbosch-agents
+    pin: "page 440"
+    quote: "they may become less vigilant in situations where the warnings should not be ignored"
+    says: "Herbosch is writing about a person who must frequently override a system's warnings, and names the effect alert fatigue. He gives it as a reason for slightly relaxing the standard of care for people who oversee AI systems during repetitive, routine tasks, and adds that excessive warnings from developers can make it worse."
+    read: 2026-12-12
+  autonomy-crumple-zone:
+    source: elish-crumple
+    pin: "the abstract"
+    quote: "the moral crumple zone protects the integrity of the technological system"
+    says: "The sentence ends: at the expense of the nearest human operator. Elish introduces the term to describe how responsibility for an action may be misattributed to a human actor who had limited control over the behaviour of an automated or autonomous system, and compares the role with the crumple zone of a car, which is built to absorb the force of a crash."
+    read: 2026-12-12
+  insurance-cook-root-cause:
+    source: cook-complex-systems
+    pin: "points 3 and 7"
+    quote: "Post-accident attribution to a 'root cause' is fundamentally wrong."
+    says: "That is the heading of Cook's point 7. Its text says that because an overt failure needs several faults, no single cause of an accident can be isolated: each contributor is insufficient alone, and only together are they enough. Point 3 says that a catastrophe requires multiple failures, and that the system's defences block most of the small ones."
     read: 2026-12-12

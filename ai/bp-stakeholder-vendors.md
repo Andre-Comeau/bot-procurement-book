@@ -16,6 +16,7 @@ questions:
   - Why would a software vendor want a public standard?
   - Will general AI models replace specialist construction estimating tools?
   - Whose interest does an AI bidding tool serve, the vendor's or the contractor's?
+  - Could a software vendor build a private reference price from its customers' quotes?
 related:
   - {id: bp-tender-as-interface, relation: part-of}
   - {id: bp-liability-gap, relation: see-also}
@@ -23,6 +24,7 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
+  - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
   - {title: "Shreeda Segan, 'Dangerous Dating Protocols', in The Protocol Reader (2025)"}
@@ -40,6 +42,7 @@ allow_words: [certified]
 - **Estimating specialists** sell to bidders: agents draft a first estimate from the firm's past jobs, flag every AI number, and leave the call to a person.
 - **Startups** price straight from PDF plans with a general-purpose AI and a supplier's price list, close to the project's own approach. None publishes how far its prices miss.
 - **The bid platform:** in the United States one company sits on both sides of nearly every state highway letting and sells the states' bid data back under licence. It owns the record; it does not price.
+- **A private price record** may be forming as well: one vendor's terms make anonymized copies of its customers' material the vendor's own, which would let it pool their quotes into a reference price that only it can read.
 - **Germany's vendors** compete to read and write a public data standard, certified per program. Nobody there publishes a price error either, but the referee's whistle exists.
 - **General-purpose AI** with a chosen level of effort may erode the specialists' edge.
 
@@ -56,7 +59,13 @@ Sit the [tool test](bp-tool-test.md) in public, with a version of the bot that i
 
 ## The objection vendors raise
 
-Some vendors hold that a tool right nine times in ten is good enough, as long as a person checks the tenth, and that a bot bidding on its own is hype. The book answers that the person's check is the estimating cost the bot was meant to cut ([autonomous bidding](bp-autonomous-bidding.md)).
+Some vendors hold that a tool right nine times in ten is good enough, as long as a person checks the tenth, and that a bot bidding on its own is hype. The book answers that the person's check is the estimating cost the bot was meant to cut ([autonomous bidding](bp-autonomous-bidding.md)). What vendors sell and what the proposal adds are set side by side on their own page ([how Bot Procurement differs from what vendors sell](bp-vs-vendor-playbooks.md)).
+
+## Aside: a private reference price before a public one
+
+The book sets a second record beside the bid platform's. One vendor whose software compares subcontractors' quotes for General Contractors says in its terms that it may collect, copy and use anonymized copies of its customers' material to maintain and improve the product, and that once the material is anonymous it is the vendor's and no longer the customer's. The project read the vendor's general terms, dated 2023, in December 2026. Like the book, this page does not name the vendor.
+
+The terms do not say that the vendor pools prices, and the project has not seen it do so. The book's point is what terms like these would allow: a vendor could pool its customers' quotes into a reference price that only it can read. The market could then get a private reference before it gets a public one, which the book takes as a reason to publish the public one early. A pool of prices that are not public, held in one shared tool, is also where recent competition cases have drawn the line ([the competition risk](bp-competition-risk.md)).
 
 ## Aside: the data was the moat
 

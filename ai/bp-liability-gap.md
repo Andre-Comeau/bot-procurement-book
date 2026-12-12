@@ -14,9 +14,11 @@ questions:
   - Who is liable when an AI estimate for a construction bid is wrong?
   - Do construction software vendors accept liability for AI errors?
   - Does insurance cover AI pricing errors in construction?
+  - Does a contractor's general liability or professional liability insurance pay for a bid priced too low?
   - Can a bidder rely on tender documents prepared by the buyer's engineer?
   - Can an AI bot be sued or made a legal person?
   - Is a contractor bound by a bid its AI priced too low?
+  - Should a public buyer run a chatbot that answers bidders' questions?
 related:
   - {id: bp-overview, relation: part-of}
   - {id: bp-reference-bot, relation: answers}
@@ -35,6 +37,7 @@ related:
   - {id: bp-deleting-a-failed-bot, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
+  - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
@@ -51,7 +54,7 @@ allow_words: [certified]
 ## In short
 
 - **The vendor:** contract terms for construction software's AI features cap liability (one major vendor at a year's fees or US$1,000), call the outputs recommendations, and make checking them the user's job. "Today the user pays, and the vendor sells the shovel."
-- **The insurer:** Verisk's ISO form CG 40 47 (edition 01 26, available from January 2026) lets insurers exclude injury and damage arising from generative AI from general liability policies. General liability never covered a pure pricing loss, so the exclusion shows the direction of travel. The project found no insurer offering insurance for a bot's construction pricing errors.
+- **The insurer:** Verisk's ISO form CG 40 47 (edition 01 26, available from January 2026) lets insurers exclude injury and damage arising from generative AI from general liability policies. General liability never covered a pure pricing loss, so the exclusion shows the direction of travel. The one contractors' professional liability form the project read excludes claims arising out of bid inaccuracies. The project found no insurer offering insurance for a bot's construction pricing errors.
 - **The bot:** holds no assets and cannot be sued in any useful sense. Making it a legal person would change who gets sued, not what has to be proved.
 - **The bidder:** answers for its own reading of the tender, including the reading its bot made, and in Canada is bound by the bid even when the price was a mistake.
 - **The buyer and designer:** answer for the documents they issued (in Canada, an engineering firm that prepares tender documents can owe a duty of care to bidders known to rely on them).
@@ -66,6 +69,16 @@ The project read the AI terms of the major construction software platforms in No
 ### Insurers
 
 Verisk's CG 40 47 excludes bodily injury, property damage and personal and advertising injury arising from generative AI; CG 40 48 and CG 35 08 are narrower variants. A pricing loss is a pure economic loss, which general liability policies never covered, so the gap for a bot's price was always there; the exclusions show insurers moving away from AI risk rather than toward it. Specialist AI insurance exists for some products (for example performance guarantees underwritten one product at a time), but each needs its own validation.
+
+A contractor might expect one of its ordinary policies to answer for a bid its bot priced too low. The book says none does, and none did before AI. The standard American liability form, CG 00 01, pays what the contractor becomes legally obligated to pay others as damages for bodily injury or damage to property, and a low price is neither.
+
+{{cite: liability-cgl-insuring}}
+
+Professional liability pays claims that others bring against the contractor over its professional services. One insurer's form for contractors, CNA's form of 2011, goes further and excludes claims arising out of "any bid inaccuracies".
+
+{{cite: liability-cna-bid-inaccuracies}}
+
+The bond protects the owner and not the bidder ([sureties](bp-sureties.md)). The optional exclusions for generative AI take away liability coverage that never reached this loss. A mispriced bid is the contractor's own loss: nobody has made a claim against the contractor and nothing has been damaged, so these policies have nothing to pay. The project read one professional liability form, and other insurers' wordings may differ.
 
 ### Bidders
 
@@ -86,6 +99,16 @@ The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associa
 {{cite: liability-designer-answers-to-bidder}}
 
 {{cite: liability-bidder-relies-on-documents}}
+
+### A buyer's bot that answers bidders (Canada)
+
+The book argues that a buyer should not run a bot that answers bidders' questions about a tender. Bidders would each ask differently, a bot answers from probabilities, and the answers would differ from one bidder to the next. In Canada the buyer has to treat bidders equally, and a bidder who lost could say it relied on what it was told.
+
+Canada's federal buying site shows the caution in practice. CanadaBuys offers suppliers a chatbot called Procura, in beta in 2026. Its page says the tool gives generic answers about the federal procurement process, cannot give information that applies to a user's particular circumstances, and can make mistakes, and that the Crown is not responsible for the content generated.
+
+{{cite: liability-procura-disclaimer}}
+
+Procura is the nearest thing the project found to a buyer's bot that talks to bidders. It keeps to general answers and leaves the risk of relying on them with the supplier, the same pattern as the software vendors' terms. Whether such a notice would hold against a bidder who relied on an answer has not come before a court, as far as the project found. The book's own design for the buyer is a different thing: the [Listener](bp-glossary.md#listener), a bot that collects bidders' questions so that each one is answered once, to every bidder, by a new version of the [template](bp-tender-template.md).
 
 ### Following a standard (Canada)
 

@@ -62,6 +62,8 @@ Clarke, Neil. "A Concerning Trend." Blog post, 15 February 2023; Clarkesworld cl
 
 Clarkesworld Magazine. "Submission Guidelines." Web page, 2025. https://clarkesworldmagazine.com/submissions/. (Chapter 1.)
 
+CNA. *Contractors Professional Liability Policy*, form G-115692, edition 02-11. Sample copy: https://www.victorinsurance.com/content/dam/victor/victor2/documents/victor-us/contractors/policy-forms/US-contractors-policy-form-monoline-pl.pdf. (The exclusion of "any bid inaccuracies"; chapter 12.)
+
 Competition Bureau Canada. *Algorithmic Pricing and Competition: Discussion Paper.* June 2025. https://competition-bureau.canada.ca/en/node/963. (Pricing software that competitors share; chapter 7.)
 
 Congressional Research Service. *SBA Surety Bond Guarantee Program.* Report R42037, updated 18 July 2025. https://www.everycrsreport.com/reports/R42037.html. (Chapter 12.)
@@ -71,6 +73,8 @@ Constructing Excellence. "Bid Cost Survey Blog 1 – Bid Cost as % of Project Va
 Construction Financial Management Association and Industry Insights. "CFMA's 2024 Construction Financial Benchmarker Executive Summary." https://beta.cfma.org/articles/cfma-s-2-24-construction-financial-benchmarker-executive-summary. (Contractors' net income before taxes, 6.3% of revenue in 2023 and 5.0% in 2022; chapter 7.)
 
 Consumer Financial Protection Bureau. "Quality Control Standards for Automated Valuation Models." Final rule page, and *Fast Facts*, July 2024. https://www.consumerfinance.gov/rules-policy/final-rules/quality-control-standards-for-automated-valuation-models/. Issued with five other federal regulators and published in the *Federal Register*, 7 August 2024: https://www.federalregister.gov/documents/2024/08/07/2024-16197/quality-control-standards-for-automated-valuation-models. (The five quality-control standards, in force 1 October 2025; chapter 16.)
+
+Cook, Richard I. "How Complex Systems Fail." Cognitive Technologies Laboratory, University of Chicago, 1998; revision D, 2000. https://how.complexsystems.fail/. (No failure has a single root cause; Appendix H.)
 
 Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they are evaluated. *Silicon Republic*, 26 May 2026. https://www.siliconrepublic.com/business/opinion-ai-transforming-how-tenders-are-written-but-not-how-theyre-evaluated. (Chapters 1 and 7.)
 
@@ -98,6 +102,8 @@ Eghbal, Nadia (now Nadia Asparouhova). *Working in Public: The Making and Mainte
 
 Ehrlich, Isaac, and Gary S. Becker. "Market Insurance, Self-Insurance, and Self-Protection." *Journal of Political Economy* 80, no. 4 (1972): 623–648. (Chapter 2.)
 
+Elish, Madeleine Clare. "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction." *Engaging Science, Technology, and Society* 5 (2019): 40–60. https://doi.org/10.17351/ests2019.260. (The person who takes the blame when an automated system fails; chapter 18.)
+
 Ellis, Ralph, Jae-Ho Pyeon, Zohar Herbsman, Edward Minchin and Keith Molenaar. *Evaluation of Alternative Contracting Techniques on FDOT Construction Projects.* Final report to the Florida Department of Transportation, contract BDC51, July 2007. https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdc51-rpt.pdf. (Florida's lump-sum and unit-price contracts set against the department's estimates, tables 3-2 and 3-4; chapter 4.)
 
 European Commission, Directorate-General for Research and Innovation. Maija Breque, Lars De Nul and Athanasios Petridis. *Industry 5.0: Towards a Sustainable, Human-Centric and Resilient European Industry*. Luxembourg: Publications Office of the European Union, 2021. (Chapter 18.)
@@ -118,6 +124,8 @@ Federal Highway Administration. *National Review of State Cost Estimation Practi
 
 Federal Highway Administration. *Performance-Based Contractor Prequalification as an Alternative to Performance Bonds.* Publication FHWA-HRT-14-034, August 2014. Chapter 4, "Benefit-Cost Analysis of Performance Bonds". https://www.fhwa.dot.gov/publications/research/infrastructure/14034/005.cfm. (The gap between the lowest and the second-lowest bid, estimated there at 7%; chapters 7 and 16 and Appendix G.)
 
+Federal Office for Information Security (Bundesamt für Sicherheit in der Informationstechnik, BSI), Germany. *Generative AI Models: Opportunities and Risks for Industry and Authorities.* Version 2.0, 17 January 2025. https://arxiv.org/abs/2406.04734. (Output quality and over-trust as named risks, the review of critical outputs, and the questions to ask before choosing a tool; chapter 18.)
+
 Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology. https://m.flsenate.gov/Statutes/627.0628. (Private hurricane models accepted against published standards; chapter 16.)
 
 Freedberg, Sydney J., Jr. "The Myth of the $600 Hammer." *Government Executive*, 7 December 1998. https://www.govexec.com/federal-news/1998/12/the-myth-of-the-600-hammer/5271/. (Chapter 3.)
@@ -130,6 +138,8 @@ Galbraith, Jay R. "Organization Design: An Information Processing View." *Interf
 
 Galdin, Anaïs, and Jesse Silbert. "Making Talk Cheap: Generative AI and Labor Market Signaling." arXiv:2511.08785, November 2025. https://arxiv.org/abs/2511.08785. (Chapter 1.)
 
+Germond, Nancy. "Verisk to Roll Out New General Liability Exclusions for Generative AI Exposures." Big "I" Virtual University, IndependentAgent.com, 21 October 2025. https://www.independentagent.com/vu_resource/verisk-to-roll-out-new-general-liability-exclusions-for-generative-ai-exposures/. (The optional exclusions for generative AI, effective January 2026; chapter 12.)
+
 Graham, Paul. "A Plan for Spam." August 2002. https://www.paulgraham.com/spam.html. (Chapter 1.)
 
 Gransberg, Douglas D., and Marko Pala. *Open-Book Pricing Practices for Construction Manager/General Contractor and Progressive Design-Build Projects.* NCHRP Synthesis 653. Washington, DC: The National Academies Press, 2025. https://doi.org/10.17226/29084. (Chapter 3.)
@@ -138,7 +148,7 @@ Guajardo, Leslie. "Bid-Hit Ratios Provide Valuable Road Map." *Engineering News-
 
 Hammurabi. *The Code of Hammurabi*, c. 1750 BCE. Translated by L. W. King, 1910. (Prologue and chapter 17.)
 
-Herbosch, Maarten. "Liability for AI Agents." *North Carolina Journal of Law & Technology* 26, no. 3 (2025): 391. (Developer liability and insurance; pure economic loss; the informed user; chapter 11.)
+Herbosch, Maarten. "Liability for AI Agents." *North Carolina Journal of Law & Technology* 26, no. 3 (2025): 391. (Developer liability and insurance; pure economic loss; the informed user; harm measured against what AI can reasonably achieve; chapter 11. Alert fatigue; chapter 18.)
 
 Herbosch, Maarten. *Intelligent contracteren: Het precontractueel gebruik van systemen op basis van artificiële intelligentie*. PhD thesis, KU Leuven, 2023. https://lirias.kuleuven.be/4031921. Published as a book by Wolters Kluwer, 2023. (The user carries the loss; standards and records as care; checking every output; chapter 11.)
 
@@ -147,6 +157,8 @@ Herbosch, Maarten. "Contracting with Artificial Intelligence: A Comparative Anal
 *The Holy Bible*, King James Version, 1611: Genesis 2 to 3, 6 to 9 and 11; Leviticus 13 to 14 and 19:27; Ecclesiastes 1:9; Revelation 12:7 to 9. (Chapter 13.)
 
 Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the Procurement of Artificial Intelligence and Automated Decision Systems*. New York: IEEE, 2025. (Chapter 16.)
+
+Insurance Services Office. *Commercial General Liability Coverage Form*, CG 00 01 12 07. ISO Properties, 2006. Sample copy: https://services.usli.com/FormsLib/cg-00-01-12-07.pdf. (What a contractor's liability policy pays for; chapter 12.)
 
 International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City: IAAO, 2013. https://www.iaao.org/. (Chapter 16.)
 
@@ -213,6 +225,8 @@ Ontario General Contractors Association. "Progressive Procurement P3 – Q&As" (
 Open Contracting Partnership. *Open Contracting Data Standard*, version 1.0, 2015; and, with CoST – the Infrastructure Transparency Initiative, *Open Contracting for Infrastructure Data Standard* (OC4IDS), 2019. https://standard.open-contracting.org/. (Chapter 16.)
 
 Procore Technologies. "Procore Launches Construction Insurance Brokerage to Empower Builders." Press release, Business Wire, 21 March 2023. https://www.businesswire.com/news/home/20230321005294/en/Procore-Launches-Construction-Insurance-Brokerage-to-Empower-Builders. (A software vendor as licensed insurance broker; chapter 10.)
+
+Public Services and Procurement Canada. "Procura Chatbot (Beta)." CanadaBuys. https://canadabuys.canada.ca/en/procura-chatbot-beta, read 21 November 2026. (A buyer's chatbot that answers general questions only and disclaims responsibility for its answers; chapter 11.)
 
 Rao, Justin M., and David H. Reiley. "The Economics of Spam." *Journal of Economic Perspectives* 26, no. 3 (2012): 87–110. (Chapter 1.)
 

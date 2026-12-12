@@ -9,7 +9,7 @@ summary: >
   low. The project's view is that a price check adds little to what sureties already do with the bid
   spread; its one standing use case, a proposal, is the US Small Business Administration's surety bond
   guarantee program, which could ask for a recorded check on the small contractors' bids it backs.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [sureties, insurers, buyers, bidders, researchers]
 questions:
   - What does a construction surety do with a bid price?
@@ -19,6 +19,8 @@ questions:
   - Why do sureties lose money on construction bonds?
   - How could the SBA Surety Bond Guarantee Program use a standard price check?
   - Does a surety side with the buyer or the bidder in a bid mistake dispute?
+  - Can a bidder withdraw a bid that its AI priced too low?
+  - What happens to the bid bond when a bidder refuses to sign at its bot's price?
 related:
   - {id: bp-stakeholder-insurers, relation: part-of}
   - {id: bp-estimate-accuracy, relation: see-also}
@@ -56,6 +58,23 @@ In a Surety & Fidelity Association of America review of 86 claims (reported 2007
 ## Slip or bet: whose side is the surety on?
 
 In a dispute over whether a low bid was a clerical slip or a deliberate bet, the surety stands with its contractor: if the bidder proves a slip, the surety is released from the bid bond too (for example *Olympus Painting v. West Virginia DOT*, West Virginia Intermediate Court of Appeals, 2025, not final). A record that tells slips from bets protects the buyer. For the surety its use comes earlier: knowing quickly whether to back the bidder's claim or to prepare for a losing job.
+
+A bot's wrong price is neither a slip nor a bet. It is an error of judgment: nothing was miscopied, and nobody meant to bid low. The bot read the documents and the market and came out with a price that looked reasonable and was wrong. The book says American courts rarely excuse such an error and Canadian courts hold a bidder to it, and that it is the loss [margin insurance](bp-margin-insurance.md) is there to carry.
+
+California's Public Contract Code draws the line in a statute. A bidder that asks a court to be relieved of its bid must show, among other things, that the mistake was made in filling out the bid and was not an error in judgment.
+
+{{cite: sureties-judgment-california}}
+
+In Canada the bid binds even when the mistake was a slip in the bidder's own calculation ([the liability gap](bp-liability-gap.md)). So the bot's typical failure, a price that is plausible and wrong, falls where the mistake rules of neither country reach it. The bidder carries it, and the project found no insurer offering insurance for a bot's construction pricing errors.
+
+## After the bids open: two ways out, and both cost money
+
+The book's insurance chapter says the check has to come before the bid is sealed. Before that, a wrong price costs nothing to change. Once the bids are opened, a bidder whose bot priced the job far too low has two ways out.
+
+- **Build the job at a loss.** The bid stands, and the shortfall is the bidder's.
+- **Refuse to sign and forfeit the bid bond.** The bid bond is the guarantee that the low bidder will sign at its price. The bonding company usually pays the owner the gap to the next bid, up to the amount of the bond, and then collects that sum from the bidder under the indemnity agreement. The forfeit is the bidder's own loss, not the bonding company's.
+
+On a bid that is far enough off, losing the bond is the cheaper of the two. That is why the proposal sends a bot's price that sits more than 15 percent below the reference price back to a person before the bid goes in ([margin insurance](bp-margin-insurance.md)). The policy pays part of a loss afterwards. The check is the only step that can stop the loss, and it works only before the bid is sealed.
 
 ## The SBA program as a buyer of the check
 

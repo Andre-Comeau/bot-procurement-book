@@ -16,6 +16,7 @@ questions:
   - Can a bot's number stand alone in a public procurement decision?
   - Is an authentic AI record enough to show a decision was reasonable?
   - Can a bidder recover its loss when its own AI prices a bid too low?
+  - What should the harm from an AI's error be measured against?
 related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-reading-record, relation: see-also}
@@ -81,6 +82,14 @@ So the realistic routes are contract terms and insurance, not a claim against th
 The book also expects a hard case to challenge the bid that binds. In Carol Rose's terms that rule is a crystal, and Rose found that such rules soften after a forfeiture, a loss far out of proportion to the lapse. Her example of the way back is title insurance, which made buying land crisp again after courts had muddied the land records, and the book reads margin insurance the same way ([crystals and mud](bp-crystals-and-mud.md)).
 
 {{cite: rose-title-insurance}}
+
+## What the harm is measured against
+
+Herbosch's 2025 article also proposes a measure for the harm itself. Harm, he writes, should be assessed not only by comparison with a world that has no AI agent in it, but also with the outcomes reasonably achievable with AI systems and agents.
+
+{{cite: herbosch-achievable}}
+
+The book reads that as close to what it calls the reasonable bot, and adds that a published test with a known miss rate is how a court would learn what was reasonably achievable ([the standard bot](bp-reference-bot.md), [the tool test](bp-tool-test.md)). Two cautions go with it. Herbosch makes the point about strict liability towards third parties, so carrying it over to a bidder's own loss is the book's step and not his. And it is a scholar's proposal, which no court has adopted as far as the project found.
 
 ## What the book leaves to counsel
 

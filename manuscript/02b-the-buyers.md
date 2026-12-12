@@ -50,13 +50,15 @@ The buyers' part of the convergence is the one they will like least. The market'
 
 ## When the check flags a bid
 
-What rule the person signs when the check flags a bid is not written yet, and a pilot would have to write it. The book has four pieces of it.
+What rule the person signs when the check flags a bid is not written yet, and a pilot would have to write it. The book has five pieces of it.
 
 The check flags and a person decides. It never sets a price (chapter 7), and a person still signs the award.
 
 A flag needs an owner. Chapter 15 tells how Brazil's machine for screening tenders sat nearly unused until a critical flag began opening a task that someone had to close. The sign-off standard puts a name on every reading a buyer relies on (chapter 16).
 
 A low bid is first a question for the bidder. Under the European Union's directive on public procurement, a buyer must ask the bidder to explain a bid that appears abnormally low, and may reject it only where the explanation does not account for the low price. A North American highway agency writes down its reasons when a bid looks odd.
+
+A few high bids are a question for the buyer. When a tender draws only two or three bidders and every bid sits well above the highest price the Model gives the job, the Model is wrong about today's price, because the market is short of interested bidders. The gap is still a clue: the work is overpriced, and tendering again later may be worth the cost of the delay, where the tender's terms allow it.
 
 And the check doubts itself before it doubts the bid. In the tool test of chapter 16, a winning bid below the floor, the lowest price the project's Model gives a job, gets a close look, but it counts against the Model first. Unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong.
 
