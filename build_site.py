@@ -75,7 +75,7 @@ DESCRIPTIONS = {
     "app-d-bibliography.md": "Bibliography of Bot Procurement: the works the book draws on, on construction tendering, "
                              "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
     "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator: one $8 million construction bid, "
-                                    "the trigger, the dials, the price and whether the cover is worth buying.",
+                                    "the trigger, the dials, the price and whether the insurance is worth buying.",
     "companion-ai-insurance-primer.md": "How insurance works and how it could cover an AI product: a primer for "
                                         "builders of AI construction estimating tools and the bidders who use them.",
 }
