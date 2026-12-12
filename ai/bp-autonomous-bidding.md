@@ -9,7 +9,7 @@ summary: >
   person signs every bid a bot drafts, and the book treats that signature as a step on the way. What
   stands between the two is a public test of the bot, a public reference price, cover for the bot's
   errors, and tenders a bot can read without guessing.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - Can AI bid on construction tenders on its own, without a person reviewing and signing the bid?
@@ -32,8 +32,10 @@ related:
   - {id: bp-overview, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-case-against-autonomy, relation: has-part}
+  - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-why-not-smart-contracts, relation: see-also}
 sources: []
-book: [00a-the-proposal-in-brief.md, 00b-prologue.md, 02-the-tender-is-the-api.md, 00c-introduction.md, 10-the-meta-goal.md, 06e-the-underwriters-chapter.md]
+book: [00a-the-proposal-in-brief.md, 00b-prologue.md, 02-the-tender-is-the-api.md, 00c-introduction.md, 10-the-meta-goal.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md]
 terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot, Reference price]
 ---
 
@@ -91,6 +93,14 @@ Some small firms build on technology from the start and aim at capacity rather t
 ## What does not change
 
 The buyer still answers for its documents, and each bidder still answers for its own reading of them, whoever or whatever did the reading. Autonomous bidding does not move that line. It changes how the bidder satisfies itself that the reading is good enough to stand behind.
+
+## Aside: will a bid with no signer stay binding?
+
+The book's chapter 12 says the law already treats a program's bid as binding, which is good news for autonomous bidding and also its risk. It adds Carol Rose's warning from property law: hard-edged rules like the bid that binds tend to be softened after a loss far out of proportion to the lapse, and a small firm held to its bot's plausible error is that kind of case. The book's example from code is the DAO, where in 2016 the Ethereum network reversed an attacker's gains about a month after the hack ([why not smart contracts](bp-why-not-smart-contracts.md)).
+
+{{cite: rose-forfeiture}}
+
+The project reads the signer as the place where judgement enters before the bid. Remove the signer and the judgement moves after the bid, to judges, unless the design gives it another home. Bot Procurement gives it three: the published range of the tool test, margin insurance priced in advance, and, for the buyer's promise, an adjudicator who reads the record ([crystals and mud](bp-crystals-and-mud.md)).
 
 ## Aside: how far away is it
 

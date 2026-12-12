@@ -10,7 +10,7 @@ summary: >
   self-organizing teams of estimating bots, tendering each trade separately, legal personhood for bots,
   and bots so reliable that no standard is needed. A flood of AI-written bids, which people often
   ask about alongside them, is not among them: the book's first chapter treats it as a problem to answer.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [researchers, field builders, AI vendors, lawyers, buyers]
 questions:
   - Could AI agents negotiate a building design between themselves?
@@ -26,6 +26,7 @@ related:
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-tender-as-interface, relation: see-also}
   - {id: bp-deleting-a-failed-bot, relation: see-also}
+  - {id: bp-why-not-smart-contracts, relation: see-also}
 sources:
   - {title: "Jha and others, 's3: Simple Scaling of Swarms via Cooperative Multi-agent RL', arXiv:2611.08615, 5 November 2026"}
   - {title: "City Journal, 'Politics and the Wicks Law'", url: "https://www.city-journal.org/article/politics-and-the-wicks-law"}
@@ -65,6 +66,10 @@ New York has required separate trade contracts on many public buildings for more
 ## A flood of bids: not set aside, answered in chapter 1
 
 The book does not set the flood of cheap bids aside. It treats it in its first chapter, as the reason a published check is needed. A science-fiction magazine closed its submissions in February 2023 because machine-written stories were arriving faster than people could read them. For tenders, the tools to manage the same flood are old: a limit on how many bids one firm may send, a key that proves a bid came from a real firm, a fee or bond that makes a careless bid cost something, and a published check that every bid must pass. Highway buyers already use rough versions of all four. The last of these is roughly what Bot Procurement proposes ([the tender as the interface](bp-tender-as-interface.md)).
+
+## Bids run as self-executing code
+
+The book does not list this among its monsters. In this design a bot bids, code binds the bid and pays, and nobody can appeal. The project's answer, with the DAO's reversal in 2016 and the scholarship on smart contracts, is on its own page ([why not smart contracts](bp-why-not-smart-contracts.md)).
 
 ## Legal personhood for bots
 

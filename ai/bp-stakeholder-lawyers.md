@@ -9,7 +9,7 @@ summary: >
   before a tribunal: a person must decide and be seen to decide, the reasons must stand without the
   tool, and what the tool contributed must be disclosed. Bot Procurement, a proposal, is built around
   that.
-updated: 2026-12-05
+updated: 2026-12-12
 audience: [lawyers, buyers, public owners]
 questions:
   - What does a legal department need before approving AI in procurement?
@@ -24,6 +24,7 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-sign-off, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
 sources:
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
   - {title: "American Institute of Architects, AIA Document A701-2018, Instructions to Bidders, section 3.2.1"}
@@ -76,6 +77,10 @@ Under today's law, a bidder whose bot prices a job too low carries its own loss.
 - **A well-informed user carries more.** The better a user knows a tool's risks, the more of the loss it is expected to carry, and a published test with known error rates makes a bidder very well informed. That is the project's own reading, and it is the reason a bidder would buy cover, not an argument against the test.
 
 So the realistic routes are contract terms and insurance, not a claim against the vendor. The vendor knows its own bot's error record better than anyone, which makes it the natural seller of the cover even when the bidder carries the loss ([margin insurance](bp-margin-insurance.md)). The book does not ask for the cover to be made mandatory: most of the benefit goes to the bidder and the buyer, and they can price it between themselves.
+
+The book also expects a hard case to challenge the bid that binds. In Carol Rose's terms that rule is a crystal, and Rose found that such rules soften after a forfeiture, a loss far out of proportion to the lapse. Her example of the way back is title insurance, which made buying land crisp again after courts had muddied the land records, and the book reads margin insurance the same way ([crystals and mud](bp-crystals-and-mud.md)).
+
+{{cite: rose-title-insurance}}
 
 ## What the book leaves to counsel
 

@@ -9,7 +9,7 @@ summary: >
   first 5 percent of the contract price, and the policy pays 80 percent of the gap beyond that, never
   more than the job really lost. It is a proposal; no insurer offers it, the reference price is not
   built, and a draft term sheet exists for an underwriter to mark up.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [insurers, AI vendors, bidders, sureties]
 questions:
   - Can you insure an AI construction estimating tool?
@@ -36,8 +36,10 @@ related:
   - {id: bp-insurance-crop-model, relation: see-also}
   - {id: bp-insurance-who-insures-ai, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-why-not-smart-contracts, relation: see-also}
 sources: []
-book: [06e-the-underwriters-chapter.md, app-e-pilot-term-sheet.md, app-h-ai-insurance-primer.md]
+book: [06e-the-underwriters-chapter.md, app-e-pilot-term-sheet.md, app-h-ai-insurance-primer.md, 06c-the-blessing-of-the-legal-department.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
 ---
 
@@ -113,6 +115,14 @@ A trigger that pays for the AI's own error, and not for what the market did, is 
 {{cite: insurers-barker-shock}}
 
 What is new here is the benchmark. Those policies measure the AI against something that happened, such as a loan that defaulted. This one measures it against another estimate. If the reference price is itself wrong, the claim is wrong by the same amount. The primer calls that basis risk, and it is the main open question in the design.
+
+## Aside: title insurance, an old precedent for keeping a rule crisp
+
+The book's chapter 12 compares margin insurance with title insurance, using Carol Rose's essay "Crystals and Mud in Property Law". Once courts began asking what a buyer of land should have known, a title came to be judged by whether it was open to reasonable doubt, and a title insurance industry grew up to carry that doubt for buyers.
+
+{{cite: rose-title-insurance}}
+
+The book reads margin insurance the same way. The bid still binds, so the tender stays crisp for the buyer and the other bidders, and the insurer carries part of the loss that might otherwise move a court to soften the rule, at a price fixed in advance. The project's reading adds that the payment terms are matched to the fault, which Rose finds courts accept where they refuse a penalty: the bidder keeps the first 5 percent, the cover pays 80 percent of the rest, and never more than the job really lost ([crystals and mud](bp-crystals-and-mud.md)).
 
 ## Aside: why a market-tracking score is not enough
 

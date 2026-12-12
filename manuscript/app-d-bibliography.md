@@ -40,6 +40,8 @@ Brooks, Frederick P., Jr. *The Mythical Man-Month: Essays on Software Engineerin
 
 buildingSMART International. *Information Delivery Specification (IDS)*, version 1.0. Final standard, 4 June 2024. https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/. (Chapter 17.)
 
+Buterin, Vitalik. "Hard Fork Completed." Ethereum Foundation Blog, 20 July 2016. https://blog.ethereum.org/2016/07/20/hard-fork-completed. (The DAO's money moved to a recovery contract, with "roughly 85% of miners mining on the fork"; chapter 12.)
+
 California Department of Transportation (Caltrans). Bid summaries for state highway construction contracts, bid openings 1999 to 2009, as collected by the project. (Chapter 3.)
 
 Calm Tech Institute. "Calm Technology Workshop Report: AXIS Gallery Tokyo." 2026. https://www.calmtech.institute/post/calm-technology-workshop-report-axis-gallery-tokyo. (Amber Case's banana peel, from her talk at the AXIS Gallery, Tokyo, on 4 March 2026; chapter 14.)
@@ -184,6 +186,8 @@ Mayers, David, and Clifford W. Smith, Jr. "On the Corporate Demand for Insurance
 
 MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. https://atlas.mitre.org/. (Poisoned data; chapters 3 and 17.)
 
+Morris, David Z. "Blockchain-based Venture Capital Fund Hacked for $60 Million." *Fortune*, 18 June 2016. https://fortune.com/2016/06/18/blockchain-vc-fund-hacked/. (About a third of the DAO's money taken; chapter 12.)
+
 Mossin, Jan. "Aspects of Rational Insurance Purchasing." *Journal of Political Economy* 76, no. 4 (1968): 553–568. (Chapter 3.)
 
 Munich Re. "Insure AI" and its FAQ. https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html. (Insuring the performance of AI models; chapter 13.)
@@ -203,6 +207,8 @@ NPR. "A sci-fi magazine has cut off submissions after a flood of AI-generated st
 Old Republic Surety. "Can You Explain Your Bid Spread?" Blog post, undated. https://orsurety.com/blog/can-you-explain-your-bid-spread. (Chapters 3 and 13.)
 
 Oliver, Matthew. "Contracting by Artificial Intelligence: Open Offers, Unilateral Mistakes, and Why Algorithms Are Not Agents." *ANU Journal of Law and Technology* 2, no. 1 (2021): 45. https://anujolt.org/article/24466. (The operator of a contracting program is bound by its deals; chapter 12.)
+
+Ontario. *Construction Act*, R.S.O. 1990, c. C.30, Part II.1, sections 13.5, 13.13 and 13.15. https://www.ontario.ca/laws/statute/90c30. (Adjudication since 2019: a decision within 30 days of receiving the documents, binding until a court or an arbitrator decides, and other disputes by agreement; chapter 7.)
 
 Ontario. *Crown Liability and Proceedings Act, 2019*, S.O. 2019, c. 7, Sched. 17, section 18. https://www.ontario.ca/laws/statute/19c07c. (Sixty days' notice before a claim for damages against the Crown, and a claim without it a nullity; chapter 12.)
 
@@ -231,6 +237,8 @@ Rao, Venkatesh, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Au
 Red Green (Steve Smith). *How to Do Everything: From the Man Who Should Know.* Toronto: Anchor Canada, 2011. Paperback. (Self-performance; chapter 4.)
 
 Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March 2026. https://protocolized.io/p/a-government-guide-to-open-protocols. (Chapter 17.)
+
+Rose, Carol M. "Crystals and Mud in Property Law." *Stanford Law Review* 40 (1988): 577. https://openyls.law.yale.edu/handle/20.500.13051/1088. (Hard-edged rules softened after a forfeiture; title insurance "once again makes crystals out of the recording system's mud", p. 588; chapters 12 and 17.)
 
 Royal Institution of Chartered Surveyors. *Cost Prediction.* RICS professional standard, 1st ed. London: RICS, 2020; effective 1 July 2021. https://www.rics.org/. (Chapter 17.)
 

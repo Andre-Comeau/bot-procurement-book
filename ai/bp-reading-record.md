@@ -8,7 +8,7 @@ summary: >
   (by fingerprint), the bot and its version, its settings, what it found, when, and who chose to rely
   on it. After a loss, only the record can settle whether the bot's price was wrong or the work went
   badly. It is a proposal.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [lawyers, insurers, buyers, bidders, auditors, standard writers]
 questions:
   - What should be recorded when an AI prices or checks a construction bid?
@@ -30,6 +30,7 @@ related:
   - {id: bp-ai-frameworks, relation: see-also}
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
+  - {id: bp-why-not-smart-contracts, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
