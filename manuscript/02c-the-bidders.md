@@ -45,7 +45,7 @@ None of this can be bought today. No insurer sells the policy, and the reference
 
 What all this asks of a bidder is to declare its own costs in the estimate file on bid day and to keep its books, as it already does for its bonding company. What stays with the person who signs is the work no bot takes over: deciding what to bid on, changing a price when they disagree, and appealing what was decided (chapter 19).
 
-The first version is for one kind of work, probably civil work, where the owner issues the quantities, each line is bid at a unit price and the bid prices are public. The price method reads only bids opened in public, the general contractors' bids that owners publish. Trade prices are private, and the project has no data on them (chapter 9). A first step for a bidder is to run the estimator beside its own estimate on live tenders and compare. Appendix G has the bidders' page, and says how to send an answer.
+The first version is for one kind of work, probably civil work, where the owner issues the quantities, each line is bid at a unit price and the bid prices are public. The price method reads only bids opened in public, the general contractors' bids that owners publish. Trade prices are private, and the project has no data on them (chapter 9). A first step for a bidder, once a public version of the estimator is out, is to run it beside its own estimate on live tenders and compare. Appendix G has the bidders' page, and says how to send an answer.
 
 ## What they need
 

@@ -49,7 +49,7 @@ The forecast can fail, and the book says how. If by 2035 no public owner anywher
 
 | The piece | Where it stands |
 |---|---|
-| The estimator | Built, and checked by the project itself on 224 Texas contracts of $5 million or more. Its typical miss is about 18% against winning bids, and the target is 4.5% against a bidder's own cost ([chapter 16](07-building-an-estimator-in-public.md)) |
+| The estimator | Built, and checked by the project itself on 224 Texas contracts of $5 million or more. Its typical miss is about 18% against winning bids, and the target is 4.5% against a bidder's own cost ([chapter 16](07-building-an-estimator-in-public.md)). It is not public yet, and a public version is expected in spring 2027 |
 | The evaluator | Designed, as a second use of the estimator's engine. Not built yet ([chapter 16](07-building-an-estimator-in-public.md)) |
 | The insurance business analysis that prices the policy | Built ([Appendix H](app-h-ai-insurance-primer.md)) |
 | The three standards | Drafted. The book describes them, and the project's working draft is not public yet ([chapter 17](09-the-protocol-that-follows.md)) |

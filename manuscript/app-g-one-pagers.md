@@ -10,7 +10,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What it asks of you.** Declare your own costs in the estimate file on bid day (owned equipment, crew rates, a nearby yard). Keep your books, as you already do for your bonding company.
 
-**First step.** Run the estimator beside your own estimate on live tenders and compare.
+**First step.** Once a public version of the estimator is out, run it beside your own estimate on live tenders and compare.
 
 **Read.** Chapters 8, 3 and 16.
 
