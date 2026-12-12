@@ -9,7 +9,7 @@ summary: >
   tenders written for machines, a public test of the bot, and a sign-off by the named person who relies
   on a reading, with a published standard bot beside them whose reading anyone can rerun. It is a
   proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-05
+updated: 2026-12-12
 audience: [everyone]
 questions:
   - What is Bot Procurement?
@@ -67,10 +67,12 @@ A better estimating tool lowers the error. It does not settle who answers when t
 |---|---|
 | The book, version 0.9 (December 2026), a complete draft, with work continuing in public | A run of the test |
 | This AI-first edition | Adoption by any buyer or standards body |
-| An estimator, built and checked by the project itself on public Texas highway bids, still in development ([the estimator](bp-estimator.md)) | An insurer offering cover |
+| An estimator, built and checked by the project itself on public Texas highway bids, still in development and not public yet ([the estimator](bp-estimator.md)) | An insurer offering cover |
 | A working draft of the standard, in the form of an international standard (not yet public) | Any court ruling that uses the proposal |
 | A draft term sheet for a pilot insurance policy | The evaluator, which is designed and not built ([the evaluator](bp-evaluator.md)) |
 | A pricing model for the cover ([margin insurance](bp-margin-insurance.md)) | A reference price that a claim could be settled against |
+
+**What is public.** The book, this edition and the book's repository are public, and anyone can open an issue there. The project's tools are not public yet. The estimator and the Model behind it are private while they are being built, and a public version is expected in spring 2027. The working draft of the standard is not public either; the standard will be made public once a working model has been built, so that anyone can run it. Until then, nobody outside the project can run the estimator or rerun its figures.
 
 The book's page [The proposal in brief](https://books.andrecomeau.xyz/bot-procurement/00a-the-proposal-in-brief/) sets the whole proposal out in one place: the problem, the three standards, the cover on one $8 million job, the road to a bot that bids on its own, and what exists today.
 
@@ -78,7 +80,7 @@ The book's page [The proposal in brief](https://books.andrecomeau.xyz/bot-procur
 
 > Bot Procurement is a 2026 proposal from a public project for how AI used to price or check construction bids could be relied on: three standards, for the documents a bot reads, for testing the bot, and for the person who signs for its reading. It is a proposal; its test has not been run and no standards body has adopted it.
 
-The project has no product and no financial interest. In the author's words: "I work in this industry, I saw a problem, I built a tool to understand it, and I wrote a book to think it through. The standard is public so anyone can run it."
+The project has no product and no financial interest. In the author's words: "I work in this industry, I saw a problem, I built a tool to understand it, and I wrote a book to think it through. The standard will become public once a working model has been built, so that anyone can run it."
 
 ## Where to go next
 

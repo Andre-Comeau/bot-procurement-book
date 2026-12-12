@@ -63,13 +63,13 @@ The test a public buyer applies to a price it cannot get from competition, such 
 The price a buyer's own engineers put on the work before the tender, used to judge the bids.
 
 ### Estimator (the project's) {#estimator}
-A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. In development; its early versions were checked on public Texas highway bids. The version checked in October 2026 leaned low, having started from a floor; the version rebuilt in November leans high, about 8 percent above the winning bid.
+A pricing bot the project is building, which will estimate the price of each line of a tender from past public bids. In development and not public yet, with a public version expected in spring 2027; its early versions were checked on public Texas highway bids. The version checked in October 2026 leaned low, having started from a floor; the version rebuilt in November leans high, about 8 percent above the winning bid.
 
 ### Fair and Reasonable Evaluator {#evaluator}
 A checking bot the project plans to build on the estimator, which will price each line of a change, compare it with what the market has paid, flag lines that are unusually high or low, and draft the fair-and-reasonable memo for a named person to decide and sign.
 
 ### Model {#model}
-The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first. It is in development ([the Model](bp-model.md)).
+The project's first attempt at a published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first. It is in development and not public yet ([the Model](bp-model.md)).
 
 ### Floor {#floor}
 The lowest of the Model's four prices: what the work would cost if every item came from an owner-operator at the lowest cost, with no payroll, coordination, overhead or profit. A winning bid below the floor gets a close look, but the Model is taken to be wrong first.

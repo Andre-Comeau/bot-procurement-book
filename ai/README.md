@@ -4,7 +4,7 @@ This folder is the edition of *Bot Procurement* written for AI assistants, searc
 
 **Not advice.** This is not legal, insurance or financial advice. The legal and insurance points in this work have not been reviewed by a lawyer or an underwriter. Ask your own adviser before relying on them.
 
-**Status.** Bot Procurement is a proposal for how bots that price or check construction tenders could be relied on by buyers, bidders, insurers and courts. Its test has not been run. The project's estimator and its pricing model are in development, and every figure from them is the project's own, not checked by anyone outside. Modules marked `outline` are sketches; modules marked `draft` are written but unreviewed.
+**Status.** Bot Procurement is a proposal for how bots that price or check construction tenders could be relied on by buyers, bidders, insurers and courts. Its test has not been run. The project's estimator and its pricing model are in development, and every figure from them is the project's own, not checked by anyone outside. The estimator and the Model behind it are not public yet: a public version is expected in spring 2027, and the standard will be made public once a working model has been built. Modules marked `outline` are sketches; modules marked `draft` are written but unreviewed.
 
 ## How to find what you need
 

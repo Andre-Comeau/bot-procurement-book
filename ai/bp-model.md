@@ -8,10 +8,11 @@ summary: >
   from past public bids and give each tender line an expected price and a usual error, and each job four
   prices, from an owner-operator floor to a large firm's price. It is the project's first attempt at a
   reference price and is in development: today it can price the whole job on only about one large
-  contract in eight. Its pricing step is an ordinary statistical model, and the reading steps run
+  contract in eight. It is not public yet, and a public version is expected in spring 2027. Its
+  pricing step is an ordinary statistical model, and the reading steps run
   offline on open-weight software whose weights do not change, so that any reading can be run again
   later. Technical details and a how-to guide will follow as an appendix.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [researchers, AI vendors, estimators, insurers]
 questions:
   - What model does the Bot Procurement estimator use?
@@ -33,7 +34,7 @@ terms: [Model, Reference price, Standard bot, Estimator (the project's), Fair an
 
 # The Model: the pricing model behind the estimator (in development)
 
-> Outline. The Model is in development; nothing here describes a finished tool.
+> Outline. The Model is in development and not public yet; nothing here describes a finished tool.
 
 ## In short
 
@@ -42,7 +43,7 @@ terms: [Model, Reference price, Standard bot, Estimator (the project's), Fair an
 - **What it is for:** a public baseline that any vendor's estimating tool can be measured against. It is not meant to be a firm's own pricing bot.
 - **Who will use it:** the [estimator](bp-estimator.md) (a price for a line) and the [Fair and Reasonable Evaluator](bp-evaluator.md) (a check of a price against the same reference, with the usual miss as its tolerance).
 - **Beside the standard bot:** the [standard bot](bp-reference-bot.md) reads a tender, and the Model prices it.
-- **Where it stands:** the Model is the project's first attempt at a reference price, and it is not finished: today it can price the whole job on only about one large contract in eight. The four prices are a design under test, not yet a reference price that a claim could be settled against ([margin insurance](bp-margin-insurance.md)).
+- **Where it stands:** the Model is the project's first attempt at a reference price, and it is not finished: today it can price the whole job on only about one large contract in eight. The four prices are a design under test, not yet a reference price that a claim could be settled against ([margin insurance](bp-margin-insurance.md)). The Model is private while it is being built, and a public version is expected in spring 2027.
 - **Why offline and pinned:** a reading may need to be run again years later in a dispute, and hosted models change without notice. The pricing step is an ordinary statistical model: with the same code, the same data and the same settings it gives the same answer every time. A step that reads a tender with a language model can give a slightly different answer on each run even with every setting fixed, so it runs offline with pinned weights, and the test is whether many runs fall within a published range ([the reading record](bp-reading-record.md)).
 - **Data kept apart:** newer bid results are left out of the Model's training so that a later check on them can show how it does on work it has not learned from.
 

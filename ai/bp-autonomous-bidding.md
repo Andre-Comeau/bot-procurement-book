@@ -60,7 +60,7 @@ Its answer is to make the signature cheaper to give and safer to rely on, until 
 
 ## The rungs
 
-The book sets out four rungs between today's signer and a bot that bids on its own, each trusting the bot a little further. The version numbers count stages of the project, not editions of the book, and the project is working toward the first rung now.
+The book sets out four rungs between today's signer and a bot that bids on its own, each trusting the bot a little further. The version numbers count stages of the project, not editions of the book, and the project is working toward the first rung now. Its estimator and the Model behind it are not public yet, and a public version is expected in spring 2027.
 
 | Rung | Who signs | Who carries a miss | Reached when |
 |---|---|---|---|
