@@ -465,7 +465,8 @@ def write(folder, mods, lib=None):
             "- Subject: AI construction procurement in a narrow sense: AI bid generation and estimating for bidders, "
             "AI bid and tender evaluation for buyers, change order pricing, and margin insurance for construction bids.",
             "- Author: Andre Comeau. Written in public from November 2026, during the Protocol Institute's book-writing month.",
-            "- Status: a proposal in draft. Its test has not been run; the project's estimator and pricing model are in development.",
+            "- Status: a proposal in draft. Its test has not been run; the project's estimator and pricing model are in development. "
+            "The estimator and the Model behind it are not public yet; a public version is expected in spring 2027.",
             "- Editions: the human-first book (https://books.andrecomeau.xyz/bot-procurement/) and this AI-first edition "
             f"({BASE_URL}), with the same argument.",
             f"- Licence: CC BY 4.0. Cite the module title, its id and its `updated` date. Source: {REPO_URL}",

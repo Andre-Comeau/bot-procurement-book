@@ -53,7 +53,7 @@ Other essays in the Reader are used on other pages, listed at the end. The quote
 
 ## An engineered agreement and an engineered argument
 
-Chapter 1 of the book redescribes construction procurement as software: the design, the tender as the interface (API), and construction as the compilation. It also says where the metaphor fails. An API returns the same answer to the same call. A tender returns a different price from every bidder, and that difference is the information the buyer paid for. The metaphor holds at the door and fails at the answer.
+Chapter 1 of the book redescribes construction procurement as software: the design, the tender as the interface (API), and construction as the compilation. It also says where the metaphor fails. Two programs that send an API the same call get the same answer. Two bidders that price the same tender send different prices, and that difference is the information the buyer paid for. The metaphor holds at the door and fails at the price.
 
 In the introduction to The Protocol Reader, Venkatesh Rao defines a protocol as an engineered argument and sets it beside Tim Beiko's definition of an API as an engineered agreement. An API usually comes from one dominant party that aims to solve a problem once and for all; a protocol evolves through arguments that no one party can dominate.
 
@@ -61,7 +61,7 @@ In the introduction to The Protocol Reader, Venkatesh Rao defines a protocol as 
 
 {{cite: reader-engineered-agreement}}
 
-The book draws the line through the tender. The tender is the buyer's agreement, and the bids are the argument. That is why the standard the project asks for is a check on the call, not a bot that answers it ([the tender as interface](bp-tender-as-interface.md)). On the project's reading, a single bot answering for every bidder would turn the argument back into one party's agreement, which is the capture that chapter 1 warns about: one vendor's bot reading for the buyer and writing for the bidders.
+The book draws the line through the tender. The tender is the buyer's agreement, and the bids are the argument. That is why the standard the project asks for is a check on each bid, and not a bot that writes one ([the tender as interface](bp-tender-as-interface.md)). On the project's reading, a single bot writing every bidder's bid would turn the argument back into one party's agreement, which is the capture that chapter 1 warns about: one vendor's bot reading for the buyer and writing for the bidders.
 
 ## Hard and soft protocols
 

@@ -52,7 +52,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **15. What AI gets right.** The PDF tender as a protocol that will not die, and what AI makes possible once it is read properly.
 
-**16. The estimator and the evaluator: a second opinion on every price.** The project's estimator and the fair and reasonable evaluator: one engine pointed in two directions, built and tested in public.
+**16. The estimator and the evaluator: a second opinion on every price.** The project's estimator and the fair and reasonable evaluator: one engine pointed in two directions, with the estimator built and checked by the project itself on public bids.
 
 **17. Three standards, and how they could stick.** How standards are made by small groups of people, the three standards the book proposes (the documents, the tool test and the sign-off), the AI frameworks the project follows, one failure followed from a tender to court, and how the standards could stick.
 

@@ -130,7 +130,7 @@ In a reverse auction the winning bid is often the one that most underestimated t
 
 ## Aside: why a bid below the range is not covered
 
-The standard is public, so a bidder can run it on its own bid before the tender closes and see a claim coming. Each firm does so privately, and nobody else sees the result before the bids are in. Without the rule, a bidder could bid below that range on purpose to win the job and leave the insurer to pay for the gap. A bidder who prices below the range is free to do so, but that bid is not covered. The range in force on bid day governs, even if the standard changes later.
+The standard would be public, so a bidder could run it on its own bid before the tender closes and see a claim coming. Each firm would do so privately, and nobody else would see the result before the bids are in. Without the rule, a bidder could bid below that range on purpose to win the job and leave the insurer to pay for the gap. A bidder who prices below the range is free to do so, but that bid is not covered. The range in force on bid day governs, even if the standard changes later.
 
 ## Aside: the two other designs
 

@@ -46,8 +46,8 @@ def arrow(x1, x2, y, col, width=8):
 o = [f'<rect width="{W}" height="{H}" fill="{C["canvas"]}"/>']
 o.append(t(80, 86, "CHAPTER 1 · THE TENDER IS THE API", "eyebrow"))
 o.append(t(80, 148, "One door between two rooms", "title"))
-o.append(t(80, 190, "The design and the construction negotiate through the tender. The bill of quantities is the call every bidder makes,", "dek"))
-o.append(t(80, 218, "and the bid is the answer that comes back. Nobody has to read the other side's source code.", "dek"))
+o.append(t(80, 190, "The design and the construction negotiate through the tender.", "dek"))
+o.append(t(80, 218, "Nobody has to read the other side's source code.", "dek"))
 
 Y0, Y1 = 300, 900
 # rooms
@@ -98,15 +98,15 @@ while yy > DY0 + 10:
     yy -= hgt; k += 1
 o.append(plaque(800, 400, "the door", 150))
 o.append(plaque(800, 955, "a stack of PDFs", 230, "note"))
-# the call and the answer, through the door
+# the tender and the bid, through the door
 def pill(x, y, text, col):
     w = len(text) * 11.5 + 30
     return (f'<rect x="{x-w/2}" y="{y-24}" width="{w}" height="34" rx="17" fill="#ffffff" stroke="{col}" stroke-width="2.5"/>'
             + t(x, y, text, "note", col, "middle"))
 o.append(arrow(600, 1000, 540, C["action"]))
-o.append(pill(800, 505, "the call: the bill of quantities", D["action"]))
+o.append(pill(800, 505, "the tender: what to build", D["action"]))
 o.append(arrow(1000, 600, 700, C["sec"]))
-o.append(pill(800, 665, "the answer: the bid", D["sec"]))
+o.append(pill(800, 665, "the bid: a price to build it", D["sec"]))
 o.append(t(80, H-40, "Schematic. The one medium both sides can read is the one the compiler cannot open.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}

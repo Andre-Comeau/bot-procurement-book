@@ -12,7 +12,7 @@
 
 **Basis risk.** The gap between what a policy that pays on published numbers pays and what the customer actually lost (chapter 3, Appendix H).
 
-**Bid bond.** A guarantee, usually from a bonding company, that a bidder who wins will sign the contract at the price it bid. It is one of the four answers highway construction already has to a flood of bids (chapter 1).
+**Bid bond.** A guarantee, usually from a bonding company, that a bidder who wins will sign the contract at the price it bid. Chapter 1 treats it as construction's fee on each bid.
 
 **Bid cushion.** The money a bidder adds to cover what it could not check in the time it had: errors in the drawings, unclear quantities, risk it cannot price. The book calls it slack (chapter 1).
 
@@ -92,7 +92,7 @@
 
 **Margin Protection.** A US crop insurance plan that pays a farmer when the expected margin per acre in the county, worked out from published yields and futures prices, falls below a trigger. The farm's own results do not set the payment. Margin insurance for construction bids borrows its shape (Appendix H).
 
-**Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first (chapters 17 and 19).
+**Model.** The project's first attempt at a published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first (chapters 17 and 19).
 
 **Moral hazard.** Being insured can make a customer less careful; a deductible, and a share of the rest kept by the customer, are the usual repair (Appendix H).
 

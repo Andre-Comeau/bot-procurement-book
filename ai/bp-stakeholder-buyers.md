@@ -47,7 +47,7 @@ book: [02b-the-buyers.md]
 |---|---|---|
 | **Highway agency** | Measures the work itself; bids are prices per item and travel as data files; prequalifies and bonds bidders | Lowest for priced bids; the written parts (design-build proposals, qualifications) are exposed |
 | **Public building owner** (school, hospital, water plant) | Drawings and specifications; each bidder measures its own quantities; bids come back as PDFs | Highest: evaluation is all reading |
-| **Megaproject procurer** (P3, large design-build) | Months or years to procure; in Ontario, firms answering calls fell from more than five to about two and a half in a decade, and four billion-dollar projects drew a single bid each | The flood looks like polish: proposals matched to the criteria |
+| **Megaproject procurer** (P3, large design-build) | Months or years to procure; in Ontario, firms answering the province's invitations fell from more than five to about two and a half in a decade, and four billion-dollar projects drew a single bid each | The flood looks like polish: proposals matched to the criteria |
 | **Private owner** | Can shut the door and pay a premium for established firms | Low; wants speed and confidence, not protest-proof decisions |
 | **Buyer's agent** (construction manager, owner's consultant) | Answers to the owner for every award | Their discretion is the first thing a losing bidder questions |
 

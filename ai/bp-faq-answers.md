@@ -15,6 +15,7 @@ questions:
   - What is slack in construction bidding?
   - Who would pay for the estimator and the evaluator?
   - How was the project's estimator checked?
+  - Can anyone run the Bot Procurement estimator or standard today?
   - Does the evaluator only cut prices?
   - What is margin insurance for bidders?
   - What is the standard bot?
@@ -69,7 +70,7 @@ Who is liable when a bot gets a construction price wrong? Today the answer is us
 Because AI makes preparing a bid nearly free. A science-fiction magazine closed its submissions in February 2023 when machine-written entries swamped it, and public buyers already draw fewer bidders on large projects than they did a decade ago. A process built for a handful of bids cannot read a flood. See [the tender as interface](bp-tender-as-interface.md).
 
 **What are the four answers to a flood of AI-written bids?**
-Software has four: a cap on how many anyone may send, a key that decides who may send, a fee for each request, and a published check that tests every request against rules everyone can read. Construction already has a twin for each (the shortlist, prequalification, the bid bond and bid reviews with written reasons). Bot Procurement builds on the published check, because the other three shut out honest bidders too. See [the glossary](bp-glossary.md#four-answers).
+Software has four: a cap on how many anyone may send, a key that decides who may send, a fee for each request, and a published check that tests every request against rules everyone can read. Construction has a twin for the first three (the shortlist, prequalification and the bid bond) and, on highway work, a rough form of the fourth for prices. Bot Procurement builds on the published check, because the other three shut out honest bidders too. See [the glossary](bp-glossary.md#four-answers).
 
 **What is slack in construction bidding?**
 The time, money and cushion a system keeps so that nobody has to know everything. In construction the long wait is in the design, which tries to settle every question before anyone bids; the tender itself is short, often about three weeks on private work. The buyer's long requirements and risk-shifting contract terms come back as a higher price in two parts, cost for the extra work and margin for the shifted risk, and they thin the field to a short list a committee can read. The book argues for more capacity to read the documents instead of more slack. See [the glossary](bp-glossary.md#slack).
@@ -77,13 +78,16 @@ The time, money and cushion a system keeps so that nobody has to know everything
 ## The tools
 
 **What will the estimator do?**
-It will put a price on each line of a tender from what bidders have charged for the same items before, as a second opinion before the tender closes. It is in development. See [the estimator](bp-estimator.md).
+It will put a price on each line of a tender from what bidders have charged for the same items before, as a second opinion before the tender closes. It is in development and not public yet. See [the estimator](bp-estimator.md).
 
 **How accurate is it so far?**
 The version checked in October 2026, on public Texas highway data, missed the average of the three lowest bids by a median of 21 percent line by line, against 29 percent for the state's own engineer's estimate, and typically missed a whole contract by about 10 percent, level with the engineer's estimate. On the same lines the three lowest bidders disagreed with each other by a median of 50 percent. The version rebuilt in November, scored against the winning bid, typically misses by about 18 percent and leans about 8 percent high. The two were scored in different ways, so their numbers cannot be set side by side, and the estimator should not be bid from yet. See [the estimator](bp-estimator.md), and for how far human estimates miss, [estimate accuracy](bp-estimate-accuracy.md).
 
 **How was the project's estimator checked?**
 The versions checked in October learned from Texas contracts let before May 2026 and were scored on contracts let after, which they had not learned from. Three versions were scored on the same contracts, each built knowing how the last did, so the figures probably flatter them a little. The version rebuilt in November was checked in a walk-forward test, which prices each contract using only records from before its own date. A check on newer contracts, left alone so far, waits until there is a product and someone who wants the answer. See [the estimator](bp-estimator.md).
+
+**Can anyone run the estimator, the Model or the standard today?**
+Not yet. The estimator and the Model behind it are private while they are being built, and a public version is expected in spring 2027. The working draft of the standard is not public either; the standard will be made public once a working model has been built, so that anyone can run it. Until then nobody outside the project can rerun its figures. See [the estimator](bp-estimator.md) and [the Model](bp-model.md).
 
 **What will the evaluator do?**
 It will check the price of a change after the contract is let: price each line from past tenders, cite every tender it used, flag items it has seen too rarely, and draft the fair-and-reasonable memo for a named person, the keyholder, to decide and sign. See [the evaluator](bp-evaluator.md).
@@ -147,7 +151,7 @@ Mostly more rigid. In Carol Rose's terms from property law, the documents, the r
 Because a rule with no room for error tends to be softened after a large enough loss, even by people who built it as code. In 2016 the Ethereum network reversed an attacker's gains from the DAO, a fund run by code, about a month after the hack. Bot Procurement keeps code for the record and the trigger and leaves the payment ceiling, the sign-off and disputes to people. See [why not smart contracts](bp-why-not-smart-contracts.md).
 
 **Is there a standard yet?**
-No. There is a draft, and the project's plan is to bring something working to existing standards bodies rather than write a new one alone. See [existing standards](bp-existing-standards.md).
+No. There is a draft, which is not public yet, and the project's plan is to bring something working to existing standards bodies rather than write a new one alone. See [existing standards](bp-existing-standards.md).
 
 **Which existing standards does it build on?**
 The Open Contracting Data Standard for the record of a public contract, its infrastructure version written with CoST in 2019, ISO 10845 for procurement procedure, and the open formats for building models (IFC and IDS). See [existing standards](bp-existing-standards.md).
