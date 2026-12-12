@@ -92,7 +92,7 @@
 
 **Margin Protection.** A US crop insurance plan that pays a farmer when the expected margin per acre in the county, worked out from published yields and futures prices, falls below a trigger. The farm's own results do not set the payment. Margin insurance for construction bids borrows its shape (Appendix H).
 
-**Model.** The project's published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first (chapters 17 and 19).
+**Model.** The project's first attempt at a published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first (chapters 17 and 19).
 
 **Moral hazard.** Being insured can make a customer less careful; a deductible, and a share of the rest kept by the customer, are the usual repair (Appendix H).
 
