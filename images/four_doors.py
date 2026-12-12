@@ -122,7 +122,7 @@ for i, c in enumerate(COLS):
 # the bottom line
 o.append(f'<line x1="80" y1="1082" x2="{W-80}" y2="1082" stroke="{C["hair"]}" stroke-width="2"/>')
 o.append(t(80, 1120, "Each of the first three helps one party at another's expense. The buyer gets less to read, and the newcomer gets the door.", "note", C["ink"]))
-o.append(t(80, H-40, "Highway construction already has all four in rough form. The written parts of a bid have none, and that is where the thicket is growing.", "foot", C["ink2"]))
+o.append(t(80, H-40, "Highway construction already has rough forms of a key, a fee and a check for its prices. The written parts of a bid have no such check.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}
 .title{{font:700 54px Georgia,"Times New Roman",serif;fill:{C["ink"]}}}

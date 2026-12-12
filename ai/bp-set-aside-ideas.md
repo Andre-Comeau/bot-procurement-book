@@ -65,7 +65,7 @@ New York has required separate trade contracts on many public buildings for more
 
 ## A flood of bids: not set aside, answered in chapter 1
 
-The book does not set the flood of cheap bids aside. It treats it in its first chapter, as the reason a published check is needed. A science-fiction magazine closed its submissions in February 2023 because machine-written stories were arriving faster than people could read them. For tenders, the tools to manage the same flood are old: a limit on how many bids one firm may send, a key that proves a bid came from a real firm, a fee or bond that makes a careless bid cost something, and a published check that every bid must pass. Highway buyers already use rough versions of all four. The last of these is roughly what Bot Procurement proposes ([the tender as the interface](bp-tender-as-interface.md)).
+The book does not set the flood of cheap bids aside. It treats it in its first chapter, as the reason a published check is needed. A science-fiction magazine closed its submissions in February 2023 because machine-written stories were arriving faster than people could read them. For tenders, the tools to manage the same flood are old: a cap on how many firms may bid, a key that lets in only firms approved beforehand, a fee or bond that makes a careless bid cost something, and a published check that every bid must pass. Highway buyers already use rough versions of the key, the fee and the check for prices. The last of these is roughly what Bot Procurement proposes ([the tender as the interface](bp-tender-as-interface.md)).
 
 ## Bids run as self-executing code
 

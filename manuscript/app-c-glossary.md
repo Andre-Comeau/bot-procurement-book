@@ -12,7 +12,7 @@
 
 **Basis risk.** The gap between what a policy that pays on published numbers pays and what the customer actually lost (chapter 3, Appendix H).
 
-**Bid bond.** A guarantee, usually from a bonding company, that a bidder who wins will sign the contract at the price it bid. It is one of the four answers highway construction already has to a flood of bids (chapter 1).
+**Bid bond.** A guarantee, usually from a bonding company, that a bidder who wins will sign the contract at the price it bid. Chapter 1 treats it as construction's fee on each bid.
 
 **Bid cushion.** The money a bidder adds to cover what it could not check in the time it had: errors in the drawings, unclear quantities, risk it cannot price. The book calls it slack (chapter 1).
 
