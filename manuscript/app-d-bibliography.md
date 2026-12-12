@@ -32,8 +32,6 @@ Black, Jared. "Investigating the Cause of Requests for Information (RFIs) in Civ
 
 Bolotnyy, Valentin, and Shoshana Vasserman. "Scaling Auctions as Insurance: A Case Study in Infrastructure Procurement." *Econometrica* 91, no. 4 (2023): 1205–1259. https://doi.org/10.3982/ECTA17673. (Unit prices against lump sums on Massachusetts bridge work; chapter 5.)
 
-Bolton, Alexandra, Mark Enzer, Jennifer Schooling, et al. *The Gemini Principles*. Cambridge: Centre for Digital Built Britain and Digital Framework Task Group, 2018. https://doi.org/10.17863/CAM.32260. Licence CC BY 3.0. (Quality "transparent, defined and measured"; liability named and left open; chapter 17.)
-
 Bowman, Tom. "Changing Course to Get It Right: The Advisory Committee Reviews Its AI Evidence Rule." Center for Democracy & Technology, 6 August 2026. https://cdt.org/insights/changing-course-to-get-it-right-the-advisory-committee-reviews-its-ai-evidence-rule/. (The proposed federal rule of evidence 707, sent back for revision in May 2026; chapters 12 and 17.)
 
 Brooks, Frederick P., Jr. *The Mythical Man-Month: Essays on Software Engineering.* Reading, MA: Addison-Wesley, 1975. Chapter 3, "The Surgical Team". (Chapter 8.)
@@ -152,8 +150,6 @@ Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standar
 
 International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City: IAAO, 2013. https://www.iaao.org/. (Chapter 17.)
 
-International Organization for Standardization. ISO 19650-2:2018, *Organization and digitization of information about buildings and civil engineering works, including building information modelling (BIM): Information management using building information modelling: Part 2: Delivery phase of the assets*. Geneva: ISO, 2018. (Information requirements in the tender; chapter 17.)
-
 International Organization for Standardization. ISO 216, *Writing paper and certain classes of printed matter: Trimmed sizes: A and B series*. Geneva, 1975. (Chapter 1.)
 
 International Organization for Standardization. ISO 10845-1:2020, *Construction procurement: Part 1: Processes, methods and procedures*. 2nd ed. Geneva, 2020. First edition 2010. (Chapters 11 and 17.)
@@ -240,11 +236,7 @@ Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March
 
 Rose, Carol M. "Crystals and Mud in Property Law." *Stanford Law Review* 40 (1988): 577. https://openyls.law.yale.edu/handle/20.500.13051/1088. (Hard-edged rules softened after a forfeiture; title insurance "once again makes crystals out of the recording system's mud", p. 588; chapters 12 and 17.)
 
-Royal Institution of Chartered Surveyors. *Cost Prediction.* RICS professional standard, 1st ed. London: RICS, 2020; effective 1 July 2021. https://www.rics.org/. (Chapter 17.)
-
 Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapters 12 and 17.)
-
-Royal Institution of Chartered Surveyors. *RICS Data Standard* (v3.3.3, MIT licence). https://www.isurv.com/homepage/945/rics_data_standards_and_schema. (Chapter 17.)
 
 Russell, Andrew L. "OSI: The Internet That Wasn't." *IEEE Spectrum*, 29 July 2013. https://spectrum.ieee.org/osi-the-internet-that-wasnt. (The source of Einar Stefferud's words; chapter 17.)
 
@@ -283,8 +275,6 @@ Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, T
 Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013 to 2024. ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/bidtab/. (Chapter 3.)
 
 Thomson, Martin, and David Schinazi. *Maintaining Robust Protocols.* RFC 9413. Internet Architecture Board, June 2023. https://www.rfc-editor.org/rfc/rfc9413.html. (Chapter 11.)
-
-UK BIM Alliance, Centre for Digital Built Britain and BSI. *Information Management according to BS EN ISO 19650: Guidance Part 1: Concepts*. 1st ed., April 2019. (The common data environment, which moves each file through four states; chapter 17.)
 
 U.S. Small Business Administration. "Growth, Demand in Manufacturing Drives Record Surety Bond Guarantees in FY25." News release 26-20, 13 January 2026. https://legacy.sba.gov/article/2026/01/13/growth-demand-manufacturing-drives-record-surety-bond-guarantees-fy25. (Chapter 13.)
 
