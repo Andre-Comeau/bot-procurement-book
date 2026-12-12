@@ -1424,6 +1424,7 @@
    "0ba65e1287": "**Where the long lists are.** The project's research notes, with a link for every source, ",
    "0dd3218f05": "The design takes its logic from crop Margin Protection. Insure a margin. Measure it with p",
    "0de3993d87": "### The price",
+   "1212f6569d": "The companion primer sets out the simulation behind this price, step by step, and tests ho",
    "1b27a75954": "**The worked example**",
    "1ba973cf96": "**What the contractor gains.** Most of the gain in the model does not come from the insura",
    "27f1ca3a27": "Take the solid line first. It is the policy as priced above, with the insurer carrying the",
@@ -1434,7 +1435,6 @@
    "40c91b0ad6": "The project calls the policy **margin insurance for construction bids**, after the crop pl",
    "410232a4bb": "### The trigger",
    "4a14f2c070": "![A chart of who pays as the gap between the bid and the reference price grows on an $8 mi",
-   "4c157c38e1": "The companion primer sets out the simulation behind this price, step by step. Of the four ",
    "4f0d52e840": "- **The software vendor sells it.** The estimator's vendor sells the policy inside the sof",
    "5490fb1769": "An honest account of a design says where it could fail. This one has seven weak points.",
    "58a3f77314": "None of these is a reason to stop. Each one is a piece of work with a name on it, and the ",
@@ -1464,6 +1464,7 @@
    "b95579621b": "### The helmet",
    "c260deed28": "- **The contractor keeps the first 5%.** On an $8 million contract that is $400,000. A ded",
    "c583b3df17": "### The risk",
+   "c771152af1": "Twelve runs of the model, each with fresh random numbers, put the policy's worth above its",
    "c8b462a94a": "### From the cornfield to the bid",
    "c9603c8cf8": "The hardest question in the design is this one. When a job loses money, how much of the lo",
    "c96af467bb": "The premium is charged on each job won, as a share of the contract price, in the way a con",
@@ -1484,8 +1485,7 @@
    "f235a198a0": "![A horizontal bar showing one job in three prices. The bid was $8.0 million. The referenc",
    "f59bae16a4": "The dashed line is the same policy when a reinsurer carries the worst years: the premium i",
    "f76e2691c7": "A premium of $3,000 is too small to sell one job at a time. Munich Re's published approach",
-   "fb050cd5f8": "Steve Jobs called the computer a bicycle for the mind, and the writer Venkatesh Rao has ca",
-   "ff2b6e3852": "Twelve runs of the model, each with fresh random numbers, put the policy's worth above its"
+   "fb050cd5f8": "Steve Jobs called the computer a bicycle for the mind, and the writer Venkatesh Rao has ca"
   }
  },
  "companion-ai-insurance-primer.md": {
