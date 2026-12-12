@@ -95,7 +95,7 @@ Also called: reference bot, the name earlier versions of this edition used.
 The legal idea the book proposes: a standard of conduct for a bot's reading of a tender, modelled on the reasonable person of the common law, and given a concrete form by the standard bot.
 
 ### Three standards {#three-standards}
-The proposal's three parts: documents a bot can read (the template), a public test of a pricing bot (the tool test), and a named person who signs for what the bot found (the sign-off). A proposal; none has been adopted.
+The proposal's three parts: documents a bot can read (the template), a public test of a pricing bot (the tool test), and a named person who signs for what the bot found (the sign-off). A proposal; none has been adopted. The book calls the three a first list; the project's work for now is on the estimator, the Model and the insurance.
 
 ### Documents standard {#documents-standard}
 The first of the three standards: the tender written as data a bot can read, beside the PDF, with a rule for which copy governs when they disagree. Its working form is the template. A proposal.

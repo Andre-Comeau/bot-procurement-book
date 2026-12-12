@@ -63,6 +63,8 @@ A court can work with two of the three long before anyone agrees on a tolerance:
 
 That sets the order: the documents now, the sign-off as soon as anyone relies on a bot, which is already, and the test once the evidence is in.
 
+The three are a first list. The insurance will need requirements of its own, and a tender run by bots will probably need more standards than anyone can name today. The project's own work is narrower for now: the estimator, the Model behind it and the insurance. The other standards are still likely to be needed, and the project will come back to them once AI procurement has seen some adoption.
+
 ## Where the standards land
 
 None of the three needs a new institution. Each can ride on an existing standard, kept by people who already meet. The map of World 2 shows them in the order they can be started.

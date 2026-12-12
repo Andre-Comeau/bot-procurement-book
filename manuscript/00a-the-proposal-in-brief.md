@@ -22,6 +22,8 @@ The book meets that problem in three places and proposes a remedy for each.
 
 A record of every reading is a clause in the test and the sign-off. Beside the three sits the standard bot: a published bot that reads a tender the way the standard says it should be read, so that anyone can rerun it and a court can measure other bots against it. [Chapter 17](09-the-protocol-that-follows.md) sets the standards out and names the existing standards that could carry each one.
 
+These three are a first list, and more will probably be needed, among them the requirements an insurer would set. The project's own work for now is on the estimator and the insurance, and it will come back to the rest once AI procurement has seen some adoption.
+
 ## The insurance, on one $8 million job
 
 Margin insurance would pay for the part of a low bid that was the bot's error. On the day the contract is awarded, the bid is set beside a published reference price for the same job, and the gap between them is treated as the bot's error. The bidder keeps the first 5% of the contract price, which is $400,000 here, and the policy pays 80% of the gap beyond that. If the reference price is $8.8 million, the bid sits $800,000 below it and the policy pays $320,000. A bid more than 15% below the reference price goes back to a person before it is sent, and it is not covered. The policy never pays more than the job really lost.
