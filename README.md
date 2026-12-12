@@ -6,9 +6,9 @@ Read it at [books.andrecomeau.xyz/bot-procurement](https://books.andrecomeau.xyz
 
 The book began in public during the Protocol Institute's [PiBoWriMo 2026](https://protocol-institute.org/events/pibowrimo-2026/), from a construction procurement case study for the Institute's Protocols for Business group.
 
-**Why:** "I work in this industry, I saw a problem, I built a tool to understand it, and I wrote a book to think it through. The standard is public so anyone can run it. I don't have a plan for what comes after." (Andre Comeau)
+**Why:** "I work in this industry, I saw a problem, I built a tool to understand it, and I wrote a book to think it through. The standard will be public so anyone can run it. I don't have a plan for what comes after." (Andre Comeau)
 
-**Status:** version 0.9, December 2026: a complete draft, published before the author's own read-through of the whole book. Version 1.0 follows that read-through. Work continues in public in this repository.
+**Status:** version 0.9, December 2026: a complete draft, published before the author's own read-through of the whole book. Version 1.0 follows that read-through. Work on the book continues in public in this repository. The estimator and the Model behind it are not public yet, and a public version is expected in spring 2027.
 
 ## What is in it
 
