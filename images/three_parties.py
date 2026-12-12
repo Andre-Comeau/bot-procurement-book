@@ -119,7 +119,7 @@ parties = [
     dict(name="The vendors", sub="players, not referees", tint=C["acc_t"], dark=D["acc"], icon=icon_vendors,
          q="Their terms: the user verifies, and the user pays.",
          need=["A strict, public format to build to", "Demand from users carrying the risk",
-               "Protection from the general models", "Their moat kept: data, service, habit"],
+               "Protection from general-purpose AI", "Their moat kept: data, service, habit"],
          gives=["Test-takers, not targets", "The referee nobody is building",
                 "A premium an underwriter can price", "The sun was never for sale"],
          catch=["Credible cheap code squeezes margins;", "every incumbent wants the pen."]),
