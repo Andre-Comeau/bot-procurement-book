@@ -697,6 +697,14 @@ sources:
     year: 2019
     url: https://doi.org/10.17351/ests2019.260
     kind: reserved
+  cook-complex-systems:
+    title: "Richard I. Cook, 'How Complex Systems Fail', Cognitive Technologies Laboratory, University of Chicago, 1998 (revision D, 2000)"
+    short: "Cook"
+    also: ["How Complex Systems Fail"]
+    by: Richard I. Cook
+    year: 2000
+    url: https://how.complexsystems.fail/
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1407,4 +1415,10 @@ cites:
     pin: "the abstract"
     quote: "the moral crumple zone protects the integrity of the technological system"
     says: "The sentence ends: at the expense of the nearest human operator. Elish introduces the term to describe how responsibility for an action may be misattributed to a human actor who had limited control over the behaviour of an automated or autonomous system, and compares the role with the crumple zone of a car, which is built to absorb the force of a crash."
+    read: 2026-12-12
+  insurance-cook-root-cause:
+    source: cook-complex-systems
+    pin: "points 3 and 7"
+    quote: "Post-accident attribution to a 'root cause' is fundamentally wrong."
+    says: "That is the heading of Cook's point 7. Its text says that because an overt failure needs several faults, no single cause of an accident can be isolated: each contributor is insufficient alone, and only together are they enough. Point 3 says that a catastrophe requires multiple failures, and that the system's defences block most of the small ones."
     read: 2026-12-12

@@ -16,6 +16,7 @@ questions:
   - Why not insure a low bid directly?
   - What is the insurable event for a pricing bot?
   - How would margin insurance stop a bidder inflating costs?
+  - Is it fair to call the gap between a bid and the reference price the AI's error?
 related:
   - {id: bp-buyer-as-insurer, relation: contrasts}
   - {id: bp-stakeholder-insurers, relation: part-of}
@@ -115,6 +116,16 @@ A trigger that pays for the AI's own error, and not for what the market did, is 
 {{cite: insurers-barker-shock}}
 
 What is new here is the benchmark. Those policies measure the AI against something that happened, such as a loan that defaulted. This one measures it against another estimate. If the reference price is itself wrong, the claim is wrong by the same amount. The primer calls that basis risk, and it is the main open question in the design.
+
+## Aside: a loss has no single cause
+
+The trigger treats the gap between the bid and the reference price as the bot's error, as if each dollar of a loss had one cause. Cook, a physician who studied how complex systems fail, argued in his short treatise "How Complex Systems Fail" that this is the wrong picture of any failure.
+
+{{cite: insurance-cook-root-cause}}
+
+His reason is plain once stated. Small faults are common in any complicated job, and nearly all of them are caught. A real failure needs several at once, each one necessary and none of them enough alone. Take any one away and nothing fails, so afterwards any one of them can be called the cause. A losing job is like that: a low price, an unclear drawing, a decision to bid anyway, a price rise, a slow crew.
+
+The book's insurance primer lists this among the design's weak points and gives its answer. The design does not look for the true cause. It pays on a number fixed on award day and calls that number the bot's error by agreement, the way a crop policy treats the county's result as the farm's ([crop insurance as the model](bp-insurance-crop-model.md)). That is why a claim is quick to settle, and why, for any one job, a payment can be too large or too small.
 
 ## Aside: title insurance, an old precedent for keeping a rule crisp
 
