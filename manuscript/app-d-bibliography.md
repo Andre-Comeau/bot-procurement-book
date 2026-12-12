@@ -120,6 +120,8 @@ Federal Highway Administration. *National Review of State Cost Estimation Practi
 
 Federal Highway Administration. *Performance-Based Contractor Prequalification as an Alternative to Performance Bonds.* Publication FHWA-HRT-14-034, August 2014. Chapter 4, "Benefit-Cost Analysis of Performance Bonds". https://www.fhwa.dot.gov/publications/research/infrastructure/14034/005.cfm. (The gap between the lowest and the second-lowest bid, estimated there at 7%; chapters 7 and 16 and Appendix G.)
 
+Federal Office for Information Security (Bundesamt für Sicherheit in der Informationstechnik, BSI), Germany. *Generative AI Models: Opportunities and Risks for Industry and Authorities.* Version 2.0, 17 January 2025. https://arxiv.org/abs/2406.04734. (Output quality and over-trust as named risks, the review of critical outputs, and the questions to ask before choosing a tool; chapter 18.)
+
 Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology. https://m.flsenate.gov/Statutes/627.0628. (Private hurricane models accepted against published standards; chapter 16.)
 
 Freedberg, Sydney J., Jr. "The Myth of the $600 Hammer." *Government Executive*, 7 December 1998. https://www.govexec.com/federal-news/1998/12/the-myth-of-the-600-hammer/5271/. (Chapter 3.)
