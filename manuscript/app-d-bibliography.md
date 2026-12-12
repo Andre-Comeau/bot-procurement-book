@@ -232,8 +232,6 @@ Rao, Venkatesh, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Au
 
 Red Green (Steve Smith). *How to Do Everything: From the Man Who Should Know.* Toronto: Anchor Canada, 2011. Paperback. (Self-performance; chapter 4.)
 
-Roegies, Kelly. "A Government Guide to Open Protocols." *Protocolized*, 19 March 2026. https://protocolized.io/p/a-government-guide-to-open-protocols. (Chapter 17.)
-
 Rose, Carol M. "Crystals and Mud in Property Law." *Stanford Law Review* 40 (1988): 577. https://openyls.law.yale.edu/handle/20.500.13051/1088. (Hard-edged rules softened after a forfeiture; title insurance "once again makes crystals out of the recording system's mud", p. 588; chapters 12 and 17.)
 
 Royal Institution of Chartered Surveyors. *Responsible Use of Artificial Intelligence in Surveying Practice*. RICS professional standard, 1st ed., September 2025; mandatory from 9 March 2026. https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai. (Chapters 12 and 17.)
