@@ -96,7 +96,7 @@ The buyer still answers for its documents, and each bidder still answers for its
 
 ## Aside: will a bid with no signer stay binding?
 
-The book's chapter 12 says the law already treats a program's bid as binding, which is good news for autonomous bidding and also its risk. It adds Carol Rose's warning from property law: hard-edged rules like the bid that binds tend to be softened after a loss far out of proportion to the lapse, and a small firm held to its bot's plausible error is that kind of case. The book's example from code is the DAO, where in 2016 the Ethereum network reversed an attacker's gains about a month after the hack ([why not smart contracts](bp-why-not-smart-contracts.md)).
+The book's chapter 11 says the law already treats a program's bid as binding, which is good news for autonomous bidding and also its risk. It adds Carol Rose's warning from property law: hard-edged rules like the bid that binds tend to be softened after a loss far out of proportion to the lapse, and a small firm held to its bot's plausible error is that kind of case. The book's example from code is the DAO, where in 2016 the Ethereum network reversed an attacker's gains about a month after the hack ([why not smart contracts](bp-why-not-smart-contracts.md)).
 
 {{cite: rose-forfeiture}}
 

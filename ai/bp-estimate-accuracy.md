@@ -92,7 +92,7 @@ The project has scored two versions of its estimator, in different ways, so thei
 | Miss on a whole contract | Typically about 10 percent, level with the engineer's estimate; a median of 21 percent line by line, against 29 percent for the engineer's estimate | A typical miss of about 18 percent: two contracts in three land within 18 percent of the middle one |
 | Lean | Low: under the three lowest bids on 64 percent of contracts, against 41 percent for the engineer's estimate | High: the middle contract about 8 percent above the winner, and about 10 percent above on smaller contracts; the engineer's estimate about 15 percent above |
 
-The book's own words for these are the project's own checks, not an independent test. Nobody outside the project has rerun them. Its chapter 3 figure of a typical miss of 18 percent belongs to the second column.
+The book's own words for these are the project's own checks, not an independent test. Nobody outside the project has rerun them. Its chapter 2 figure of a typical miss of 18 percent belongs to the second column.
 
 ## Aside: what courts have called a reasonable margin
 

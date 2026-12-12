@@ -51,7 +51,7 @@ terms: [Bot Procurement, Bot Construction, "Cap, key, fee and published check", 
 
 ## Why the project stays small
 
-The book says the project asks for three things: a readable tender, a published test and a named person who signs for what the bot found. Writing a standard takes years, and the next open format for building models, which chapter 5 describes, is planned to become an international standard at the end of 2029 after starting well before this book did. The book's bet is on timing: by the time a standard for any of these bigger ideas could be finished, the machines may have moved on. It grants that timing bets can be lost, and that two years of progress in AI have embarrassed careful forecasts. So each idea is kept with a stated condition for coming back.
+The book says the project asks for three things: a readable tender, a published test and a named person who signs for what the bot found. Writing a standard takes years, and the next open format for building models, which chapter 4 describes, is planned to become an international standard at the end of 2029 after starting well before this book did. The book's bet is on timing: by the time a standard for any of these bigger ideas could be finished, the machines may have moved on. It grants that timing bets can be lost, and that two years of progress in AI have embarrassed careful forecasts. So each idea is kept with a stated condition for coming back.
 
 ## Self-organizing teams of bots: what one experiment found
 

@@ -22,7 +22,7 @@ related:
   - {id: bp-cases, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 14, 'How AI fails, and a remedy for each'", url: "https://books.andrecomeau.xyz/bot-procurement/03b-what-do-we-do-with-a-drunken-sailor/"}
+  - {title: "Bot Procurement, chapter 13, 'How AI fails, and a remedy for each'", url: "https://books.andrecomeau.xyz/bot-procurement/03b-what-do-we-do-with-a-drunken-sailor/"}
 book: [03b-what-do-we-do-with-a-drunken-sailor.md]
 terms: [Standard bot]
 ---

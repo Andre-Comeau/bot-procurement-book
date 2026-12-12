@@ -118,7 +118,7 @@ What is new here is the benchmark. Those policies measure the AI against somethi
 
 ## Aside: title insurance, an old precedent for keeping a rule crisp
 
-The book's chapter 12 compares margin insurance with title insurance, using Carol Rose's essay "Crystals and Mud in Property Law". Once courts began asking what a buyer of land should have known, a title came to be judged by whether it was open to reasonable doubt, and a title insurance industry grew up to carry that doubt for buyers.
+The book's chapter 11 compares margin insurance with title insurance, using Carol Rose's essay "Crystals and Mud in Property Law". Once courts began asking what a buyer of land should have known, a title came to be judged by whether it was open to reasonable doubt, and a title insurance industry grew up to carry that doubt for buyers.
 
 {{cite: rose-title-insurance}}
 

@@ -8,15 +8,15 @@ Each part answers one question. [The proposal in brief](00a-the-proposal-in-brie
 
 ### Where to start
 
-- **Bidders and estimators:** [chapter 8](02c-the-bidders.md), then [chapter 3](06e-the-underwriters-chapter.md) on insuring the margin, [chapter 16](07-building-an-estimator-in-public.md) on the estimator and [chapter 17](09-the-protocol-that-follows.md) on the test it sits.
-- **Buyers and public owners:** [chapter 7](02b-the-buyers.md), then [chapter 1](02-the-tender-is-the-api.md) on the flood of bids and [chapter 16](07-building-an-estimator-in-public.md) on the evaluator.
-- **Trades:** [chapter 9](09a-the-trades-who-holds-the-jig.md), then [chapter 19](10-the-meta-goal.md).
-- **Designers and consultants:** [chapter 10](02e-the-designers.md), then [chapter 5](08b-the-zombie-lost-to-a-file-format.md) on tenders as data.
-- **Software vendors:** [chapter 11](02d-the-vendors.md), then [chapter 17](09-the-protocol-that-follows.md) on the tool test and [chapter 3](06e-the-underwriters-chapter.md) on selling the insurance with the bot.
-- **Lawyers and legal departments:** [chapter 12](06c-the-blessing-of-the-legal-department.md), then [chapter 17](09-the-protocol-that-follows.md#the-bot-in-the-witness-box), one failure followed to court.
-- **Insurers, bonding companies and brokers:** [chapter 13](06f-the-insurers.md), then [chapter 3](06e-the-underwriters-chapter.md) and the term sheet in [Appendix E](app-e-pilot-term-sheet.md).
-- **Standards people and researchers:** [chapter 17](09-the-protocol-that-follows.md), then [chapter 18](04-two-centuries-of-one-loop.md) and [chapter 6](09b-the-monsters-we-kept.md).
-- **Short of time:** [the proposal in brief](00a-the-proposal-in-brief.md), then the prologue, chapters [1](02-the-tender-is-the-api.md) and [3](06e-the-underwriters-chapter.md), and [chapter 19](10-the-meta-goal.md).
+- **Bidders and estimators:** [chapter 7](02c-the-bidders.md), then [chapter 2](06e-the-underwriters-chapter.md) on insuring the margin, [chapter 15](07-building-an-estimator-in-public.md) on the estimator and [chapter 16](09-the-protocol-that-follows.md) on the test it sits.
+- **Buyers and public owners:** [chapter 6](02b-the-buyers.md), then [chapter 1](02-the-tender-is-the-api.md) on the flood of bids and [chapter 15](07-building-an-estimator-in-public.md) on the evaluator.
+- **Trades:** [chapter 8](09a-the-trades-who-holds-the-jig.md), then [chapter 18](10-the-meta-goal.md).
+- **Designers and consultants:** [chapter 9](02e-the-designers.md), then [chapter 4](08b-the-zombie-lost-to-a-file-format.md) on tenders as data.
+- **Software vendors:** [chapter 10](02d-the-vendors.md), then [chapter 16](09-the-protocol-that-follows.md) on the tool test and [chapter 2](06e-the-underwriters-chapter.md) on selling the insurance with the bot.
+- **Lawyers and legal departments:** [chapter 11](06c-the-blessing-of-the-legal-department.md), then [chapter 16](09-the-protocol-that-follows.md#the-bot-in-the-witness-box), one failure followed to court.
+- **Insurers, bonding companies and brokers:** [chapter 12](06f-the-insurers.md), then [chapter 2](06e-the-underwriters-chapter.md) and the term sheet in [Appendix E](app-e-pilot-term-sheet.md).
+- **Standards people and researchers:** [chapter 16](09-the-protocol-that-follows.md), then [chapter 17](04-two-centuries-of-one-loop.md) and [chapter 5](09b-the-monsters-we-kept.md).
+- **Short of time:** [the proposal in brief](00a-the-proposal-in-brief.md), then the prologue, chapters [1](02-the-tender-is-the-api.md) and [2](06e-the-underwriters-chapter.md), and [chapter 18](10-the-meta-goal.md).
 
 To answer any of the asks in this book, or to report an error, open an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 

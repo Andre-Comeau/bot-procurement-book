@@ -105,7 +105,7 @@ Common-law systems resolve most disputes about conduct by asking what a reasonab
 
 ## Aside: will the bid that binds stay binding?
 
-The book adds a warning from property law in chapter 12. In Carol Rose's terms the bid that binds is a crystal, a hard-edged rule that says in advance where everyone stands, and the law has a long habit of softening such rules after a hard case. Rose found the push comes from forfeiture, a loss far out of proportion to the lapse behind it.
+The book adds a warning from property law in chapter 11. In Carol Rose's terms the bid that binds is a crystal, a hard-edged rule that says in advance where everyone stands, and the law has a long habit of softening such rules after a hard case. Rose found the push comes from forfeiture, a loss far out of proportion to the lapse behind it.
 
 {{cite: rose-forfeiture}}
 

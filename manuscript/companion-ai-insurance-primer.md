@@ -2,7 +2,7 @@
 
 *How insurance works, and how it could cover an AI product*
 
-A companion to *Bot Procurement*. It is a standalone primer and can be read on its own. Its Part 4, the worked example, is summed up in the book's [Appendix H](app-h-ai-insurance-primer.md), and chapters 3 and 13, [insuring the bidder's margin](06e-the-underwriters-chapter.md) and [the insurers](06f-the-insurers.md), make the book's argument from it.
+A companion to *Bot Procurement*. It is a standalone primer and can be read on its own. Its Part 4, the worked example, is summed up in the book's [Appendix H](app-h-ai-insurance-primer.md), and chapters 2 and 12, [insuring the bidder's margin](06e-the-underwriters-chapter.md) and [the insurers](06f-the-insurers.md), make the book's argument from it.
 
 An illustrated primer. The worked example is an AI estimator that prices construction bids. Version 0.7, 29 November 2026.
 
@@ -888,6 +888,6 @@ Each source carries a mark. **Read in full** means the whole text was read. **Re
 - Capen, Clapp and Campbell, "Competitive Bidding in High-Risk Situations", Journal of Petroleum Technology, 1971, for the winner's curse in oil lease auctions. Not read for this primer.
 - Travelers, published material on its project loss insurance, as recorded in this project's note of 28 November 2026.
 - USD.AI, "USD.AI and Barkr Add Residual Value Protection to GPU Loans", 6 February 2026, for the statement that Barker's warranty on GPU-backed loans is suspended during a market-wide shock. Read in part. The warranty's own wording is not public.
-- Venkatesh Rao, "On Learning to Ride Your Brain". Not read for this primer. The bicycle image is used as chapter 19 of Bot Procurement uses it.
+- Venkatesh Rao, "On Learning to Ride Your Brain". Not read for this primer. The bicycle image is used as chapter 18 of Bot Procurement uses it.
 
 **Where the long lists are.** The project's research notes, with a link for every source, and the code that draws the figures are kept in the project's working files. They are not published with the book.

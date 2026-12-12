@@ -32,7 +32,7 @@ related:
   - {id: bp-insurance-measuring-error, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Texas Department of Transportation, public bid tabulations"}
 book: [07-building-an-estimator-in-public.md, 06e-the-underwriters-chapter.md]
 terms: [Estimator (the project's), Engineer's estimate, Second opinion]

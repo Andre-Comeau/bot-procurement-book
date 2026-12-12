@@ -25,7 +25,7 @@ related:
   - {id: bp-trax-case, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 18, 'Two centuries of tendering'", url: "https://books.andrecomeau.xyz/bot-procurement/04-two-centuries-of-one-loop/"}
+  - {title: "Bot Procurement, chapter 17, 'Two centuries of tendering'", url: "https://books.andrecomeau.xyz/bot-procurement/04-two-centuries-of-one-loop/"}
   - {title: "Bot Procurement, appendix A, 'Procurement Machines: the cards'", url: "https://books.andrecomeau.xyz/bot-procurement/app-a-the-cards/"}
   - {title: "Procurement Machines cards", url: "https://machines.andrecomeau.xyz/"}
 book: [04-two-centuries-of-one-loop.md, app-a-the-cards.md]

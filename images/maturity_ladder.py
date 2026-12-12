@@ -1,5 +1,5 @@
 """From signer to autonomous bidding: the maturity ladder (schematic, not data).
-Rungs follow chapter 17's three rungs and chapter 19's goal; the insurance column follows chapters 3 and 13.
+Rungs follow chapter 16's three rungs and chapter 18's goal; the insurance column follows chapters 2 and 12.
 Usage: python images/maturity_ladder.py images/maturity-ladder  (writes .svg and .html)
 """
 import sys, html
@@ -41,7 +41,7 @@ for i, (ver, name, desc, sign, cover) in enumerate(RUNGS):
         o.append(t(bx + 24, by + 118 + 28 * j, line, "note", C["ink2"]))
     o.append(t(700 - 240 + bx, by + 84, sign, "cell", C["ink"]))
     o.append(t(1130 - 240 + bx, by + 84, cover, "cell", C["acc"]))
-o.append(t(80, H - 30, "The project is working toward the bottom rung now. Chapters 13, 17 and 19 describe the rest.", "foot", C["ink2"]))
+o.append(t(80, H - 30, "The project is working toward the bottom rung now. Chapters 12, 16 and 18 describe the rest.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}
 .title{{font:700 50px Georgia,"Times New Roman",serif;fill:{C["ink"]}}}

@@ -128,29 +128,29 @@ PARTS = [
     ("Part I. What is the problem?", [
         ("02-the-tender-is-the-api.md", "1. The tender and the flood of AI bids")]),
     ("Part II. How should we solve it?", [
-        ("06e-the-underwriters-chapter.md", "3. Insuring the bidder's margin")]),
+        ("06e-the-underwriters-chapter.md", "2. Insuring the bidder's margin")]),
     ("Part III. Why not use other tools? Why not change the contract type?", [
-        ("03-how-a-price-is-judged-today.md", "4. Why does the hard bid survive?"),
-        ("08b-the-zombie-lost-to-a-file-format.md", "5. Where bids already travel as data"),
-        ("09b-the-monsters-we-kept.md", "6. Bigger ideas set aside for now")]),
+        ("03-how-a-price-is-judged-today.md", "3. Why does the hard bid survive?"),
+        ("08b-the-zombie-lost-to-a-file-format.md", "4. Where bids already travel as data"),
+        ("09b-the-monsters-we-kept.md", "5. Bigger ideas set aside for now")]),
     ("Part IV. What do the stakeholders stand to gain?", [
         ("02a-how-high-the-bots-can-climb.md", "How high the bots can climb"),
-        ("02b-the-buyers.md", "7. The buyers: more bids than they can read"),
-        ("02c-the-bidders.md", "8. The bidders: what a check and insurance change"),
-        ("09a-the-trades-who-holds-the-jig.md", "9. The trades: who sets up the machines"),
-        ("02e-the-designers.md", "10. The designers and consultants: checking the documents before issue"),
-        ("02d-the-vendors.md", "11. The software vendors: why a shared test suits them"),
-        ("06c-the-blessing-of-the-legal-department.md", "12. What a legal department needs before relying on a bot"),
-        ("06f-the-insurers.md", "13. The insurers: a pilot, then a standard")]),
+        ("02b-the-buyers.md", "6. The buyers: more bids than they can read"),
+        ("02c-the-bidders.md", "7. The bidders: what a check and insurance change"),
+        ("09a-the-trades-who-holds-the-jig.md", "8. The trades: who sets up the machines"),
+        ("02e-the-designers.md", "9. The designers and consultants: checking the documents before issue"),
+        ("02d-the-vendors.md", "10. The software vendors: why a shared test suits them"),
+        ("06c-the-blessing-of-the-legal-department.md", "11. What a legal department needs before relying on a bot"),
+        ("06f-the-insurers.md", "12. The insurers: a pilot, then a standard")]),
     ("Part V. How are we going to get there?", [
-        ("03b-what-do-we-do-with-a-drunken-sailor.md", "14. How AI fails, and a remedy for each"),
-        ("00c-introduction.md", "15. What AI gets right"),
-        ("07-building-an-estimator-in-public.md", "16. The estimator and the evaluator: a second opinion on every price"),
-        ("09-the-protocol-that-follows.md", "17. Three standards, and how they could stick")]),
+        ("03b-what-do-we-do-with-a-drunken-sailor.md", "13. How AI fails, and a remedy for each"),
+        ("00c-introduction.md", "14. What AI gets right"),
+        ("07-building-an-estimator-in-public.md", "15. The estimator and the evaluator: a second opinion on every price"),
+        ("09-the-protocol-that-follows.md", "16. Three standards, and how they could stick")]),
     ("Part VI. How have things changed in the past?", [
-        ("04-two-centuries-of-one-loop.md", "18. Two centuries of tendering")]),
+        ("04-two-centuries-of-one-loop.md", "17. Two centuries of tendering")]),
     ("Part VII. Where does this end up?", [
-        ("10-the-meta-goal.md", "19. The goal: more autonomy for the people who build")]),
+        ("10-the-meta-goal.md", "18. The goal: more autonomy for the people who build")]),
     ("Appendices", [
         ("app-a-the-cards.md", "A. Procurement Machines"),
         ("app-b-reading-list.md", "B. Reading list"),
@@ -593,17 +593,19 @@ def main():
     site.mkdir()
     (site / "_redirects").write_text(
         f"/ /{SLUG}/ 302\n"
-        # Chapter 3a was folded into chapter 3.
+        # The liability-shifts chapter was folded into the legal department's chapter.
         f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/06c-the-blessing-of-the-legal-department/#who-answers-for-the-reading 301\n"
         # The oak figure was renamed when its title became "The oak is pruned".
         f"/{SLUG}/images/oak-falls.png /{SLUG}/images/oak-pruned.png 301\n"
         f"/{SLUG}/images/social-card-oak-falls.png /{SLUG}/images/social-card-oak-pruned.png 301\n"
-        # Chapters 14a and 17a were folded into chapters 14 and 17.
+        # The banana-peel and witness-box chapters were folded into the chapters on how AI fails and on the three standards.
         f"/{SLUG}/working/06-the-banana-peel/ /{SLUG}/03b-what-do-we-do-with-a-drunken-sailor/#the-banana-peel 301\n"
         f"/{SLUG}/working/06b-the-bot-in-the-witness-box/ /{SLUG}/09-the-protocol-that-follows/#the-bot-in-the-witness-box 301\n"
         # The insurance overview became Appendix H's worked example; the full primer became the companion.
         f"/{SLUG}/working/app-f-ai-insurance-overview/ /{SLUG}/app-h-ai-insurance-primer/ 301\n"
-        f"/{SLUG}/working/app-g-ai-insurance-full-primer/ /{SLUG}/companion-ai-insurance-primer/ 301\n",
+        f"/{SLUG}/working/app-g-ai-insurance-full-primer/ /{SLUG}/companion-ai-insurance-primer/ 301\n"
+        # "Tensions built into the tender" was removed; its Texas evidence is in the chapter on bids as data.
+        f"/{SLUG}/working/01-expecting-a-divorce/ /{SLUG}/08b-the-zombie-lost-to-a-file-format/ 301\n",
         encoding="utf-8")
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (site / "_headers").write_text(headers(docs), encoding="utf-8")

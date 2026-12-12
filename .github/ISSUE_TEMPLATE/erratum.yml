@@ -7,7 +7,7 @@ body:
     attributes:
       label: Where
       description: Chapter or appendix, and the section if you know it.
-      placeholder: "Chapter 3, Who would buy it"
+      placeholder: "Chapter 2, Who would buy it"
     validations:
       required: true
   - type: textarea

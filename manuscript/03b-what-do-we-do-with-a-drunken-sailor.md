@@ -38,7 +38,7 @@ Amber Case has a simple test for calm technology: the outside should tell you wh
 
 The trouble is that a peel can be dressed up. Ask bidders to log what their bots found, or to sign a declaration that they raised everything, and the logs and declarations become something to manage. An unscrupulous bidder will follow the letter and not the spirit. A scrupulous one will follow both, and the buyer will read the tidy log as a sign that the documents had no defects. Either way the peel claims to know more about the fruit than it does.
 
-The honest design admits the uncertainty and lets it change the price. The estimator is being built to work that way, with flagged lines and a published miss, as chapter 16 describes. A bidder who bids against a flagged line knows the risk is there, and so does the buyer.
+The honest design admits the uncertainty and lets it change the price. The estimator is being built to work that way, with flagged lines and a published miss, as chapter 15 describes. A bidder who bids against a flagged line knows the risk is there, and so does the buyer.
 
 That is what a sailor's consequences look like before the ship leaves the harbour. Nobody is promised a sober bot. Everyone is shown how far it tends to wander.
 
@@ -54,7 +54,7 @@ The standard bot is unlikely to out-think a Serpent, and publishing it so that a
 
 The standard still earns its place in the garden. It cannot keep the Serpent out, but it narrows the gate: a tender that every bot reads from the same text leaves fewer places to hide, and an alternate that passed a published test leaves a record of exactly what it passed. That record has legal value. A buyer who relied on the standard bot would have a strong answer: it did what a reasonable buyer would do, and it would fall to the bidder to explain why its fruit passed the test and failed the buyer.
 
-One kind of manipulation is aimed at the bot itself. Text can be planted in a bid, or in a document sent to bidders, to steer the bot that reads it, a trick known as prompt injection. The pricing step is out of its reach, because a price worked out from past prices takes no instructions from a document (chapter 13). The reading steps are not. The defences are the ones chapter 12 sets against forged inputs: a red team that hunts for the inputs that make the bot say something absurd, and planted fakes slipped into test runs on purpose, with a published count of how many the checks caught. A planted instruction is one more fake to plant.
+One kind of manipulation is aimed at the bot itself. Text can be planted in a bid, or in a document sent to bidders, to steer the bot that reads it, a trick known as prompt injection. The pricing step is out of its reach, because a price worked out from past prices takes no instructions from a document (chapter 12). The reading steps are not. The defences are the ones chapter 11 sets against forged inputs: a red team that hunts for the inputs that make the bot say something absurd, and planted fakes slipped into test runs on purpose, with a published count of how many the checks caught. A planted instruction is one more fake to plant.
 
 ## Malice: the Dragon
 
@@ -70,7 +70,7 @@ In a tender, the four failures and their answers look like this.
 
 | The failure | What it looks like in a tender | What answers it |
 |---|---|---|
-| Miscommunication | Two readers take the same documents two ways, like the duct nobody priced because each trade thought it was in the other's scope (chapter 9) | A shared reference. The documents standard gives every bot the same text, and the standard bot gives a judge a reasonable reading to measure the others against (chapter 17) |
-| Misadventure | A bot miscounts the doors on a drawing (chapter 5), reads a version of the documents that an addendum has replaced, or prices a job too low | Consequences. Flagged lines and a published miss before the bid goes in (chapter 16), a last version to roll back to, and margin insurance for the misses that get through (chapter 3) |
-| Manipulation | A forged bid tabulation or a doctored price history (chapter 12), text planted in a document to steer the bot that reads it, or an alternate designed to pass the bot's review | Something at stake in advance, a bond or money held in escrow, and a record a court can test, with every input fingerprinted when it arrives (chapter 12) |
+| Miscommunication | Two readers take the same documents two ways, like the duct nobody priced because each trade thought it was in the other's scope (chapter 8) | A shared reference. The documents standard gives every bot the same text, and the standard bot gives a judge a reasonable reading to measure the others against (chapter 16) |
+| Misadventure | A bot miscounts the doors on a drawing (chapter 4), reads a version of the documents that an addendum has replaced, or prices a job too low | Consequences. Flagged lines and a published miss before the bid goes in (chapter 15), a last version to roll back to, and margin insurance for the misses that get through (chapter 2) |
+| Manipulation | A forged bid tabulation or a doctored price history (chapter 11), text planted in a document to steer the bot that reads it, or an alternate designed to pass the bot's review | Something at stake in advance, a bond or money held in escrow, and a record a court can test, with every input fingerprinted when it arrives (chapter 11) |
 | Malice | Not yet. It would be an attack on the tender by force | Close the tender. Brute force is not a standard's problem to solve |

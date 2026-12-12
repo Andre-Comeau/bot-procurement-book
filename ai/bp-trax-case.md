@@ -23,7 +23,7 @@ related:
   - {id: bp-procurement-loop, relation: see-also}
 sources:
   - {title: "Washington Technology, 'Trax loses White Sands protest, but judge hits government over AI disclosures' (2026)"}
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick', section 'The bot in the witness box'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/#the-bot-in-the-witness-box"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick', section 'The bot in the witness box'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/#the-bot-in-the-witness-box"}
 book: [09-the-protocol-that-follows.md, 02-the-tender-is-the-api.md]
 ---
 
@@ -43,7 +43,7 @@ book: [09-the-protocol-that-follows.md, 02-the-tender-is-the-api.md]
 
 ## What the book does with it
 
-The book uses the case three times. Chapter 1 gives the facts and the reason a public buyer cannot simply let an AI score bids. Public tender rules ask for bids to be judged on objective criteria published in advance. An AI is not subjective, but asked twice it can give two answers to the same bid, so whoever decides which run counts, or chooses the tool, its settings and its instructions, gains a say in who wins: the discretion strict tender rules exist to take away. A standard closes that gap without promising the same answer every time, by setting the range a reasonable bot's answers should fall within, the way courts use the reasonable person. Chapter 17 uses it in the witness-box scenario: the court could not tell what the tool had done, or who had relied on it, so a standard has to make sure there is always someone in the box who can explain why they trusted it ([the sign-off](bp-sign-off.md)). And the history of procurement machines in the book's deck treats it as an event card, a knot where several threads meet ([procurement machines](bp-procurement-machines.md)).
+The book uses the case three times. Chapter 1 gives the facts and the reason a public buyer cannot simply let an AI score bids. Public tender rules ask for bids to be judged on objective criteria published in advance. An AI is not subjective, but asked twice it can give two answers to the same bid, so whoever decides which run counts, or chooses the tool, its settings and its instructions, gains a say in who wins: the discretion strict tender rules exist to take away. A standard closes that gap without promising the same answer every time, by setting the range a reasonable bot's answers should fall within, the way courts use the reasonable person. Chapter 16 uses it in the witness-box scenario: the court could not tell what the tool had done, or who had relied on it, so a standard has to make sure there is always someone in the box who can explain why they trusted it ([the sign-off](bp-sign-off.md)). And the history of procurement machines in the book's deck treats it as an event card, a knot where several threads meet ([procurement machines](bp-procurement-machines.md)).
 
 ## Why the project watches it
 

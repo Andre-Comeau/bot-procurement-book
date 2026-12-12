@@ -33,7 +33,7 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/app-f-who-to-talk-to-first/"}
   - {title: "David Lang, 'Standards Make the World', essay for the Summer of Protocols"}
   - {title: "Venkatesh Rao, 'Afterword', The Protocol Reader (2025)"}

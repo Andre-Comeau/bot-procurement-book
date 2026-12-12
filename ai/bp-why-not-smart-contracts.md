@@ -26,7 +26,7 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
+  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
   - {title: "Josh Stark, 'Atoms, Institutions, Blockchains', in The Protocol Reader (2025)"}
 book: [06c-the-blessing-of-the-legal-department.md]
 terms: [Crystals and mud, Record, Trigger, Reference price, Sign-off, Margin insurance, Autonomous bidding]
@@ -39,14 +39,14 @@ terms: [Crystals and mud, Record, Trigger, Reference price, Sign-off, Margin ins
 ## In short
 
 - **The design:** a bot bids, the bid binds by code, payment runs by code, and nobody can appeal. In Carol Rose's terms this is all crystal and no mud ([crystals and mud](bp-crystals-and-mud.md)).
-- **The law already leans that way:** Matthew Oliver argues that a firm running a contracting program is bound by its deals, the unprofitable with the profitable, and Singapore's highest court let glitched trades between programs stand (the book, chapter 12).
+- **The law already leans that way:** Matthew Oliver argues that a firm running a contracting program is bound by its deals, the unprofitable with the profitable, and Singapore's highest court let glitched trades between programs stand (the book, chapter 11).
 - **Where it breaks:** a loss far out of proportion to the lapse. In 2016 a flaw let an attacker take about a third of the money in the DAO, a fund run by code on the Ethereum network, and within about a month most of the network reversed the result.
 - **What scholars expect:** when code does something nobody intended, the parties or the state bring back adjudication (Werbach and Cornell). Code also drops what contracts quietly rely on: vague terms kept on purpose, terms nobody enforces, and the choice not to enforce (Levy).
 - **What Bot Procurement takes from code:** the record, a chain of fingerprints that the book calls most of what a blockchain offers, and the trigger, a formula fixed on award day. What it leaves to people: the sign-off, the payment ceiling, the exclusions and disputes about the buyer's number.
 
 ## The full-crystal design, and the law that already supports it
 
-The book's chapter 12 sets out the law's nearest version of pure code. Matthew Oliver argues that a firm running a program that makes contracts has made an open offer on whatever terms the program agrees, and takes the unprofitable deals with the profitable ones. Singapore's highest court reached a similar result in *Quoine v B2C2* in 2020. After a glitch, two trading programs dealt at about 250 times the going rate, the platform reversed the trades, and the court held that the trades stood. For autonomous bidding the book calls this good news, because a bid with no signer still counts, and also the risk, because every error the bot makes is the bidder's.
+The book's chapter 11 sets out the law's nearest version of pure code. Matthew Oliver argues that a firm running a program that makes contracts has made an open offer on whatever terms the program agrees, and takes the unprofitable deals with the profitable ones. Singapore's highest court reached a similar result in *Quoine v B2C2* in 2020. After a glitch, two trading programs dealt at about 250 times the going rate, the platform reversed the trades, and the court held that the trades stood. For autonomous bidding the book calls this good news, because a bid with no signer still counts, and also the risk, because every error the bot makes is the bidder's.
 
 *Quoine* also shows that a court can hold a crystal when a private party has muddied it. Rose says judges lean "ever so slightly" toward mud, not always (the project's reading).
 
@@ -66,7 +66,7 @@ The network did not accept it. About a month later the Ethereum Foundation's pos
 
 {{cite: dao-fork}}
 
-On the project's reading this is Rose's pattern in its purest form. A crisp rule (whatever the code allows stands) met a sharp dealer and a loss out of proportion to anyone's lapse, and the community muddied it after the fact. The book uses the case in chapter 12 for that reason.
+On the project's reading this is Rose's pattern in its purest form. A crisp rule (whatever the code allows stands) met a sharp dealer and a loss out of proportion to anyone's lapse, and the community muddied it after the fact. The book uses the case in chapter 11 for that reason.
 
 ## What code leaves out
 
@@ -107,7 +107,7 @@ The table is the project's reading.
 | The payment ceiling, never more than the job really lost | No | Needs the bidder's books and an audit after the job |
 | The exclusions, such as changes in scope after award | No | Facts that arise after award and need someone to weigh them |
 | The sign-off | No, today | A named person's judgement, and the step the book expects to fall away last ([autonomous bidding](bp-autonomous-bidding.md)) |
-| Disputes over whether the buyer's number was wrong | No | An adjudicator who reads the record, within a deadline (chapter 7 of the book) |
+| Disputes over whether the buyer's number was wrong | No | An adjudicator who reads the record, within a deadline (chapter 6 of the book) |
 
 ## Aside: why crisp rules still suit a bot's check
 

@@ -28,8 +28,8 @@ related:
   - {id: bp-insurance-who-insures-ai, relation: see-also}
   - {id: bp-ai-frameworks, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/06e-the-underwriters-chapter/"}
-  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
+  - {title: "Bot Procurement, chapter 2, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/06e-the-underwriters-chapter/"}
+  - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
 book: [06e-the-underwriters-chapter.md, 06f-the-insurers.md, app-e-pilot-term-sheet.md]
 ---
 # Stakeholders: what insurers stand to gain

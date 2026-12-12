@@ -10,7 +10,7 @@ The prologue gives the project's long-term goal as bots that bid on their own. T
 
 ## Autonomy in the doing
 
-The first path runs through documents. If a bot can read the tender, take off the quantities and draft the price, the barrier that keeps a capable foreman from bidding a job of their own gets lower. A small crew can stay small and still be a principal on a large project, working beside other small crews like the surgical teams of chapter 8. The paperwork needed to grow stops being the reason not to.
+The first path runs through documents. If a bot can read the tender, take off the quantities and draft the price, the barrier that keeps a capable foreman from bidding a job of their own gets lower. A small crew can stay small and still be a principal on a large project, working beside other small crews like the surgical teams of chapter 7. The paperwork needed to grow stops being the reason not to.
 
 That path is real, and it is narrower than it looks. Cheap paperwork gets a team in the door. A bid the owner can check on the same terms as a large firm's is what lets the team stay, which is why this book asks for a standard and not only for tools.
 
@@ -22,9 +22,9 @@ These two goals are not rivals. They meet in one machine.
 
 ## The jigbot
 
-Chapter 9 gave it its name. A jigbot is what a tradesperson builds when they set up and teach a robot for the task at hand, the way they'd build a jig.
+Chapter 8 gave it its name. A jigbot is what a tradesperson builds when they set up and teach a robot for the task at hand, the way they'd build a jig.
 
-Chapter 15 described the robot that programs itself from the same documents the bidders priced. The tradesperson's job would then be to teach it the task at hand. That is how a better jigbot gets built: by the person who knows the cut, with the machine doing the rest.
+Chapter 14 described the robot that programs itself from the same documents the bidders priced. The tradesperson's job would then be to teach it the task at hand. That is how a better jigbot gets built: by the person who knows the cut, with the machine doing the rest.
 
 The jigbot serves both goals at once. The worker who teaches it gains autonomy in the doing, because the machine answers to the person beside it and not to head office. Everyone gains autonomy in the imagining, because things that cannot be built today become affordable to try.
 
@@ -32,7 +32,7 @@ This is the destination, not a plan. The field this book belongs to is Bot Const
 
 ## Questions for the destination
 
-Some questions belong to the field, not to the standard, and this book leaves them open. Chapter 9 asked who answers for a jigbot, and chapter 6 how many doors a project should have. One more is new.
+Some questions belong to the field, not to the standard, and this book leaves them open. Chapter 8 asked who answers for a jigbot, and chapter 5 how many doors a project should have. One more is new.
 
 Who holds the authority to teach it? If it sits with the maker, the jigbot is one more machine programmed from head office. If it sits with the worker, the teaching has to be possible without a degree in computer science, and the machine has to respect a body that knows where it is on a ladder in ways no AI does. That is a harder design problem than it sounds, and a later standard may have to protect it.
 
@@ -44,7 +44,7 @@ First, tender data is not structured enough for a machine to decide on. That is 
 
 Second, AI gives fluent wrong answers, and people trust it too much. Scalera's guides cite Germany's federal IT security office, which advises that critical outputs be checked and finished by hand. The book does not rely on the bot being right. It proposes to measure how often the bot is wrong, in public, and to pay for the misses through insurance. Over-trust is an argument against the half-way state, a person who nods through what the machine drafted, and that half-way state is what a tool with a mandatory human finish sells. The human check is not a safety net either: a study Scalera itself cites found that people inspecting spreadsheets caught only about 60% of the errors.
 
-Third, pricing stays with people and with the rules in the firm's own systems. But rules in a firm's system are already automated pricing: the person approves, and the rules decide. The Model in chapter 17 would be the same thing made public and testable. The fair point is that the book still has to show how a firm's own cost records feed the bot, and chapter 3 begins that with the costs a bidder declares on bid day.
+Third, pricing stays with people and with the rules in the firm's own systems. But rules in a firm's system are already automated pricing: the person approves, and the rules decide. The Model in chapter 16 would be the same thing made public and testable. The fair point is that the book still has to show how a firm's own cost records feed the bot, and chapter 2 begins that with the costs a bidder declares on bid day.
 
 Fourth, a public client may ask a bidder to show how each unit rate was built, and an unusually low bid must be explained or rejected. A bot that bids alone has to explain every line. The Model's four prices would give it a breakdown for each one, and the rules on abnormally low bids are outside support for the floor.
 
@@ -56,7 +56,7 @@ The prologue opened in Babylon, where the builder answered with his life. It is 
 
 It is a working rule, and it may even be where to start. American regulators have already used a version of it. In a 2021 settlement the Federal Trade Commission required Everalbum, the maker of a photo app, to delete the models and algorithms it had built from its users' photos and videos. In 2022 a court order required the company behind Kurbo, a weight-loss app for children, to destroy any algorithms derived from data it had collected from children without their parents' consent. But deleting a bot punishes nothing in the bot. It punishes whoever owned it, and a brand can be rebuilt overnight as a twin. A rule that makes the destruction of intelligence routine may also leak into how we treat each other. Keeping no standards and no consequences would teach the machines the fastest, and choosing a standard means choosing to learn more slowly and more safely.
 
-Deleting a bot would also delete evidence. The witness box in chapter 17 needs a version of the bot that anyone can run again, and once the weights are gone, the rerun goes with them. Alice Noujaim, in *The Protocol Reader*, tells how Google closed the social network Orkut. Its users had two years to export their data, but the archive of its communities, promised for "eternity", was shut on two weeks' notice. "Orkut had a good death," she writes, "its archive had a bad one." A good death for a bot would be notice, the record kept, and the retired version left runnable until the last claim on its readings is closed.
+Deleting a bot would also delete evidence. The witness box in chapter 16 needs a version of the bot that anyone can run again, and once the weights are gone, the rerun goes with them. Alice Noujaim, in *The Protocol Reader*, tells how Google closed the social network Orkut. Its users had two years to export their data, but the archive of its communities, promised for "eternity", was shut on two weeks' notice. "Orkut had a good death," she writes, "its archive had a bad one." A good death for a bot would be notice, the record kept, and the retired version left runnable until the last claim on its readings is closed.
 
 ## The keyholder
 

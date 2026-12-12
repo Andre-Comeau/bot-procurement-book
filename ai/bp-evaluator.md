@@ -26,7 +26,7 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
 book: [07-building-an-estimator-in-public.md]
 terms: [Fair and Reasonable Evaluator, Keyholder, Flag, Fair and reasonable]
 ---

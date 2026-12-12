@@ -26,7 +26,7 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-future, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 19, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
+  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
 book: [10-the-meta-goal.md]
 terms: [Autonomous bidding, Documents standard, Model, Tool test, Reference price, Margin insurance, Bill of quantities, Unit price, Floor]
 ---

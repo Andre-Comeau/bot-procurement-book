@@ -31,8 +31,8 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-trax-case, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, chapter 12, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
   - {title: "Actuarial Standards Board, ASOP No. 56, Modeling"}
   - {title: "RICS, professional standard on the responsible use of AI in surveying practice (mandatory from 9 March 2026)"}
   - {title: "Trent Van Epps, 'Capital and Enclosure in Software Commons: Linux and Ethereum', in The Protocol Reader (2025)"}
@@ -57,7 +57,7 @@ A testing body measures the product; it does not tell the person using it what t
 
 ## Someone to answer in court
 
-The book's witness-box case in chapter 17 ends with the keyholder, the person who chose to rely on the reading and signed. In the Army case the court could not tell what the tool had done, or who had relied on it ([the Trax case](bp-trax-case.md)). The book adds that buyers of free software have met the same gap. Trent Van Epps, writing in The Protocol Reader about the companies built around Linux, notes that enterprise buyers want contractually obligated long-term support, or an entity to serve suits to. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
+The book's witness-box case in chapter 16 ends with the keyholder, the person who chose to rely on the reading and signed. In the Army case the court could not tell what the tool had done, or who had relied on it ([the Trax case](bp-trax-case.md)). The book adds that buyers of free software have met the same gap. Trent Van Epps, writing in The Protocol Reader about the companies built around Linux, notes that enterprise buyers want contractually obligated long-term support, or an entity to serve suits to. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
 
 {{cite: reader-entity-to-sue}}
 

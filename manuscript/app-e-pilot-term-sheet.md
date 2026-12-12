@@ -1,10 +1,10 @@
 # Appendix E. A draft term sheet for a pilot policy
 
-This appendix goes with [chapter 13, the insurers](06f-the-insurers.md), where the pilot it describes is the next step of the ask.
+This appendix goes with [chapter 12, the insurers](06f-the-insurers.md), where the pilot it describes is the next step of the ask.
 
 This is a starting point for an underwriter to mark up, not an offer. Every number in brackets is a placeholder. The project does not sell insurance and has no stake in the terms an insurer chooses. A marked-up copy, or an objection to the whole design, can be sent as an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 
-**Insured:** The software vendor whose estimating bot prepares the bids, with each participating bidder named as an additional insured. The insurer may recover a payment from a bidder who breaks a condition or makes a false declaration, so the vendor does not carry risks only the bidder controls. *Precedent for the vendor as the insured:* Barker, which warrants asset valuations, is insured by Munich Re for what it owes its customers under that warranty (chapter 13). *Alternative:* each bidder holds its own policy and buys it through the vendor, which acts as the insurer's licensed agent. Chapter 3 prices the policy that way.
+**Insured:** The software vendor whose estimating bot prepares the bids, with each participating bidder named as an additional insured. The insurer may recover a payment from a bidder who breaks a condition or makes a false declaration, so the vendor does not carry risks only the bidder controls. *Precedent for the vendor as the insured:* Barker, which warrants asset valuations, is insured by Munich Re for what it owes its customers under that warranty (chapter 12). *Alternative:* each bidder holds its own policy and buys it through the vendor, which acts as the insurer's licensed agent. Chapter 2 prices the policy that way.
 
 **Insured event:** A shortfall in margin on a contract won with a bid the bot prepared, as far as the bot's price caused it. The bot's part is fixed on award day, against a published reference price. Price rises after the bid stay with the bidder, and the contract's final cost enters the claim only as a ceiling on the payment.
 
@@ -16,7 +16,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 
 **Payment:** [y] percent of the gap beyond the first [x] percent of the contract price, and never more than the contract finally lost. The bidder carries the rest.
 
-**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's insurance business analysis puts the lowest fair price, for a bot that typically misses by 4.5%, at about 0.037% sold by the vendor and 0.050% through a broker: about $3,000 to $4,000 on an $8 million contract (chapter 3 and Appendix H). With the yearly cap suggested below, the vendor's price falls to about 0.025%, about $2,000.
+**Premium:** [p] percent of the contract price on each contract won, paid at award, the way a bond premium is. For scale, the project's insurance business analysis puts the lowest fair price, for a bot that typically misses by 4.5%, at about 0.037% sold by the vendor and 0.050% through a broker: about $3,000 to $4,000 on an $8 million contract (chapter 2 and Appendix H). With the yearly cap suggested below, the vendor's price falls to about 0.025%, about $2,000.
 
 **Limits:** [$] per contract, and a total of no more than [number] times the premiums paid in the policy period.
 
@@ -36,7 +36,7 @@ This is a starting point for an underwriter to mark up, not an offer. Every numb
 
 **Exclusions:** [to be set by the insurer, for example changes in scope after award, events covered by other insurance, and bids altered after the bot prepared them].
 
-**Suggested starting values.** These are the project's suggestions, not terms, taken from its insurance business analysis (chapter 3). The analysis measured each job's miss on its own, as the lead trigger does. Under the alternative trigger, which pays on an average across jobs, an underwriter would need to convert them. Every percentage is of the contract price, which is the bid, except the range edge, which is measured on the reference price. A bid 15% below the reference price sits a little under 18% of its own price below it.
+**Suggested starting values.** These are the project's suggestions, not terms, taken from its insurance business analysis (chapter 2). The analysis measured each job's miss on its own, as the lead trigger does. Under the alternative trigger, which pays on an average across jobs, an underwriter would need to convert them. Every percentage is of the contract price, which is the bid, except the range edge, which is measured on the reference price. A bid 15% below the reference price sits a little under 18% of its own price below it.
 
 | Blank | Suggested value | Where it comes from |
 |---|---|---|

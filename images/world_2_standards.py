@@ -1,4 +1,4 @@
-"""Chapter 17 figure: World 2, the Standard, an overworld map of the nearest existing standards.
+"""Chapter 16 figure: World 2, the Standard, an overworld map of the nearest existing standards.
 
 Each level is a standard that already exists, with the change the book would ask of it,
 coloured by which of the book's three standards it carries: the documents (IFC and IDS,
@@ -6,7 +6,7 @@ the method of measurement, CCDC 23, ISO 10845-3), the tool test (AACE's estimate
 IEEE 3119, and the castle, a new part of ISO 10845 for the reasonable bot) and the
 sign-off (an OCDS extension for signed readings, the professions' practice notes).
 Past the castle is the courthouse, where the first case will test it.
-The drawing helpers come from second_opinion.py (chapter 10's Bot Procurement World), so
+The drawing helpers come from second_opinion.py (the Bot Procurement World figure), so
 the two worlds share one style. All proposals on the map are drafts.
 
     python images/world_2_standards.py images/world-2-standards
@@ -14,7 +14,7 @@ the two worlds share one style. All proposals on the map are drafts.
 """
 import pathlib, random, sys
 
-# Reuse chapter 10's drawing helpers (everything before its drawing code).
+# Reuse second_opinion.py's drawing helpers (everything before its drawing code).
 _src = (pathlib.Path(__file__).parent / "second_opinion.py").read_text().split("\no = [")[0]
 exec(_src)
 random.seed(11)
@@ -53,7 +53,7 @@ def namebox(x, y, name, cls="pxxs", k=11.2):
 
 o = [f'<rect width="{W}" height="{H}" fill="{LEAD}"/>']
 o.append(t(70, 76, "THE STANDARD", "pxt", "#ffffff", "start"))
-o.append(t(70, 116, "Chapter 17 · Three standards, and the existing ones that could carry them", "dek", "#d9d6cf", "start"))
+o.append(t(70, 116, "Chapter 16 · Three standards, and the existing ones that could carry them", "dek", "#d9d6cf", "start"))
 o.append(t(1730, 76, "WORLD 2", "pxt2", C["sec"], "end"))
 
 X0, Y0, X1, Y1 = 40, 150, 1760, 1060

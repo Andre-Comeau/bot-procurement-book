@@ -22,7 +22,7 @@ related:
   - {id: bp-two-names, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 9, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/09a-the-trades-who-holds-the-jig/"}
+  - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/09a-the-trades-who-holds-the-jig/"}
 book: [09a-the-trades-who-holds-the-jig.md]
 ---
 # Stakeholders: the trades, and who sets up the machines
