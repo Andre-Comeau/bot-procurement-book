@@ -21,10 +21,10 @@ related:
   - {id: bp-ai-failure-modes, relation: see-also}
   - {id: bp-procurement-machines, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
-  - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/03-how-a-price-is-judged-today/"}
-  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot', section 'Who answers for the reading'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/#who-answers-for-the-reading"}
-book: [07-building-an-estimator-in-public.md, 03-how-a-price-is-judged-today.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md, 08b-the-zombie-lost-to-a-file-format.md]
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
+  - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}
+  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot', section 'Who answers for the reading'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/#who-answers-for-the-reading"}
+book: [the-estimator-and-the-evaluator.md, why-does-the-hard-bid-survive.md, insuring-the-bidders-margin.md, the-legal-department.md, where-bids-already-travel-as-data.md]
 terms: [Flag, Second opinion]
 ---
 

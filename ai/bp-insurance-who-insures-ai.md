@@ -37,7 +37,7 @@ sources:
   - {title: "Duane Morris, 'AI bidding errors: who bears the risk?', 30 September 2025. The primer could read only the opening of the article"}
   - {title: "Travelers, published material on its project loss insurance, as recorded in this project's note of 28 November 2026"}
   - {title: "Insurance Business UK, 'How to structure insurance solutions for AI risks', an interview with Munich Re's head of Insure AI", url: "https://www.insurancebusinessmag.com/uk/news/technology/how-to-structure-insurance-solutions-for-ai-risks-479932.aspx"}
-book: [companion-ai-insurance-primer.md, 06f-the-insurers.md, app-e-pilot-term-sheet.md, 06c-the-blessing-of-the-legal-department.md, 09-the-protocol-that-follows.md]
+book: [ai-insurance-primer.md, the-insurers.md, pilot-term-sheet.md, the-legal-department.md, three-standards.md]
 terms: [Performance guarantee, Liability, Own loss, Aggregate limit, Accumulation, Underwriter]
 ---
 

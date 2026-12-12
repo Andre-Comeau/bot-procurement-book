@@ -27,12 +27,12 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-future, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'Deleting a bot that fails'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
+  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'Deleting a bot that fails'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
   - {title: "Federal Trade Commission, press release of 7 May 2021 on the Everalbum settlement", url: "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology"}
   - {title: "Federal Trade Commission, press release of 4 March 2022 on WW International and Kurbo", url: "https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive"}
   - {title: "Alice Noujaim, 'The Death and the Death of Orkut', in The Protocol Reader (2025)"}
   - {title: "Eric Alston, Seth Killian and Garrette David, 'Killswitch Protocols, or On Engineering Recursive Safety', in The Protocol Reader (2025)"}
-book: [10-the-meta-goal.md]
+book: [the-goal.md]
 terms: [Liability]
 ---
 

@@ -1,6 +1,6 @@
 # Appendix E. A draft term sheet for a pilot policy
 
-This appendix goes with [chapter 12, the insurers](06f-the-insurers.md), where the pilot it describes is the next step of the ask.
+This appendix goes with [chapter 12, the insurers](the-insurers.md), where the pilot it describes is the next step of the ask.
 
 This is a starting point for an underwriter to mark up, not an offer. Every number in brackets is a placeholder. The project does not sell insurance and has no stake in the terms an insurer chooses. A marked-up copy, or an objection to the whole design, can be sent as an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 

@@ -31,12 +31,12 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-trax-case, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/"}
   - {title: "Actuarial Standards Board, ASOP No. 56, Modeling"}
   - {title: "RICS, professional standard on the responsible use of AI in surveying practice (mandatory from 9 March 2026)"}
   - {title: "Trent Van Epps, 'Capital and Enclosure in Software Commons: Linux and Ethereum', in The Protocol Reader (2025)"}
-book: [09-the-protocol-that-follows.md, 06c-the-blessing-of-the-legal-department.md]
+book: [three-standards.md, the-legal-department.md]
 terms: [Sign-off, Tool test, Template, Record, Keyholder, Standard bot]
 ---
 

@@ -11,9 +11,11 @@ Checks, each printed as OK or FAIL:
                 kept out of the public repo
   4. built      the same scan over the site's text files and any whole-book files in dist/
   5. sitemap    the sitemap lists the home page and every chapter page
-  6. numbers    the AI edition and the site carry the book's one set of insurance
+  6. addresses  every old address redirects to a page the site serves, no redirect hides
+                a page, and every link to the book's own site lands on a built page
+  7. numbers    the AI edition and the site carry the book's one set of insurance
                 numbers, and none of the retired ones
-  7. one copy   Appendix H sums up Part 4 of the companion primer; every figure in it,
+  8. one copy   Appendix H sums up Part 4 of the companion primer; every figure in it,
                 and every row of its table, is also in the companion
 Exits non-zero if any check fails.
 """
@@ -134,11 +136,78 @@ def check_sitemap():
     for part, items in build_site.PARTS:
         for name, _ in items:
             stem = name[:-3]
-            if stem not in xml:
+            # The whole address, since a short name such as "glossary" is also part of others.
+            if f"/{build_site.SLUG}/{stem}/</loc>" not in xml:
                 problems.append(f"{stem} not in sitemap")
     report("sitemap", problems)
 
 
+OWN = "https://books.andrecomeau.xyz"
+
+
+def served(path):
+    """The file the built site serves at this path: the file itself, or a page's index.html."""
+    f = ROOT / "_site" / path.lstrip("/")
+    return f if f.is_file() else f / "index.html" if (f / "index.html").is_file() else None
+
+
+def lands(path, anchor=""):
+    """What is wrong with a link to this path (and heading) of the built site, or nothing."""
+    page = served(path)
+    if not page:
+        return f"{path} is not a page of the built site"
+    if anchor and f'id="{anchor}"' not in page.read_text(encoding="utf-8", errors="ignore"):
+        return f"{path} has no heading #{anchor}"
+    return ""
+
+
+def check_addresses():
+    """A chapter's web address is its file name, so renaming a file moves its page. Every old
+    address (MOVED in build_site.py) must redirect to a page the site serves, and to a heading
+    that page has where it names one; no redirect may sit on top of a page; and no link in the
+    manuscript, the AI edition or the README may point at an address the site no longer serves."""
+    problems = []
+    sys.path.insert(0, str(ROOT))
+    import build_site
+    redirects = ROOT / "_site" / "_redirects"
+    if not redirects.exists():
+        report("addresses", ["no _redirects file in _site"])
+        return
+    sources = set()
+    for line in redirects.read_text(encoding="utf-8").splitlines():
+        parts = line.split()
+        if len(parts) != 3 or parts[2] not in {"301", "302"}:
+            problems.append(f"redirect line not understood: {line!r}")
+            continue
+        src, dst = parts[:2]
+        if src in sources:
+            problems.append(f"{src} is redirected twice")
+        sources.add(src)
+        if served(src):
+            problems.append(f"the redirect from {src} hides a page the site serves")
+        path, _, anchor = dst.partition("#")
+        wrong = lands(path, anchor)
+        if wrong:
+            problems.append(f"redirect from {src}: {wrong}")
+    for old in build_site.MOVED:
+        if (MS / f"{old}.md").exists():
+            problems.append(f"{old} is listed as an old address in MOVED but is a chapter file")
+        for source in (f"/{build_site.SLUG}/{old}/", f"/{build_site.SLUG}/working/{old}/"):
+            if source not in sources:
+                problems.append(f"old address {source} has no redirect")
+    files = sorted(MS.glob("*.md")) + sorted((ROOT / "ai").glob("bp-*.md")) + [ROOT / "ai" / "README.md", ROOT / "README.md"]
+    for f in files:
+        for m in re.finditer(re.escape(OWN) + r"(/[^\s)\"'`>\]]*)", f.read_text(encoding="utf-8")):
+            path, _, anchor = m.group(1).rstrip(".,;:").partition("#")
+            wrong = lands(path, anchor)
+            if wrong:
+                problems.append(f"{f.relative_to(ROOT)}: {wrong}")
+    report("addresses", problems)
+
+
+# The companion primer: the numbers check leaves it out, and the one-copy check below
+# compares Appendix H with it.
+COMPANION = MS / "ai-insurance-primer.md"
 CURRENT = ["0.037%", "4.5%"]
 RETIRED = [r"0\.15%", r"\$12,000", r"\$8,800", r"0\.11%", r"\$12\.80", r"\$11\.24"]
 
@@ -148,7 +217,7 @@ def check_numbers():
     texts = {}
     for d in [ROOT / "ai", MS]:
         for f in d.glob("*.md"):
-            if f.name.startswith("companion"):
+            if f == COMPANION:
                 continue
             texts[f] = f.read_text(encoding="utf-8")
     joined = "\n".join(texts.values())
@@ -166,7 +235,7 @@ def check_numbers():
 # numbers: every dollar or percent figure in the appendix, and every count of three digits or
 # more, must also be in the companion. The appendix's table is the companion's own, so each of its
 # rows must read the same there.
-ONE_COPY = (MS / "app-h-ai-insurance-primer.md", MS / "companion-ai-insurance-primer.md")
+ONE_COPY = (MS / "insuring-an-ai-estimator.md", COMPANION)
 FIGURE = r"\$\d[\d,.]*\d(?: million| billion)?|\$\d|\d[\d,.]*%|\b\d{1,3}(?:,\d{3})+\b|\b\d{3,}\b"
 
 
@@ -192,6 +261,7 @@ if __name__ == "__main__":
     check_keep_out()
     check_built()
     check_sitemap()
+    check_addresses()
     check_numbers()
     check_one_copy()
     print("\nAll checks passed." if not fails else f"\n{len(fails)} check(s) failed: {', '.join(fails)}")

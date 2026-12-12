@@ -32,10 +32,10 @@ related:
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+  - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}
   - {title: "David Lang, 'Standards Make the World', Summer of Protocols (Protocol Institute)"}
-book: [00b-prologue.md, 09-the-protocol-that-follows.md, 06c-the-blessing-of-the-legal-department.md]
+book: [prologue.md, three-standards.md, the-legal-department.md]
 terms: [Standard bot, Reasonable bot, Record, Template, Tool test, Sign-off, Model]
 ---
 

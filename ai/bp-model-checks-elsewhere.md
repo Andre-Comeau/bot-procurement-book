@@ -34,8 +34,8 @@ sources:
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies, 2013", url: "https://www.iaao.org/"}
   - {title: "Consumer Financial Protection Bureau and five other federal regulators, Quality Control Standards for Automated Valuation Models, final rule, Federal Register, 7 August 2024", url: "https://www.consumerfinance.gov/rules-policy/final-rules/quality-control-standards-for-automated-valuation-models/"}
   - {title: "RICS, Cost Prediction, professional standard, 1st edition, effective 1 July 2021"}
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-book: [09-the-protocol-that-follows.md]
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+book: [three-standards.md]
 terms: [Tool test, Sign-off, Reference price, Range]
 ---
 

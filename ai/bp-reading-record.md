@@ -32,9 +32,9 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-book: [07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md]
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+book: [the-estimator-and-the-evaluator.md, three-standards.md]
 terms: [Record, Keyholder, Witness and Oracle]
 ---
 

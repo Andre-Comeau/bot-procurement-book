@@ -27,8 +27,8 @@ related:
   - {id: bp-two-names, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
 sources:
-  - {title: "Bot Procurement, appendix C, 'Glossary'", url: "https://books.andrecomeau.xyz/bot-procurement/app-c-glossary/"}
-book: [app-c-glossary.md]
+  - {title: "Bot Procurement, appendix C, 'Glossary'", url: "https://books.andrecomeau.xyz/bot-procurement/glossary/"}
+book: [glossary.md]
 ---
 
 # Glossary of AI construction procurement terms (Bot Procurement), one meaning each

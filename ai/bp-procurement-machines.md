@@ -29,7 +29,7 @@ sources:
   - {title: "OECD OPSI, Robot Alice: bid, contract and notice analyser", url: "https://oecd-opsi.org/innovations/robot-alice-bid-contract-and-notice-analyser"}
   - {title: "Procurement Machines cards", url: "https://machines.andrecomeau.xyz/"}
   - {title: "Open Contracting Partnership, 'AI in public procurement: between experimentation and impact', 9 July 2026", url: "https://www.open-contracting.org/2026/07/09/ai-in-public-procurement-between-experimentation-and-impact/"}
-book: [07-building-an-estimator-in-public.md, app-a-the-cards.md]
+book: [the-estimator-and-the-evaluator.md, procurement-machines.md]
 terms: [Flag]
 ---
 

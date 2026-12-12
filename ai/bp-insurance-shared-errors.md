@@ -33,7 +33,7 @@ sources:
   - {title: "Kim and others, 'Correlated Errors in Large Language Models', 2025. The primer marks it read in part"}
   - {title: "Chen, Zaharia and Zou, 'How is ChatGPT's behavior changing over time?', 2023. The primer marks it abstract only"}
   - {title: "This project's insurance analysis of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
-book: [companion-ai-insurance-primer.md, app-h-ai-insurance-primer.md]
+book: [ai-insurance-primer.md, insuring-an-ai-estimator.md]
 terms: [Correlated risk, Accumulation, Capital, Reinsurer, Aggregate limit, Drift, Underwriter]
 ---
 

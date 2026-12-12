@@ -34,7 +34,7 @@ sources:
   - {title: "Skees, Black and Barnett, 'Designing and Rating an Area Yield Crop Insurance Contract', American Journal of Agricultural Economics, 1997. The primer marks it read in full; Halcrow's paper of 1949 is known through it and was not read"}
   - {title: "Hazell and others, 'The Potential for Scale and Sustainability in Weather Index Insurance', IFAD and the World Food Programme, 2010. The primer marks it read in part; the definition of basis risk comes from it"}
   - {title: "Coble and others, 'A Comprehensive Review of the RMA APH and COMBO Rating Methodology', 2010. The primer marks it read in part"}
-book: [companion-ai-insurance-primer.md, 06e-the-underwriters-chapter.md, app-h-ai-insurance-primer.md]
+book: [ai-insurance-primer.md, insuring-the-bidders-margin.md, insuring-an-ai-estimator.md]
 terms: [Basis risk, Index, Moral hazard, Adverse selection, Deductible, Reinsurer, Trigger]
 ---
 

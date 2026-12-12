@@ -22,7 +22,7 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
 sources: []
-book: [02e-the-designers.md]
+book: [the-designers.md]
 terms: [Tender, Bill of quantities]
 ---
 

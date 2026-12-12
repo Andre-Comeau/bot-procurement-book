@@ -31,7 +31,7 @@ sources:
   - {title: "Jha and others, 's3: Simple Scaling of Swarms via Cooperative Multi-agent RL', arXiv:2611.08615, 5 November 2026"}
   - {title: "City Journal, 'Politics and the Wicks Law'", url: "https://www.city-journal.org/article/politics-and-the-wicks-law"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, 15 February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
-book: [09b-the-monsters-we-kept.md]
+book: [bigger-ideas-set-aside.md]
 terms: [Bot Procurement, Bot Construction, "Cap, key, fee and published check", Bid depository]
 ---
 

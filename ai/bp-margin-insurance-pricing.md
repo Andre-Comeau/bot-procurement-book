@@ -34,7 +34,7 @@ sources:
   - {title: "Isaac Ehrlich and Gary S. Becker, 'Market Insurance, Self-Insurance, and Self-Protection', Journal of Political Economy 80, no. 4 (1972): 623-648"}
   - {title: "E. C. Capen, R. V. Clapp and W. M. Campbell, 'Competitive Bidding in High-Risk Situations', Journal of Petroleum Technology 23, no. 6 (1971): 641-653"}
   - {title: "Douglas Dyer and John H. Kagel, 'Bidding in Common Value Auctions: How the Commercial Construction Industry Corrects for the Winner's Curse', Management Science 42, no. 10 (1996): 1463-1475", url: "https://doi.org/10.1287/mnsc.42.10.1463"}
-book: [06e-the-underwriters-chapter.md, app-h-ai-insurance-primer.md]
+book: [insuring-the-bidders-margin.md, insuring-an-ai-estimator.md]
 terms: [Margin insurance, Reference price, Typical miss, Deductible]
 ---
 

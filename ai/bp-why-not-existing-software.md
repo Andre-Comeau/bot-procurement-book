@@ -27,9 +27,9 @@ related:
   - {id: bp-case-against-autonomy, relation: see-also}
   - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
-  - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
-book: [07-building-an-estimator-in-public.md, 02d-the-vendors.md]
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
+  - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/the-vendors/"}
+book: [the-estimator-and-the-evaluator.md, the-vendors.md]
 terms: [Second opinion, Fair and reasonable]
 allow_words: [certified]
 ---

@@ -32,12 +32,12 @@ related:
   - {id: bp-competition-risk, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
+  - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
   - {title: "Canadian Construction Documents Committee, CCDC 23 (2018), A Guide to Calling Bids and Awarding Construction Contracts"}
   - {title: "Venkatesh Rao, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue, 'The Unreasonable Sufficiency of Protocols', in The Protocol Reader (2025)", url: "https://venkatesh-rao.gitbook.io/summer-of-protocols"}
   - {title: "Jiannan Xu, Gujie Li and Jane Yi Jiang, 'AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights', arXiv:2509.00462 (2025)", url: "https://arxiv.org/abs/2509.00462"}
-book: [02-the-tender-is-the-api.md, 02b-the-buyers.md, 02c-the-bidders.md, 02d-the-vendors.md]
+book: [the-tender-and-the-flood-of-ai-bids.md, the-buyers.md, the-bidders.md, the-vendors.md]
 terms: [The tender as the interface, Tender]
 ---
 

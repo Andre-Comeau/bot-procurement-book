@@ -22,9 +22,9 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-why-not-change-contract-type, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
-  - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/03-how-a-price-is-judged-today/"}
-book: [07-building-an-estimator-in-public.md, 03-how-a-price-is-judged-today.md]
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
+  - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}
+book: [the-estimator-and-the-evaluator.md, why-does-the-hard-bid-survive.md]
 terms: [Change (change order), Fair and reasonable, Engineer's estimate]
 ---
 

@@ -28,10 +28,10 @@ related:
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-future, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/02c-the-bidders/"}
+  - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}
   - {title: "Nadia Asparouhova, 'Dangerous Protocols', in The Protocol Reader (2025)"}
   - {title: "Angela Walch, 'The Protocol System Experience', in The Protocol Reader (2025)"}
-book: [02c-the-bidders.md]
+book: [the-bidders.md]
 ---
 # Stakeholders: what bidders stand to gain
 

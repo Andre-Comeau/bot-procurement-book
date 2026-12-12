@@ -35,7 +35,7 @@ sources:
   - {title: "Jan Mossin, 'Aspects of Rational Insurance Purchasing', Journal of Political Economy 76, no. 4 (1968): 553-568. Not read for the primer, which gives the result as textbooks state it"}
   - {title: "Munich Re, published material on its aiSure policies. The primer marks it read in part, from this project's earlier notes"}
   - {title: "This project's insurance analysis of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
-book: [companion-ai-insurance-primer.md, app-h-ai-insurance-primer.md]
+book: [ai-insurance-primer.md, insuring-an-ai-estimator.md]
 terms: [Expected loss, Premium, Loading, Loss ratio, Combined ratio, Deductible, Share, Limit, Moral hazard, Adverse selection, Risk aversion, Underwriter, Capital, Typical miss, Failure rate]
 ---
 

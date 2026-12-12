@@ -60,7 +60,7 @@ Which of these would an underwriter change first? And which of chapter 2's three
 
 The ask will change as the tools improve, roughly in three steps.
 
-1. Once the reference Estimator and Model are good enough, the next step is a pilot with a real insurance policy. One insurer would write a small, capped policy on the reference tools, used by a few willing bidders on real tenders. The pilot would produce real claims or near misses, and policy terms that have been tested in practice. A draft term sheet for such a pilot is in [Appendix E](app-e-pilot-term-sheet.md), for an underwriter to mark up.
+1. Once the reference Estimator and Model are good enough, the next step is a pilot with a real insurance policy. One insurer would write a small, capped policy on the reference tools, used by a few willing bidders on real tenders. The pilot would produce real claims or near misses, and policy terms that have been tested in practice. A draft term sheet for such a pilot is in [Appendix E](pilot-term-sheet.md), for an underwriter to mark up.
 2. The pilot then feeds the standard. Large-scale adoption needs firmer limits on liability than any single policy can give, and an industry standard is where those limits get written. The policy terms tested in the pilot would become its first requirements.
 3. With the standard in place, insurers could cover any product that passes the same public test. Private companies and programmers could then walk through the door, if they find the market attractive enough. They can build much better estimating software than this project, and the reference tools would stay only as the floor everyone is measured against.
 

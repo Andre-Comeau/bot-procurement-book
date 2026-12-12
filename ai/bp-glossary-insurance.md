@@ -27,8 +27,8 @@ related:
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
 sources:
-  - {title: "Bot Procurement, companion 'AI insurance: a primer', glossary", url: "https://books.andrecomeau.xyz/bot-procurement/companion-ai-insurance-primer/"}
-book: [app-c-glossary.md, companion-ai-insurance-primer.md]
+  - {title: "Bot Procurement, companion 'AI insurance: a primer', glossary", url: "https://books.andrecomeau.xyz/bot-procurement/ai-insurance-primer/"}
+book: [glossary.md, ai-insurance-primer.md]
 ---
 
 # Glossary of insurance and risk terms used with AI construction pricing (Bot Procurement), one meaning each

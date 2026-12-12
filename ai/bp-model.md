@@ -27,8 +27,8 @@ related:
   - {id: bp-key-numbers, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
-book: [07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md]
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
+book: [the-estimator-and-the-evaluator.md, three-standards.md, insuring-the-bidders-margin.md, the-legal-department.md]
 terms: [Model, Reference price, Standard bot, Estimator (the project's), Fair and Reasonable Evaluator]
 ---
 

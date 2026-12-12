@@ -8,7 +8,7 @@ brought in line with the book, and reports what has changed since:
     python tools/ai_sync.py --module bp-margin-insurance
                                             only the chapters that one module draws on
     python tools/ai_sync.py --mark          the modules are in line with the book again: remember today's text
-    python tools/ai_sync.py --mark 06e-the-underwriters-chapter.md
+    python tools/ai_sync.py --mark insuring-the-bidders-margin.md
                                             the same, for the chapters named
 
 The memory is ai/sync-state.json: for each chapter, a short hash and the opening words
@@ -82,7 +82,9 @@ def main():
     for name in sorted(set(by) - set(titles)):
         print(f"\n{name}: named by {', '.join(by[name])} but not in the book's reading order")
         changed += 1
-    unread = [t for n, t in titles.items() if n not in by and not n.startswith(("00-front", "app-b", "app-d"))]
+    # The front matter, the reading list and the bibliography need no module of their own.
+    no_module = {"front-matter.md", "reading-list.md", "bibliography.md"}
+    unread = [t for n, t in titles.items() if n not in by and n not in no_module]
     if unread and only is None:
         print("\nChapters no module draws on: " + "; ".join(unread))
     print(f"\n{changed} chapters to look at." if changed else "\nThe modules are in line with the book as last marked.")

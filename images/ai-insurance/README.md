@@ -1,6 +1,6 @@
 # Figures for the AI insurance appendices
 
-Figures for [the companion primer on AI insurance](../../manuscript/companion-ai-insurance-primer.md);
+Figures for [the companion primer on AI insurance](../../manuscript/ai-insurance-primer.md);
 chapter 2 and Appendix H use some of them. The PNGs are reduced to 256 colours to keep the repository small.
 
 - The 26 figures are drawn from the project's insurance analysis and test record. That code is kept in

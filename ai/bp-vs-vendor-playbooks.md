@@ -24,9 +24,9 @@ related:
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-liability-gap, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
-  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
-book: [02d-the-vendors.md, 10-the-meta-goal.md]
+  - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/the-vendors/"}
+  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
+book: [the-vendors.md, the-goal.md]
 terms: [Tool test, Reference price, Margin insurance, Autonomous bidding, Model]
 ---
 
