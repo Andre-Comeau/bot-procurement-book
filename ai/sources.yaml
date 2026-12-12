@@ -659,6 +659,14 @@ sources:
     year: 2025
     url: https://journals.law.unc.edu/ncjolt/articles/liability-for-ai-agents/
     kind: reserved
+  canadabuys-procura:
+    title: "Procura Chatbot (Beta), CanadaBuys"
+    short: "CanadaBuys"
+    also: ["Procura"]
+    by: Public Services and Procurement Canada
+    year: 2026
+    url: https://canadabuys.canada.ca/en/procura-chatbot-beta
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1317,3 +1325,9 @@ cites:
     quote: "the outcomes reasonably achievable with AI systems and agents"
     says: "Herbosch writes that harm should be assessed not only by comparing the situation with one that has no AI agent, but also with these outcomes. The sentence is part of his argument about strict liability towards third parties. It is a scholar's proposal and not a court's holding."
     read: 2026-12-12
+  liability-procura-disclaimer:
+    source: canadabuys-procura
+    pin: "the page's notices on what the tool does and on liability"
+    quote: "is not responsible for the content generated"
+    says: "The page describes a beta tool that helps suppliers find general information about the federal procurement process, drawn from official Government of Canada web pages. It says the tool gives generic responses only and cannot provide information that applies to a user's particular circumstances, that it can make mistakes, that its answers are not professional or legal advice, and that the Crown is not responsible for the content generated or for the consequences of using it."
+    read: 2026-11-21

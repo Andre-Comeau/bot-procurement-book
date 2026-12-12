@@ -17,6 +17,7 @@ questions:
   - Can a bidder rely on tender documents prepared by the buyer's engineer?
   - Can an AI bot be sued or made a legal person?
   - Is a contractor bound by a bid its AI priced too low?
+  - Should a public buyer run a chatbot that answers bidders' questions?
 related:
   - {id: bp-overview, relation: part-of}
   - {id: bp-reference-bot, relation: answers}
@@ -86,6 +87,16 @@ The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associa
 {{cite: liability-designer-answers-to-bidder}}
 
 {{cite: liability-bidder-relies-on-documents}}
+
+### A buyer's bot that answers bidders (Canada)
+
+The book argues that a buyer should not run a bot that answers bidders' questions about a tender. Bidders would each ask differently, a bot answers from probabilities, and the answers would differ from one bidder to the next. In Canada the buyer has to treat bidders equally, and a bidder who lost could say it relied on what it was told.
+
+Canada's federal buying site shows the caution in practice. CanadaBuys offers suppliers a chatbot called Procura, in beta in 2026. Its page says the tool gives generic answers about the federal procurement process, cannot give information that applies to a user's particular circumstances, and can make mistakes, and that the Crown is not responsible for the content generated.
+
+{{cite: liability-procura-disclaimer}}
+
+Procura is the nearest thing the project found to a buyer's bot that talks to bidders. It keeps to general answers and leaves the risk of relying on them with the supplier, the same pattern as the software vendors' terms. Whether such a notice would hold against a bidder who relied on an answer has not come before a court, as far as the project found. The book's own design for the buyer is a different thing: the [Listener](bp-glossary.md#listener), a bot that collects bidders' questions so that each one is answered once, to every bidder, by a new version of the [template](bp-tender-template.md).
 
 ### Following a standard (Canada)
 
