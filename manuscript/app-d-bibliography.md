@@ -62,6 +62,8 @@ Clarke, Neil. "A Concerning Trend." Blog post, 15 February 2023; Clarkesworld cl
 
 Clarkesworld Magazine. "Submission Guidelines." Web page, 2025. https://clarkesworldmagazine.com/submissions/. (Chapter 1.)
 
+CNA. *Contractors Professional Liability Policy*, form G-115692, edition 02-11. Sample copy: https://www.victorinsurance.com/content/dam/victor/victor2/documents/victor-us/contractors/policy-forms/US-contractors-policy-form-monoline-pl.pdf. (The exclusion of "any bid inaccuracies"; chapter 12.)
+
 Competition Bureau Canada. *Algorithmic Pricing and Competition: Discussion Paper.* June 2025. https://competition-bureau.canada.ca/en/node/963. (Pricing software that competitors share; chapter 7.)
 
 Congressional Research Service. *SBA Surety Bond Guarantee Program.* Report R42037, updated 18 July 2025. https://www.everycrsreport.com/reports/R42037.html. (Chapter 12.)
@@ -136,6 +138,8 @@ Galbraith, Jay R. "Organization Design: An Information Processing View." *Interf
 
 Galdin, Anaïs, and Jesse Silbert. "Making Talk Cheap: Generative AI and Labor Market Signaling." arXiv:2511.08785, November 2025. https://arxiv.org/abs/2511.08785. (Chapter 1.)
 
+Germond, Nancy. "Verisk to Roll Out New General Liability Exclusions for Generative AI Exposures." Big "I" Virtual University, IndependentAgent.com, 21 October 2025. https://www.independentagent.com/vu_resource/verisk-to-roll-out-new-general-liability-exclusions-for-generative-ai-exposures/. (The optional exclusions for generative AI, effective January 2026; chapter 12.)
+
 Graham, Paul. "A Plan for Spam." August 2002. https://www.paulgraham.com/spam.html. (Chapter 1.)
 
 Gransberg, Douglas D., and Marko Pala. *Open-Book Pricing Practices for Construction Manager/General Contractor and Progressive Design-Build Projects.* NCHRP Synthesis 653. Washington, DC: The National Academies Press, 2025. https://doi.org/10.17226/29084. (Chapter 3.)
@@ -153,6 +157,8 @@ Herbosch, Maarten. "Contracting with Artificial Intelligence: A Comparative Anal
 *The Holy Bible*, King James Version, 1611: Genesis 2 to 3, 6 to 9 and 11; Leviticus 13 to 14 and 19:27; Ecclesiastes 1:9; Revelation 12:7 to 9. (Chapter 13.)
 
 Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the Procurement of Artificial Intelligence and Automated Decision Systems*. New York: IEEE, 2025. (Chapter 16.)
+
+Insurance Services Office. *Commercial General Liability Coverage Form*, CG 00 01 12 07. ISO Properties, 2006. Sample copy: https://services.usli.com/FormsLib/cg-00-01-12-07.pdf. (What a contractor's liability policy pays for; chapter 12.)
 
 International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City: IAAO, 2013. https://www.iaao.org/. (Chapter 16.)
 
