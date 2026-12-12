@@ -19,7 +19,7 @@ The book began in public during the Protocol Institute's [PiBoWriMo 2026](https:
 - **Part IV, what each party gains:** an opening page on how far automation can go, then buyers, bidders, trades, designers and consultants, software vendors, legal departments, insurers.
 - **Part V, how we get there:** how AI fails and a remedy for each; what AI gets right; the estimator and the evaluator; three standards and how they could stick.
 - **Parts VI and VII:** two centuries of tendering, and where this ends up.
-- **Appendices:** Procurement Machines cards, a reading list, a glossary, a bibliography, a draft term sheet for a pilot policy, who to talk to first, one page for each stakeholder, and a worked example of insuring an AI estimator.
+- **Appendices:** Procurement Machines cards, a reading list, a glossary, a bibliography, a draft term sheet for a pilot policy, who to talk to first, one page for each stakeholder, and a worked example of insuring an AI estimator, in brief.
 - **Companion:** a primer on insuring any AI product, published beside the book.
 
 ## Layout

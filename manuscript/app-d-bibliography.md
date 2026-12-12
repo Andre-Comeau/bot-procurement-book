@@ -286,7 +286,7 @@ United States Department of Agriculture, Risk Management Agency. "Margin Protect
 
 United States Department of Justice. Press release on the proposed RealPage settlement ("Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information"), 24 November 2025. https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and. (Pricing software that competitors share; chapter 8.)
 
-USD.AI Team. "USD.AI and Barkr Add Residual Value Protection to GPU Loans." Blog post, 6 February 2026, revised October 2026. https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage. (Barker's warranty on GPU-backed loans, suspended during a market-wide shock; Appendix H.)
+USD.AI Team. "USD.AI and Barkr Add Residual Value Protection to GPU Loans." Blog post, 6 February 2026, revised October 2026. https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage. (Barker's warranty on GPU-backed loans, suspended during a market-wide shock; the companion primer.)
 
 Vals AI. *VLAIR – Legal Research*, October 2025, as reported by LawNext, 23 October 2025. https://www.lawnext.com/2025/10/vals-ais-latest-benchmark-finds-legal-and-general-ai-now-outperform-lawyers-in-legal-research-accuracy.html. (Chapter 11.)
 

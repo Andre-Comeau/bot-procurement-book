@@ -44,7 +44,7 @@ PREVIEWS = {
     "02b-the-buyers.md": ("social-card-three-parties.png",
         "Three parties at the door: the buyers with more bids than eyes, the bidders racing for the light, the vendors selling shovels; what each needs, what a published check gives them, and the standard and the insurer beneath them"),
     "app-h-ai-insurance-primer.md": ("social-card-trigger-split.png",
-        "Insuring an AI estimator, worked on one $8 million bid: the bot's error is split from price rises, the contractor keeps the first 5%, and the policy pays 80% of the rest"),
+        "Insuring an AI estimator, on one $8 million bid: the bot's error is split from price rises, the contractor keeps the first 5%, and the policy pays 80% of the rest"),
     "companion-ai-insurance-primer.md": ("social-card-pooling.png",
         "AI insurance, a primer: why pooling makes a risk insurable, and what it takes for an AI product's mistakes to be insured"),
     "app-e-pilot-term-sheet.md": ("social-card-trigger-split.png",
@@ -74,8 +74,8 @@ DESCRIPTIONS = {
                          "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
     "app-d-bibliography.md": "Bibliography of Bot Procurement: the works the book draws on, on construction tendering, "
                              "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
-    "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator: one $8 million construction bid, "
-                                    "the trigger, the dials, the price and whether the insurance is worth buying.",
+    "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator, in brief: one $8 million construction bid, "
+                                    "the policy, the price, whether the insurance is worth buying and where the design strains.",
     "companion-ai-insurance-primer.md": "How insurance works and how it could cover an AI product: a primer for "
                                         "builders of AI construction estimating tools and the bidders who use them.",
 }
@@ -160,7 +160,7 @@ PARTS = [
         ("app-e-pilot-term-sheet.md", "E. A draft term sheet for a pilot policy"),
         ("app-f-who-to-talk-to-first.md", "F. Who to talk to first"),
         ("app-g-one-pagers.md", "G. One page for each stakeholder"),
-        ("app-h-ai-insurance-primer.md", "H. Insuring an AI estimator: a worked example")]),
+        ("app-h-ai-insurance-primer.md", "H. Insuring an AI estimator: the worked example in brief")]),
     ("Companion", [
         ("companion-ai-insurance-primer.md", "AI insurance: a primer")]),
 ]

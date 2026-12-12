@@ -78,7 +78,7 @@ The cover in this module borrows all three habits, and the basis risk comes with
 | $9.41 million | 15 percent below, at the edge of the range | Pays the most it can, about $810,000 |
 | More than $9.41 million | More than 15 percent below, outside the range | Pays nothing: a bid sent in outside the range is not covered |
 
-[Appendix H](https://books.andrecomeau.xyz/bot-procurement/app-h-ai-insurance-primer/) works this bid through in full.
+[The companion primer](https://books.andrecomeau.xyz/bot-procurement/companion-ai-insurance-primer/) works this bid through in full, and [Appendix H](https://books.andrecomeau.xyz/bot-procurement/app-h-ai-insurance-primer/) sums it up.
 
 ## "Right nine times in ten is good enough"
 

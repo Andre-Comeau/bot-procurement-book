@@ -13,8 +13,8 @@ Checks, each printed as OK or FAIL:
   5. sitemap    the sitemap lists the home page and every chapter page
   6. numbers    the AI edition and the site carry the book's one set of insurance
                 numbers, and none of the retired ones
-  7. one copy   Appendix H is a shortened copy of Part 4 of the companion primer; every
-                paragraph it keeps still reads the same there
+  7. one copy   Appendix H sums up Part 4 of the companion primer; every figure in it,
+                and every row of its table, is also in the companion
 Exits non-zero if any check fails.
 """
 import os, pathlib, re, subprocess, sys
@@ -162,76 +162,26 @@ def check_numbers():
     report("numbers", problems)
 
 
-# Appendix H is a shortened copy of Part 4 of the companion primer, printed in the book. Every
-# paragraph it keeps must read the same in the companion, in the same order. What it leaves
-# out (the simulation steps, the repeated runs, the tables that change one assumption at a
-# time) stays in the companion and is not compared. Each difference that is meant is written
-# down here; any other difference is a drift, and the check names the paragraph.
+# Appendix H sums up Part 4 of the companion primer, the worked example. The two keep one set of
+# numbers: every dollar or percent figure in the appendix, and every count of three digits or
+# more, must also be in the companion. The appendix's table is the companion's own, so each of its
+# rows must read the same there.
 ONE_COPY = (MS / "app-h-ai-insurance-primer.md", MS / "companion-ai-insurance-primer.md")
-ONE_COPY_BOTH = [  # the appendix's wording, then the companion's
-    ("This is the question that opens the full primer.", "This is the question that opened Part 1."),
-    ("Chapter 3 sets it beside the industry's in a figure.", "Compare the industry bar above it."),
-    ("The dashed line is the same policy with a reinsurer carrying the worst years.",
-     "The dashed line is the reinsurer's row of the table above."),
-]
-# Paragraphs written only for the appendix, to stand in for what it leaves out: the first
-# words of each. Every dollar or percent figure in them must also be in the companion's Part 4.
-ONE_COPY_APPENDIX_ONLY_PARAGRAPHS = [
-    "The companion primer sets out the simulation behind this price",
-    "Twelve runs of the analysis, each with fresh random numbers,",
-    "The dashed line is the same policy when a reinsurer carries the worst years at twice",
-]
-FIGURE = r"\$\d[\d,.]*\d(?: million| billion)?|\$\d|\d[\d,.]*%"
-
-
-def _between(text, start, end):
-    """The lines from the heading `start` up to the heading `end`, or None."""
-    lines = text.split("\n")
-    try:
-        a = lines.index(start)
-        b = lines.index(end, a)
-    except ValueError:
-        return None
-    return lines[a:b]
-
-
-def _paragraphs(lines):
-    return [p.strip() for p in "\n".join(lines).split("\n\n") if p.strip()]
+FIGURE = r"\$\d[\d,.]*\d(?: million| billion)?|\$\d|\d[\d,.]*%|\b\d{1,3}(?:,\d{3})+\b|\b\d{3,}\b"
 
 
 def check_one_copy():
     problems = []
     app_file, comp_file = ONE_COPY
-    app = _between(app_file.read_text(encoding="utf-8"), "### The risk", "## Sources")
-    comp = _between(comp_file.read_text(encoding="utf-8"), "### The risk", "## Glossary")
-    if app is None or comp is None:
-        report("one copy", ["the worked example was not found between its headings in "
-                            + (app_file.name if app is None else comp_file.name)])
-        return
-
-    def same_words(p, in_appendix):
-        p = re.sub(r"[Tt]he full primer's (Part \d)", r"\1", p)
-        for a, c in ONE_COPY_BOTH:
-            p = p.replace(a if in_appendix else c, "<the same sentence>")
-        return p
-
-    comp_text = "\n".join(comp)
-    c_norm = [same_words(p, False) for p in _paragraphs(comp)]
-    at = 0  # the appendix keeps the companion's order
-    for p in _paragraphs(app):
-        if any(p.startswith(x) for x in ONE_COPY_APPENDIX_ONLY_PARAGRAPHS):
-            for fig in re.findall(FIGURE, p):
-                if fig not in comp_text:
-                    problems.append(f"{app_file.name}: {fig} is in a paragraph written for the appendix "
-                                    f"but not in the companion's Part 4: {p[:50]!r}")
-            continue
-        q = same_words(p, True)
-        if q in c_norm[at:]:
-            at = c_norm.index(q, at) + 1
-        elif q in c_norm:
-            problems.append(f"{app_file.name} is out of the companion's order at: {p[:70]!r}")
-        else:
-            problems.append(f"{app_file.name} differs from the companion at: {p[:70]!r}")
+    app = app_file.read_text(encoding="utf-8")
+    comp = comp_file.read_text(encoding="utf-8")
+    for fig in sorted(set(re.findall(FIGURE, app))):
+        # the figure itself, not the tail of a longer one (8% inside 18%, $3,000 inside $3,000,000)
+        if not re.search(r"(?<![\d.,$])" + re.escape(fig) + r"(?!,?\d)", comp):
+            problems.append(f"{app_file.name}: {fig} is not in the companion primer")
+    for row in [l for l in app.split("\n") if l.startswith("| ")]:
+        if row not in comp:
+            problems.append(f"{app_file.name}: a table row differs from the companion's: {row[:70]!r}")
     report("one copy", problems)
 
 

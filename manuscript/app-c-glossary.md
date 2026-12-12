@@ -94,7 +94,7 @@
 
 **Model.** The project's first attempt at a published estimate of what a job should cost, given as four prices rather than one: the floor, then small firms working together, then a mid-sized firm, then a large firm with all its costs. The tool test measures those four prices against winning bids, and a sound bid below the floor counts against the Model first (chapters 17 and 19).
 
-**Moral hazard.** Being insured can make a customer less careful; a deductible, and a share of the rest kept by the customer, are the usual repair (Appendix H).
+**Moral hazard.** Being insured can make a customer less careful; a deductible, and a share of the rest kept by the customer, are the usual repair (the companion primer, Part 1).
 
 **New Nature.** Venkatesh Rao's name for laws made by technology that are nearly as hard to appeal as nature's own. The book counts AI as the newest of them (prologue and chapter 19).
 
@@ -122,7 +122,7 @@
 
 **Reinsurer.** An insurer's insurer, which takes on the worst years in return for part of the premium (chapter 3, Appendix H).
 
-**Risk tolerance.** How large a swing in profit a firm can carry without real harm; the less it can carry, the more a policy is worth to it (Appendix H).
+**Risk tolerance.** How large a swing in profit a firm can carry without real harm; the less it can carry, the more a policy is worth to it (the companion primer, Part 4).
 
 **Sealed alternate.** A bidder's own proposal to build the work a different way from the one drawn, sent in sealed as a bid is. Such proposals are hard to judge, because the criteria cannot be written before the idea is known. The book's hope is a published estimator that prices every alternate the same way, so that the method is the criterion the tender states in advance (chapters 14 and 15).
 
@@ -154,7 +154,7 @@
 
 **Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. A bot that lands inside the tolerance on that set passes, and the tolerance is not set yet. The first prices it measures are the Model's four, from the floor up to the price of a large firm. Drafted now and fixed once the evidence is in (chapter 17).
 
-**Trigger.** What sets off a payment under a policy. In the book's design it is a bid more than 5% of the contract price below the reference price on the day of award, on a job that goes on to lose money (chapter 3 and Appendix H).
+**Trigger.** What sets off a payment under a policy. In the book's design it is a bid more than 5% of the contract price below the reference price on the day of award, on a job that goes on to lose money (chapter 3 and Appendix E).
 
 **Typical miss.** The book's one number for how widely a bot's prices scatter: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost (chapter 3, Appendix H).
 
