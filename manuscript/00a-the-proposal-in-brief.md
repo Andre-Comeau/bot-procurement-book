@@ -45,7 +45,7 @@ The version numbers count the stages of the project, not the editions of this bo
 
 A bot that bids on its own is a means. The end is more autonomy for the people who build ([chapter 19](10-the-meta-goal.md)).
 
-The forecast can fail, and the book says how. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, it failed ([chapter 17](09-the-protocol-that-follows.md)).
+The forecast can fail, and the book says how. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, it failed ([chapter 17](09-the-protocol-that-follows.md)).
 
 ## What exists today
 

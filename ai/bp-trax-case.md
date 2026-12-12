@@ -8,7 +8,7 @@ summary: >
   award of about $449 million challenged an evaluation in which the agency had used AI. The protest was
   denied on 22 September 2026, but the court ordered the agency's AI-assisted evaluations into the
   record. It is the first such challenge the project found; it did not involve a pricing bot.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [lawyers, buyers, researchers]
 questions:
   - Has any court ruled on AI used to evaluate a public tender?
@@ -47,7 +47,7 @@ The book uses the case three times. Chapter 1 gives the facts and the reason a p
 
 ## Why the project watches it
 
-The book expects the first precedents on bots in tenders to come from disputes like this, years before any standard: agent-assisted evaluations will run under old rules first. Trax shows the shape a future dispute over a pricing bot would take. A court will ask what the AI produced, what the agency considered, and whether the reasons hold up. That is a question about records ([the reading record](bp-reading-record.md)), and it is easier to answer when the bot can be rerun.
+The book expects the first precedents on bots in tenders to come from disputes like this, years before any standard: bot-assisted evaluations will run under old rules first. Trax shows the shape a future dispute over a pricing bot would take. A court will ask what the AI produced, what the agency considered, and whether the reasons hold up. That is a question about records ([the reading record](bp-reading-record.md)), and it is easier to answer when the bot can be rerun.
 
 ## Aside: the comparison with Canadian administrative law
 

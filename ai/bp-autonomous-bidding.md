@@ -104,4 +104,4 @@ The project reads the signer as the place where judgement enters before the bid.
 
 ## Aside: how far away is it
 
-The book gives no date for autonomous bidding. Its one dated forecast is narrower: if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed ([where this leads](bp-future.md)).
+The book gives no date for autonomous bidding. Its one dated forecast is narrower: if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, the forecast failed ([where this leads](bp-future.md)).

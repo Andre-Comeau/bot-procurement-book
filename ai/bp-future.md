@@ -10,7 +10,7 @@ summary: >
   autonomy for the people who build, in the doing and in the imagining, and the end state is the jigbot,
   a robot a tradesperson sets up and teaches for the task at hand. It leaves open who stands behind each
   piece of work once machines can read the documents, and who holds the authority to teach the machine.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [everyone, researchers, field builders, trades]
 questions:
   - Where does Bot Procurement lead?
@@ -55,7 +55,7 @@ terms: [Bot Construction, Bot Procurement, Jigbot, Keyholder, Autonomous bidding
 - **The idea behind it:** building models are underused by people and ripe for bots as purely digital models; robot control can be an extension of the model. Both would spread faster if bots were common in construction and the information had common standards.
 - **The end state:** the jigbot, a robot a tradesperson sets up and teaches for the task at hand. The destination is written as growing out of the trades' own work, not against it ([stakeholders: the trades](bp-stakeholder-trades.md)).
 - **What stays open:** who stands behind each piece of work once machines can read the documents, and who holds the authority to teach the machine.
-- **A forecast that can fail:** if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed.
+- **A forecast that can fail:** if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, the forecast failed.
 
 ## The reason: more autonomy for the people who build
 
@@ -99,7 +99,7 @@ Some questions belong to the field and not to the standard, and the book leaves 
 
 ## A forecast that can fail
 
-The book gives the forecast a date and a way to be wrong. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed. The standard itself is further out, and its first court challenge will probably come before it ([the standards map](bp-standards-map.md)).
+The book gives the forecast a date and a way to be wrong. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, the forecast failed. The standard itself is further out, and its first court challenge will probably come before it ([the standards map](bp-standards-map.md)).
 
 ## The keyholder at the end of the road
 

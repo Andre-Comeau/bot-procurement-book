@@ -160,7 +160,7 @@ The Open Contracting Data Standard for the record of a public contract, its infr
 The items, units and quantities written as plain data beside the PDF, so a bot can read them without guessing and a person can read them without software. The sealed drawings stay. See [the tender template](bp-tender-template.md).
 
 **When would we know the idea has failed?**
-The book commits to a test: if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed. See [the future](bp-future.md).
+The book commits to a test: if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, the forecast failed. See [the future](bp-future.md).
 
 **Where does this lead?**
 Past the standard lie documents written for machines, bots that keep track of the work rather than the people, and robots on site set up by the trades who use them. See [the future](bp-future.md).

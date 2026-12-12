@@ -126,4 +126,4 @@ David Lang's essay "Standards Make the World", which the book draws on for its a
 
 ## How the book says it could be proved wrong
 
-The book gives the forecast a date. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed. The standard itself is further out, in the ten to fifteen years the CubeSat suggests, and its first court challenge will probably come before it, from a dispute fought under the old rules. How the three standards line up with the project's versions 1.0 to 3.0 is in [autonomous bidding](bp-autonomous-bidding.md).
+The book gives the forecast a date. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, the forecast failed. The standard itself is further out, in the ten to fifteen years the CubeSat suggests, and its first court challenge will probably come before it, from a dispute fought under the old rules. How the three standards line up with the project's versions 1.0 to 3.0 is in [autonomous bidding](bp-autonomous-bidding.md).
