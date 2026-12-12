@@ -152,7 +152,6 @@ The sources for Parts 1 to 3 of the full primer are listed there.
 - Every premium, payout and comparison with hand estimating comes from this project's pricing engine of 28 November 2026. The numbers are the output of a simulation under stated assumptions. They are not quotes from any insurer.
 - The chart of the policy's worth by accuracy comes from the same engine, run again for the primer at twelve levels of accuracy. Only the 2.5% and 4.5% levels are cases of the 28 November run. The other ten join those two with a straight line and carry it on. The figures for the repeated runs, the yearly cap, the reinsurer and the bad year come from further runs of the same engine. The companion primer names the script behind each one. No source on what reinsurers charge for a layer of this kind was read for the primer.
 - Capen, Clapp and Campbell, "Competitive Bidding in High-Risk Situations", Journal of Petroleum Technology, 1971, for the winner's curse in oil lease auctions. Not read for this primer.
-- Travelers, published material on its project loss insurance, as recorded in this project's note of 28 November 2026.
 - USD.AI, "USD.AI and Barkr Add Residual Value Protection to GPU Loans", 6 February 2026, for the statement that Barker's warranty on GPU-backed loans is suspended during a market-wide shock. Read in part. The warranty's own wording is not public.
 - Venkatesh Rao, "On Learning to Ride Your Brain". Not read for this primer. The bicycle image is used as chapter 19 of Bot Procurement uses it.
 
