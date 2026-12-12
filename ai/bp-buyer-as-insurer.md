@@ -28,7 +28,7 @@ related:
   - {id: bp-competition-risk, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/06e-the-underwriters-chapter/"}
+  - {title: "Bot Procurement, chapter 2, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/06e-the-underwriters-chapter/"}
   - {title: "US Federal Acquisition Regulation 52.211-18, Variation in Estimated Quantity", url: "https://www.acquisition.gov/far/52.211-18"}
 book: [06e-the-underwriters-chapter.md, 02b-the-buyers.md]
 terms: [Buyer as its own insurer, Standard bot, Reference price, Model]
@@ -97,7 +97,7 @@ The trigger uses the market, never the winning firm's own costs. This is paramet
 | Who | The game | What stops it |
 |---|---|---|
 | Bidder | Bid low, claim high | Its own costs never enter the formula; unbalanced-bid rules still apply; payouts are capped and shared |
-| Buyer | Shade the reference low to pull bids down, then deny | The reference is fixed and fingerprinted before opening; anyone can rerun it on the pinned model; a third party computes the trigger |
+| Buyer | Shade the reference low to pull bids down, then deny | The reference is fixed and fingerprinted before opening; anyone can rerun it on the same version of the standard bot and the Model; a third party computes the trigger |
 | Bidders together | Steer the market average | The trigger uses many lettings and regions; existing bid-rigging screens |
 
 ## Where it is hardest

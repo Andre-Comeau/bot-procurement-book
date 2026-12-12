@@ -6,10 +6,10 @@ status: draft
 summary: >
   An insurer's premium for an AI product has three parts: the claims it expects, the cost of selling and
   settling the policy, and a return on the capital it holds against a bad year. For an AI product the
-  expected claims come from a test record, so the record sets most of the price. In the project's pricing
-  model of 28 November 2026, the same policy on the same $8 million bid costs about $750, about $3,000 or
+  expected claims come from a test record, so the record sets most of the price. In the project's insurance
+  analysis of 28 November 2026, the same policy on the same $8 million bid costs about $750, about $3,000 or
   about $188,000, depending on whether the estimator's typical miss is 2.5 percent, 4.5 percent or about
-  18 percent. Those are model figures, not quotes from any insurer.
+  18 percent. Those are the analysis's figures, not quotes from any insurer.
 updated: 2026-12-06
 audience: [insurers, AI vendors, actuaries, researchers, buyers of AI tools]
 questions:
@@ -34,14 +34,14 @@ sources:
   - {title: "Kenneth J. Arrow, 'Uncertainty and the Welfare Economics of Medical Care', American Economic Review 53, no. 5 (1963): 941-973. Not read for the primer, which gives the result as textbooks state it"}
   - {title: "Jan Mossin, 'Aspects of Rational Insurance Purchasing', Journal of Political Economy 76, no. 4 (1968): 553-568. Not read for the primer, which gives the result as textbooks state it"}
   - {title: "Munich Re, published material on its aiSure policies. The primer marks it read in part, from this project's earlier notes"}
-  - {title: "This project's pricing model of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
+  - {title: "This project's insurance analysis of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
 book: [companion-ai-insurance-primer.md, app-h-ai-insurance-primer.md]
 terms: [Expected loss, Premium, Loading, Loss ratio, Combined ratio, Deductible, Share, Limit, Moral hazard, Adverse selection, Risk aversion, Underwriter, Capital, Typical miss, Failure rate]
 ---
 
 # How an insurer prices an AI product's errors: the premium, the dials and the test record
 
-> This module explains how insurance is priced, using the book's insurance primer. The prices for the AI estimator are the project's own model, not quotes from any insurer.
+> This module explains how insurance is priced, using the book's insurance primer. The prices for the AI estimator are the project's own analysis, not quotes from any insurer.
 
 ## In short
 
@@ -79,7 +79,7 @@ No insurer wants to pay for everything, and a customer would not want a policy t
 
 On the primer's example policy, with a $5,000 deductible, an 80 percent share and a $32,000 limit, a $25,000 loss is split this way: the customer pays the first $5,000, the insurer pays 80 percent of the remaining $20,000, which is $16,000, and the customer pays the other $4,000. The customer carries $9,000 in all.
 
-The dials do two jobs. They cut cost: small losses are frequent and expensive to process, so a deductible takes them off the insurer's desk and the premium falls. And they keep the customer careful. A person who is fully insured has less reason to take care, a problem called **moral hazard**. Kenneth Arrow showed in 1963 that when a premium carries a loading, the best policy for the customer is full cover above a deductible, and Jan Mossin showed in 1968 that with a loading it is never rational to insure everything. Keeping some of the risk is the efficient design.
+The dials do two jobs. They cut cost: small losses are frequent and expensive to process, so a deductible takes them off the insurer's desk and the premium falls. And they keep the customer careful. A person who is fully insured has less reason to take care, a problem called **moral hazard**. Kenneth Arrow showed in 1963 that when a premium carries a loading, the best policy for the customer is full coverage above a deductible, and Jan Mossin showed in 1968 that with a loading it is never rational to insure everything. Keeping some of the risk is the efficient design.
 
 **Adverse selection** is a separate problem: the customers keenest to buy a policy are the ones most likely to claim, so an insurer that charges everyone the same price ends up with the worst risks. Its defence is to ask questions before it sells and to price each customer on the answers. For an AI product the questions are a test of the AI itself.
 
@@ -121,7 +121,7 @@ The primer names six things to measure about an AI product, and each feeds a dif
 
 The head of Munich Re's AI insurance team has named three things that move its premiums: the width of the tolerance band, because a wider band is breached less often; how stable the model is; and how much is lost when an output does fall outside the band. Munich Re has also described how it charges: a minimum deposit, plus a variable rate that grows with use, for example a rate per output.
 
-The project's worked example shows how much rides on the record. The same policy on the same $8 million job, for a mid-sized contractor, sold through the software vendor, from an insurer that wants 15 percent a year after tax on its capital, prices as follows in the project's pricing model of 28 November 2026.
+The project's worked example shows how much rides on the record. The same policy on the same $8 million job, for a mid-sized contractor, sold through the software vendor, from an insurer that wants 15 percent a year after tax on its capital, prices as follows in the project's insurance analysis of 28 November 2026.
 
 | The estimator's typical miss | Premium on an $8 million job | Share of the contract |
 |---|---|---|
@@ -129,6 +129,6 @@ The project's worked example shows how much rides on the record. The same policy
 | 4.5 percent, a realistic target | about $3,000 | 0.037 percent |
 | About 18 percent, the project's prototype as measured | about $188,000 | 2.3 percent |
 
-Between the first row and the last, the policy, the contractor and the insurer's required return are the same. Only the test record differs, and the premium moves by a factor of about 250. The last row needs one caution. The prototype was measured against winning bids, and the model reads each of those misses as a miss against the contractor's own cost, which is not the same thing ([key numbers](bp-key-numbers.md)). Measured the same way, a contractor who simply bid the owner's own engineering estimate would be quoted about $139,000 on an $8 million job, 1.7 percent. So the last row shows the order of size and is not a quote.
+Between the first row and the last, the policy, the contractor and the insurer's required return are the same. Only the test record differs, and the premium moves by a factor of about 250. The last row needs one caution. The prototype was measured against winning bids, and the analysis reads each of those misses as a miss against the contractor's own cost, which is not the same thing ([key numbers](bp-key-numbers.md)). Measured the same way, a contractor who simply bid the owner's own engineering estimate would be quoted about $139,000 on an $8 million job, 1.7 percent. So the last row shows the order of size and is not a quote.
 
 The practical lesson in the primer is that a vendor who wants its product insured should build the test record first, because every later number depends on it, and that a buyer choosing between two AI products could ask what each would cost to insure.

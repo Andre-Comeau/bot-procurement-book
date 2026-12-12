@@ -38,7 +38,7 @@ sources:
   - {title: "NPR, 'A sci-fi magazine has cut off submissions after a flood of AI-generated stories', 24 February 2023", url: "https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories"}
   - {title: "European Court of Auditors, Special Report 28/2023, Public procurement in the EU", url: "https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2023-28/en/body.html"}
   - {title: "Auditor General of Ontario, Annual Report 2024, 'Procurement and Delivery of Selected Infrastructure Projects'", url: "https://www.auditor.on.ca/en/content/annualreports/arreports/en24/pa_infrastructureON_en24.pdf"}
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price' (the project's own checks on public Texas data; the review-cost figures are the author's experience)", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price' (the project's own checks on public Texas data; the review-cost figures are the author's experience)", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Rocha, Rezende and Oliveira, 'Alice: desafios, resultados e perspectivas...', Revista da CGU 14(26), 2022", url: "https://revista.cgu.gov.br/Revista_da_CGU/article/download/530/357"}
   - {title: "OECD, DAF/COMP/WP3/WD(2022)31, note by Korea", url: "https://one.oecd.org/document/DAF/COMP/WP3/WD(2022)31/en/pdf"}
   - {title: "Washington Technology, 'Trax loses White Sands protest, but judge hits government over AI disclosures', September 2026", url: "https://www.washingtontechnology.com/contracts/2026/09/trax-loses-white-sands-protest-judge-hits-government-over-ai-disclosures/416334/"}
@@ -49,7 +49,7 @@ sources:
   - {title: "ISO 10845-1:2020, Construction procurement, Part 1: Processes, methods and procedures (first published 2010)", url: "https://www.iso.org/standard/72467.html"}
   - {title: "buildingSMART, IFC schema specifications (IFC 4.3 ADD2 = ISO 16739-1:2024)", url: "https://technical.buildingsmart.org/standards/ifc/ifc-schema-specifications/"}
   - {title: "buildingSMART, 'Information Delivery Specification (IDS) v1.0 is approved as a final standard', 4 June 2024", url: "https://www.buildingsmart.org/information-delivery-specification-ids-v1-0-is-approved-as-a-final-standard/"}
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick' (the 2035 test is the project's own forecast)", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick' (the 2035 test is the project's own forecast)", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
 book: [00b-prologue.md, 02-the-tender-is-the-api.md, 06e-the-underwriters-chapter.md, 07-building-an-estimator-in-public.md, 09-the-protocol-that-follows.md]
 terms: [Bot Procurement, Estimator (the project's), Fair and Reasonable Evaluator, Keyholder, Margin insurance, Buyer as its own insurer]
 ---
@@ -107,10 +107,10 @@ Most of it is built for bidders, to check they have not bid too low, and it need
 It wants to end the line-by-line check, not the person. Today every design in the book ends with a named person who decides and signs, and the bot's job is to draft and cite. The long-term goal is a bot whose test, record and insurance answer for the draft, so that the person may still sign but does not have to. Deciding what to bid on, changing a price and appealing a decision stay with people. See [autonomous bidding](bp-autonomous-bidding.md).
 
 **Can AI bid on a construction tender on its own?**
-Not yet. Today a named person signs every bid a bot drafts. The book names four things that have to exist first: a published test of the bot, a public reference price, cover for the bot's errors, and tenders a bot can read without guessing. It gives no date. See [autonomous bidding](bp-autonomous-bidding.md).
+Not yet. Today a named person signs every bid a bot drafts. The book names four things that have to exist first: a published test of the bot, a public reference price, insurance for the bot's errors, and tenders a bot can read without guessing. It gives no date. See [autonomous bidding](bp-autonomous-bidding.md).
 
 **What are the strongest objections to AI bidding on its own?**
-Four, drawn from a software vendor's published guides: tender data is not structured enough for a machine to decide on, language models give fluent wrong answers that people trust, pricing stays with people and the rules in the firm's own systems, and a public client may ask how a price was built. The book grants part of each and answers the rest with a published test, a public reference price and cover for the bot's errors. See [the case against autonomous bidding](bp-case-against-autonomy.md).
+Four, drawn from a software vendor's published guides: tender data is not structured enough for a machine to decide on, language models give fluent wrong answers that people trust, pricing stays with people and the rules in the firm's own systems, and a public client may ask how a price was built. The book grants part of each and answers the rest with a published test, a public reference price and insurance for the bot's errors. See [the case against autonomous bidding](bp-case-against-autonomy.md).
 
 **Does a bot's flag change anything if nobody has to act on it?**
 No. Korea's and Brazil's tender-screening machines sat nearly unused because no one was obliged to act on their flags. A flag needs a named person whose job is to answer it. See [procurement machines](bp-procurement-machines.md).
@@ -125,10 +125,10 @@ In the base case the buyer has the standard bot read its tender and the Model pr
 The book points to construction adjudication. In Ontario, since 2019, either party to a construction contract can send a payment dispute to an adjudicator, who decides within 30 days of receiving the documents, and the decision binds until a court or an arbitrator decides otherwise. The parties can agree to send other disputes the same way, so the buyer's promise could be one of them, with the standard's record as the file. See [buyer as insurer](bp-buyer-as-insurer.md).
 
 **What is margin insurance for bidders?**
-A proposed policy that would pay part of the shortfall on a job won at a bot's price. On the day of award the bid is set beside a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the cover pays 80 percent of the gap beyond that, never more than the job really lost. A bid more than 15 percent below the reference price is not covered. No insurer offers it yet. See [margin insurance](bp-margin-insurance.md).
+A proposed policy that would pay part of the shortfall on a job won at a bot's price. On the day of award the bid is set beside a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the policy pays 80 percent of the gap beyond that, never more than the job really lost. A bid more than 15 percent below the reference price is not covered. No insurer offers it yet. See [margin insurance](bp-margin-insurance.md).
 
 **Who would buy margin insurance for construction bids?**
-In the project's pricing model, a firm that one bad year can hurt, buying the cover from the software vendor with its bot. For a bot at the 4.5 percent target the lowest workable price is about 0.037 percent of the contract sold by the vendor ($3,000 on an $8 million contract) and about 0.050 percent through a broker ($4,000). Through a broker, or for a firm with deep pockets, it is not worth buying. These are the analysis's figures, not quotes. The cover is most useful to a smaller firm reaching for a bigger job, but the book expects the first buyers to be large private firms that trade risk for profit, which may buy it to have the risk side handled for them. See [margin insurance](bp-margin-insurance.md).
+In the project's insurance analysis, a firm that one bad year can hurt, buying the policy from the software vendor with its bot. For a bot at the 4.5 percent target the lowest workable price is about 0.037 percent of the contract sold by the vendor ($3,000 on an $8 million contract) and about 0.050 percent through a broker ($4,000). Through a broker, or for a firm with deep pockets, it is not worth buying. These are the analysis's figures, not quotes. The policy is most useful to a smaller firm reaching for a bigger job, but the book expects the first buyers to be large private firms that trade risk for profit, which may buy it to have the risk side handled for them. See [margin insurance](bp-margin-insurance.md).
 
 **Has any court looked at AI in a public tender?**
 Yes, once so far. In Trax v. United States (2026) a losing bidder challenged a US Army award; the court ordered the agency's AI evaluations into the record and let the award stand. See [the Trax case](bp-trax-case.md).
@@ -160,7 +160,7 @@ The Open Contracting Data Standard for the record of a public contract, its infr
 The items, units and quantities written as plain data beside the PDF, so a bot can read them without guessing and a person can read them without software. The sealed drawings stay. See [the tender template](bp-tender-template.md).
 
 **When would we know the idea has failed?**
-The book commits to a test: if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed. See [the future](bp-future.md).
+The book commits to a test: if by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, the forecast failed. See [the future](bp-future.md).
 
 **Where does this lead?**
 Past the standard lie documents written for machines, bots that keep track of the work rather than the people, and robots on site set up by the trades who use them. See [the future](bp-future.md).

@@ -777,7 +777,7 @@ cites:
   insurers-munich-re-2018:
     source: munich-re-faq
     pin: "answer to 'Which industries can benefit from aiSure?'"
-    says: "Munich Re's FAQ says it has been insuring AI since it issued its first AI policy, for an anti-fraud model, in 2018, and describes its AI performance cover under the name aiSure. The page gives no dollar limits, no time for its checks and no share of applicants offered a policy."
+    says: "Munich Re's FAQ says it has been insuring AI since it issued its first AI policy, for an anti-fraud model, in 2018, and describes its insurance on AI performance under the name aiSure. The page gives no dollar limits, no time for its checks and no share of applicants offered a policy."
     read: 2026-12-06
   insurers-armilla:
     source: armilla-25m
@@ -823,7 +823,7 @@ cites:
   insurers-rics-cover:
     source: rics-ai-standard
     pin: "clauses 4.1 and 4.3"
-    says: "Clause 4.1 asks a firm that is considering an AI system to ask its supplier in writing about, among other things, the type and extent of the liability the supplier accepts. Clause 4.3 asks the firm's terms of engagement to state, where the cover is available, how far its professional indemnity insurance extends to the firm's use of AI. The standard is mandatory from 9 March 2026."
+    says: "Clause 4.1 asks a firm that is considering an AI system to ask its supplier in writing about, among other things, the type and extent of the liability the supplier accepts. Clause 4.3 asks the firm's terms of engagement to state how far its professional indemnity insurance extends to the firm's use of AI, where that insurance is available. The standard is mandatory from 9 March 2026."
     read: 2026-12-06
   frameworks-nist-core:
     source: nist-ai-rmf

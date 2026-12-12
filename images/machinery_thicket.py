@@ -24,7 +24,7 @@ def _mix(a, b, f):
     return "#%02x%02x%02x" % tuple(round(A[i] + (B[i] - A[i]) * f) for i in range(3))
 
 
-DARK = 0.2  # the same darkening as the chapter 2 delivery-methods figure
+DARK = 0.2  # the same darkening as the delivery-methods figure
 D = {k: _mix(C[k], C["ink"], DARK) for k in ("acc", "sec", "ink2", "action")}
 
 W, H = 1400, 1360

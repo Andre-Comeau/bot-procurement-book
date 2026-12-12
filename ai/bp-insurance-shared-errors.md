@@ -8,7 +8,7 @@ summary: >
   serves every customer, so a flaw in it is a loss for all of them on the same day, and different models make
   some of the same mistakes. A model can also change its error rate overnight. Insurers answer with a locked
   model version, monitoring and a cap on the total they will pay, and what shared risk remains has to be backed
-  with capital, which is the expensive part of a premium. In the project's pricing model the shared bad year
+  with capital, which is the expensive part of a premium. In the project's insurance analysis the shared bad year
   accounts for about a third of the premium.
 updated: 2026-12-06
 audience: [insurers, AI vendors, actuaries, researchers, buyers of AI tools]
@@ -32,14 +32,14 @@ sources:
   - {title: "Li, Sarna and Lin, 'Quantifying Correlations of Machine Learning Models', 2025, by Munich Re staff. The primer marks it read in part"}
   - {title: "Kim and others, 'Correlated Errors in Large Language Models', 2025. The primer marks it read in part"}
   - {title: "Chen, Zaharia and Zou, 'How is ChatGPT's behavior changing over time?', 2023. The primer marks it abstract only"}
-  - {title: "This project's pricing model of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
+  - {title: "This project's insurance analysis of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
 book: [companion-ai-insurance-primer.md, app-h-ai-insurance-primer.md]
 terms: [Correlated risk, Accumulation, Capital, Reinsurer, Aggregate limit, Drift, Underwriter]
 ---
 
 # Why an AI's errors travel together, and what insurers do about it: shared error, drift and capital
 
-> The book's insurance primer, Parts 1 and 3. The simulations are made up to show the idea; the pricing model's figures are the project's own.
+> The book's insurance primer, Parts 1 and 3. The simulations are made up to show the idea; the figures from the insurance analysis are the project's own.
 
 ## In short
 
@@ -48,7 +48,7 @@ terms: [Correlated risk, Accumulation, Capital, Reinsurer, Aggregate limit, Drif
 - **Different models share mistakes too,** so buying from several vendors helps less than it seems, and many products sit on a handful of large foundation models.
 - **A model can drift** in error rate overnight, because the world moves or because the vendor changes the model.
 - **Insurers answer with three rules:** lock the model version, keep measuring after the sale, and cap the total paid across every customer.
-- **What is left costs capital,** which is often the largest part of the loading. In the project's pricing model the shared bad year accounts for about a third of the premium, most of it through capital.
+- **What is left costs capital,** which is often the largest part of the loading. In the project's insurance analysis the shared bad year accounts for about a third of the premium, most of it through capital.
 
 ## Losses that arrive together
 
@@ -88,14 +88,14 @@ Three rules run through the underwriters' own publications.
 
 Whatever shared risk is left after those rules has to be backed with capital.
 
-## In the project's pricing model
+## In the project's insurance analysis
 
-The primer asks what the customers' losses have in common, and for the estimator the answer is the model. Thirty contractors using one version of the estimator would all be low on the same kinds of job at the same time. The project's pricing model of 28 November 2026 assumes a bad year one year in 15, in which every version of the estimator on the market runs 6 percent low, and it assumes the fault is caught after a quarter of the year's bids. Nothing stands behind those assumptions yet, because no estimator has a track record.
+The primer asks what the customers' losses have in common, and for the estimator the answer is the bot. Thirty contractors using one version of the estimator would all be low on the same kinds of job at the same time. The project's insurance analysis of 28 November 2026 assumes a bad year one year in 15, in which every version of the estimator on the market runs 6 percent low, and it assumes the fault is caught after a quarter of the year's bids. Nothing stands behind those assumptions yet, because no estimator has a track record.
 
-- **The shared year is about a third of the price.** With no shared bad year the same cover on an $8 million job would cost about $1,900 (0.024 percent) instead of about $3,000 (0.037 percent), and most of the difference is the capital the insurer holds.
+- **The shared year is about a third of the price.** With no shared bad year the same policy on an $8 million job would cost about $1,900 (0.024 percent) instead of about $3,000 (0.037 percent), and most of the difference is the capital the insurer holds.
 - **How deep and how long matter more than how often.** Making the bad year twice as frequent or half as frequent keeps the premium between about $2,700 and $3,300. A bad year in which every version runs 3 percent low gives about $2,100 and 9 percent low about $4,800. If the fault is caught after half the year's bids the premium is about $4,200, and if it runs all year about $6,500, which is what monitoring is worth.
-- **Who carries the year decides whether the cover is worth buying at the target.** On the insurer's own capital the premium is about $2,960 and the cover is worth about $3,060 to the mid-sized contractor. With a reinsurer taking the worst years at twice what it expects to pay, the premium falls to about $2,300 and the worth stays about $3,060. With a yearly cap on what the insurer pays, the premium is about $2,020 and the worth about $2,730, because the cap hands part of the bad year back to the contractor.
-- **The reinsurer's price is an assumption.** The model has the reinsurer charging twice what it expects to pay out. No reinsurer has been asked, and nothing was read on what such a layer costs. At five times its expected payments the reinsurer does no better than the insurer's own capital.
+- **Who carries the year decides whether the policy is worth buying at the target.** On the insurer's own capital the premium is about $2,960 and the policy is worth about $3,060 to the mid-sized contractor. With a reinsurer taking the worst years at twice what it expects to pay, the premium falls to about $2,300 and the worth stays about $3,060. With a yearly cap on what the insurer pays, the premium is about $2,020 and the worth about $2,730, because the cap hands part of the bad year back to the contractor.
+- **The reinsurer's price is an assumption.** The analysis has the reinsurer charging twice what it expects to pay out. No reinsurer has been asked, and nothing was read on what such a layer costs. At five times its expected payments the reinsurer does no better than the insurer's own capital.
 - **A book spread over versions needs less capital.** With every customer on one version of the estimator instead of five, the insurer needs about 40 percent more capital and the premium is about 15 percent higher, so an insurer has a reason to want its book spread across versions, and across vendors.
 
-[What margin insurance might cost and who would buy it](bp-margin-insurance-pricing.md) gives the same cover's premium table.
+[What margin insurance might cost and who would buy it](bp-margin-insurance-pricing.md) gives the same policy's premium table.

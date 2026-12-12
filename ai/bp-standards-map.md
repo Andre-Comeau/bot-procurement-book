@@ -10,7 +10,7 @@ summary: >
   part of ISO 10845 to hold a public test set and tolerance. No body named here has agreed to carry any of
   it, and none has been approached. The first steps need nobody's permission; the last needs a national
   standards body and years.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [standard writers, buyers, designers, lawyers, insurers, researchers]
 questions:
   - Which existing standards could carry the book's proposals?
@@ -33,7 +33,7 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/app-f-who-to-talk-to-first/"}
   - {title: "David Lang, 'Standards Make the World', essay for the Summer of Protocols"}
   - {title: "Venkatesh Rao, 'Afterword', The Protocol Reader (2025)"}
@@ -48,6 +48,7 @@ terms: [Three standards, Documents standard, Template, Tool test, Sign-off, List
 ## In short
 
 - **Nothing new to start with.** Each of the three standards (the documents a bot reads, the tool test, the sign-off) can ride on an existing standard kept by people who already meet.
+- **A first list, and a narrower focus for now.** The book says the three are not a closed list: the insurance will need requirements of its own, and a tender run by bots will probably need more. The project's own work for now is on the estimator, the Model behind it and the insurance; it plans to come back to the other standards, and to the route on this page, once AI procurement has seen some adoption.
 - **The order is the plan.** An extension to the Open Contracting Data Standard, a crosswalk to a pay-item list and a profession's practice note need nobody's permission. Guide notes and profiles need a membership and a committee. The last step, a new part of ISO 10845 that holds a public test set and tolerance, needs a national standards body and years. Each step gives the next one something already running.
 - **Why attach at all.** A standard written first, by committee, for everyone, can be complete and still never run, so the project builds working parts first and goes looking for a home second.
 
@@ -109,7 +110,7 @@ The project's reading, not the book's. The book's account of why sticking means 
 
 {{cite: reader-commons-fail}}
 
-Lang's essay also gives a model for a free contract standard. Y Combinator wrote the SAFE, a standard document for early-stage investment, released it for free and open use, and it quickly reshaped the norms of startup investing. On the project's reading, a free standard clause for margin cover, written once and usable by any buyer or bidder, could do the same for insuring a bot's misses ([margin insurance](bp-margin-insurance.md)).
+Lang's essay also gives a model for a free contract standard. Y Combinator wrote the SAFE, a standard document for early-stage investment, released it for free and open use, and it quickly reshaped the norms of startup investing. On the project's reading, a free standard clause for margin insurance, written once and usable by any buyer or bidder, could do the same for insuring a bot's misses ([margin insurance](bp-margin-insurance.md)).
 
 {{cite: reader-safe-note}}
 
@@ -125,4 +126,4 @@ David Lang's essay "Standards Make the World", which the book draws on for its a
 
 ## How the book says it could be proved wrong
 
-The book gives the forecast a date. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through agents on a published data format, the forecast failed. The standard itself is further out, in the ten to fifteen years the CubeSat suggests, and its first court challenge will probably come before it, from a dispute fought under the old rules. How the three standards line up with the project's versions 1.0 to 3.0 is in [autonomous bidding](bp-autonomous-bidding.md).
+The book gives the forecast a date. If by 2035 no public owner anywhere runs a tender whose questions, addenda, bids and evaluation pass through bots on a published data format, the forecast failed. The standard itself is further out, in the ten to fifteen years the CubeSat suggests, and its first court challenge will probably come before it, from a dispute fought under the old rules. The rungs from today's signer to a bot that bids on its own are in [autonomous bidding](bp-autonomous-bidding.md).

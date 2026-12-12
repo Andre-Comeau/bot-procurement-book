@@ -39,8 +39,8 @@ sources:
   - {title: "UK BIM Alliance, Centre for Digital Built Britain and BSI, Information Management according to BS EN ISO 19650, Guidance Part 1: Concepts, April 2019"}
   - {title: "Centre for Digital Built Britain, The Gemini Principles, 2018", url: "https://doi.org/10.17863/CAM.32260"}
   - {title: "buildingSMART International, Information Delivery Specification (IDS), version 1.0, 4 June 2024", url: "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/"}
-  - {title: "Bot Procurement, chapter 5, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
 book: [09-the-protocol-that-follows.md, 08b-the-zombie-lost-to-a-file-format.md]
 terms: [Template, Three standards, Bill of quantities]
 allow_words: [certified, certifies]
@@ -81,9 +81,9 @@ Certification checks that a program exchanges the files correctly. It does not m
 
 ## ISO 19650: a place for the template and for the record
 
-The international standard for managing building information, ISO 19650, already has a place for both the template and the record. Under its second part, the client's information requirements form part of the tender documents, and the UK guidance asks that they be written so that both people and technology can read them. The book's reading is that a bot-readable tender is an information requirement for the bid itself ([the tender template](bp-tender-template.md)).
+The international standard for managing building information, ISO 19650, already has a place for both the template and the record. Under its second part, the client's information requirements form part of the tender documents, and the UK guidance asks that they be written so that both people and technology can read them. The project's reading is that a bot-readable tender is an information requirement for the bid itself ([the tender template](bp-tender-template.md)).
 
-The standard's common data environment moves each file through four states, from work in progress to shared, published and archived, with a status, a revision and an approval at each step. The book maps the bid onto it: the bid as sent is a published file, and the record a court or insurer reads later is the archived one ([the reading record](bp-reading-record.md)).
+The standard's common data environment moves each file through four states, from work in progress to shared, published and archived, with a status, a revision and an approval at each step. The project's reading maps the bid onto it: the bid as sent is a published file, and the record a court or insurer reads later is the archived one ([the reading record](bp-reading-record.md)).
 
 The Gemini Principles, the values Britain set out in 2018 for connecting its digital twins, ask that quality be "transparent, defined and measured", which is the idea the published miss rate applies to prices. They also say that issues of liability and risk must be addressed, and go no further. Liability is what the book's three standards are about.
 

@@ -51,7 +51,7 @@ allow_words: [certified]
 ## In short
 
 - **The vendor:** contract terms for construction software's AI features cap liability (one major vendor at a year's fees or US$1,000), call the outputs recommendations, and make checking them the user's job. "Today the user pays, and the vendor sells the shovel."
-- **The insurer:** Verisk's ISO form CG 40 47 (edition 01 26, available from January 2026) lets insurers exclude injury and damage arising from generative AI from general liability policies. General liability never covered a pure pricing loss, so the exclusion shows the direction of travel. The project found no insurer offering cover for a bot's construction pricing errors.
+- **The insurer:** Verisk's ISO form CG 40 47 (edition 01 26, available from January 2026) lets insurers exclude injury and damage arising from generative AI from general liability policies. General liability never covered a pure pricing loss, so the exclusion shows the direction of travel. The project found no insurer offering insurance for a bot's construction pricing errors.
 - **The bot:** holds no assets and cannot be sued in any useful sense. Making it a legal person would change who gets sued, not what has to be proved.
 - **The bidder:** answers for its own reading of the tender, including the reading its bot made, and in Canada is bound by the bid even when the price was a mistake.
 - **The buyer and designer:** answer for the documents they issued (in Canada, an engineering firm that prepares tender documents can owe a duty of care to bidders known to rely on them).
@@ -65,7 +65,7 @@ The project read the AI terms of the major construction software platforms in No
 
 ### Insurers
 
-Verisk's CG 40 47 excludes bodily injury, property damage and personal and advertising injury arising from generative AI; CG 40 48 and CG 35 08 are narrower variants. A pricing loss is a pure economic loss, which general liability policies never covered, so the gap for a bot's price was always there; the exclusions show insurers moving away from AI risk rather than toward it. Specialist AI cover exists for some products (for example performance guarantees underwritten one product at a time), but each needs its own validation.
+Verisk's CG 40 47 excludes bodily injury, property damage and personal and advertising injury arising from generative AI; CG 40 48 and CG 35 08 are narrower variants. A pricing loss is a pure economic loss, which general liability policies never covered, so the gap for a bot's price was always there; the exclusions show insurers moving away from AI risk rather than toward it. Specialist AI insurance exists for some products (for example performance guarantees underwritten one product at a time), but each needs its own validation.
 
 ### Bidders
 
@@ -101,11 +101,11 @@ If the user carries every loss, the rational user checks every number the bot pr
 
 ## Aside: the reasonable person, and why bots lack one
 
-Common-law systems resolve most disputes about conduct by asking what a reasonable person would have done. The fiction works because everyone has a rough idea of a reasonable person. Nobody has an idea of a reasonable bot: two models given the same tender can read it differently, and the same model can read it differently twice. The project's proposal is to give the fiction a concrete, rerunnable form, so a judge can ask what the standard bot read and compare.
+Common-law systems resolve most disputes about conduct by asking what a reasonable person would have done. The fiction works because everyone has a rough idea of a reasonable person. Nobody has an idea of a reasonable bot: two bots given the same tender can read it differently, and the same bot can read it differently twice. The project's proposal is to give the fiction a concrete, rerunnable form, so a judge can ask what the standard bot read and compare.
 
 ## Aside: will the bid that binds stay binding?
 
-The book adds a warning from property law in chapter 12. In Carol Rose's terms the bid that binds is a crystal, a hard-edged rule that says in advance where everyone stands, and the law has a long habit of softening such rules after a hard case. Rose found the push comes from forfeiture, a loss far out of proportion to the lapse behind it.
+The book adds a warning from property law in chapter 11. In Carol Rose's terms the bid that binds is a crystal, a hard-edged rule that says in advance where everyone stands, and the law has a long habit of softening such rules after a hard case. Rose found the push comes from forfeiture, a loss far out of proportion to the lapse behind it.
 
 {{cite: rose-forfeiture}}
 

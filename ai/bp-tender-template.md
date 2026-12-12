@@ -31,8 +31,8 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, chapter 5, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
   - {title: "GAEB, certification of data-exchange software", url: "https://www.gaeb.de/de/produkte/gaeb-datenaustausch/zertifizierung/"}
   - {title: "Dorian Taylor, 'Retrofitting the Web', in The Protocol Reader (2025)"}
   - {title: "Chenoe Hart, 'Addressable Space', in The Protocol Reader (2025)"}

@@ -1,6 +1,6 @@
 # Appendix A. Procurement Machines: the cards
 
-The history in chapter 18 is told in full as a deck of cards. Each card is a procurement machine: a way of buying building work that people built, relied on and sometimes abandoned. The deck runs from Babylon to 2026 and is published as the Procurement Machines site, at [machines.andrecomeau.xyz](https://machines.andrecomeau.xyz).
+The history in chapter 17 is told in full as a deck of cards. Each card is a procurement machine: a way of buying building work that people built, relied on and sometimes abandoned. The deck runs from Babylon to 2026 and is published as the Procurement Machines site, at [machines.andrecomeau.xyz](https://machines.andrecomeau.xyz).
 
 The deck is bonus material. A reader who skips it loses nothing from the argument, and a reader who stays gets the history behind it. It began as a side project to map where procurement came from and to see whether listing each machine's inputs and outputs could hint at the machines still to come.
 
@@ -40,8 +40,8 @@ When this edition was prepared, the deck held nineteen machines and one event ca
 | Machine auditors | A public authority's screen that reads tenders by machine and flags a few for a person |
 | Bot-first protocol | A tender published as versioned data that machines can read. It does not exist yet |
 
-Three of these are gone: the publicani concession, the building lodges and purveyance (chapter 18). The event card is *Trax v. United States*, the Army case of chapter 1.
+Three of these are gone: the publicani concession, the building lodges and purveyance (chapter 17). The event card is *Trax v. United States*, the Army case of chapter 1.
 
 ## Where to start
 
-Chapter 18 walks through the eight cards that carry the argument, from Hammurabi's builder to the bot-first tender that does not exist yet. They are the best way into the deck.
+Chapter 17 walks through the eight cards that carry the argument, from Hammurabi's builder to the bot-first tender that does not exist yet. They are the best way into the deck.

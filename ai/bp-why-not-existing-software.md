@@ -26,8 +26,8 @@ related:
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
-  - {title: "Bot Procurement, chapter 11, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
 book: [07-building-an-estimator-in-public.md, 02d-the-vendors.md]
 terms: [Second opinion, Fair and reasonable]
 allow_words: [certified]
@@ -45,7 +45,7 @@ allow_words: [certified]
 - **No published error:** the project's survey found no platform, estimating specialist, startup or certified German program that publishes how far its prices miss.
 - **Who is liable:** the major vendors' AI terms cap liability at about a year's fees or a small fixed sum, call outputs recommendations only, and leave verification to the user. Today the user carries the loss when the number is wrong ([the liability gap](bp-liability-gap.md)).
 
-## The short answer in chapter 5
+## The short answer in chapter 4
 
 The book gives the gap in two sentences. A person checking every line a bot drafts does not close it: a duty to check every output would hollow out the benefits of using the bot at all, and in one study people inspecting spreadsheets caught only about 60 percent of the errors. Today's software does not close it either: good estimating tools exist, but almost all are built for bidders and need structured data, and no vendor publishes how far its prices miss. Germany certifies the programs that write its tender files, and 16 American states are paying to certify the programs that read and write design models, but nobody checks the bot that reads the tender, and that miss rate is the number a buyer, a bidder or an insurer would need before relying on one ([existing standards](bp-existing-standards.md), [the tool test](bp-tool-test.md)).
 
@@ -69,4 +69,4 @@ Company names and dated terms are not given here and have not been checked for t
 
 ## How Bot Procurement relates to them
 
-The project's proposal sits beside the tools, not against them: a public test any tool can take, a published error, and a [second opinion](bp-glossary.md#second-opinion) for the buyer. For vendors it would be a target to build to and a measured error an insurer could price from ([stakeholders: AI vendors](bp-stakeholder-vendors.md)). A vendor could also sell the cover itself: the platform Procore already runs an insurance brokerage that sells job cover to its own customers ([stakeholders: AI vendors](bp-stakeholder-vendors.md)). Bot Procurement is a proposal; its test has not been run.
+The project's proposal sits beside the tools, not against them: a public test any tool can take, a published error, and a [second opinion](bp-glossary.md#second-opinion) for the buyer. For vendors it would be a target to build to and a measured error an insurer could price from ([stakeholders: AI vendors](bp-stakeholder-vendors.md)). A vendor could also sell the insurance itself: the platform Procore already runs an insurance brokerage that sells job insurance to its own customers ([stakeholders: AI vendors](bp-stakeholder-vendors.md)). Bot Procurement is a proposal; its test has not been run.

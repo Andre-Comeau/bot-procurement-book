@@ -27,7 +27,7 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-future, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 19, 'The goal: more autonomy for the people who build', section 'Deleting a bot that fails'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
+  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'Deleting a bot that fails'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
   - {title: "Federal Trade Commission, press release of 7 May 2021 on the Everalbum settlement", url: "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology"}
   - {title: "Federal Trade Commission, press release of 4 March 2022 on WW International and Kurbo", url: "https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive"}
   - {title: "Alice Noujaim, 'The Death and the Death of Orkut', in The Protocol Reader (2025)"}
@@ -67,11 +67,11 @@ Both cases concerned data collected from people, and neither concerned a price.
 
 The book gives three reasons. Deleting a bot punishes nothing in the bot: it punishes whoever owned it. A brand can be rebuilt overnight as a twin, so a sentence passed on the brand can be avoided. And a rule that makes the destruction of intelligence routine may leak into how people treat each other.
 
-The book's own choice is the other road. It says that keeping no standards and no consequences would teach the machines the fastest, and that choosing a standard means choosing to learn more slowly and more safely. For a wrong price, the book's route is a published measure of what a reasonable bot would have read, and cover for the bot's misses ([the liability gap](bp-liability-gap.md), [margin insurance](bp-margin-insurance.md)).
+The book's own choice is the other road. It says that keeping no standards and no consequences would teach the machines the fastest, and that choosing a standard means choosing to learn more slowly and more safely. For a wrong price, the book's route is a published measure of what a reasonable bot would have read, and insurance for the bot's misses ([the liability gap](bp-liability-gap.md), [margin insurance](bp-margin-insurance.md)).
 
 ## Deletion also deletes the evidence
 
-The book adds a fourth reason. The witness-box case in chapter 17 needs a version of the bot that anyone can run again ([the standard bot](bp-reference-bot.md)), and once the weights are gone, the rerun goes with them. The book takes its contrast from Alice Noujaim's essay on Orkut in The Protocol Reader. Google gave the social network's users two years to export their data, but shut the archive of its communities, which it had said was for eternity, on two weeks' notice. In Noujaim's words, Orkut had a good death and its archive had a bad one.
+The book adds a fourth reason. The witness-box case in chapter 16 needs a version of the bot that anyone can run again ([the standard bot](bp-reference-bot.md)), and once the weights are gone, the rerun goes with them. The book takes its contrast from Alice Noujaim's essay on Orkut in The Protocol Reader. Google gave the social network's users two years to export their data, but shut the archive of its communities, which it had said was for eternity, on two weeks' notice. In Noujaim's words, Orkut had a good death and its archive had a bad one.
 
 {{cite: reader-orkut-death}}
 

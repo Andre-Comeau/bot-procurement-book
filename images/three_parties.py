@@ -1,4 +1,4 @@
-"""Three parties at the door: the buyers, the bidders and the vendors (chapters 7, 8 and 11, three panels).
+"""Three parties at the door: the buyers, the bidders and the vendors (chapters 6, 7 and 10, three panels).
 Usage: python images/three_parties.py images/three-parties   (writes the .svg and an .html; render at 1600 1530, see images/README.md)
 """
 import sys, html, math, random
@@ -46,7 +46,7 @@ TOP, BOT, CW = 250, 1190, 460
 XS = (80, 570, 1060)
 BAND = 190
 o = [f'<rect width="{W}" height="{H}" fill="{C["canvas"]}"/>']
-o.append(t(80, 86, "CHAPTERS 7, 8 AND 11 · THE BUYERS, THE BIDDERS, THE VENDORS", "eyebrow"))
+o.append(t(80, 86, "CHAPTERS 6, 7 AND 10 · THE BUYERS, THE BIDDERS, THE VENDORS", "eyebrow"))
 o.append(t(80, 148, "Three parties at the door", "title"))
 o.append(t(80, 190, "Each party's chapter asks the same questions: who they are, what they need from the tender,", "dek"))
 o.append(t(80, 218, "and what a published check gives them. Below the three, the answer they cannot give each other: a standard, and someone behind its number.", "dek"))
@@ -108,7 +108,7 @@ parties = [
                "Time back: funds freed sooner", "Capacity on jobs too big for one head"],
          gives=["A published range, a measured miss", "No cap, no key, no fee at the door",
                 "Claims checked against evidence", "A shorter tender, an earlier award", "Who is liable when a bot is wrong"],
-         catch=["Two answers to one bid invite a claim;", "their records become the market's shared record."]),
+         catch=["Two answers to one bid invite a claim;", "their records become the market's\nshared record."]),
     dict(name="The bidders", sub="racing for the light", tint=C["sec_t"], dark=D["sec"], icon=icon_bidders,
          q="Their question: what will it cost us, and what will it take to win?",
          need=["A check before the bid goes in", "Trust in bids a manager did not build", "Fewer wasted bids: five in six lose",
@@ -119,7 +119,7 @@ parties = [
     dict(name="The vendors", sub="players, not referees", tint=C["acc_t"], dark=D["acc"], icon=icon_vendors,
          q="Their terms: the user verifies, and the user pays.",
          need=["A strict, public format to build to", "Demand from users carrying the risk",
-               "Protection from the general models", "Their moat kept: data, service, habit"],
+               "Protection from general-purpose AI", "Their moat kept: data, service, habit"],
          gives=["Test-takers, not targets", "The referee nobody is building",
                 "A premium an underwriter can price", "The sun was never for sale"],
          catch=["Credible cheap code squeezes margins;", "every incumbent wants the pen."]),
@@ -134,8 +134,9 @@ def block(x, y, label, items, col, cls):
     y += 38
     for it in items:
         o.append(f'<rect x="{x+24}" y="{y-13}" width="9" height="9" fill="{col}"/>')
-        o.append(t(x + 44, y, it, cls, C["ink"] if cls == "item" else C["ink2"]))
-        y += 30
+        for ln in it.split("\n"):  # a line break inside an item continues it without a second marker
+            o.append(t(x + 44, y, ln, cls, C["ink"] if cls == "item" else C["ink2"]))
+            y += 30
 for x, p in zip(XS, parties):
     o.append(f'<rect x="{x}" y="{TOP}" width="{CW}" height="{BOT-TOP}" rx="10" fill="#ffffff" stroke="{C["hair"]}" stroke-width="2"/>')
     o.append(f'<path d="M{x},{TOP+10} a10,10 0 0 1 10,-10 h{CW-20} a10,10 0 0 1 10,10 v{BAND-10} h-{CW} z" fill="{p["tint"]}"/>')
@@ -176,7 +177,7 @@ for hx, name, icon, body in halves:
     yy = BY0 + 160
     for ln in wrap(body, 56):
         o.append(t(hx + 90, yy, ln, "anstext", C["ink"])); yy += 26
-o.append(t(80, H - 40, "Each list is its chapter's sentences, shortened; who carries the loss is chapters 3 and 13.", "foot", C["ink2"]))
+o.append(t(80, H - 40, "Each list is its chapter's sentences, shortened; who carries the loss is chapters 2 and 12.", "foot", C["ink2"]))
 css = f'''<style>
 .eyebrow{{font:600 22px "IBM Plex Sans",Arial,sans-serif;letter-spacing:.12em;fill:{C["ink2"]}}}
 .title{{font:700 54px Georgia,"Times New Roman",serif;fill:{C["ink"]}}}

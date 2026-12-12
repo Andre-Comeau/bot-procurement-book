@@ -8,7 +8,7 @@ summary: >
   explain Bot Procurement, a proposal for AI in construction procurement: an API as an engineered
   agreement and a protocol as an engineered argument; hard and soft protocols; safety as a dynamic
   non-event; the three purposes of standards; and managing a problem instead of solving it once and
-  for all. The book uses the first two, in chapters 1 and 17; the other three are the project's reading.
+  for all. The book uses the first two, in chapters 1 and 16; the other three are the project's reading.
 updated: 2026-12-12
 audience: [researchers, standards bodies, AI vendors, buyers, lawyers]
 questions:
@@ -31,7 +31,7 @@ related:
 sources:
   - {title: "Venkatesh Rao, ed., The Protocol Reader (Summer of Protocols, Ethereum Foundation, 2025)"}
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
 book: [02-the-tender-is-the-api.md, 09-the-protocol-that-follows.md]
 terms: [Tool test, Template, Sign-off, Margin insurance]
 ---
@@ -44,7 +44,7 @@ terms: [Tool test, Template, Sign-off, Margin insurance]
 
 - **The source:** *The Protocol Reader* (2025), essays from the Summer of Protocols, a program run under the Ethereum Foundation that became the Protocol Institute, edited by Venkatesh Rao. It says almost nothing about courts, procurement or insurance. What it gives the project is vocabulary.
 - **An engineered agreement and an engineered argument:** one party sets an API; no one party settles a protocol. The tender is the buyer's agreement, and the bids are the argument (the book, chapter 1).
-- **Hard and soft protocols:** a hard protocol errs at small deviations; a soft one accommodates a wide range of behaviours. Tender rules were written for hard protocols, a bot that reads with a language model is soft, and the tool test's published range lets the soft one meet the hard rules (the book, chapter 17).
+- **Hard and soft protocols:** a hard protocol errs at small deviations; a soft one accommodates a wide range of behaviours. Tender rules were written for hard protocols, a bot that reads with a language model is soft, and the tool test's published range lets the soft one meet the hard rules (the book, chapter 16).
 - **Safety as a dynamic non-event:** nobody counts the accidents that did not happen. The evaluator's largest saving, claims that never started, is of this kind (the project's reading).
 - **Three purposes of standards:** safety, interoperability and performance. The documents standard serves interoperability and the tool test serves performance; the sign-off fits less cleanly (the project's reading).
 - **Managing bears, not exterminating wolves:** trying to solve a problem once and for all is the usual mistake. The project plans to measure a bot's misses, sign for them and cover them, instead of waiting for a bot that never misses (the project's reading).
@@ -69,7 +69,7 @@ The essay "The Unreasonable Sufficiency of Protocols", by Venkatesh Rao, Tim Bei
 
 {{cite: reader-hard-soft}}
 
-Chapter 17 of the book uses the distinction for the tool test. Tender rules were written for hard protocols: bids are judged on objective criteria published in advance, and a bid in the wrong form is excluded. A bot that reads tenders with a language model is soft: asked twice, it may give two answers, and a bid it ranks first on one run may come second on the next. The tool test does not try to make the bot hard, which would throw away what probabilistic reasoning is good for. It publishes the range a reasonable bot's answers should fall within, the way courts use the reasonable person, and the published range lets a soft protocol meet hard rules ([the tool test](bp-tool-test.md#why-a-range-and-not-one-answer)).
+Chapter 16 of the book uses the distinction for the tool test. Tender rules were written for hard protocols: bids are judged on objective criteria published in advance, and a bid in the wrong form is excluded. A bot that reads tenders with a language model is soft: asked twice, it may give two answers, and a bid it ranks first on one run may come second on the next. The tool test does not try to make the bot hard, which would throw away what probabilistic reasoning is good for. It publishes the range a reasonable bot's answers should fall within, the way courts use the reasonable person, and the published range lets a soft protocol meet hard rules ([the tool test](bp-tool-test.md#why-a-range-and-not-one-answer)).
 
 ## Safety as a dynamic non-event
 
@@ -83,7 +83,7 @@ The project's reading: the evaluator's largest saving is a non-event. The book n
 
 ## What standards are for
 
-David Lang's essay "Standards Make the World", which the book uses in chapter 17, takes from the historians JoAnne Yates and Craig Murphy three purposes the early standards served: safety, as with the codes for steam boilers; interoperability, as with screw threads; and performance, as with steel rails, where makers needed a way to show durability and justify a higher price. Lang adds that the categories are not perfect, and that the first question in making a standard is which of the three it is for.
+David Lang's essay "Standards Make the World", which the book uses in chapter 16, takes from the historians JoAnne Yates and Craig Murphy three purposes the early standards served: safety, as with the codes for steam boilers; interoperability, as with screw threads; and performance, as with steel rails, where makers needed a way to show durability and justify a higher price. Lang adds that the categories are not perfect, and that the first question in making a standard is which of the three it is for.
 
 {{cite: reader-three-purposes}}
 
@@ -97,13 +97,13 @@ Rao's introduction to The Protocol Reader retells a 2014 commencement address by
 
 The project's reading: the book takes the bears' side on AI error. It does not wait for a bot that never misses. It measures the misses (the [tool test](bp-tool-test.md)), puts a person's name on each reading that is relied on (the sign-off), and pays for the tails ([margin insurance](bp-margin-insurance.md)). The book's chapter on how AI fails makes the same choice in its own images: a world without monsters loses its liveness, and a world with too many loses its life ([AI failure modes](bp-ai-failure-modes.md)).
 
-## Aside: hardness, and what margin cover measures
+## Aside: hardness, and what margin insurance measures
 
 Josh Stark's essay "Atoms, Institutions, Blockchains" in The Protocol Reader defines hardness as the capacity of a system to make something very likely to be true in the future. Stark measures it in two ways: the probability that the promise holds, and what it would cost to make it false.
 
 {{cite: reader-hardness}}
 
-The project's reading: a bid is a promise about the future, that the work can be done for the price, and margin cover is a way to make that promise harder. The premium prices the chance that a bot's price breaks it, and the payout is part of the cost of breaking it, measured against a published reference price on the day of award ([margin insurance](bp-margin-insurance.md)).
+The project's reading: a bid is a promise about the future, that the work can be done for the price, and margin insurance is a way to make that promise harder. The premium prices the chance that a bot's price breaks it, and the payout is part of the cost of breaking it, measured against a published reference price on the day of award ([margin insurance](bp-margin-insurance.md)).
 
 Stark's essay also describes a pattern the book puts in its own words in chapter 1. New technology removes a limit that nature used to set, and an institution takes its place. In the early 1800s, news in North America travelled no faster than a pigeon, so results from the east could not sway voting in the west; once technology broke that limit, Canada made it law not to report results before a set time. On the project's reading, AI has removed two such limits in a tender, the cost of preparing a bid and the cost of reading one, and the standard is the institution meant to take their place ([the tender as interface](bp-tender-as-interface.md)).
 
@@ -114,14 +114,14 @@ Stark's essay also describes a pattern the book puts in its own words in chapter
 Other essays in The Protocol Reader feed other pages. Each is marked as the book's use or the project's reading.
 
 - **Email's answer to spam, and its price** (Rao and co-authors, "The Unreasonable Sufficiency of Protocols"): spam left email to a few large providers. The book calls the published check the answer that shuts out the fewest, not one that shuts out nobody. The book, chapter 1; [the tender as interface](bp-tender-as-interface.md).
-- **Do the losers keep faith?** (Sarah Friend, "Good Death"): a way of deciding is robust when its losers keep faith in the process. The book, chapter 7; [buyers](bp-stakeholder-buyers.md).
-- **An entity to serve suits to** (Trent Van Epps): buyers of free software pay for someone answerable. The book, chapter 17; [the sign-off](bp-sign-off.md).
-- **A stable process of change** (Janna Tay, after Lon Fuller): a standard that must change needs a fixed way of changing. The book, chapter 17; [the tool test](bp-tool-test.md#keeping-the-tolerance-current).
-- **A good death** (Alice Noujaim, on Orkut): a retired bot stays runnable until the last claim on it is closed. The book, chapter 19; [deleting a failed bot](bp-deleting-a-failed-bot.md).
+- **Do the losers keep faith?** (Sarah Friend, "Good Death"): a way of deciding is robust when its losers keep faith in the process. The book, chapter 6; [buyers](bp-stakeholder-buyers.md).
+- **An entity to serve suits to** (Trent Van Epps): buyers of free software pay for someone answerable. The book, chapter 16; [the sign-off](bp-sign-off.md).
+- **A stable process of change** (Janna Tay, after Lon Fuller): a standard that must change needs a fixed way of changing. The book, chapter 16; [the tool test](bp-tool-test.md#keeping-the-tolerance-current).
+- **A good death** (Alice Noujaim, on Orkut): a retired bot stays runnable until the last claim on it is closed. The book, chapter 18; [deleting a failed bot](bp-deleting-a-failed-bot.md).
 - **The Kafka Index** (Nadia Asparouhova) and **unaware participants** (Angela Walch): how an AI evaluator without a standard looks to a bidder. The project's reading; [bidders](bp-stakeholder-bidders.md).
 - **Nested killswitches** (Alston, Killian and David): switches of different reach, each with a named holder. The project's reading; [deleting a failed bot](bp-deleting-a-failed-bot.md).
 - **A referee, the difficulty bomb, and the engine, not the camera** (Alston, Killian and David; Friend; Steve Powers quoting Donald MacKenzie): keeping a published check current as bidders learn it. The project's reading; [the tool test](bp-tool-test.md).
-- **A failure of the commons to materialize, the SAFE, and a hardened commons** (David Lang; Rao's afterword): why nobody has written the standard yet, and a model for a free cover clause. The project's reading; [the standards map](bp-standards-map.md).
+- **A failure of the commons to materialize, the SAFE, and a hardened commons** (David Lang; Rao's afterword): why nobody has written the standard yet, and a model for a free insurance clause. The project's reading; [the standards map](bp-standards-map.md).
 - **A protocol that serves its seller, and food that seems to come from somewhere else** (Shreeda Segan; Chenoe Hart): whose interest a vendor's bot serves, and naming the bot's maker in the record. The project's reading; [vendors](bp-stakeholder-vendors.md).
 - **Links that break and floors that go missing** (Dorian Taylor; Chenoe Hart): requirement numbers that are never reused. The project's reading; [the tender template](bp-tender-template.md).
 - **Hardness without human discretion** (Josh Stark, "Atoms, Institutions, Blockchains"): code that leaves no room for discretion makes small mistakes severe, and hardness is a tool, not an end. The project's reading; [why not smart contracts](bp-why-not-smart-contracts.md), beside Carol Rose on [crystals and mud](bp-crystals-and-mud.md).

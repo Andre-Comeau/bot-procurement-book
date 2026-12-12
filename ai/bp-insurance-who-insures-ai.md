@@ -9,7 +9,7 @@ summary: >
   guarantees (Munich Re, Armilla), AI liability policies, AI clauses added to ordinary policies, and
   exclusions that take AI out of them. Outside the two guarantee sellers the project found no insurer that
   pays a user's own loss from a wrong number with the AI's measured error as the trigger, and none that
-  sells cover on a construction bid or estimate. Barker, which warrants asset valuations, is a working case
+  sells insurance on a construction bid or estimate. Barker, which warrants asset valuations, is a working case
   of a vendor insured for its own AI's errors.
 updated: 2026-12-06
 audience: [insurers, AI vendors, buyers of AI tools, lawyers, researchers]
@@ -47,13 +47,13 @@ terms: [Performance guarantee, Liability, Own loss, Aggregate limit, Accumulatio
 
 ## In short
 
-- **Four kinds exist.** Performance guarantees pay when an AI's measured error passes an agreed limit. AI liability policies pay when an outsider is harmed. Clauses added to ordinary policies confirm cover for named AI events. Exclusions take AI out of ordinary policies.
+- **Four kinds exist.** Performance guarantees pay when an AI's measured error passes an agreed limit. AI liability policies pay when an outsider is harmed. Clauses added to ordinary policies confirm that named AI events are insured. Exclusions take AI out of ordinary policies.
 - **Two sellers write guarantees:** Munich Re, a reinsurer that issued its first AI policy in 2018, and Armilla, a Toronto company that writes for Lloyd's insurers.
 - **A standard first:** the Artificial Intelligence Underwriting Company publishes AIUC-1, checks products against it, and arranges insurance for those that pass.
 - **Exclusions are spreading.** Optional generative-AI exclusion forms dated January 2026 had been adopted 4,078 times in state filings by the end of July 2026, by one review's count.
 - **Barker is a working case.** It values hard assets and warrants its valuations, and Munich Re's aiSure reimburses Barker for what it owes its customers, up to 50 percent of any shortfall.
-- **Nobody sells cover on a construction bid.** The closest ordinary product is the project loss insurance Travelers sells to contractors.
-- **Professional rules are arriving.** The RICS standard on AI asks regulated firms to ask suppliers in writing about liability, and to state in their terms of engagement how far their professional indemnity cover extends to AI.
+- **Nobody sells insurance on a construction bid.** The closest ordinary product is the project loss insurance Travelers sells to contractors.
+- **Professional rules are arriving.** The RICS standard on AI asks regulated firms to ask suppliers in writing about liability, and to state in their terms of engagement how far their professional indemnity insurance extends to AI.
 
 ## The four kinds
 
@@ -68,7 +68,7 @@ Three parties can hold the loss from a wrong output, and each calls for its own 
 
 ## Performance guarantees
 
-Munich Re, one of the world's largest reinsurers, says it issued its first AI policy, for an anti-fraud model, in 2018, and sells performance cover for AI under the name aiSure.
+Munich Re, one of the world's largest reinsurers, says it issued its first AI policy, for an anti-fraud model, in 2018, and sells insurance on the performance of AI under the name aiSure.
 
 {{cite: insurers-munich-re-2018}}
 
@@ -98,7 +98,7 @@ The traffic also runs the other way. Armilla's page says its expansion comes as 
 
 {{cite: insurers-armilla-exclusions}}
 
-The primer adds that the office that writes standard policy forms for American insurers has published optional exclusions for generative AI, dated January 2026, and that insurers have taken them up quickly: one review of public state filings, Trades Coverage's count as reported by PHCP Pros, counted 4,078 adoptions across 49 states and Washington, D.C. by the end of July 2026, of which 2,369 had taken effect. A note from the broker Gallagher for construction firms lists AI-assisted estimating and quantity takeoff among the uses the exclusion could touch. Cover that existed only because nobody had thought to mention AI is being replaced by an explicit yes or an explicit no.
+The primer adds that the office that writes standard policy forms for American insurers has published optional exclusions for generative AI, dated January 2026, and that insurers have taken them up quickly: one review of public state filings, Trades Coverage's count as reported by PHCP Pros, counted 4,078 adoptions across 49 states and Washington, D.C. by the end of July 2026, of which 2,369 had taken effect. A note from the broker Gallagher for construction firms lists AI-assisted estimating and quantity takeoff among the uses the exclusion could touch. Coverage that existed only because nobody had thought to mention AI is being replaced by an explicit yes or an explicit no.
 
 The large AI companies also promise their business customers a defence against copyright claims over what their models produce. Those promises are contract terms and not insurance, and they do not reach a wrong answer.
 
@@ -139,7 +139,7 @@ For an estimator's bid price, no insurer sells a policy. The closest ordinary pr
 
 ## What professional rules now ask
 
-The Royal Institution of Chartered Surveyors' standard on the responsible use of AI, mandatory from 9 March 2026, asks a regulated firm to ask an AI supplier in writing, among other things, what type and extent of liability the supplier accepts. It also asks the firm to state in its terms of engagement, if the cover is available, how far its professional indemnity insurance extends to its use of AI.
+The Royal Institution of Chartered Surveyors' standard on the responsible use of AI, mandatory from 9 March 2026, asks a regulated firm to ask an AI supplier in writing, among other things, what type and extent of liability the supplier accepts. It also asks the firm to state in its terms of engagement how far its professional indemnity insurance extends to its use of AI, where that insurance is available.
 
 {{cite: insurers-rics-cover}}
 
@@ -153,7 +153,7 @@ The only published forecast the primer found is Deloitte's from 2024: around $4.
 - 2024: Armilla becomes a Lloyd's coverholder dedicated to AI liability.
 - January 2025: Relm launches three AI policies.
 - April 2025: Armilla launches its standalone AI liability policy.
-- November 2025: Barker announces $3.5 million of funding and its Munich Re cover.
+- November 2025: Barker announces $3.5 million of funding and its insurance from Munich Re.
 - January 2026: the standard American generative-AI exclusion forms carry this date.
 - February 2026: AIUC-1 backs ElevenLabs' first AI policy after 5,835 tests; USD.AI describes Barker's warranty on GPU loans.
 - March 2026: HSB adds AI liability insurance for small businesses; the RICS standard becomes mandatory on 9 March.

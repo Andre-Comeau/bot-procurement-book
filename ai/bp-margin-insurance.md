@@ -1,6 +1,6 @@
 ---
 id: bp-margin-insurance
-title: "Margin insurance for construction bids: how the proposed cover would work"
+title: "Margin insurance for construction bids: how the proposed policy would work"
 type: proposal
 status: draft
 summary: >
@@ -43,20 +43,20 @@ book: [06e-the-underwriters-chapter.md, app-e-pilot-term-sheet.md, app-h-ai-insu
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
 ---
 
-# Margin insurance for construction bids: how the proposed cover would work
+# Margin insurance for construction bids: how the proposed policy would work
 
-> A proposal to test with underwriters. The cover pays for the bot's error, fixed on the day of award, and never more than the job really lost.
+> A proposal to test with underwriters. The policy pays for the bot's error, fixed on the day of award, and never more than the job really lost.
 
 ## In short
 
 - **The trigger:** on the day a contract is awarded, the bid is set beside a published reference price for the same job on the same dates. The gap between them is treated as the bot's error, and it is fixed that day. Whatever happens to prices afterwards stays with the bidder, as it does now.
-- **The bidder keeps the small misses:** the first 5 percent of the contract price, $400,000 on an $8 million job. The cover pays 80 percent of the gap beyond that.
+- **The bidder keeps the small misses:** the first 5 percent of the contract price, $400,000 on an $8 million job. The policy pays 80 percent of the gap beyond that.
 - **The ceiling:** the job's real cost enters the claim in one way only. The policy never pays more than the job really lost, so a low bid on a job that turned out well pays nothing.
 - **The range:** a bot's price more than 15 percent below the reference price goes back to a person before the bid is sent, and a bid sent in at that price anyway is not covered.
 - **The insurable event:** a shortfall in margin on a job won at a bot's price, as far as the bot's price caused it.
 - **Why not insure the low bid:** the bidder controls costs and could make every line pay out; a clever bot may bid low on purpose when the firm can still profit, so a low bid can be a strategy and not an error; and every winning low bid makes the bidder's finances worse before data arrives.
-- **What it might cost:** in the project's pricing model, for a bot that typically misses by 4.5 percent, about 0.037 percent of the contract when sold by the software vendor with its bot ($3,000 on an $8 million job). A model figure, not an insurer's quote; [what it might cost and who would buy it](bp-margin-insurance-pricing.md) gives the table.
-- **Guards:** the payment is fixed by the gap on award day, so inflating costs on site cannot raise it beyond what the gap allows; the job's real cost, which sets the ceiling, can be audited, as bonding companies audit the books; the bidder declares its own costs in the estimate file on bid day, and a false declaration voids cover.
+- **What it might cost:** in the project's insurance analysis, for a bot that typically misses by 4.5 percent, about 0.037 percent of the contract when sold by the software vendor with its bot ($3,000 on an $8 million job). A figure from the analysis, not an insurer's quote; [what it might cost and who would buy it](bp-margin-insurance-pricing.md) gives the table.
+- **Guards:** the payment is fixed by the gap on award day, so inflating costs on site cannot raise it beyond what the gap allows; the job's real cost, which sets the ceiling, can be audited, as bonding companies audit the books; the bidder declares its own costs in the estimate file on bid day, and a false declaration voids coverage for that bid.
 - **Two other designs,** an average across a bidder's jobs and a guarantee across a vendor's clients, are kept for underwriters (see the last aside).
 
 ## The model it follows: crop insurance
@@ -67,22 +67,22 @@ The price of paying on published numbers is basis risk. The US Department of Agr
 
 {{cite: insurance-area-margin}}
 
-The cover in this module borrows all three habits, and the basis risk comes with them: the bid is set beside a reference price fixed on the day of award, the reference price is published, and the bidder keeps the first 5 percent. The proposal is not crop insurance. It is called margin insurance for construction bids because what it protects is the margin on a job won at a bot's price.
+The policy in this module borrows all three habits, and the basis risk comes with them: the bid is set beside a reference price fixed on the day of award, the reference price is published, and the bidder keeps the first 5 percent. The proposal is not crop insurance. It is called margin insurance for construction bids because what it protects is the margin on a job won at a bot's price.
 
 ## One $8 million bid
 
-| The reference price on award day | Where the bid sits | What the cover does |
+| The reference price on award day | Where the bid sits | What the policy does |
 |---|---|---|
 | $8.4 million or less | Above it, or no more than $400,000 below | Pays nothing; a gap that small is the bidder's own |
-| $8.8 million | $800,000 below | The bidder keeps the first $400,000, and the cover pays 80 percent of the other $400,000, which is $320,000 |
+| $8.8 million | $800,000 below | The bidder keeps the first $400,000, and the policy pays 80 percent of the other $400,000, which is $320,000 |
 | $9.41 million | 15 percent below, at the edge of the range | Pays the most it can, about $810,000 |
 | More than $9.41 million | More than 15 percent below, outside the range | Pays nothing: a bid sent in outside the range is not covered |
 
-[Appendix H](https://books.andrecomeau.xyz/bot-procurement/app-h-ai-insurance-primer/) works this bid through in full.
+[The companion primer](https://books.andrecomeau.xyz/bot-procurement/companion-ai-insurance-primer/) works this bid through in full, and [Appendix H](https://books.andrecomeau.xyz/bot-procurement/app-h-ai-insurance-primer/) sums it up.
 
 ## "Right nine times in ten is good enough"
 
-A common view in the software market is that nobody needs this cover: a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut, so the hours saved are spent again on checking. And checkers miss things too, more so when every firm runs similar models and the misses line up across bids. Those two costs are what insurance prices. Paying for them is what lets the person stop checking every line.
+A common view in the software market is that nobody needs this insurance: a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut, so the hours saved are spent again on checking. And checkers miss things too, more so when every firm runs similar bots and the misses line up across bids. Those two costs are what insurance prices. Paying for them is what lets the person stop checking every line.
 
 ## The draft term sheet (Appendix E, placeholders in brackets)
 
@@ -97,14 +97,14 @@ A common view in the software market is that nobody needs this cover: a tool tha
 | Limits | [$] per contract; total no more than [number] times the premiums paid in the policy period |
 | Key conditions | Bid and estimate file fixed and time-stamped before close; the bot's price within the range set by the reference standard, the range in force on bid day governing; a bid the bidder could see was outside the range on bid day is not covered |
 
-Suggested starting values, from the project's pricing model: trigger 5 percent of the contract price; payment 80 percent of the gap beyond that; range edge a bid 15 percent below the reference price; limit per contract about 10 percent of the contract price ($810,000 on an $8 million contract); a yearly cap for each version of the bot of about twice the payouts expected in a year; premium about 0.037 percent sold by the vendor, 0.025 percent with the yearly cap and 0.050 percent through a broker.
+Suggested starting values, from the project's insurance analysis: trigger 5 percent of the contract price; payment 80 percent of the gap beyond that; range edge a bid 15 percent below the reference price; limit per contract about 10 percent of the contract price ($810,000 on an $8 million contract); a yearly cap for each version of the bot of about twice the payouts expected in a year; premium about 0.037 percent sold by the vendor, 0.025 percent with the yearly cap and 0.050 percent through a broker.
 
 The project does not sell insurance and has no stake in the terms an insurer chooses.
 
 ## Four open questions for underwriters
 
 1. Where does a probabilistic product's normal error end and a defect begin? Bringing error to zero would destroy the averaging that makes the tool useful.
-2. Could insurance speed up adoption by replacing long trial periods? (Munich Re's public material makes this argument for AI cover generally.)
+2. Could insurance speed up adoption by replacing long trial periods? (Munich Re's public material makes this argument for AI insurance generally.)
 3. How should the tails be covered: capped, leaving vendor and client exposed, or priced in, making deals harder to close?
 4. Would a shared reference standard lower premiums, by giving every product the same baseline to be measured against?
 
@@ -118,11 +118,11 @@ What is new here is the benchmark. Those policies measure the AI against somethi
 
 ## Aside: title insurance, an old precedent for keeping a rule crisp
 
-The book's chapter 12 compares margin insurance with title insurance, using Carol Rose's essay "Crystals and Mud in Property Law". Once courts began asking what a buyer of land should have known, a title came to be judged by whether it was open to reasonable doubt, and a title insurance industry grew up to carry that doubt for buyers.
+The book's chapter 11 compares margin insurance with title insurance, using Carol Rose's essay "Crystals and Mud in Property Law". Once courts began asking what a buyer of land should have known, a title came to be judged by whether it was open to reasonable doubt, and a title insurance industry grew up to carry that doubt for buyers.
 
 {{cite: rose-title-insurance}}
 
-The book reads margin insurance the same way. The bid still binds, so the tender stays crisp for the buyer and the other bidders, and the insurer carries part of the loss that might otherwise move a court to soften the rule, at a price fixed in advance. The project's reading adds that the payment terms are matched to the fault, which Rose finds courts accept where they refuse a penalty: the bidder keeps the first 5 percent, the cover pays 80 percent of the rest, and never more than the job really lost ([crystals and mud](bp-crystals-and-mud.md)).
+The book reads margin insurance the same way. The bid still binds, so the tender stays crisp for the buyer and the other bidders, and the insurer carries part of the loss that might otherwise move a court to soften the rule, at a price fixed in advance. The project's reading adds that the payment terms are matched to the fault, which Rose finds courts accept where they refuse a penalty: the bidder keeps the first 5 percent, the policy pays 80 percent of the rest, and never more than the job really lost ([crystals and mud](bp-crystals-and-mud.md)).
 
 ## Aside: why a market-tracking score is not enough
 
@@ -134,4 +134,4 @@ The standard would be public, so a bidder could run it on its own bid before the
 
 ## Aside: the two other designs
 
-The book keeps two other ways of measuring a shortfall. **An average across jobs** was the project's first design: the margin on each completed job is measured against a cost breakdown built from the costs declared on bid day, costs on site never enter the claim, and the software is deemed in default when its margins keep falling short across many tenders, not when one job loses money. The draft term sheet keeps it as the alternative trigger. **A guarantee across a vendor's clients** is the form insurers already sell for other AI products: the vendor promises its customers that the bot performs to an agreed level, an insurer stands behind the vendor, and the shortfall is measured across all of the vendor's clients ([stakeholders: insurers](bp-stakeholder-insurers.md)). The project's pricing model measures each job's miss on its own, so every figure in this module belongs to the per-job design. The book asks underwriters which of the three they would rather write.
+The book keeps two other ways of measuring a shortfall. **An average across jobs** was the project's first design: the margin on each completed job is measured against a cost breakdown built from the costs declared on bid day, costs on site never enter the claim, and the software is deemed in default when its margins keep falling short across many tenders, not when one job loses money. The draft term sheet keeps it as the alternative trigger. **A guarantee across a vendor's clients** is the form insurers already sell for other AI products: the vendor promises its customers that the bot performs to an agreed level, an insurer stands behind the vendor, and the shortfall is measured across all of the vendor's clients ([stakeholders: insurers](bp-stakeholder-insurers.md)). The project's insurance analysis measures each job's miss on its own, so every figure in this module belongs to the per-job design. The book asks underwriters which of the three they would rather write.

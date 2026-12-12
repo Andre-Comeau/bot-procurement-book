@@ -9,7 +9,7 @@ summary: >
   enough for a machine to decide on. Language models give fluent wrong answers and people trust them.
   Pricing stays with people and the rules in the firm's own systems. A public client may ask how a price
   was built. The book grants part of each point and answers the rest with a published test of the bot, a
-  public reference price and cover for the bot's errors.
+  public reference price and insurance for the bot's errors.
 updated: 2026-12-06
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
@@ -26,7 +26,7 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-future, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 19, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
+  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
 book: [10-the-meta-goal.md]
 terms: [Autonomous bidding, Documents standard, Model, Tool test, Reference price, Margin insurance, Bill of quantities, Unit price, Floor]
 ---

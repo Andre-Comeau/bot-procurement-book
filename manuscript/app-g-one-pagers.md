@@ -1,6 +1,6 @@
 # Appendix G. One page for each stakeholder
 
-Each page below is a summary of one stakeholder chapter, for a reader who wants the case on a single page before reading the chapter. They follow the same shape: the problem, what the standard gives you, what it asks of you, the first step, and where to read more. Figures are the book's own, in dollars and as a percent of the contract, and they come from the insurance business analysis in chapter 3, not from quotes. To answer an ask, open an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
+Each page below is a summary of one stakeholder chapter, for a reader who wants the case on a single page before reading the chapter. They follow the same shape: the problem, what the standard gives you, what it asks of you, the first step, and where to read more. Figures are the book's own, in dollars and as a percent of the contract, and they come from the insurance business analysis in chapter 2, not from quotes. To answer an ask, open an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 
 ## For bidders and estimators
 
@@ -12,7 +12,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **First step.** Once a public version of the estimator is out, run it beside your own estimate on live tenders and compare.
 
-**Read.** Chapters 8, 3 and 16.
+**Read.** Chapters 7, 2 and 15.
 
 
 ## For public buyers and owners
@@ -21,11 +21,11 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **What the standard gives you.** A published check that sets a reasonable baseline for every bid, with a measured miss rate, so the person who signs the award signs a rule applied, not a judgment made. A second opinion on every change order after award. Tenders written as data, so every bidder's bot reads the same thing.
 
-**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's record the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder. The base case of the plan asks one thing more: publish a reference price for the job and stand behind it, carrying the loss if the number was wrong (chapters 3 and 7).
+**What it asks of you.** Publish your bid tabulations under an open licence: they are the market's record the check reads against. Issue the template beside the PDF and say which one governs. Answer any bot's question to every bidder. The base case of the plan asks one thing more: publish a reference price for the job and stand behind it, carrying the loss if the number was wrong (chapters 2 and 6).
 
 **First step.** Pilot one tender with the template beside the PDF, with every reading signed.
 
-**Read.** Chapters 7, 3, 1 and 16.
+**Read.** Chapters 6, 2, 1 and 15.
 
 
 ## For the trades
@@ -38,7 +38,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **First step.** One trade, one bid depository, one tender run with the template.
 
-**Read.** Chapters 9 and 19.
+**Read.** Chapters 8 and 18.
 
 
 ## For designers and consultants
@@ -51,7 +51,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **First step.** Run the reading stage on a set before it goes out.
 
-**Read.** Chapters 10 and 5.
+**Read.** Chapters 9 and 4.
 
 
 ## For software vendors
@@ -64,7 +64,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **First step.** Run your bot on the public test set and publish the score.
 
-**Read.** Chapters 11, 17 and 3.
+**Read.** Chapters 10, 16 and 2.
 
 
 ## For legal departments
@@ -77,7 +77,7 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **First step.** Review the sign-off and the record against your own procurement rules.
 
-**Read.** Chapters 12 and 17.
+**Read.** Chapters 11 and 16.
 
 
 ## For insurers, bonding companies and brokers
@@ -90,4 +90,4 @@ Each page below is a summary of one stakeholder chapter, for a reader who wants 
 
 **First step.** A small pilot on a few bidders, reporting claims, near misses and the spread of margins.
 
-**Read.** Chapters 13 and 3, and Appendix E.
+**Read.** Chapters 12 and 2, and Appendix E.

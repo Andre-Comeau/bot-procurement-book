@@ -35,8 +35,8 @@ sources:
   - {title: "MITRE ATLAS, Adversarial Threat Landscape for Artificial-Intelligence Systems", url: "https://atlas.mitre.org/"}
   - {title: "AIUC-1, the Artificial Intelligence Underwriting Company's standard for AI agents", url: "https://standard.aiuc-1.com/"}
   - {title: "RICS, Responsible use of artificial intelligence in surveying practice, professional standard, 1st edition, mandatory from 9 March 2026", url: "https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai"}
-  - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, chapter 13, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
+  - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
 book: [09-the-protocol-that-follows.md, 06f-the-insurers.md]
 terms: [Tool test, Sign-off, Estimate file, Tolerance band, Standard bot]
 allow_words: [certified]
@@ -55,7 +55,7 @@ allow_words: [certified]
 | **ISO/IEC 42001** (2023) | A certifiable management system for the organization that runs an AI | The AI's own accuracy |
 | **MITRE ATLAS** | A catalogue of attacks on AI systems, poisoned data among them | Defences specific to bid histories |
 | **AIUC-1** | Controls for AI agents: 51 requirements in six areas, audited by an accredited auditor | A numeric test of price accuracy |
-| **RICS standard on AI** (mandatory from 9 March 2026) | A named surveyor decides whether an AI output is reliable enough to use; questions to suppliers; a statement of insurance cover | A test of the AI's accuracy |
+| **RICS standard on AI** (mandatory from 9 March 2026) | A named surveyor decides whether an AI output is reliable enough to use; questions to suppliers; a statement of its insurance | A test of the AI's accuracy |
 
 ## What the frameworks leave out
 
@@ -95,7 +95,7 @@ ElevenLabs's explainer on AIUC-1 describes 51 requirements and 130 controls, a c
 
 Two accountability requirements come close to the estimate file: a named lead who approves each material change to the system, and a log of the system's inputs and outputs ([the reading record](bp-reading-record.md)), which the standard suggests, and does not require, making tamper-evident. The standard sets no price-accuracy test. The book weighs joining it and decides against, because joining would mean writing under terms that rule out an open text, which is the main thing the project offers. The plan is a crosswalk that cites AIUC-1's requirement numbers, so a vendor could hold both certificates without doing the work twice. For what AIUC does as an insurer, see [who insures AI today](bp-insurance-who-insures-ai.md).
 
-**RICS standard on AI.** The Royal Institution of Chartered Surveyors made its standard on the responsible use of AI mandatory for members on 9 March 2026. It asks the same thing the book's sign-off asks: that a named person decide whether an AI output is reliable enough to use ([the sign-off](bp-sign-off.md)). It also has members keep a register of the AI they use. Before a regulated firm buys an AI system, it must ask the supplier in writing, among other things, what type and extent of liability the supplier accepts. A firm's terms of engagement must state, where the cover is available, how far its professional indemnity insurance extends to its use of AI.
+**RICS standard on AI.** The Royal Institution of Chartered Surveyors made its standard on the responsible use of AI mandatory for members on 9 March 2026. It asks the same thing the book's sign-off asks: that a named person decide whether an AI output is reliable enough to use ([the sign-off](bp-sign-off.md)). It also has members keep a register of the AI they use. Before a regulated firm buys an AI system, it must ask the supplier in writing, among other things, what type and extent of liability the supplier accepts. A firm's terms of engagement must state how far its professional indemnity insurance extends to its use of AI, where that insurance is available.
 
 {{cite: insurers-rics-cover}}
 
@@ -103,4 +103,4 @@ The book calls RICS the one construction body the project found already setting 
 
 ## Aside: where the frameworks sit beside the three standards
 
-The three standards the book proposes are the documents a bot reads, the test of the bot and the sign-off of the person ([where each would attach](bp-standards-map.md)). The frameworks above sit around all three. NIST and ISO/IEC 42001 describe how an organization governs AI, AIUC-1 how an agent is audited, MITRE ATLAS what attackers do, and Article 15 and RICS what a provider or a professional must say about accuracy and cover. The tool test is the piece that puts a number on a price.
+The three standards the book proposes are the documents a bot reads, the test of the bot and the sign-off of the person ([where each would attach](bp-standards-map.md)). The frameworks above sit around all three. NIST and ISO/IEC 42001 describe how an organization governs AI, AIUC-1 how an agent is audited, MITRE ATLAS what attackers do, and Article 15 and RICS what a provider or a professional must say about accuracy and insurance. The tool test is the piece that puts a number on a price.

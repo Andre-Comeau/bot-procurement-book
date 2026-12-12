@@ -8,7 +8,7 @@ summary: >
   change against what the market has paid, cite the past tenders behind each price, flag lines that are
   unusually high or low, and draft the fair-and-reasonable memo for a named person to decide and sign.
   It is in development.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [buyers, consultants, auditors, bidders]
 questions:
   - Can AI check whether a change order price is fair and reasonable?
@@ -26,7 +26,7 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
+  - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
 book: [07-building-an-estimator-in-public.md]
 terms: [Fair and Reasonable Evaluator, Keyholder, Flag, Fair and reasonable]
 ---
@@ -55,9 +55,9 @@ A flag is worth something only if someone has to act on it. A flag that nobody o
 
 Reviewing changes costs a buyer, on the author's working figures, $7,500 to $20,000 per million dollars of work, and slow reviews give contractors reasons to claim ([the change-pricing problem](bp-change-pricing-problem.md)). A tool that answers in minutes need not be perfect: even with some minor overpayments, it pays for itself the first time it keeps a contractor from finding a reason to claim. The consultants' reviews the author has seen cost 2 to 10 percent of the work they check, so at the top of that range the review costs about as much as the tool would get wrong.
 
-## Where it sits in the project's versions
+## Where it sits in the project's plan
 
-The book gives each version of the project its own job. Version 1.0 builds momentum by being something people can use. Version 2.0 is proof of work, and that is the evaluator's job, because the benefits a buyer can count, the claims never started and the reviews not paid for, arrive after the tender. A builder can count some too: a change approved in days instead of weeks is paid sooner and carries less overhead. Version 3.0 is a working model from which the first standard can be reverse-engineered ([where the standards would attach](bp-standards-map.md)).
+The project is still working toward the estimator's first public version, which is meant to build momentum by being something people can use and to be the working tool from which the first standard can be reverse-engineered ([where the standards would attach](bp-standards-map.md)). The evaluator's job is proof of work, because the benefits a buyer can count, the claims never started and the reviews not paid for, arrive after the tender. A builder can count some too: a change approved in days instead of weeks is paid sooner and carries less overhead. On the book's ladder to a bot that bids on its own, an owner using the evaluator is the second rung ([autonomous bidding](bp-autonomous-bidding.md)).
 
 The book adds that none of this is free for the builder. The evaluator narrows what a builder could once make up on changes after award, and whether margins shrink at all depends on the market: with many bidders chasing every job the owner gains leverage, and with two or three it mostly gains information.
 

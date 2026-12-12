@@ -42,7 +42,7 @@ allow_words: [conforming]
 - A deck builder can price a job with a chatbot and eat the difference if it is wrong; nobody calls a lawyer. Buyers who let contracts worth millions cannot.
 - A legal department is not there to stop things. It is there to make sure that, when a decision is challenged, the organisation can show it was made properly, by someone entitled to make it, for reasons recorded at the time.
 - **Its checklist:** a person must decide and be seen to decide; the reasons must be the person's own and make sense without the tool; whatever the tool contributed must be disclosed, because a court can order it into the record anyway.
-- So the model, the standard that says what a conforming model must do, and the document standard that says what the model reads all have to hold up together, under today's law.
+- So three things have to hold up together, under today's law: the documents the bot reads, the test that says what a conforming bot must do, and the sign-off of the person who relies on it.
 
 ## What the courts have taught so far (Canada and the US)
 
@@ -74,9 +74,9 @@ Under today's law, a bidder whose bot prices a job too low carries its own loss.
 
 - **The loss is the wrong kind for a lawsuit.** Some legal scholars argue that the developer of an AI agent should pay for the harm it causes, with insurance alongside; Maarten Herbosch makes that case in a 2025 law review article. That argument is built for injury and damaged property. A price that is too low causes neither. It causes pure economic loss, which products liability does not cover and negligence rarely reaches.
 - **The bid binds.** In Canada a bidder is held to a price it did not mean, even when it tells the owner about the error before the contract is awarded ([the liability gap](bp-liability-gap.md)). American law is often kinder to a proven clerical slip, and where it lets the bidder withdraw, the bonding company is released from the bid bond too ([sureties](bp-sureties.md)). A price that is plausible but wrong is not a slip.
-- **A well-informed user carries more.** The better a user knows a tool's risks, the more of the loss it is expected to carry, and a published test with known error rates makes a bidder very well informed. That is the project's own reading, and it is the reason a bidder would buy cover, not an argument against the test.
+- **A well-informed user carries more.** The better a user knows a tool's risks, the more of the loss it is expected to carry, and a published test with known error rates makes a bidder very well informed. That is the project's own reading, and it is the reason a bidder would buy insurance, not an argument against the test.
 
-So the realistic routes are contract terms and insurance, not a claim against the vendor. The vendor knows its own bot's error record better than anyone, which makes it the natural seller of the cover even when the bidder carries the loss ([margin insurance](bp-margin-insurance.md)). The book does not ask for the cover to be made mandatory: most of the benefit goes to the bidder and the buyer, and they can price it between themselves.
+So the realistic routes are contract terms and insurance, not a claim against the vendor. The vendor knows its own bot's error record better than anyone, which makes it the natural seller of the insurance even when the bidder carries the loss ([margin insurance](bp-margin-insurance.md)). The book does not ask for the insurance to be made mandatory: most of the benefit goes to the bidder and the buyer, and they can price it between themselves.
 
 The book also expects a hard case to challenge the bid that binds. In Carol Rose's terms that rule is a crystal, and Rose found that such rules soften after a forfeiture, a loss far out of proportion to the lapse. Her example of the way back is title insurance, which made buying land crisp again after courts had muddied the land records, and the book reads margin insurance the same way ([crystals and mud](bp-crystals-and-mud.md)).
 
@@ -87,7 +87,7 @@ The book also expects a hard case to challenge the bid that binds. In Carol Rose
 The book raises three questions here and leaves them to counsel.
 
 - **A sealed record and a duty to speak.** Some duties to speak already exist, and the book proposes no new one. The American Institute of Architects' standard instructions to bidders, A701, have the bidder notify the architect of the errors, inconsistencies or ambiguities it discovers. On American federal contracts, a patent ambiguity, one a reasonable bidder should have seen, is read against a contractor who did not ask about it before bidding (*Triax Pacific v. West*, 1997). A bot's record can show what the bidder discovered, and once a reasonable bidder's bot would have found an error, the error is patent. How a sealed record sits with a duty to report what was discovered is a question for the bidder's counsel.
-- **The signer's own cover.** Whether a signer's professional cover answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies being rewritten now. Each signer would have to ask their own insurer ([the sign-off](bp-sign-off.md)).
+- **The signer's own insurance.** Whether a signer's professional insurance answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies being rewritten now. Each signer would have to ask their own insurer ([the sign-off](bp-sign-off.md)).
 - **Competition.** A reference that many bidders check their prices against could pull their bids toward one number. The book does not claim the question is settled: it is one for competition counsel, and one to put to a competition authority before any part of the standard goes beyond trial use ([the competition risk](bp-competition-risk.md)).
 
 ## What this means for the design

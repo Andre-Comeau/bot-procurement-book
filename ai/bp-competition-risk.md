@@ -25,7 +25,7 @@ related:
   - {id: bp-tender-as-interface, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
-  - {title: "Bot Procurement, chapter 8, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/02c-the-bidders/"}
+  - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/02c-the-bidders/"}
 book: [02b-the-buyers.md, 02c-the-bidders.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md]
 terms: [Standard bot, Reference price]
 allow_words: [tested]
@@ -52,7 +52,7 @@ Bidders may not discuss prices with each other. Pooling non-public competitor da
 
 ## How the draft standard handles it
 
-From the project's working draft (not public): before the bids close, a run's output for a live tender goes to nobody but its own user; no shared no-cost reference; no public per-contract price vectors; and before two implementations are called independent, their independence is measured and published (from the project's draft standard, not yet public). So once the standard is public, a bidder can run it on its own bid before the tender closes, which is what the cover's range relies on ([margin insurance](bp-margin-insurance.md)), and nothing passes from one bidder to another. Whether a buyer that stands behind its number reveals it to bidders before the bids close is still open ([the buyer as its own insurer](bp-buyer-as-insurer.md)).
+From the project's working draft (not public): before the bids close, a run's output for a live tender goes to nobody but its own user; no shared no-cost reference; no public per-contract price vectors; and before two implementations are called independent, their independence is measured and published (from the project's draft standard, not yet public). So once the standard is public, a bidder can run it on its own bid before the tender closes, which is what the policy's range relies on ([margin insurance](bp-margin-insurance.md)), and nothing passes from one bidder to another. Whether a buyer that stands behind its number reveals it to bidders before the bids close is still open ([the buyer as its own insurer](bp-buyer-as-insurer.md)).
 
 ## Aside: never say winning bids fell
 

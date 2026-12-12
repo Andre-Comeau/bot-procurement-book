@@ -25,8 +25,8 @@ related:
   - {id: bp-procurement-loop, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
-  - {title: "Bot Procurement, chapter 5, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
-  - {title: "Bot Procurement, chapter 15, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/00c-introduction/"}
+  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
+  - {title: "Bot Procurement, chapter 14, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/00c-introduction/"}
 book: [02-the-tender-is-the-api.md, 08b-the-zombie-lost-to-a-file-format.md, 00c-introduction.md]
 terms: [PDF zombie (the zombie garden)]
 ---
@@ -52,11 +52,11 @@ The garden is slow, but it moves information between buyers and bidders reliably
 
 ## Aside: what would retire it
 
-Nobody would choose the PDF for a digital industry today, the book says, and yet it rules, because the file holds the stamped paper's place in law. So a better format is not enough on its own. Chapter 5 of the book follows a German case where a data file won. A buyer asked for the priced bill as a data file and excluded the cheapest bid, which came as PDFs. In 2023 the Federal Court of Justice held that the electronic means a buyer asks for are part of a bid's form, as much as a signature, and in 2024 the court in Cologne found the exclusion lawful, because the format and the programs to fill it in were generally available and the buyer offered bidders a free one ([the tender template](bp-tender-template.md#aside-the-zombie-that-lost-to-a-file-format)). Until buyers can require a data file and courts uphold the requirement, the contract stays written, in the book's software terms, on the one medium the compiler cannot open.
+Nobody would choose the PDF for a digital industry today, the book says, and yet it rules, because the file holds the stamped paper's place in law. So a better format is not enough on its own. Chapter 4 of the book follows a German case where a data file won. A buyer asked for the priced bill as a data file and excluded the cheapest bid, which came as PDFs. In 2023 the Federal Court of Justice held that the electronic means a buyer asks for are part of a bid's form, as much as a signature, and in 2024 the court in Cologne found the exclusion lawful, because the format and the programs to fill it in were generally available and the buyer offered bidders a free one ([the tender template](bp-tender-template.md#aside-the-zombie-that-lost-to-a-file-format)). Until buyers can require a data file and courts uphold the requirement, the contract stays written, in the book's software terms, on the one medium the compiler cannot open.
 
 ## What can go wrong
 
-The book's danger is old technology crushing innovation, as maintaining the system becomes a rent-seeking enterprise. Meanwhile the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort comes back as overhead in the next bid, and the buyers pay for it in the end. One measure from chapter 5: around 1969, the US National Bureau of Standards reckoned that the takeoffs of everyone bidding on one $5 million building cost about $540,000 in all, roughly 11 percent of its value ([why not change the contract type](bp-why-not-change-contract-type.md)).
+The book's danger is old technology crushing innovation, as maintaining the system becomes a rent-seeking enterprise. Meanwhile the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort comes back as overhead in the next bid, and the buyers pay for it in the end. One measure from chapter 4: around 1969, the US National Bureau of Standards reckoned that the takeoffs of everyone bidding on one $5 million building cost about $540,000 in all, roughly 11 percent of its value ([why not change the contract type](bp-why-not-change-contract-type.md)).
 
 ## The plan
 

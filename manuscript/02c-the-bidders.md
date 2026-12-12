@@ -20,7 +20,7 @@ The surgical team, in Fred Brooks's sense, is the bidder the project is for in t
 
 And then the new species: firms that had never tendered, now feeding their sales material to a bid-writing tool and submitting to everything. They are the thicket. What they need is a hearing on what they can build, not on how well their tool writes.
 
-Four of these bidders can be set side by side, by what the check and the insurance are worth to each. The insurance column draws on the project's insurance analysis in chapter 3.
+Four of these bidders can be set side by side, by what the check and the insurance are worth to each. The insurance column draws on the project's insurance analysis in chapter 2.
 
 | The bidder | What the check gives it | Is the insurance worth buying? | Its place in the plan |
 |---|---|---|---|
@@ -31,9 +31,9 @@ Four of these bidders can be set side by side, by what the check and the insuran
 
 ## One bid, with the check and the insurance
 
-Take one $8 million job, the size chapter 3 works with.
+Take one $8 million job, the size chapter 2 works with.
 
-The bot drafts the price from the owner's list of items and quantities, so it never has to count from a plan (chapter 5). The bidder declares its own costs in the estimate file, such as owned equipment, crew rates or a nearby yard. The estimate file is the record of the estimate and what went into it, fixed and time-stamped before the tender closes, and it stays the bidder's own (chapter 3).
+The bot drafts the price from the owner's list of items and quantities, so it never has to count from a plan (chapter 4). The bidder declares its own costs in the estimate file, such as owned equipment, crew rates or a nearby yard. The estimate file is the record of the estimate and what went into it, fixed and time-stamped before the tender closes, and it stays the bidder's own (chapter 2).
 
 Two things happen before the bid goes in. The bidder runs the public standard on its own bid, privately, and nobody else sees the result before the bids are in. The check compares the bot's price with the reference price: what the job should cost by a published method fed with published, dated prices. A price more than 15% below it goes back to be priced by hand, and a bid sent in at that price anyway is not covered. And today a named person reads what the bot drafted, adjusts the lines it flagged, signs, and gives a reason. That signature is today's step and not the destination. The rungs from it to a bot that bids on its own are in the proposal in brief, at the front of the book.
 
@@ -41,11 +41,11 @@ Suppose the bid wins. On the day of the award it is set beside the published ref
 
 In the project's insurance analysis, once a bot reaches its accuracy target, that policy would cost about $3,000 on the job, 0.037% of the contract, bought with the software, and about $4,000 (0.050%) through a broker. Most of the bidder's gain is not the insurance. It is cheaper estimating: about 1.6% of the work the firm wins, against pricing everything by hand.
 
-None of this can be bought today. No insurer sells the policy, and the reference price is not built. The project's own estimator typically misses by about 18% against winning bids, where the target is 4.5% against a bidder's own cost, and it should not be bid from yet (chapter 3).
+None of this can be bought today. No insurer sells the policy, and the reference price is not built. The project's own estimator typically misses by about 18% against winning bids, where the target is 4.5% against a bidder's own cost, and it should not be bid from yet (chapter 2).
 
-What all this asks of a bidder is to declare its own costs in the estimate file on bid day and to keep its books, as it already does for its bonding company. What stays with the person who signs is the work no bot takes over: deciding what to bid on, changing a price when they disagree, and appealing what was decided (chapter 19).
+What all this asks of a bidder is to declare its own costs in the estimate file on bid day and to keep its books, as it already does for its bonding company. What stays with the person who signs is the work no bot takes over: deciding what to bid on, changing a price when they disagree, and appealing what was decided (chapter 18).
 
-The first version is for one kind of work, probably civil work, where the owner issues the quantities, each line is bid at a unit price and the bid prices are public. The price method reads only bids opened in public, the general contractors' bids that owners publish. Trade prices are private, and the project has no data on them (chapter 9). A first step for a bidder, once a public version of the estimator is out, is to run it beside its own estimate on live tenders and compare. Appendix G has the bidders' page, and says how to send an answer.
+The first version is for one kind of work, probably civil work, where the owner issues the quantities, each line is bid at a unit price and the bid prices are public. The price method reads only bids opened in public, the general contractors' bids that owners publish. Trade prices are private, and the project has no data on them (chapter 8). A first step for a bidder, once a public version of the estimator is out, is to run it beside its own estimate on live tenders and compare. Appendix G has the bidders' page, and says how to send an answer.
 
 ## What they need
 
@@ -53,11 +53,11 @@ Put plainly, a bidder wants six things from the tender's door.
 
 A check before the bid goes in, because the money is in the gap. A way for managers to trust bids they did not build. Fewer wasted bids, which means clean documents, questions answered before the bids close, and the five losing bids in six costing less to prepare. A fair and predictable hearing, where the same bid gets a consistent answer within a published range and the reasons are given. Room to spread the price their own way, so a check flags a line for the firm's own review and never sets the price. And their own data kept their own: a firm's bid history is its own record, and it will share the market's, not its own.
 
-A seventh is a bonding company that sees the difference between a firm that checked its bid and one that did not. The bonding market will be the slowest to move, for the reason given above; chapter 13 says where a check could still help a bonding company.
+A seventh is a bonding company that sees the difference between a firm that checked its bid and one that did not. The bonding market will be the slowest to move, for the reason given above; chapter 12 says where a check could still help a bonding company.
 
 ## What they fear
 
-The record proves what they knew. A record that proves a clerical slip also proves that the firm's bot saw the error in the drawings and the firm said nothing. Bidders will keep a record only if it is theirs, sealed, and the buyer keeps the same. Chapter 12 is about that.
+The record proves what they knew. A record that proves a clerical slip also proves that the firm's bot saw the error in the drawings and the firm said nothing. Bidders will keep a record only if it is theirs, sealed, and the buyer keeps the same. Chapter 11 is about that.
 
 Everyone leaning on the same bot. The winner's curse works because each bidder's estimate has its own error, and the lowest bidder is often the one whose error ran lowest. If many bidders check their prices against the same reference, and the reference leans one way, their errors stop being independent and the whole market is pulled the same way at once. The standard creates a risk for both sides of the tender: if the reference runs too low, bidders lose as a group; if it runs too high, buyers lose. A shared reference that moves prices together can also look like coordination when nobody agreed to anything, which is one more reason the check flags and never prices.
 

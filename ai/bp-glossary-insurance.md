@@ -41,7 +41,7 @@ Each heading carries an anchor, so a term can be cited as `bp-glossary-insurance
 The book's base case for who carries the risk of relying on a bot's price: the buyer has the standard bot read its tender and the Model price it, publishes that number as the reference price and stands behind it, with third-party insurance for the smaller buyers and bidders it would not cover. The rule that would govern the promise is not written yet. A proposal.
 
 ### Margin insurance {#margin-insurance}
-A proposed insurance product for bidders who rely on an estimating bot. In the book's main design, on the day of award the bid is compared with a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the cover pays 80 percent of the gap beyond that, never more than the job really lost. A bid more than 15 percent below the reference price is not covered. The book keeps two other designs: an average across a bidder's completed contracts, which was the project's first design, and a guarantee across all of a vendor's clients. In full, margin insurance for construction bids. No insurer offers it.
+A proposed insurance product for bidders who rely on an estimating bot. In the book's main design, on the day of award the bid is compared with a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the policy pays 80 percent of the gap beyond that, never more than the job really lost. A bid more than 15 percent below the reference price is not covered. The book keeps two other designs: an average across a bidder's completed contracts, which was the project's first design, and a guarantee across all of a vendor's clients. In full, margin insurance for construction bids. No insurer offers it.
 
 ### Reference price {#reference-price}
 A published price for a job, worked out by a published method from dated public prices, that a claim is settled against. The Model is the project's first attempt at one.
@@ -59,7 +59,7 @@ The record of an estimate and what went into it, with the costs the bidder decla
 A loss of money with no injury to anyone and no damage to property, which is what a low price causes. Products liability does not cover it and negligence rarely reaches it, which is why the book carries it with margin insurance instead.
 
 ### Insurance business analysis {#insurance-business-analysis}
-The book's name for the project's working-out of what margin insurance would cost and when it is worth buying, done by simulation on stated assumptions. These modules and the book's Appendix H call its engine the pricing model. It is not the [Model](bp-model.md), the project's four prices for a job.
+The project's working-out of what margin insurance would cost and when it is worth buying, done by simulation on stated assumptions. These modules also call it the insurance analysis, or the analysis. It is not the [Model](bp-model.md), the project's four prices for a job.
 
 ### Expected loss {#expected-loss}
 The average loss over a very long run: the size of the loss multiplied by its chance. A house worth $200,000 with a one-in-200 chance of burning each year has an expected loss of $1,000 a year.
@@ -80,7 +80,7 @@ Claims plus all running costs as a share of premium. Below 100% the insurer made
 The first part of a loss, which the customer pays. In the book's design, the first 5% of the contract price.
 
 ### Share {#share}
-How a loss above the deductible is split between the insurer and the customer. Insurers call it coinsurance. In the book's design the cover pays 80% of the gap beyond the deductible.
+How a loss above the deductible is split between the insurer and the customer. Insurers call it coinsurance. In the book's design the policy pays 80% of the gap beyond the deductible.
 
 ### Limit {#limit}
 The most a policy will pay, on one claim or in total.
@@ -92,7 +92,7 @@ The most an insurer will pay in a year across every customer of one bot. With it
 Being insured can make a customer less careful. A deductible, and a share of the rest kept by the customer, are the usual repair.
 
 ### Adverse selection {#adverse-selection}
-The firms keenest to buy a policy tend to be the ones most likely to claim. Cover sold with the bot, for every bid it prices, leaves none to pick.
+The firms keenest to buy a policy tend to be the ones most likely to claim. Insurance sold with the bot, for every bid it prices, leaves none to pick.
 
 ### Risk aversion {#risk-aversion}
 Preferring a small certain cost to a small chance of a ruinous one. It is why people buy insurance at a price above the expected loss.
