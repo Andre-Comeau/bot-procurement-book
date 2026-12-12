@@ -100,6 +100,8 @@ Eghbal, Nadia (now Nadia Asparouhova). *Working in Public: The Making and Mainte
 
 Ehrlich, Isaac, and Gary S. Becker. "Market Insurance, Self-Insurance, and Self-Protection." *Journal of Political Economy* 80, no. 4 (1972): 623–648. (Chapter 2.)
 
+Elish, Madeleine Clare. "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction." *Engaging Science, Technology, and Society* 5 (2019): 40–60. https://doi.org/10.17351/ests2019.260. (The person who takes the blame when an automated system fails; chapter 18.)
+
 Ellis, Ralph, Jae-Ho Pyeon, Zohar Herbsman, Edward Minchin and Keith Molenaar. *Evaluation of Alternative Contracting Techniques on FDOT Construction Projects.* Final report to the Florida Department of Transportation, contract BDC51, July 2007. https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/research/reports/fdot-bdc51-rpt.pdf. (Florida's lump-sum and unit-price contracts set against the department's estimates, tables 3-2 and 3-4; chapter 4.)
 
 European Commission, Directorate-General for Research and Innovation. Maija Breque, Lars De Nul and Athanasios Petridis. *Industry 5.0: Towards a Sustainable, Human-Centric and Resilient European Industry*. Luxembourg: Publications Office of the European Union, 2021. (Chapter 18.)
@@ -142,7 +144,7 @@ Guajardo, Leslie. "Bid-Hit Ratios Provide Valuable Road Map." *Engineering News-
 
 Hammurabi. *The Code of Hammurabi*, c. 1750 BCE. Translated by L. W. King, 1910. (Prologue and chapter 17.)
 
-Herbosch, Maarten. "Liability for AI Agents." *North Carolina Journal of Law & Technology* 26, no. 3 (2025): 391. (Developer liability and insurance; pure economic loss; the informed user; chapter 11.)
+Herbosch, Maarten. "Liability for AI Agents." *North Carolina Journal of Law & Technology* 26, no. 3 (2025): 391. (Developer liability and insurance; pure economic loss; the informed user; harm measured against what AI can reasonably achieve; chapter 11. Alert fatigue; chapter 18.)
 
 Herbosch, Maarten. *Intelligent contracteren: Het precontractueel gebruik van systemen op basis van artificiële intelligentie*. PhD thesis, KU Leuven, 2023. https://lirias.kuleuven.be/4031921. Published as a book by Wolters Kluwer, 2023. (The user carries the loss; standards and records as care; checking every output; chapter 11.)
 
