@@ -9,7 +9,7 @@ summary: >
   well enough to match new work to similar past work. Because it works on probabilities, its error can be
   made small and measured but never zero, which is why the project pairs it with a named reviewer and a
   published error.
-updated: 2026-12-05
+updated: 2026-12-12
 audience: [everyone, buyers, estimators, insurers, AI vendors]
 questions:
   - What is AI good at in construction procurement?
@@ -45,7 +45,7 @@ terms: [Estimator (the project's), Second opinion]
 
 The book's underwriters' chapter puts it this way: bringing a pricing bot's error to zero would lose the prediction that makes it useful. Its strength lies in discovering averages and reaching answers at superhuman speed; the tails are part of the product. The practical questions are how big the usual miss is, who reads the flags outside it, and where an underwriter draws the line between error that comes with the product and a defect.
 
-## Aside: general models against specialised tools
+## Aside: general-purpose AI against specialised tools
 
 The one head-to-head comparison the project has found comes from another profession. In a 2025 legal research benchmark (Vals AI), a general AI model scored about 80 percent, specialised legal tools 79 to 81 percent, and practising lawyers 71 percent. The specialists kept a small edge on citing the right authority (76 against 70 percent), drawn from their own databases. The project's reading: the data was the advantage, the writing was not. If the same holds in construction, a general model with access to open bid data could match a specialised estimating tool, which is why the project cares about a public test that any tool can take ([the tool test](bp-tool-test.md)).
 
