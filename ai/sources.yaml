@@ -645,6 +645,13 @@ sources:
     year: 2018
     url: https://arxiv.org/abs/1804.04268
     kind: reserved
+  ca-pcc-5103:
+    title: "California Public Contract Code, section 5103 (relief of bidders: what the bidder must establish)"
+    short: "California's Public Contract Code"
+    also: ["California"]
+    by: State of California
+    url: https://california.public.law/codes/public_contract_code_section_5103
+    kind: us-law
 
 cites:
   lawyers-officer-decided:
@@ -1290,4 +1297,10 @@ cites:
     source: fortune-dao-hack
     pin: "the article's account of the open letter"
     says: "Fortune reports an open letter attributed to the attacker, which argued that the ether had been taken through a feature of the DAO's code and so had been rightfully claimed; the article does not adopt that view. It quotes Ethereum's creator, Vitalik Buterin, calling the flaw a recursive calling vulnerability."
+    read: 2026-12-12
+  sureties-judgment-california:
+    source: ca-pcc-5103
+    pin: "paragraph (d)"
+    quote: "The mistake was made in filling out the bid and not due to error in judgment"
+    says: "The paragraph goes on to rule out carelessness in inspecting the site or in reading the plans or specifications. It is one of four things a bidder must establish to a court to be relieved of its bid. The others are that a mistake was made, that the bidder gave the public body written notice within five working days of the bid opening, and that the mistake made the bid materially different from what the bidder intended."
     read: 2026-12-12
