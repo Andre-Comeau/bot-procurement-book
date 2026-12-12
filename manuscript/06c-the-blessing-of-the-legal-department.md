@@ -44,7 +44,7 @@ So the project needs both halves, and in the right order. The record makes the d
 
 ## Getting through the door
 
-Before anyone argues about whether a bot read a tender correctly, someone has to get a dispute heard, and that part of the law is mostly procedure with short deadlines. A supplier who thinks a federal tender in Canada was run unfairly has ten working days from the day it learned of the problem to complain to the trade tribunal. Someone suing the Ontario government for damages has to give sixty days' written notice first, and a claim started without it counts for nothing. In Texas, where the estimator's data comes from, a highway contractor unhappy with a decision files a claim with the department's own claim committee before the dispute can go to an administrative law judge.
+Before anyone argues about whether a bot read a tender correctly, someone has to get a dispute heard, and that part of the law is mostly procedure with short deadlines. A supplier who thinks a federal tender in Canada was run unfairly has ten working days from the day it learned of the problem to complain to the trade tribunal. Someone suing the Ontario government for damages has to give sixty days' written notice first, and a claim started without it counts for nothing.
 
 None of those doors asks for the bot. They ask whether the claimant is the right person, in the right place, on time. So the record has to be ready on the first day of a dispute, because ten working days is not long enough to reconstruct anything. And its first reader will probably not be a judge: most construction disputes end inside the contract's own claim process, in adjudication or in arbitration, in front of a few experienced people with a deadline, reading a file. A record that only a computer scientist can read fails that audience.
 
@@ -54,7 +54,7 @@ Suppose the dispute is heard, and the buyer produces the bot's reading of the te
 
 Rerunning the bot does not settle it. The part of the estimator that works from past prices by ordinary statistics gives the same answer every time, but any step that uses AI to read a tender or draft a memo can give a slightly different answer on each run, even with every setting fixed. A witness who tells two different stories on the stand is discredited, and a machine should expect the same treatment. It does not need to repeat itself word for word; people do not either. But its runs have to fall within the range the standard publishes, and the chance that it says opposite things about the same tender has to be measured and reported. So the record of the run that was actually used is the evidence, and a rerun is only a check against that range.
 
-Proving that a record is the one made at the time is an old problem with cheap answers: a fingerprint of every file, which is a short code that changes completely if a single character changes, and a dated copy held by someone who is not the buyer. Vermont passed a statute that presumes a record verified on a blockchain, a shared ledger of such fingerprints, is authentic and dated. The same statute says the presumption "does not extend to the truthfulness" of what the record contains. Canada's evidence law makes the same split: for an electronic document, it asks whether the records system kept its integrity, not whether the record is right. A fingerprint proves when something was written down. It cannot prove that what was written down was true. The record handles admissibility, and reliability needs a test.
+Proving that a record is the one made at the time is an old problem with cheap answers: a fingerprint of every file, which is a short code that changes completely if a single character changes, and a dated copy held by someone who is not the buyer. A Vermont statute presumes that a record verified on a blockchain, a shared ledger of such fingerprints, is authentic and dated, and says the presumption "does not extend to the truthfulness" of what the record contains. Canada's evidence law makes the same split for an electronic document: it asks whether the records system kept its integrity, not whether the record is right. A fingerprint proves when something was written down. It cannot prove that what was written down was true. The record handles admissibility, and reliability needs a test.
 
 ## How a record can be faked
 
@@ -72,15 +72,9 @@ In New Jersey in 2023, a man identified by a facial-recognition search asked how
 
 It also answers a worry that sounds fatal: with only one working bot, what is there to test it against? The answer is the same as for the breathalyser. A court does not need a second machine. It needs the first one's test results, a test it could repeat, and a reference to measure against. Today that reference is the engineer's estimate and the bids themselves. Later it is the standard. The validation process carries more weight than any expert who speaks for it.
 
+A legal department will not ask whether the bot is good. It will ask what the bot was compared against, how often it was badly wrong, and in which direction. The answers come from a test record. Chapter 3 lists what an insurer needs from one, which is what a legal department needs too, and chapter 16 shows the estimator's own record and why its scores so far are a rehearsal.
+
 So the testing is not paperwork around the evidence. It is the evidence.
-
-## What a test has to show
-
-A legal department will not ask whether the bot is good. It will ask what the bot was compared against, how often it was badly wrong, and in which direction.
-
-The answers come from a test record. Chapter 3 lists what an insurer needs from one, which is what a legal department needs too, including whether the test was run on contracts nobody had looked at. Chapter 16 shows the estimator's own record, and why its scores so far are a rehearsal.
-
-None of that is a reason to hide the numbers when they come. It is the reason every version of the bot should report its typical miss, its worst misses and its lean together, and say plainly which kind of test produced them. The details of how that is done are in the AI edition that accompanies this book.
 
 ## Who answers for the reading
 
@@ -149,10 +143,6 @@ The road to the legal department's blessing runs through the three standards of 
 The documents standard, the machine-readable tender that replaces the PDF as the copy the bot reads, has to settle which copy wins when the two disagree. Courts often treat the meaning of a standard-form contract as a question of law, and a court will want to know which words the parties agreed to. The tool test has to be one any vendor's bot can pass, not a mandate to use one particular bot, because Canada's trade agreements bar a buyer from naming one brand without accepting equivalents. The bot that sits it has to be a fixed and identified version, tested in public and scoped, with what it is not for written down so the scope can go into a contract. And the sign-off has to name the person who relied on the reading and record what they checked, because that is the decision a tribunal will review.
 
 That is more steps than the old plan.
-
-## Rebuilding the road
-
-The old order was tool, consensus, adoption, law. The new order puts the law beside the tool from the start.
 
 None of this makes the bot more accurate. All of it makes the bot's accuracy something a legal department can point to.
 

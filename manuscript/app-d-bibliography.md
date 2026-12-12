@@ -266,8 +266,6 @@ Surety Information Office. Article on why contractors fail. *Modern Contractor S
 
 Tay, Janna. "A Phenomenology of Protocols." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Lon Fuller on a protocol that changes every day, and a stable process of change; chapter 17.)
 
-Texas Administrative Code, title 43, section 9.2, "Contract Claim Procedure". https://www.law.cornell.edu/regulations/texas/43-Tex-Admin-Code-SS-9-2. (A certified claim to the transportation department's Contract Claim Committee before an administrative hearing; chapter 12.)
-
 Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapter 16.)
 
 Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013 to 2024. ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/bidtab/. (Chapter 3.)
