@@ -667,6 +667,21 @@ sources:
     year: 2026
     url: https://canadabuys.canada.ca/en/procura-chatbot-beta
     kind: reserved
+  iso-cg-00-01:
+    title: "Insurance Services Office, Commercial General Liability Coverage Form, CG 00 01 12 07 (sample copy)"
+    short: "CG 00 01"
+    by: Insurance Services Office (ISO Properties)
+    year: 2006
+    url: https://services.usli.com/FormsLib/cg-00-01-12-07.pdf
+    kind: paid-standard
+  cna-contractors-pl:
+    title: "CNA, Contractors Professional Liability Policy, form G-115692, edition 02-11 (sample copy)"
+    short: "CNA's form"
+    also: ["CNA"]
+    by: CNA
+    year: 2011
+    url: https://www.victorinsurance.com/content/dam/victor/victor2/documents/victor-us/contractors/policy-forms/US-contractors-policy-form-monoline-pl.pdf
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1331,3 +1346,14 @@ cites:
     quote: "is not responsible for the content generated"
     says: "The page describes a beta tool that helps suppliers find general information about the federal procurement process, drawn from official Government of Canada web pages. It says the tool gives generic responses only and cannot provide information that applies to a user's particular circumstances, that it can make mistakes, that its answers are not professional or legal advice, and that the Crown is not responsible for the content generated or for the consequences of using it."
     read: 2026-11-21
+  liability-cgl-insuring:
+    source: iso-cg-00-01
+    pin: "Section I, Coverage A, the insuring agreement; Section V, the definitions of bodily injury and property damage"
+    says: "Coverage A pays the sums the insured becomes legally obligated to pay as damages because of bodily injury or property damage to which the insurance applies. Property damage is defined as physical injury to tangible property, or loss of use of tangible property that has not been physically injured."
+    read: 2026-12-12
+  liability-cna-bid-inaccuracies:
+    source: cna-contractors-pl
+    pin: "the exclusion headed 'Timely Completion of a Project/Costs Estimates/Bid Inaccuracies', page 7"
+    quote: "any bid inaccuracies"
+    says: "The same exclusion names any cost estimate being exceeded. It does not apply where the claim directly results from a wrongful act in preparing drawings and specifications, or from construction management services under a written contract where the insured and its subcontractors do not perform the physical work. The form's insuring agreement pays amounts the insured becomes legally obligated to pay because of a wrongful act in its professional services that results in a claim made against it."
+    read: 2026-12-12
