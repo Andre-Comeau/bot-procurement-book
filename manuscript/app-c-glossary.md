@@ -74,7 +74,7 @@
 
 **Hard bid.** A tender won on price alone, usually a lump sum, by the lowest bidder that meets the terms (chapter 4).
 
-**Insurance business analysis.** The project's working-out of what margin insurance would cost and when it is worth buying, done by simulation on stated assumptions. Appendix H calls its engine the pricing model (chapter 3, Appendix H).
+**Insurance business analysis.** The project's working-out of what margin insurance would cost and when it is worth buying, done by simulation on stated assumptions (chapter 3, Appendix H).
 
 **Jig, jigbot.** A jig holds the work and the tool in the right relation so a hard cut can be made again, safely, by anyone on the crew. A jigbot is what a tradesperson will build when they set up and teach a robot for the task at hand, the way they would build a jig (chapter 9).
 

@@ -178,7 +178,7 @@ ONE_COPY_BOTH = [  # the appendix's wording, then the companion's
 # words of each. Every dollar or percent figure in them must also be in the companion's Part 4.
 ONE_COPY_APPENDIX_ONLY_PARAGRAPHS = [
     "The companion primer sets out the simulation behind this price",
-    "Twelve runs of the model, each with fresh random numbers,",
+    "Twelve runs of the analysis, each with fresh random numbers,",
     "The dashed line is the same policy when a reinsurer carries the worst years at twice",
 ]
 FIGURE = r"\$\d[\d,.]*\d(?: million| billion)?|\$\d|\d[\d,.]*%"
