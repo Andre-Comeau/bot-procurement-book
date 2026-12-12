@@ -8,7 +8,7 @@ summary: >
   (API), and construction as the compilation. One interface means one builder answers for everything
   behind it, usually with a bonding company behind the builder. But the interface is a stack of PDFs, tried once
   by each bidder, and AI is about to flood it with cheap bids. The book's answer is a check anyone can run:
-  AI to read every bid against the market's public record, a standard that says how, and cover for the times it misses.
+  AI to read every bid against the market's public record, a standard that says how, and insurance for the times it misses.
 updated: 2026-12-12
 audience: [everyone, buyers, bidders, AI vendors, researchers]
 questions:

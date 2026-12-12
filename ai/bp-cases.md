@@ -24,7 +24,7 @@ sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/03-how-a-price-is-judged-today/"}
   - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot', section 'Who answers for the reading'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/#who-answers-for-the-reading"}
-book: [07-building-an-estimator-in-public.md, 03-how-a-price-is-judged-today.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md]
+book: [07-building-an-estimator-in-public.md, 03-how-a-price-is-judged-today.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md, 08b-the-zombie-lost-to-a-file-format.md]
 terms: [Flag, Second opinion]
 ---
 
@@ -124,7 +124,7 @@ terms: [Flag, Second opinion]
 
 **Wrong:** Price the error in silently, or report it to the buyer without the firm's decision.
 
-**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error: once a reasonable bidder's bot would have found it, the error is patent. The book's chapter 11 gives the case against compelling a bidder to report what its bot finds, in five reasons, and notes that the honest bidder who asks can lose to the strategic one who stays quiet.
+**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error: once a reasonable bidder's bot would have found it, the error is patent. The book's chapter 4 gives the public evidence that such errors are seen and priced: Texas publishes the quantity it tendered on each line of its highway contracts and the quantity it later paid, and on the lines where the state paid for far less than it had tendered, every bidder had priced the line cheap, well under the state's own estimate. The book's chapter 11 gives the case against compelling a bidder to report what its bot finds, in five reasons, and notes that the honest bidder who asks can lose to the strategic one who stays quiet.
 
 **Related:** [the liability gap](bp-liability-gap.md).
 

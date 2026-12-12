@@ -70,7 +70,7 @@ A **lean** is a miss in the same direction on average, like a bathroom scale tha
 
 An AI that leans fails often, and so does one that scatters, for opposite reasons. A lean is cheap to fix once it has been measured: shift every answer by the size of the lean. Scatter cannot be shifted away.
 
-The primer sums up an AI's scatter in one figure, its **typical miss**, which statisticians call the standard deviation. An estimator with a typical miss of 4.5 percent lands within 4.5 percent of the right price about two times in three, and within 9 percent about nineteen times in twenty. It describes everyday errors only. The rare answer that is wildly wrong, because the AI misread the task or skipped a page, is a **gross miss**, and a test has to count those separately. The project's pricing model gives its estimator both: a typical miss of 4.5 percent, and a gross miss on one bid in 100.
+The primer sums up an AI's scatter in one figure, its **typical miss**, which statisticians call the standard deviation. An estimator with a typical miss of 4.5 percent lands within 4.5 percent of the right price about two times in three, and within 9 percent about nineteen times in twenty. It describes everyday errors only. The rare answer that is wildly wrong, because the AI misread the task or skipped a page, is a **gross miss**, and a test has to count those separately. The project's insurance analysis gives its estimator both: a typical miss of 4.5 percent, and a gross miss on one bid in 100.
 
 ## One real test record
 

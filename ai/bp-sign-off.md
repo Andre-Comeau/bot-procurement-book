@@ -66,7 +66,7 @@ The project's reading: the template, the test and the estimator are meant to be 
 ## Professions that already work this way
 
 - **Actuaries.** In the United States, the Actuarial Standards Board writes standards of practice through public exposure drafts. ASOP 56 covers models: what an actuary must understand, check and disclose before relying on one, including a model somebody else built. An actuary who skips it answers to the profession.
-- **Surveyors.** Since 9 March 2026, members of the Royal Institution of Chartered Surveyors must decide, by name, whether an AI output is reliable enough to use. The standard also has members keep a register of the AI they use, ask a supplier in writing what liability it accepts before buying an AI system, and state in their terms of engagement, where the cover is available, how far their professional indemnity insurance extends to their use of AI ([AI frameworks](bp-ai-frameworks.md)).
+- **Surveyors.** Since 9 March 2026, members of the Royal Institution of Chartered Surveyors must decide, by name, whether an AI output is reliable enough to use. The standard also has members keep a register of the AI they use, ask a supplier in writing what liability it accepts before buying an AI system, and state in their terms of engagement how far their professional indemnity insurance extends to their use of AI, where that insurance is available ([AI frameworks](bp-ai-frameworks.md)).
 - **Engineers.** Engineers already seal drawings, and a highway engineer signs a written justification when a bid looks odd.
 
 The book suggests that engineering regulators and estimating societies could write the same duty into their own practice standards, by public exposure drafts as the actuaries do.
@@ -79,8 +79,8 @@ Anyone may write an extension to the Open Contracting Data Standard, from the Op
 
 A court can work with the documents and the sign-off long before anyone agrees on a tolerance for the test: the documents show what was asked, and the sign-off shows who relied on the answer and what they checked. So the book's order is the documents now, the sign-off as soon as anyone relies on a bot, which is already, and the test when the project's estimator has produced the evidence to set its tolerance.
 
-## An open question: the signer's own cover
+## An open question: the signer's own insurance
 
-Whether a signer's own professional cover answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies that are being rewritten now. The book cannot answer it. Each signer would have to ask their own insurer, and a professional body would want it answered before writing the sign-off into its practice standard. RICS takes a narrower step: its standard asks a firm to say in its terms of engagement how far its professional indemnity cover reaches its use of AI, and does not say whether the cover answers.
+Whether a signer's own professional insurance answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies that are being rewritten now. The book cannot answer it. Each signer would have to ask their own insurer, and a professional body would want it answered before writing the sign-off into its practice standard. RICS takes a narrower step: its standard asks a firm to say in its terms of engagement how far its professional indemnity insurance reaches its use of AI, and does not say whether the insurance answers.
 
 {{cite: insurers-rics-cover}}

@@ -16,7 +16,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 ## Part II. How should we solve it?
 
-**2. Insuring the bidder's margin.** The proposed solution: insure the margin on a job won at a bot's price, paying only the bot's part of a shortfall, measured on award day against a published reference price. The base case needs no insurer, because the buyer stands behind the reference price itself. Along the way: how often human prices run low, what economists already know about buying insurance, what the cover would cost, and four questions for underwriters.
+**2. Insuring the bidder's margin.** The proposed solution: insure the margin on a job won at a bot's price, paying only the bot's part of a shortfall, measured on award day against a published reference price. The base case needs no insurer, because the buyer stands behind the reference price itself. Along the way: how often human prices run low, what economists already know about buying insurance, what the policy would cost, and four questions for underwriters.
 
 ## Part III. Why not use other tools? Why not change the contract type?
 

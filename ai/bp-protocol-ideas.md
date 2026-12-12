@@ -97,13 +97,13 @@ Rao's introduction to The Protocol Reader retells a 2014 commencement address by
 
 The project's reading: the book takes the bears' side on AI error. It does not wait for a bot that never misses. It measures the misses (the [tool test](bp-tool-test.md)), puts a person's name on each reading that is relied on (the sign-off), and pays for the tails ([margin insurance](bp-margin-insurance.md)). The book's chapter on how AI fails makes the same choice in its own images: a world without monsters loses its liveness, and a world with too many loses its life ([AI failure modes](bp-ai-failure-modes.md)).
 
-## Aside: hardness, and what margin cover measures
+## Aside: hardness, and what margin insurance measures
 
 Josh Stark's essay "Atoms, Institutions, Blockchains" in The Protocol Reader defines hardness as the capacity of a system to make something very likely to be true in the future. Stark measures it in two ways: the probability that the promise holds, and what it would cost to make it false.
 
 {{cite: reader-hardness}}
 
-The project's reading: a bid is a promise about the future, that the work can be done for the price, and margin cover is a way to make that promise harder. The premium prices the chance that a bot's price breaks it, and the payout is part of the cost of breaking it, measured against a published reference price on the day of award ([margin insurance](bp-margin-insurance.md)).
+The project's reading: a bid is a promise about the future, that the work can be done for the price, and margin insurance is a way to make that promise harder. The premium prices the chance that a bot's price breaks it, and the payout is part of the cost of breaking it, measured against a published reference price on the day of award ([margin insurance](bp-margin-insurance.md)).
 
 Stark's essay also describes a pattern the book puts in its own words in chapter 1. New technology removes a limit that nature used to set, and an institution takes its place. In the early 1800s, news in North America travelled no faster than a pigeon, so results from the east could not sway voting in the west; once technology broke that limit, Canada made it law not to report results before a set time. On the project's reading, AI has removed two such limits in a tender, the cost of preparing a bid and the cost of reading one, and the standard is the institution meant to take their place ([the tender as interface](bp-tender-as-interface.md)).
 
@@ -121,7 +121,7 @@ Other essays in The Protocol Reader feed other pages. Each is marked as the book
 - **The Kafka Index** (Nadia Asparouhova) and **unaware participants** (Angela Walch): how an AI evaluator without a standard looks to a bidder. The project's reading; [bidders](bp-stakeholder-bidders.md).
 - **Nested killswitches** (Alston, Killian and David): switches of different reach, each with a named holder. The project's reading; [deleting a failed bot](bp-deleting-a-failed-bot.md).
 - **A referee, the difficulty bomb, and the engine, not the camera** (Alston, Killian and David; Friend; Steve Powers quoting Donald MacKenzie): keeping a published check current as bidders learn it. The project's reading; [the tool test](bp-tool-test.md).
-- **A failure of the commons to materialize, the SAFE, and a hardened commons** (David Lang; Rao's afterword): why nobody has written the standard yet, and a model for a free cover clause. The project's reading; [the standards map](bp-standards-map.md).
+- **A failure of the commons to materialize, the SAFE, and a hardened commons** (David Lang; Rao's afterword): why nobody has written the standard yet, and a model for a free insurance clause. The project's reading; [the standards map](bp-standards-map.md).
 - **A protocol that serves its seller, and food that seems to come from somewhere else** (Shreeda Segan; Chenoe Hart): whose interest a vendor's bot serves, and naming the bot's maker in the record. The project's reading; [vendors](bp-stakeholder-vendors.md).
 - **Links that break and floors that go missing** (Dorian Taylor; Chenoe Hart): requirement numbers that are never reused. The project's reading; [the tender template](bp-tender-template.md).
 - **Hardness without human discretion** (Josh Stark, "Atoms, Institutions, Blockchains"): code that leaves no room for discretion makes small mistakes severe, and hardness is a tool, not an end. The project's reading; [why not smart contracts](bp-why-not-smart-contracts.md), beside Carol Rose on [crystals and mud](bp-crystals-and-mud.md).

@@ -67,7 +67,7 @@ Both cases concerned data collected from people, and neither concerned a price.
 
 The book gives three reasons. Deleting a bot punishes nothing in the bot: it punishes whoever owned it. A brand can be rebuilt overnight as a twin, so a sentence passed on the brand can be avoided. And a rule that makes the destruction of intelligence routine may leak into how people treat each other.
 
-The book's own choice is the other road. It says that keeping no standards and no consequences would teach the machines the fastest, and that choosing a standard means choosing to learn more slowly and more safely. For a wrong price, the book's route is a published measure of what a reasonable bot would have read, and cover for the bot's misses ([the liability gap](bp-liability-gap.md), [margin insurance](bp-margin-insurance.md)).
+The book's own choice is the other road. It says that keeping no standards and no consequences would teach the machines the fastest, and that choosing a standard means choosing to learn more slowly and more safely. For a wrong price, the book's route is a published measure of what a reasonable bot would have read, and insurance for the bot's misses ([the liability gap](bp-liability-gap.md), [margin insurance](bp-margin-insurance.md)).
 
 ## Deletion also deletes the evidence
 

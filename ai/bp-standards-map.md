@@ -110,7 +110,7 @@ The project's reading, not the book's. The book's account of why sticking means 
 
 {{cite: reader-commons-fail}}
 
-Lang's essay also gives a model for a free contract standard. Y Combinator wrote the SAFE, a standard document for early-stage investment, released it for free and open use, and it quickly reshaped the norms of startup investing. On the project's reading, a free standard clause for margin cover, written once and usable by any buyer or bidder, could do the same for insuring a bot's misses ([margin insurance](bp-margin-insurance.md)).
+Lang's essay also gives a model for a free contract standard. Y Combinator wrote the SAFE, a standard document for early-stage investment, released it for free and open use, and it quickly reshaped the norms of startup investing. On the project's reading, a free standard clause for margin insurance, written once and usable by any buyer or bidder, could do the same for insuring a bot's misses ([margin insurance](bp-margin-insurance.md)).
 
 {{cite: reader-safe-note}}
 

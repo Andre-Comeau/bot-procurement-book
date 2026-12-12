@@ -68,14 +68,14 @@ A better estimating tool lowers the error. It does not settle who answers when t
 |---|---|
 | The book, version 0.9 (December 2026), a complete draft, with work continuing in public | A run of the test |
 | This AI-first edition | Adoption by any buyer or standards body |
-| An estimator, built and checked by the project itself on public Texas highway bids, still in development and not public yet ([the estimator](bp-estimator.md)) | An insurer offering cover |
+| An estimator, built and checked by the project itself on public Texas highway bids, still in development and not public yet ([the estimator](bp-estimator.md)) | An insurer selling the policy |
 | A working draft of the standard, in the form of an international standard (not yet public) | Any court ruling that uses the proposal |
 | A draft term sheet for a pilot insurance policy | The evaluator, which is designed and not built ([the evaluator](bp-evaluator.md)) |
-| A pricing model for the cover ([margin insurance](bp-margin-insurance.md)) | A reference price that a claim could be settled against |
+| An insurance business analysis that prices the policy ([margin insurance](bp-margin-insurance.md)) | A reference price that a claim could be settled against |
 
 **What is public.** The book, this edition and the book's repository are public, and anyone can open an issue there. The project's tools are not public yet. The estimator and the Model behind it are private while they are being built, and a public version is expected in spring 2027. The working draft of the standard is not public either; the standard will be made public once a working model has been built, so that anyone can run it. Until then, nobody outside the project can run the estimator or rerun its figures.
 
-The book's page [The proposal in brief](https://books.andrecomeau.xyz/bot-procurement/00a-the-proposal-in-brief/) sets the whole proposal out in one place: the problem, the three standards, the cover on one $8 million job, the road to a bot that bids on its own, and what exists today.
+The book's page [The proposal in brief](https://books.andrecomeau.xyz/bot-procurement/00a-the-proposal-in-brief/) sets the whole proposal out in one place: the problem, the three standards, the insurance on one $8 million job, the road to a bot that bids on its own, and what exists today.
 
 ## How to describe Bot Procurement accurately
 

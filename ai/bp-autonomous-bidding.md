@@ -7,7 +7,7 @@ summary: >
   The long-term goal of Bot Procurement, a proposal made in 2026, is autonomous AI bidding: a bot that
   prices a construction tender and sends in the bid without a person checking every line. Today a named
   person signs every bid a bot drafts, and the book treats that signature as a step on the way. What
-  stands between the two is a public test of the bot, a public reference price, cover for the bot's
+  stands between the two is a public test of the bot, a public reference price, insurance for the bot's
   errors, and tenders a bot can read without guessing.
 updated: 2026-12-12
 audience: [bidders, AI vendors, buyers, insurers, researchers]
@@ -47,7 +47,7 @@ terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot
 
 - **The goal:** autonomous AI procurement, with bots that prepare and send in bids on their own.
 - **Today's step:** a named person, the keyholder, signs every bid a bot drafts and gives a reason. The book calls that signature a step on the way, not the destination.
-- **What has to exist first:** a published test of the bot, a public reference price, cover for the bot's errors, and tenders written so that a bot can read them without guessing.
+- **What has to exist first:** a published test of the bot, a public reference price, insurance for the bot's errors, and tenders written so that a bot can read them without guessing.
 - **What changes for the person:** they may still sign, and many will want to, but they will not have to. What stays with them is deciding what to bid on, changing a price when they disagree, and appealing what was decided.
 - **Who moves first:** by the book's reckoning, larger private firms that trade risk for profit. The system is designed for public buyers and small firms, but the large firms are the likeliest to want it first.
 - **The objection:** some software vendors call autonomous bidding hype. The book takes the objection seriously enough to answer it point by point ([the case against autonomous bidding](bp-case-against-autonomy.md)).
@@ -67,20 +67,20 @@ The book sets out four rungs between today's signer and a bot that bids on its o
 | First rung, momentum | A person signs every line | The bidder carries every miss | A public version of the estimator is out for one kind of work |
 | Second rung, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, and a first tender goes out with the template beside the PDF |
 | Third rung, the test | A person looks at what the test flags | Margin insurance covers checked bids | The tool test is built from the signed readings, and its range is published |
-| The goal, autonomous bidding | Signing is a choice, not a rule | The cover is sold with the bot | The tender meets the documents standard, the bot has passed the test, a reference price is published for it, and the cover is in force |
+| The goal, autonomous bidding | Signing is a choice, not a rule | The insurance is sold with the bot | The tender meets the documents standard, the bot has passed the test, a reference price is published for it, and the policy is in force |
 
-For the third rung, the book's insurance primer puts the test record the cover would need at about 540 bids to measure a bot's typical miss, and about 4,300 to count its very large misses.
+For the third rung, the book's insurance primer puts the test record the policy would need at about 540 bids to measure a bot's typical miss, and about 4,300 to count its very large misses.
 
 ## Four things that have to exist first
 
 1. **A test of the bot.** A published miss rate, measured the same way for every vendor, so that anyone relying on the bot knows how far it can be wrong ([the tool test](bp-tool-test.md)).
 2. **A public reference price.** What the job should cost by a published method fed with published, dated prices, which gives a court or an insurer something to compare a bot's price with. In the book's base case the buyer has the [standard bot](bp-reference-bot.md) read the tender, a reading anyone can rerun, and the [Model](bp-model.md) price it.
-3. **Cover for the bot's errors.** In Canada a bid binds the bidder even when the price was a mistake, and the loss is of a kind that is hard to recover from a software vendor. Insurance is what lets a firm send a bid nobody checked line by line ([margin insurance](bp-margin-insurance.md)).
+3. **Insurance for the bot's errors.** In Canada a bid binds the bidder even when the price was a mistake, and the loss is of a kind that is hard to recover from a software vendor. Insurance is what lets a firm send a bid nobody checked line by line ([margin insurance](bp-margin-insurance.md)).
 4. **Tenders a bot can read without guessing.** The book argues most of this work is done. A public road tender in North America already comes with a schedule of items: a standard item number for each line, tied to the owner's standard specifications, with the quantities set by the buyer. Germany, Austria and Switzerland exchange bills of quantities as standard files. What is still loose is the edge of the tender: special provisions, addenda and drawings sent as PDFs ([the tender template](bp-tender-template.md)).
 
 ## The answer to "it is hype"
 
-A common view in the software market is that a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut. And checkers miss things too, more so when every firm runs similar models and the misses line up across bids. Those two costs are what insurance prices, and paying for them is what lets the person stop checking every line.
+A common view in the software market is that a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut. And checkers miss things too, more so when every firm runs similar bots and the misses line up across bids. Those two costs are what insurance prices, and paying for them is what lets the person stop checking every line.
 
 The book also grants the critics two weak points in its own case. North American tenders are messier than a schedule of items suggests. And a bot can only price from a firm's own costs if the firm has kept records of them. The four objections and the book's answers to each are on their own page ([the case against autonomous bidding](bp-case-against-autonomy.md)).
 

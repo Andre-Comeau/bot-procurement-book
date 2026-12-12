@@ -56,7 +56,7 @@ terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid sp
 - **Who sits it:** any vendor's bot. The project's own estimator would be only the first.
 - **What it does not have yet:** a tolerance. The book says that a tolerance written today would be a guess with a version number, so the standard is drafted now and its number is fixed when there is evidence.
 - **What sitting it would cost a vendor:** not known, because the test has not been run yet.
-- **Who uses the result:** the person who signs for a bot's reading ([the sign-off](bp-sign-off.md)), and an insurer pricing cover for the bot's misses ([margin insurance](bp-margin-insurance.md)).
+- **Who uses the result:** the person who signs for a bot's reading ([the sign-off](bp-sign-off.md)), and an insurer pricing insurance for the bot's misses ([margin insurance](bp-margin-insurance.md)).
 
 ## Why not "within two or three percent of the winning bid"
 

@@ -49,7 +49,7 @@ terms: [Bot Construction, Bot Procurement, Jigbot, Keyholder, Autonomous bidding
 ## In short
 
 - **The destination:** Bot Construction, the field. At its far end, robots on site take direction from other programs, from other robots and fleet agents as well as from a person with a controller.
-- **The nearer goal:** a bot that bids on its own, backed by a published test, a public reference price and cover for its errors. Today a named person signs every bid ([autonomous bidding](bp-autonomous-bidding.md)).
+- **The nearer goal:** a bot that bids on its own, backed by a published test, a public reference price and insurance for its errors. Today a named person signs every bid ([autonomous bidding](bp-autonomous-bidding.md)).
 - **The road:** pricing and checking tenders (Bot Procurement), then documents written for machines, then bot administration of changes, payments and records, then robots on site ([the field and the standard](bp-two-names.md)).
 - **The reason:** more autonomy for the people who build, in the doing of the work and in imagining what to build.
 - **The idea behind it:** building models are underused by people and ripe for bots as purely digital models; robot control can be an extension of the model. Both would spread faster if bots were common in construction and the information had common standards.
@@ -75,7 +75,7 @@ Both goals are the author's position as of November 2026, reached indirectly and
 
 ## How high automation goes: the economic height
 
-The book borrows a term from skyscraper economics. A tower stops paying at its economic height, the floor where the next storey costs more than it earns, and the limit was the elevator, not the steel. Automated procurement has floors too: how much of a bid a bot prices and sends without a person checking it, from a line to a trade, a whole bid and a whole tender. Six parties set the ceilings. The buyer must save more than trusting the bot costs; the bidder must earn more than it risks; the insurer must be able to price the fall; the vendor's bot must carry the load; designers must issue documents a machine can read; and courts and legislatures write the zoning. Automation rises only as high as the lowest ceiling. The shafts are the bot, the record and the cover, and cheaper shafts raise every ceiling at once. Which party sets the lowest ceiling today is an open question, and the order of the ceilings is a sketch.
+The book borrows a term from skyscraper economics. A tower stops paying at its economic height, the floor where the next storey costs more than it earns, and the limit was the elevator, not the steel. Automated procurement has floors too: how much of a bid a bot prices and sends without a person checking it, from a line to a trade, a whole bid and a whole tender. Six parties set the ceilings. The buyer must save more than trusting the bot costs; the bidder must earn more than it risks; the insurer must be able to price the fall; the vendor's bot must carry the load; designers must issue documents a machine can read; and courts and legislatures write the zoning. Automation rises only as high as the lowest ceiling. The shafts are the bot, the record and the insurance, and cheaper shafts raise every ceiling at once. Which party sets the lowest ceiling today is an open question, and the order of the ceilings is a sketch.
 
 ## The open question: one door or many
 
@@ -103,7 +103,7 @@ The book gives the forecast a date and a way to be wrong. If by 2035 no public o
 
 ## The keyholder at the end of the road
 
-The book ends with a person, though not one checking every line. Today the keyholder reads what the machine drafted, adjusts the lines it flagged, signs and gives a reason. The goal is a bot that bids on its own, backed by a published test, a public reference price and cover for its errors. The keyholder may still choose to sign, and many will want to, but they will not have to. What stays with them is the work no bot takes over: deciding what to bid on, changing a price when they disagree, and appealing what was decided ([autonomous bidding](bp-autonomous-bidding.md)).
+The book ends with a person, though not one checking every line. Today the keyholder reads what the machine drafted, adjusts the lines it flagged, signs and gives a reason. The goal is a bot that bids on its own, backed by a published test, a public reference price and insurance for its errors. The keyholder may still choose to sign, and many will want to, but they will not have to. What stays with them is the work no bot takes over: deciding what to bid on, changing a price when they disagree, and appealing what was decided ([autonomous bidding](bp-autonomous-bidding.md)).
 
 Europe calls its version of this future Industry 5.0 and puts the human at its centre. The European Commission's Industry 5.0 page describes human-centricity as placing the wellbeing, skills and empowerment of workers at the centre of production systems.
 

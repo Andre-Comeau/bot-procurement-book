@@ -9,7 +9,7 @@ summary: >
   enough for a machine to decide on. Language models give fluent wrong answers and people trust them.
   Pricing stays with people and the rules in the firm's own systems. A public client may ask how a price
   was built. The book grants part of each point and answers the rest with a published test of the bot, a
-  public reference price and cover for the bot's errors.
+  public reference price and insurance for the bot's errors.
 updated: 2026-12-06
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:

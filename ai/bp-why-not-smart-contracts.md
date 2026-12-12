@@ -82,7 +82,7 @@ Jeremy Sklaroff counts the cost of the inflexibility: smart contracts give up th
 
 {{cite: sklaroff-flexibility}}
 
-Henry Smith's "Equity as Meta-Law" describes the safety valve that pure code lacks: equity as law about law, aimed at opportunism and opened by fraud, accident, mistake and disproportionate hardship. A bot's plausible error is a mistake, and a small firm's loss from one can be a hardship. Bot Procurement builds the valve in advance, as cover with a formula, so a court does not have to build it after the loss (the project's reading).
+Henry Smith's "Equity as Meta-Law" describes the safety valve that pure code lacks: equity as law about law, aimed at opportunism and opened by fraud, accident, mistake and disproportionate hardship. A bot's plausible error is a mistake, and a small firm's loss from one can be a hardship. Bot Procurement builds the valve in advance, as insurance with a formula, so a court does not have to build it after the loss (the project's reading).
 
 {{cite: smith-safety-valve}}
 
@@ -121,7 +121,7 @@ Oliver Hart and John Moore's "Contracts as Reference Points" explains why a pric
 
 ## Aside: AI alignment as an incomplete contract
 
-Dylan Hadfield-Menell and Gillian Hadfield compare aligning an AI system with what people want to writing an incomplete contract. People fill the gaps in their contracts with law and social norms, and the authors argue that AI systems will need comparable outside structures. For a bot's bid, those structures are the standard, the record and the cover, not a better-written bot (the project's reading).
+Dylan Hadfield-Menell and Gillian Hadfield compare aligning an AI system with what people want to writing an incomplete contract. People fill the gaps in their contracts with law and social norms, and the authors argue that AI systems will need comparable outside structures. For a bot's bid, those structures are the standard, the record and the insurance, not a better-written bot (the project's reading).
 
 {{cite: hadfield-incomplete}}
 

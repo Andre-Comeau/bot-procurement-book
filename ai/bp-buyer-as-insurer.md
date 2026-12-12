@@ -97,7 +97,7 @@ The trigger uses the market, never the winning firm's own costs. This is paramet
 | Who | The game | What stops it |
 |---|---|---|
 | Bidder | Bid low, claim high | Its own costs never enter the formula; unbalanced-bid rules still apply; payouts are capped and shared |
-| Buyer | Shade the reference low to pull bids down, then deny | The reference is fixed and fingerprinted before opening; anyone can rerun it on the pinned model; a third party computes the trigger |
+| Buyer | Shade the reference low to pull bids down, then deny | The reference is fixed and fingerprinted before opening; anyone can rerun it on the same version of the standard bot and the Model; a third party computes the trigger |
 | Bidders together | Steer the market average | The trigger uses many lettings and regions; existing bid-rigging screens |
 
 ## Where it is hardest
