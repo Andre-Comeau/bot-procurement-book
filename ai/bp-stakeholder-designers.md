@@ -9,7 +9,7 @@ summary: >
   bots each build their own model of the project from the tender documents. Where the models agree, the
   documents say one thing. Where they differ, a bidder would have asked a question or priced a risk.
   Today's bots cannot do the full version.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [designers, architects, engineers, consultants, testers]
 questions:
   - What would Bot Procurement offer architects and engineers?
@@ -20,6 +20,7 @@ questions:
 related:
   - {id: bp-tender-template, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
 sources: []
 book: [02e-the-designers.md]
 terms: [Tender, Bill of quantities]
@@ -68,7 +69,7 @@ For architects and engineers the draw is less administration. For testers it is 
 ## What they fear
 
 - **A list of known gaps.** A check leaves a record of what was flagged. Each flag needs a recorded outcome: fixed before issue, answered by addendum, or accepted as intended, with a reason.
-- **A higher bar.** Once the check exists, skipping it may start to look careless.
+- **A higher bar.** Once the check exists, skipping it may start to look careless. The project's reading is that the same check protects bidders: once a reasonable bidder's bot would have found an error, the book says the error is patent, and an error fixed before issue catches no small bidder out ([crystals and mud](bp-crystals-and-mud.md)).
 - **The fee.** An owner who sees fewer questions may trim the administration fee.
 - **The seal.** A professional may sign only what they prepared or checked, and nobody has written what "checked" means when a machine did the counting.
 - **The cost.** Small firms cannot carry the check alone. It spreads only if the owner pays for it as a named item.

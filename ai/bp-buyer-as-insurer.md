@@ -10,7 +10,7 @@ summary: >
   The rule that would govern the promise is to be fixed before the bids open and is not written yet. The
   book argues that over enough tenders cheaper bids should outweigh the occasional payout, and says the
   saving is not proven.
-updated: 2026-12-05
+updated: 2026-12-12
 audience: [buyers, insurers, lawyers, bidders]
 questions:
   - Who should pay when a reference price is wrong?
@@ -26,6 +26,7 @@ related:
   - {id: bp-stakeholder-insurers, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-competition-risk, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 3, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/06e-the-underwriters-chapter/"}
   - {title: "US Federal Acquisition Regulation 52.211-18, Variation in Estimated Quantity", url: "https://www.acquisition.gov/far/52.211-18"}
@@ -61,7 +62,21 @@ A buyer's lawyer would want five answers before agreeing to stand behind the num
 4. Does the buyer let enough tenders to carry a bad year itself, or does it need an insurer behind it?
 5. Does the buyer's own procurement law let it make the promise at all?
 
-The book gives the outline of the first four: the rule is fixed before the bids open, the standard's record settles what happened, and a buyer with few tenders insures the promise. The fifth is for each buyer's own counsel. Turning the outline into a clause is work for a pilot, with a buyer willing to try it on a few tenders.
+The book gives the outline of the first four: the rule is fixed before the bids open, the standard's record settles what happened, and a buyer with few tenders insures the promise.
+
+For who decides, the book points to construction adjudication. Ontario's Construction Act has let either party to a construction contract send a payment dispute to an adjudicator since 2019, and the adjudicator must decide within 30 days of receiving the documents.
+
+{{cite: ontario-adjudication-time}}
+
+The Ontario decision binds until a court, an arbitrator or the parties' written agreement settles the matter.
+
+{{cite: ontario-adjudication-binding}}
+
+The Construction Act also lets the parties agree to send other disputes the same way, so the book suggests the buyer's promise could be one of them, with the standard's record as the adjudicator's file.
+
+{{cite: ontario-adjudication-matters}}
+
+The fifth question is for each buyer's own counsel. Turning the outline into a clause is work for a pilot, with a buyer willing to try it on a few tenders.
 
 ## The saving is not proven
 
@@ -88,6 +103,14 @@ The trigger uses the market, never the winning firm's own costs. This is paramet
 ## Where it is hardest
 
 Lump-sum jobs. Counterparties would argue hard about whether other jobs are comparable. On unit-price roadwork, line items make comparison straightforward; on lump sums the comparison set itself has to be fixed before opening. Basis risk (the formula paying when the bidder was fine, or not paying when it was not) is the price of avoiding a cost-based dispute.
+
+## Aside: adjudication elsewhere, and why it fits
+
+The United Kingdom has required a quick adjudicated decision in construction contracts since the Housing Grants, Construction and Regeneration Act 1996: 28 days from referral unless the parties agree a longer period, with the decision binding until legal proceedings, arbitration or agreement settle the dispute.
+
+{{cite: uk-adjudication}}
+
+On the project's reading, adjudication suits the promise because the question it leaves, whether the number was wrong or the work was done badly, is a judgement that can only be made after a loss. Carol Rose would call it mud. Adjudication keeps that mud quick, bounded and read from a file, and the rule fixed before the bids open keeps the rest crisp ([crystals and mud](bp-crystals-and-mud.md)).
 
 ## Aside: alike bots fail together
 

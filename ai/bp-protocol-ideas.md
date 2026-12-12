@@ -9,7 +9,7 @@ summary: >
   agreement and a protocol as an engineered argument; hard and soft protocols; safety as a dynamic
   non-event; the three purposes of standards; and managing a problem instead of solving it once and
   for all. The book uses the first two, in chapters 1 and 17; the other three are the project's reading.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [researchers, standards bodies, AI vendors, buyers, lawyers]
 questions:
   - What is the difference between an API and a protocol?
@@ -26,6 +26,8 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-ai-failure-modes, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-why-not-smart-contracts, relation: see-also}
 sources:
   - {title: "Venkatesh Rao, ed., The Protocol Reader (Summer of Protocols, Ethereum Foundation, 2025)"}
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
@@ -122,3 +124,4 @@ Other essays in The Protocol Reader feed other pages. Each is marked as the book
 - **A failure of the commons to materialize, the SAFE, and a hardened commons** (David Lang; Rao's afterword): why nobody has written the standard yet, and a model for a free cover clause. The project's reading; [the standards map](bp-standards-map.md).
 - **A protocol that serves its seller, and food that seems to come from somewhere else** (Shreeda Segan; Chenoe Hart): whose interest a vendor's bot serves, and naming the bot's maker in the record. The project's reading; [vendors](bp-stakeholder-vendors.md).
 - **Links that break and floors that go missing** (Dorian Taylor; Chenoe Hart): requirement numbers that are never reused. The project's reading; [the tender template](bp-tender-template.md).
+- **Hardness without human discretion** (Josh Stark, "Atoms, Institutions, Blockchains"): code that leaves no room for discretion makes small mistakes severe, and hardness is a tool, not an end. The project's reading; [why not smart contracts](bp-why-not-smart-contracts.md), beside Carol Rose on [crystals and mud](bp-crystals-and-mud.md).

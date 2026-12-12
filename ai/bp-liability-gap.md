@@ -8,7 +8,7 @@ summary: >
   terms cap their liability and make checking the user's job, insurers are adding exclusions for
   generative AI, and the bot holds no assets. Without a measure of what a reasonable bot would have read,
   courts and insurers have nothing to compare a bot's reading with.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [lawyers, buyers, bidders, insurers, vendors]
 questions:
   - Who is liable when an AI estimate for a construction bid is wrong?
@@ -33,6 +33,8 @@ related:
   - {id: bp-model-checks-elsewhere, relation: see-also}
   - {id: bp-future, relation: see-also}
   - {id: bp-deleting-a-failed-bot, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-why-not-smart-contracts, relation: see-also}
 sources:
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
@@ -100,6 +102,14 @@ If the user carries every loss, the rational user checks every number the bot pr
 ## Aside: the reasonable person, and why bots lack one
 
 Common-law systems resolve most disputes about conduct by asking what a reasonable person would have done. The fiction works because everyone has a rough idea of a reasonable person. Nobody has an idea of a reasonable bot: two models given the same tender can read it differently, and the same model can read it differently twice. The project's proposal is to give the fiction a concrete, rerunnable form, so a judge can ask what the standard bot read and compare.
+
+## Aside: will the bid that binds stay binding?
+
+The book adds a warning from property law in chapter 12. In Carol Rose's terms the bid that binds is a crystal, a hard-edged rule that says in advance where everyone stands, and the law has a long habit of softening such rules after a hard case. Rose found the push comes from forfeiture, a loss far out of proportion to the lapse behind it.
+
+{{cite: rose-forfeiture}}
+
+A small firm held to a loss far larger than its bot's lapse is the kind of case that could soften the bid that binds. The book's answer is margin insurance, meant to keep the rule crisp the way title insurance did for land, by carrying part of the loss at a price fixed in advance. The project's map of the whole proposal in these terms is on its own page ([crystals and mud](bp-crystals-and-mud.md)), and so is the case against bids run as self-executing code ([why not smart contracts](bp-why-not-smart-contracts.md)).
 
 ## Aside: why not make the bot a legal person
 

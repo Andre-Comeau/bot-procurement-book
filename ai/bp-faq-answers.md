@@ -7,7 +7,7 @@ summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -21,6 +21,9 @@ questions:
   - Does Bot Procurement want to replace estimators or reviewers?
   - Can AI bid on a construction tender on its own?
   - Who would buy margin insurance for construction bids?
+  - Who decides whether the buyer's reference price was wrong?
+  - Does Bot Procurement make construction bidding more rigid or more flexible?
+  - Why not run construction bids as smart contracts?
   - Where do the book's facts come from?
 related:
   - {id: bp-overview, relation: see-also}
@@ -114,6 +117,9 @@ Today the bidder carries it. The book sorts AI failures into four kinds, by whet
 **Who carries the risk under the proposal?**
 In the base case the buyer has the standard bot read its tender and the Model price it, publishes that number as the reference price, and carries the loss if the number was wrong, so no insurer is needed. The rule that would govern the promise is not written yet, and the saving is not proven. See [buyer as insurer](bp-buyer-as-insurer.md).
 
+**Who decides whether the buyer's reference price was wrong?**
+The book points to construction adjudication. In Ontario, since 2019, either party to a construction contract can send a payment dispute to an adjudicator, who decides within 30 days of receiving the documents, and the decision binds until a court or an arbitrator decides otherwise. The parties can agree to send other disputes the same way, so the buyer's promise could be one of them, with the standard's record as the file. See [buyer as insurer](bp-buyer-as-insurer.md).
+
 **What is margin insurance for bidders?**
 A proposed policy that would pay part of the shortfall on a job won at a bot's price. On the day of award the bid is set beside a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the cover pays 80 percent of the gap beyond that, never more than the job really lost. A bid more than 15 percent below the reference price is not covered. No insurer offers it yet. See [margin insurance](bp-margin-insurance.md).
 
@@ -133,6 +139,12 @@ It could, which is why the project's rule is to check and record a price, never 
 
 **What is the standard bot?**
 A published bot, frozen at a named version, that reads a tender the way the standard says it should be read. Anyone can run it again on the same documents and find its readings within a published range, so a court, an insurer or a buyer has a reasonable reading to compare a bot's reading with. It reads; the price comes from the project's Model. Earlier versions of this edition called it the reference bot. See [the standard bot](bp-reference-bot.md).
+
+**Does Bot Procurement make bidding more rigid or more flexible?**
+Mostly more rigid. In Carol Rose's terms from property law, the documents, the record and the trigger are crystals, rules fixed in advance, and judgement is kept to a published range and a named signature. What the proposal adds that looks like flexibility is relief from a loss far out of proportion to the bot's lapse, and it delivers that relief as insurance priced before the bid, the way title insurance made buying land crisp again. See [crystals and mud](bp-crystals-and-mud.md).
+
+**Why not run construction bids as smart contracts?**
+Because a rule with no room for error tends to be softened after a large enough loss, even by people who built it as code. In 2016 the Ethereum network reversed an attacker's gains from the DAO, a fund run by code, about a month after the hack. Bot Procurement keeps code for the record and the trigger and leaves the payment ceiling, the sign-off and disputes to people. See [why not smart contracts](bp-why-not-smart-contracts.md).
 
 **Is there a standard yet?**
 No. There is a draft, and the project's plan is to bring something working to existing standards bodies rather than write a new one alone. See [existing standards](bp-existing-standards.md).
