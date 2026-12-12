@@ -148,7 +148,7 @@ Herbosch, Maarten. "Contracting with Artificial Intelligence: A Comparative Anal
 
 *The Holy Bible*, King James Version, 1611: Genesis 2 to 3, 6 to 9 and 11; Leviticus 13 to 14 and 19:27; Ecclesiastes 1:9; Revelation 12:7 to 9. (Chapter 14.)
 
-Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the Procurement of Artificial Intelligence and Automated Decision Systems*. New York: IEEE, 2025. (Chapters 11 and 17.)
+Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the Procurement of Artificial Intelligence and Automated Decision Systems*. New York: IEEE, 2025. (Chapter 17.)
 
 International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City: IAAO, 2013. https://www.iaao.org/. (Chapter 17.)
 
@@ -284,7 +284,7 @@ Texas Department of Transportation. Letting archive of bid tabulations, monthly 
 
 Thomson, Martin, and David Schinazi. *Maintaining Robust Protocols.* RFC 9413. Internet Architecture Board, June 2023. https://www.rfc-editor.org/rfc/rfc9413.html. (Chapter 11.)
 
-UK BIM Alliance, Centre for Digital Built Britain and BSI. *Information Management according to BS EN ISO 19650: Guidance Part 1: Concepts*. 1st ed., April 2019. (Requirements readable by people and technology; the common data environment; chapter 17.)
+UK BIM Alliance, Centre for Digital Built Britain and BSI. *Information Management according to BS EN ISO 19650: Guidance Part 1: Concepts*. 1st ed., April 2019. (The common data environment, which moves each file through four states; chapter 17.)
 
 U.S. Small Business Administration. "Growth, Demand in Manufacturing Drives Record Surety Bond Guarantees in FY25." News release 26-20, 13 January 2026. https://legacy.sba.gov/article/2026/01/13/growth-demand-manufacturing-drives-record-surety-bond-guarantees-fy25. (Chapter 13.)
 
