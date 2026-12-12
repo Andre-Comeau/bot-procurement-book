@@ -4,19 +4,19 @@
 
 This book is a manifesto with a toolkit attached. Bots are starting to read construction tenders, the calls for bids that owners send out, and the book is about the standard they will be read against: what it is for, who gains from it and what it would take. It is written for the bidder first, the contractor who prices the work and carries the loss when the price is wrong; every other party gets a chapter of its own.
 
-Each part answers one question. [The proposal in brief](00a-the-proposal-in-brief.md) comes first, for a reader who wants the whole of it before the argument. The prologue and Parts I and II give the argument in brief: what the problem is and how we should solve it. Part III asks why other tools and other contract types are not enough. Part IV is for the people who would use the standard, one chapter for each: buyers, bidders, trades, designers and consultants, vendors, legal departments and insurers. Read your own chapter first if you are short of time. Part V is how we get there, through what AI does badly, what it does well, the tools and the standard. Parts VI and VII look back two centuries and forward to where this ends up.
+Each part answers one question. [The proposal in brief](the-proposal-in-brief.md) comes first, for a reader who wants the whole of it before the argument. The prologue and Parts I and II give the argument in brief: what the problem is and how we should solve it. Part III asks why other tools and other contract types are not enough. Part IV is for the people who would use the standard, one chapter for each: buyers, bidders, trades, designers and consultants, vendors, legal departments and insurers. Read your own chapter first if you are short of time. Part V is how we get there, through what AI does badly, what it does well, the tools and the standard. Parts VI and VII look back two centuries and forward to where this ends up.
 
 ### Where to start
 
-- **Bidders and estimators:** [chapter 7](02c-the-bidders.md), then [chapter 2](06e-the-underwriters-chapter.md) on insuring the margin, [chapter 15](07-building-an-estimator-in-public.md) on the estimator and [chapter 16](09-the-protocol-that-follows.md) on the test it sits.
-- **Buyers and public owners:** [chapter 6](02b-the-buyers.md), then [chapter 1](02-the-tender-is-the-api.md) on the flood of bids and [chapter 15](07-building-an-estimator-in-public.md) on the evaluator.
-- **Trades:** [chapter 8](09a-the-trades-who-holds-the-jig.md), then [chapter 18](10-the-meta-goal.md).
-- **Designers and consultants:** [chapter 9](02e-the-designers.md), then [chapter 4](08b-the-zombie-lost-to-a-file-format.md) on tenders as data.
-- **Software vendors:** [chapter 10](02d-the-vendors.md), then [chapter 16](09-the-protocol-that-follows.md) on the tool test and [chapter 2](06e-the-underwriters-chapter.md) on selling the insurance with the bot.
-- **Lawyers and legal departments:** [chapter 11](06c-the-blessing-of-the-legal-department.md), then [chapter 16](09-the-protocol-that-follows.md#the-bot-in-the-witness-box), one failure followed to court.
-- **Insurers, bonding companies and brokers:** [chapter 12](06f-the-insurers.md), then [chapter 2](06e-the-underwriters-chapter.md) and the term sheet in [Appendix E](app-e-pilot-term-sheet.md).
-- **Standards people and researchers:** [chapter 16](09-the-protocol-that-follows.md), then [chapter 17](04-two-centuries-of-one-loop.md) and [chapter 5](09b-the-monsters-we-kept.md).
-- **Short of time:** [the proposal in brief](00a-the-proposal-in-brief.md), then the prologue, chapters [1](02-the-tender-is-the-api.md) and [2](06e-the-underwriters-chapter.md), and [chapter 18](10-the-meta-goal.md).
+- **Bidders and estimators:** [chapter 7](the-bidders.md), then [chapter 2](insuring-the-bidders-margin.md) on insuring the margin, [chapter 15](the-estimator-and-the-evaluator.md) on the estimator and [chapter 16](three-standards.md) on the test it sits.
+- **Buyers and public owners:** [chapter 6](the-buyers.md), then [chapter 1](the-tender-and-the-flood-of-ai-bids.md) on the flood of bids and [chapter 15](the-estimator-and-the-evaluator.md) on the evaluator.
+- **Trades:** [chapter 8](the-trades.md), then [chapter 18](the-goal.md).
+- **Designers and consultants:** [chapter 9](the-designers.md), then [chapter 4](where-bids-already-travel-as-data.md) on tenders as data.
+- **Software vendors:** [chapter 10](the-vendors.md), then [chapter 16](three-standards.md) on the tool test and [chapter 2](insuring-the-bidders-margin.md) on selling the insurance with the bot.
+- **Lawyers and legal departments:** [chapter 11](the-legal-department.md), then [chapter 16](three-standards.md#the-bot-in-the-witness-box), one failure followed to court.
+- **Insurers, bonding companies and brokers:** [chapter 12](the-insurers.md), then [chapter 2](insuring-the-bidders-margin.md) and the term sheet in [Appendix E](pilot-term-sheet.md).
+- **Standards people and researchers:** [chapter 16](three-standards.md), then [chapter 17](two-centuries-of-tendering.md) and [chapter 5](bigger-ideas-set-aside.md).
+- **Short of time:** [the proposal in brief](the-proposal-in-brief.md), then the prologue, chapters [1](the-tender-and-the-flood-of-ai-bids.md) and [2](insuring-the-bidders-margin.md), and [chapter 18](the-goal.md).
 
 To answer any of the asks in this book, or to report an error, open an issue in the book's [repository on GitHub](https://github.com/Andre-Comeau/bot-procurement-book/issues/new/choose). Issues there are public.
 

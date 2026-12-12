@@ -2,7 +2,7 @@
 
 *How insurance works, and how it could cover an AI product*
 
-A companion to *Bot Procurement*. It is a standalone primer and can be read on its own. Its Part 4, the worked example, is summed up in the book's [Appendix H](app-h-ai-insurance-primer.md), and chapters 2 and 12, [insuring the bidder's margin](06e-the-underwriters-chapter.md) and [the insurers](06f-the-insurers.md), make the book's argument from it.
+A companion to *Bot Procurement*. It is a standalone primer and can be read on its own. Its Part 4, the worked example, is summed up in the book's [Appendix H](insuring-an-ai-estimator.md), and chapters 2 and 12, [insuring the bidder's margin](insuring-the-bidders-margin.md) and [the insurers](the-insurers.md), make the book's argument from it.
 
 An illustrated primer. The worked example is an AI estimator that prices construction bids. Version 0.7, 29 November 2026.
 
