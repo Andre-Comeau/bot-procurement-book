@@ -1,4 +1,4 @@
-"""One losing job is not a claim: the underwriters' chapter figure (schematic, not data).
+"""One losing job is not a claim: Appendix E's figure for the alternative trigger (schematic, not data).
 Usage: python images/one_losing_job.py images/one-losing-job  (writes .svg and .html)
 """
 import sys
@@ -65,10 +65,10 @@ def row(y,levels,title,sub,avg,verdict,pays):
         o.append(t(vx,yb-6+k*28,line,"note",C["ink2"]))
     return o
 o=[f'<rect width="{W}" height="{H}" fill="{C["canvas"]}"/>']
-o.append(t(80,86,"CHAPTER 3 · THE INSURABLE EVENT","eyebrow"))
+o.append(t(80,86,"APPENDIX E · THE ALTERNATIVE TRIGGER","eyebrow"))
 o.append(t(80,148,"One losing job is not a claim","title"))
 o.append(t(80,190,"Each mug is a completed job, filled to the margin it made against the costs declared on bid day.","dek"))
-o.append(t(80,218,"The policy only looks at the average across a broad spectrum of tenders.","dek"))
+o.append(t(80,218,"Under the alternative trigger, the policy only looks at the average across a broad spectrum of tenders.","dek"))
 good=[0.82,0.76,0.40,0.88,0.72,0.79,0.35,0.85]
 bad=[0.35,0.52,0.22,0.30,0.75,0.28,0.40,0.18]
 avg_g=sum(good)/len(good); avg_b=sum(bad)/len(bad)
