@@ -34,7 +34,7 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **7. The buyers: more bids than they can read.** Five kinds of buyer, from the highway agency to the private owner, what each needs when bids multiply, what a published check does when it flags a bid and after the award, and what a buyer's lawyer would ask before standing behind a reference price.
 
-**8. The bidders: what a check and cover change.** The bidder's stake, the kinds of firm set side by side, one $8 million bid followed through the check and the cover, and what a standard and insurance would change for them.
+**8. The bidders: what a check and insurance change.** The bidder's stake, the kinds of firm set side by side, one $8 million bid followed through the check and the insurance, and what a standard and insurance would change for them.
 
 **9. The trades: who sets up the machines.** What changes for the trades when bots price and robots build, and why the people who set up the tools should own them.
 

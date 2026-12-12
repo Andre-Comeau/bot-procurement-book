@@ -137,7 +137,7 @@ PARTS = [
     ("Part IV. What do the stakeholders stand to gain?", [
         ("02a-how-high-the-bots-can-climb.md", "How high the bots can climb"),
         ("02b-the-buyers.md", "7. The buyers: more bids than they can read"),
-        ("02c-the-bidders.md", "8. The bidders: what a check and cover change"),
+        ("02c-the-bidders.md", "8. The bidders: what a check and insurance change"),
         ("09a-the-trades-who-holds-the-jig.md", "9. The trades: who sets up the machines"),
         ("02e-the-designers.md", "10. The designers and consultants: checking the documents before issue"),
         ("02d-the-vendors.md", "11. The software vendors: why a shared test suits them"),
