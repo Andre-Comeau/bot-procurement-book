@@ -9,7 +9,7 @@ summary: >
   product deviates. The project proposes insuring the shortfall in margin on a job won at a bot's
   price, paying only the part the bot caused, measured against a published reference price on the
   day of award.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [insurers, sureties, AI vendors]
 questions:
   - Would insurers cover AI construction estimating?
@@ -40,9 +40,10 @@ book: [06e-the-underwriters-chapter.md, 06f-the-insurers.md, app-e-pilot-term-sh
 
 - **Today:** insurers measure AI products one at a time, each with custom validation, which makes it hard for a vendor to shop for a better price. General liability insurers are adding exclusions for generative AI.
 - **The nearest product today:** outside the guarantees some AI vendors buy, little covers a customer's own loss from a wrong answer. The closest ordinary product is the project loss insurance Travelers sells to contractors, which lists bad estimates among the causes it covers. It pays on an accounting loss on the contractor's own books, carries large deductibles and is meant for catastrophic losses ([who insures AI](bp-insurance-who-insures-ai.md)).
+- **The contractor's ordinary policies:** none answers for a bid its bot priced too low, and none did before AI. General liability pays for injury and damaged property, professional liability pays claims that others bring, and the bond protects the owner. A mispriced bid is the contractor's own loss ([who is liable](bp-liability-gap.md)).
 - **The pitch:** a reference standard as a common baseline for measuring how far any estimating product deviates; a record that settles, after a loss, whether the bot or the bidder caused it.
 - **The product the project proposes:** [margin insurance](bp-margin-insurance.md). On the day of award the bid is set beside a published reference price for the same job; the bidder keeps the first 5 percent of the contract price, and the policy pays 80 percent of the gap beyond that, never more than the job really lost. Two other designs, an average across a bidder's jobs and a guarantee across a vendor's clients, are kept for underwriters to weigh. The project's insurance analysis, for a bot at the 4.5 percent target, puts the lowest workable price at about 0.050 percent of the contract through a broker ($4,000 on an $8 million contract) and about 0.037 percent sold by the software vendor with its bot ($3,000). A draft term sheet exists for an underwriter to mark up.
-- **Bonding companies (sureties):** they guarantee the builder, not the price, and lose money mainly on firms that grow too fast; the project's one standing use case for bonding companies is the SBA guarantee program ([sureties](bp-sureties.md)).
+- **Bonding companies (sureties):** they guarantee the builder, not the price, and lose money mainly on firms that grow too fast; the project's one standing use case for bonding companies is the SBA guarantee program. A bot's wrong price is an error of judgment, which the rules on bid mistakes do not reach, and it is the loss margin insurance is there to carry ([sureties](bp-sureties.md)).
 - **The base rate:** human prices run far below the market often (the low bid more than 20 percent under the engineer's estimate on one Texas highway contract in eight) and lose money less often ([estimate accuracy](bp-estimate-accuracy.md)).
 - **The base case for large buyers:** the buyer as its own insurer, with third-party insurance essential for small buyers and marginal bidders ([buyer as insurer](bp-buyer-as-insurer.md)).
 
