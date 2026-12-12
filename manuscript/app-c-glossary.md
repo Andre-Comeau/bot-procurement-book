@@ -80,7 +80,7 @@
 
 **Keyholder.** The named person who reviews what a bot drafted, adjusts the flagged lines, decides and signs, with a reason (chapters 12, 16 and 17). The keyholder is today's step: the long-term goal is a bot that bids on its own, which the keyholder may still choose to sign but no longer has to (chapter 19). The keyholder has nothing to do with the key of chapter 1, which decides who may bid.
 
-**Lean.** Whether the middle of a bot's prices sits above or below the price it is checked against, and by how much. The estimator rebuilt in November 2026 leans about 8% high against winning bids; the version checked in October leaned low (chapters 3 and 16).
+**Lean.** Whether the middle of a bot's prices sits above or below the price it is checked against, and by how much. The project's estimator leans about 8% high against winning bids today (chapters 3 and 16).
 
 **Listener.** The buyer's bot that collects bidders' questions during a tender, from people or bots. A question raised by any bidder's bot is answered to every bidder, by a new version of the template (chapter 17).
 
@@ -154,7 +154,7 @@
 
 **Trigger.** What sets off a payment under a policy. In the book's design it is a bid more than 5% of the contract price below the reference price on the day of award, on a job that goes on to lose money (chapter 3 and Appendix H).
 
-**Typical miss.** The book's one number for how widely a bot's prices scatter: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost. The median miss that chapter 16 reports line by line is a different measure: half the misses are smaller than it (chapter 3, Appendix H).
+**Typical miss.** The book's one number for how widely a bot's prices scatter: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost (chapter 3, Appendix H).
 
 **Unit price.** A price for one unit of a line in a bill of quantities, such as a tonne of asphalt. The buyer pays the unit price times the quantity actually built, so a wrong quantity changes the bill but not the price (chapters 1 and 5).
 
