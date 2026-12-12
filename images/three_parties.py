@@ -108,7 +108,7 @@ parties = [
                "Time back: funds freed sooner", "Capacity on jobs too big for one head"],
          gives=["A published range, a measured miss", "No cap, no key, no fee at the door",
                 "Claims checked against evidence", "A shorter tender, an earlier award", "Who is liable when a bot is wrong"],
-         catch=["Two answers to one bid invite a claim;", "their records become the market's shared record."]),
+         catch=["Two answers to one bid invite a claim;", "their records become the market's\nshared record."]),
     dict(name="The bidders", sub="racing for the light", tint=C["sec_t"], dark=D["sec"], icon=icon_bidders,
          q="Their question: what will it cost us, and what will it take to win?",
          need=["A check before the bid goes in", "Trust in bids a manager did not build", "Fewer wasted bids: five in six lose",
@@ -134,8 +134,9 @@ def block(x, y, label, items, col, cls):
     y += 38
     for it in items:
         o.append(f'<rect x="{x+24}" y="{y-13}" width="9" height="9" fill="{col}"/>')
-        o.append(t(x + 44, y, it, cls, C["ink"] if cls == "item" else C["ink2"]))
-        y += 30
+        for ln in it.split("\n"):  # a line break inside an item continues it without a second marker
+            o.append(t(x + 44, y, ln, cls, C["ink"] if cls == "item" else C["ink2"]))
+            y += 30
 for x, p in zip(XS, parties):
     o.append(f'<rect x="{x}" y="{TOP}" width="{CW}" height="{BOT-TOP}" rx="10" fill="#ffffff" stroke="{C["hair"]}" stroke-width="2"/>')
     o.append(f'<path d="M{x},{TOP+10} a10,10 0 0 1 10,-10 h{CW-20} a10,10 0 0 1 10,10 v{BAND-10} h-{CW} z" fill="{p["tint"]}"/>')
