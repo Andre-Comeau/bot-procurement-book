@@ -682,6 +682,21 @@ sources:
     year: 2011
     url: https://www.victorinsurance.com/content/dam/victor/victor2/documents/victor-us/contractors/policy-forms/US-contractors-policy-form-monoline-pl.pdf
     kind: reserved
+  bsi-generative-ai:
+    title: "Federal Office for Information Security (BSI), Germany, Generative AI Models: Opportunities and Risks for Industry and Authorities, version 2.0, 17 January 2025"
+    short: "the BSI's paper"
+    also: ["BSI"]
+    by: Bundesamt für Sicherheit in der Informationstechnik (BSI)
+    year: 2025
+    url: https://arxiv.org/abs/2406.04734
+    kind: reserved
+  elish-crumple:
+    title: "Madeleine Clare Elish, 'Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction', Engaging Science, Technology, and Society 5 (2019): 40-60"
+    short: "Elish"
+    by: Engaging Science, Technology, and Society
+    year: 2019
+    url: https://doi.org/10.17351/ests2019.260
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1356,4 +1371,40 @@ cites:
     pin: "the exclusion headed 'Timely Completion of a Project/Costs Estimates/Bid Inaccuracies', page 7"
     quote: "any bid inaccuracies"
     says: "The same exclusion names any cost estimate being exceeded. It does not apply where the claim directly results from a wrongful act in preparing drawings and specifications, or from construction management services under a written contract where the insured and its subcontractors do not perform the physical work. The form's insuring agreement pays amounts the insured becomes legally obligated to pay because of a wrongful act in its professional services that results in a claim made against it."
+    read: 2026-12-12
+  autonomy-bsi-risks:
+    source: bsi-generative-ai
+    pin: "section 4.1, risks R4 (lack of output quality) and R8 (automation bias)"
+    quote: "users may develop an excessive trust in the outputs of the models"
+    says: "That is the paper's description of automation bias, which it says could lead users to draw incorrect conclusions or to use outputs without scrutiny. Of output quality it says that generative AI models offer no guarantees regarding the quality of their outputs."
+    read: 2026-12-12
+  autonomy-bsi-review:
+    source: bsi-generative-ai
+    pin: "countermeasure M20, auditing and post-processing of outputs"
+    quote: "finalised through manual post-processing before further use"
+    says: "The measure applies where the implications could be critical. Outputs should be reviewed, cross-referenced with information from additional sources if necessary and, if required, finalised in this way. The paper marks the measure as one for users, and says it matters particularly where outputs are used for purposes with external impact."
+    read: 2026-12-12
+  autonomy-bsi-selection:
+    source: bsi-generative-ai
+    pin: "countermeasure M1, selection of model and operator"
+    quote: "How was the model evaluated? What test data and benchmarks were used?"
+    says: "The same list of questions asks how versioning is handled and what provisions apply regarding potential liability issues."
+    read: 2026-12-12
+  autonomy-bsi-table:
+    source: bsi-generative-ai
+    pin: "table 1, the cross-reference of countermeasures to risks, and countermeasure M16"
+    says: "The table sets automation bias (R8) beside two countermeasures: M2, ensuring explainability, and M16, raising awareness and informing about usage risks. It does not set it beside M20. M16 says users should be empowered to question the outputs critically, adjust them and limit their further use, and it refers to M20."
+    reading: true
+    read: 2026-12-12
+  autonomy-alert-fatigue:
+    source: herbosch-agents
+    pin: "page 440"
+    quote: "they may become less vigilant in situations where the warnings should not be ignored"
+    says: "Herbosch is writing about a person who must frequently override a system's warnings, and names the effect alert fatigue. He gives it as a reason for slightly relaxing the standard of care for people who oversee AI systems during repetitive, routine tasks, and adds that excessive warnings from developers can make it worse."
+    read: 2026-12-12
+  autonomy-crumple-zone:
+    source: elish-crumple
+    pin: "the abstract"
+    quote: "the moral crumple zone protects the integrity of the technological system"
+    says: "The sentence ends: at the expense of the nearest human operator. Elish introduces the term to describe how responsibility for an action may be misattributed to a human actor who had limited control over the behaviour of an automated or autonomous system, and compares the role with the crumple zone of a car, which is built to absorb the force of a crash."
     read: 2026-12-12

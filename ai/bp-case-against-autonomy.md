@@ -10,12 +10,14 @@ summary: >
   Pricing stays with people and the rules in the firm's own systems. A public client may ask how a price
   was built. The book grants part of each point and answers the rest with a published test of the bot, a
   public reference price and insurance for the bot's errors.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - What are the strongest objections to autonomous AI bidding on construction tenders?
   - Is construction tender data structured enough for AI to bid on its own?
   - Does a person checking an AI's output catch its errors?
+  - What does Germany's federal IT security office (BSI) advise about checking the outputs of generative AI?
+  - What are alert fatigue and the moral crumple zone, and why do they matter for a person who signs an AI's bid?
   - Can an AI bot explain how it built each unit price in a bid?
 related:
   - {id: bp-autonomous-bidding, relation: part-of}
@@ -39,7 +41,7 @@ terms: [Autonomous bidding, Documents standard, Model, Tool test, Reference pric
 
 - **Where the objections come from:** the published guides of Scalera, a Zürich firm that sells AI for suppliers' quotes. The guides keep a person in the approval step and keep prices in the firm's own systems. The book draws four points from them and answers each.
 - **Tender data is not structured enough** for a machine to decide on. The book agrees, more for North America than for Germany, Austria and Switzerland, and makes the documents standard a condition: until a tender meets it, a bot should not bid on it alone.
-- **Language models give fluent wrong answers,** and people trust them too much. The book does not rely on the bot being right. It publishes how often the bot is wrong and pays for the misses through insurance, and it adds that a person's check is not a safe net either.
+- **Language models give fluent wrong answers,** and people trust them too much. The book does not rely on the bot being right. It publishes how often the bot is wrong and pays for the misses through insurance, and it adds that a person's check is not a safe net either: the checker tires of warnings (alert fatigue) and ends up holding the blame (the moral crumple zone).
 - **Pricing stays with people and the rules in the firm's systems.** The book answers that those rules are already automated pricing, and that its Model is the same thing made public and open to a test. It concedes that it still has to show how a firm's own cost records feed the bot.
 - **A public client may ask how a price was built,** and an unusually low bid must be explained or rejected. A bot that bids alone has to explain every line. The Model's four prices are meant to give it a breakdown for each, and the Model is not finished.
 - **The objections bear on the long-term goal.** Today's designs keep a named person who signs ([autonomous bidding](bp-autonomous-bidding.md)).
@@ -66,7 +68,33 @@ Scalera's guide to ChatGPT for bills of quantities says language models also pro
 
 {{cite: case-chatgpt-bsi}}
 
+The book went to the paper the guides cite. The BSI's paper on generative AI, in its second version of January 2025, names both risks among those that arise when a model is used as intended. On output quality it says the models give no guarantee. On over-trust it says that users may come to trust the outputs too much, which it calls automation bias.
+
+{{cite: autonomy-bsi-risks}}
+
+Where the consequences could be critical, the BSI's paper advises that an output be reviewed, checked against other sources where necessary and, if required, finished by hand before it is used further. The guides report that advice fairly.
+
+{{cite: autonomy-bsi-review}}
+
+The same paper also supports the book's side of the argument. Among the questions the BSI suggests asking before a model is chosen are how it was evaluated and on what test data, how its versions are handled, and what provisions apply to liability. Those are the questions the book proposes to answer in public: with a published test, a record of the version that made each reading, and insurance for the misses.
+
+{{cite: autonomy-bsi-selection}}
+
+One detail is the project's own reading of the BSI's paper. Its table matching countermeasures to risks sets automation bias beside two measures, making the model's outputs explainable and raising users' awareness, and not beside the review of outputs. The awareness measure does refer on to the review, so the table does not show that the BSI thinks a person's review is the wrong answer to over-trust, and the point should not be pressed further than that.
+
+{{cite: autonomy-bsi-table}}
+
 The book does not rely on the bot being right. It publishes how often the bot is wrong ([the tool test](bp-tool-test.md)) and pays for the misses through insurance ([margin insurance](bp-margin-insurance.md)). It reads over-trust as an argument against the half-way state, a person who nods through what the machine drafted, which is what a tool with a mandatory human finish sells.
+
+The book gives two reasons the half-way state wears badly. The first is attention. Herbosch, a legal scholar who writes on liability for AI, notes that a person who must frequently override a system's warnings may become less vigilant when a warning should not be ignored, an effect known as alert fatigue.
+
+{{cite: autonomy-alert-fatigue}}
+
+The second is blame. Elish, who studied accidents in automated systems, named the role a moral crumple zone. The crumple zone of a car absorbs the force of a crash to protect the driver. The moral crumple zone protects the technological system, and the nearest person takes the blame for a failure they had little control over.
+
+{{cite: autonomy-crumple-zone}}
+
+On the project's reading, the person in that position on a bid is the one who signs what the bot drafted. The proposal is meant to take the weight off that signature: the test says how often the bot misses, the record shows what the bot read, and the insurance pays for the bot's error ([the sign-off](bp-sign-off.md), [the reading record](bp-reading-record.md)).
 
 The book adds that the human check is not a safe net. Scalera's guide to pricing bills of quantities with Excel or AI reports that in experiments inspectors caught only about 60% of the errors present, and attributes the figure to Ray Panko's audits of spreadsheets.
 
