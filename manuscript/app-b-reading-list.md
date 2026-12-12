@@ -5,7 +5,7 @@ Appendix D is the book's bibliography. This is a shorter list, a few works for e
 ## For the problem
 
 - Neil Clarke, "A Concerning Trend" (2023). An editor closes his magazine's door to a flood of machine-written stories. The scene that opens chapter 1.
-- Jay Galbraith, "Organization Design: An Information Processing View" (1974). Slack or more capacity to process information, the two choices behind chapters 1 and 2.
+- Jay Galbraith, "Organization Design: An Information Processing View" (1974). Slack or more capacity to process information, the two choices behind chapter 1.
 - Anaïs Galdin and Jesse Silbert, "Making Talk Cheap" (2025). Once everyone can write well, good writing stops proving anything.
 - Douglas Dyer and John Kagel, "Bidding in Common Value Auctions" (1996). How builders correct for the winner's curse.
 

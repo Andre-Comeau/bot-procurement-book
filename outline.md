@@ -14,8 +14,6 @@ A map of the book in reading order, one short paragraph per chapter.
 
 **1. The tender and the flood of AI bids.** A tender is the interface between a buyer and every bidder. AI floods that interface with polished bids that say less than they used to, and the old ways of reading them cannot keep up.
 
-**2. Tensions built into the tender.** A design fixed before anyone prices it, a long and costly bid, and the bidder who prices the errors and claims for them later.
-
 ## Part II. How should we solve it?
 
 **3. Insuring the bidder's margin.** The proposed solution: insure the margin on a job won at a bot's price, paying only the bot's part of a shortfall, measured on award day against a published reference price. The base case needs no insurer, because the buyer stands behind the reference price itself. Along the way: how often human prices run low, what economists already know about buying insurance, what the cover would cost, and four questions for underwriters.

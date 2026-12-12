@@ -93,7 +93,7 @@ DRAFTED = {
     "02-the-tender-is-the-api.md", "02b-the-buyers.md", "02c-the-bidders.md", "02d-the-vendors.md", "02e-the-designers.md", "06f-the-insurers.md",
     "06c-the-blessing-of-the-legal-department.md", "08b-the-zombie-lost-to-a-file-format.md",
     "09a-the-trades-who-holds-the-jig.md", "09b-the-monsters-we-kept.md",
-    "00-front-matter.md", "01-expecting-a-divorce.md",
+    "00-front-matter.md",
     "04-two-centuries-of-one-loop.md", "10-the-meta-goal.md",
     "app-a-the-cards.md", "app-b-reading-list.md", "app-c-glossary.md",
     "app-f-who-to-talk-to-first.md", "app-g-one-pagers.md",
@@ -126,8 +126,7 @@ PARTS = [
         ("00a-the-proposal-in-brief.md", "The proposal in brief"),
         ("00b-prologue.md", "Prologue")]),
     ("Part I. What is the problem?", [
-        ("02-the-tender-is-the-api.md", "1. The tender and the flood of AI bids"),
-        ("01-expecting-a-divorce.md", "2. Tensions built into the tender")]),
+        ("02-the-tender-is-the-api.md", "1. The tender and the flood of AI bids")]),
     ("Part II. How should we solve it?", [
         ("06e-the-underwriters-chapter.md", "3. Insuring the bidder's margin")]),
     ("Part III. Why not use other tools? Why not change the contract type?", [
@@ -167,9 +166,9 @@ PARTS = [
 
 
 # Chapters that go on the public site, outside the draft.
-# Version 0.9: every chapter and appendix except chapter 2, whose fate is still open.
+# Version 0.9: every chapter and appendix.
 # Not yet version 1.0: the author reads the whole book first. Move up the 0.x numbers until then.
-PUBLISHED = {p for _, items in PARTS for p, _ in items} - {"01-expecting-a-divorce.md"}
+PUBLISHED = {p for _, items in PARTS for p, _ in items}
 
 HOME = """# Bot Procurement Book
 
