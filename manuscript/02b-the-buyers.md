@@ -84,7 +84,9 @@ This is a proposal, and the rule that would govern it is not written. A buyer's 
 4. Does the buyer let enough tenders to carry a bad year itself, or does it need an insurer behind it?
 5. Does the buyer's own procurement law let it make the promise at all?
 
-Chapter 3 gives the outline of the first four: the rule is fixed before the bids open, the standard's record settles what happened, and a buyer with few tenders insures the promise. The fifth is for each buyer's own counsel. Turning the outline into a clause is work for a pilot, with a buyer willing to try it on a few tenders.
+Chapter 3 gives the outline of the first four: the rule is fixed before the bids open, the standard's record settles what happened, and a buyer with few tenders insures the promise. Ontario's construction law already answers who decides. Since 2019 either party to a construction contract there can send a payment dispute to an adjudicator, who decides within 30 days of receiving the documents, and the decision binds until a court or an arbitrator decides otherwise. The parties can agree to send other disputes the same way, so the buyer's promise could be one of them, with the standard's record as the adjudicator's file.
+
+The fifth is for each buyer's own counsel. Turning the outline into a clause is work for a pilot, with a buyer willing to try it on a few tenders.
 
 ## What it asks of a buyer
 

@@ -8,7 +8,7 @@ summary: >
   pricing bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a
   published miss rate with a tolerance around it. It has not been run. Its tolerance waits for evidence
   from the project's own estimator, which would be only the first tool to sit it.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [AI vendors, bidders, buyers, insurers, standard writers]
 questions:
   - Is there a standard test for how accurate AI construction estimating software is?
@@ -33,6 +33,7 @@ related:
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
 sources:
   - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
@@ -89,6 +90,12 @@ The book says the tolerance cannot stay fixed forever. Bidders will learn any ch
 {{cite: reader-fuller-change}}
 
 For the tool test, the book says that could mean a tolerance with a review date written on it, a fixed way of renewing it on evidence, and every past version kept, so that a claim is judged by the version in force when the bid went in.
+
+The book adds that the review could also come early, once enough hard cases are on record. It draws on Carol Rose's "Crystals and Mud in Property Law": a loss far out of proportion to the lapse behind it is what moves a court to soften a crisp rule, so a standard that counts those losses can change before a court changes it.
+
+{{cite: rose-forfeiture}}
+
+On the project's reading, a hard case is any of these, kept beside the record: a bidder held to a loss far larger than its bot's lapse; a bid below the floor that turned out sound; a claim cut by the payment ceiling; an error held to be patent that only the standard bot would have found. A count past a threshold written into the standard would open the review, the way the review date does ([crystals and mud](bp-crystals-and-mud.md)).
 
 The project's reading adds a harder form of the review date. Sarah Friend's essay "Good Death" in the same collection describes Ethereum's difficulty bomb, a deadline written into the protocol that forced an upgrade the community might otherwise have put off. It was postponed five times, and each postponement became an occasion to renegotiate other terms. A tolerance with an expiry date would force its review the same way, and the bomb's history shows that such a deadline can still be pushed back.
 

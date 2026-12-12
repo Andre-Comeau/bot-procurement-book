@@ -8,7 +8,7 @@ summary: >
   need decisions that survive a challenge. Bot Procurement, a proposal, would offer them a published
   check that keeps its answers on the same bid within a published range, faster fair-and-reasonable
   reviews of changes, and a record a legal department can defend.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [buyers, public owners, lawyers]
 questions:
   - What does Bot Procurement offer a public construction buyer?
@@ -39,6 +39,7 @@ book: [02b-the-buyers.md]
 
 - **The pitch:** a published check that keeps its answers on the same bid within a published range, so more bids do not need more eyes; a second opinion on every change price; and a record a legal department can defend.
 - **The catch:** the buyer is the natural first insurer of the reference price, a proposal whose rule is not written and whose saving is not proven ([buyer as insurer](bp-buyer-as-insurer.md)), and a public buyer must keep the door open to all qualified bidders.
+- **Who decides after a loss:** the book points to construction adjudication, which Ontario has run since 2019. An adjudicator decides within 30 days of receiving the documents, the decision binds until a court or an arbitrator decides otherwise, and the parties can agree to send the buyer's promise the same way ([buyer as insurer](bp-buyer-as-insurer.md)).
 
 ## Five buyers, five doors
 

@@ -542,6 +542,110 @@ sources:
     kind: open-licence
     licence: "CC BY-NC 4.0; the Reader's front matter says the contributions pass to CC BY 4.0 after 13 December 2026"
 
+  rose-crystals-mud:
+    title: "Carol M. Rose, 'Crystals and Mud in Property Law', 40 Stanford Law Review 577 (1988)"
+    short: "Crystals and Mud"
+    also: ["Carol Rose", "Rose"]
+    by: Stanford Law Review
+    year: 1988
+    url: https://openyls.law.yale.edu/handle/20.500.13051/1088
+    kind: reserved
+  ethereum-hard-fork:
+    title: "Vitalik Buterin, 'Hard Fork Completed', Ethereum Foundation Blog, 20 July 2016"
+    short: "Hard Fork Completed"
+    also: ["Ethereum Foundation"]
+    by: Ethereum Foundation
+    year: 2016
+    url: https://blog.ethereum.org/2016/07/20/hard-fork-completed
+    kind: reserved
+  fortune-dao-hack:
+    title: "David Z. Morris, 'Blockchain-based Venture Capital Fund Hacked for $60 Million', Fortune, 18 June 2016"
+    short: "Fortune"
+    by: Fortune
+    year: 2016
+    url: https://fortune.com/2016/06/18/blockchain-vc-fund-hacked/
+    kind: reserved
+  ontario-construction-act:
+    title: "Construction Act, R.S.O. 1990, c. C.30 (Ontario), Part II.1, Adjudication"
+    short: "Construction Act"
+    also: ["Ontario"]
+    by: Government of Ontario
+    url: https://www.ontario.ca/laws/statute/90c30
+    kind: reserved
+  hgcra-1996:
+    title: "Housing Grants, Construction and Regeneration Act 1996 (United Kingdom), section 108"
+    short: "Housing Grants, Construction and Regeneration Act"
+    also: ["United Kingdom"]
+    by: UK Parliament, published on legislation.gov.uk
+    year: 1996
+    url: https://www.legislation.gov.uk/ukpga/1996/53/section/108
+    kind: open-licence
+    licence: "Open Government Licence v3.0"
+  levy-book-smart:
+    title: "Karen Levy, 'Book-Smart, Not Street-Smart: Blockchain-Based Smart Contracts and The Social Workings of Law', Engaging Science, Technology, and Society 3 (2017): 1-15"
+    short: "Levy"
+    also: ["Book-Smart, Not Street-Smart"]
+    by: Engaging Science, Technology, and Society
+    year: 2017
+    url: https://estsjournal.org/article/view/107
+    kind: reserved
+  werbach-cornell:
+    title: "Kevin Werbach and Nicolas Cornell, 'Contracts Ex Machina', 67 Duke Law Journal 313 (2017)"
+    short: "Werbach"
+    also: ["Contracts Ex Machina", "Cornell"]
+    by: Duke Law Journal
+    year: 2017
+    url: https://dlj.law.duke.edu/article/contracts-ex-machina
+    kind: reserved
+  sklaroff-inflexibility:
+    title: "Jeremy Sklaroff, 'Smart Contracts and the Cost of Inflexibility', 166 University of Pennsylvania Law Review 263 (2017)"
+    short: "Sklaroff"
+    also: ["Cost of Inflexibility"]
+    by: University of Pennsylvania Law Review
+    year: 2017
+    url: https://scholarship.law.upenn.edu/penn_law_review/vol166/iss1/5
+    kind: reserved
+  smith-equity:
+    title: "Henry E. Smith, 'Equity as Meta-Law', 130 Yale Law Journal 1050 (2021)"
+    short: "Equity as Meta-Law"
+    also: ["Henry Smith"]
+    by: Yale Law Journal
+    year: 2021
+    url: https://yalelawjournal.org/article/equity-as-meta-law
+    kind: reserved
+  kaplow-rules:
+    title: "Louis Kaplow, 'Rules versus Standards: An Economic Analysis', 42 Duke Law Journal 557 (1992)"
+    short: "Kaplow"
+    also: ["Rules versus Standards"]
+    by: Duke Law Journal
+    year: 1992
+    url: https://scholarship.law.duke.edu/dlj/vol42/iss3/2
+    kind: reserved
+  hart-moore-reference:
+    title: "Oliver Hart and John Moore, 'Contracts as Reference Points', NBER Working Paper 12706 (2006), published in the Quarterly Journal of Economics (2008)"
+    short: "Contracts as Reference Points"
+    also: ["Hart and Moore"]
+    by: National Bureau of Economic Research
+    year: 2006
+    url: https://www.nber.org/papers/w12706
+    kind: reserved
+  braiding:
+    title: "Ronald Gilson, Charles Sabel and Robert Scott, 'Braiding: The Interaction of Formal and Informal Contracting in Theory, Practice, and Doctrine', 110 Columbia Law Review 1377 (2010)"
+    short: "Braiding"
+    also: ["Gilson, Sabel and Scott"]
+    by: Columbia Law Review
+    year: 2010
+    url: https://scholarship.law.columbia.edu/faculty_scholarship/1623
+    kind: reserved
+  hadfield-alignment:
+    title: "Dylan Hadfield-Menell and Gillian Hadfield, 'Incomplete Contracting and AI Alignment', arXiv:1804.04268 (2018)"
+    short: "Incomplete Contracting and AI Alignment"
+    also: ["Hadfield"]
+    by: arXiv
+    year: 2018
+    url: https://arxiv.org/abs/1804.04268
+    kind: reserved
+
 cites:
   lawyers-officer-decided:
     source: haghshenas
@@ -1026,3 +1130,164 @@ cites:
     quote: "Because it’s very cheap to rename files—and thus their URLs—and very expensive, if not impossible, to update all the places a given URL is referenced, they tend to be extremely brittle."
     read: 2026-12-11
     reading: true
+  rose-crystals-defined:
+    source: rose-crystals-mud
+    pin: "pages 577 to 578"
+    quote: 'I call this occurrence the substitution of "mud" rules for "crystal" ones.'
+    says: "Rose opens with property rules that tell everyone exactly where they stand, such as losing the land for a missed payment, which she calls crystals, and the fuzzier rules that courts later put in their place, which she calls mud."
+    read: 2026-12-12
+  rose-reasonableness:
+    source: rose-crystals-mud
+    pin: "page 593"
+    quote: 'muddy ones like "fairness" or "reasonableness,"'
+    says: "Under such rules, she writes, no one can fully say what they are entitled to until faced with the consequences."
+    read: 2026-12-12
+  rose-mortgage:
+    source: rose-crystals-mud
+    pin: "pages 583 to 584"
+    quote: "gone from him for ever, and so dead"
+    says: "Rose quotes the fifteenth-century writer Littleton on the early mortgage, under which a borrower who did not pay on the agreed day lost the land. By the eighteenth and nineteenth centuries, she writes, equity courts regularly gave borrowers as many as three or four extensions of time to pay, even when the excuse was lame."
+    read: 2026-12-12
+  rose-oscillate:
+    source: rose-crystals-mud
+    pin: "page 593"
+    quote: "instead of really choosing, we seem to oscillate between them"
+    read: 2026-12-12
+  rose-overload:
+    source: rose-crystals-mud
+    pin: "page 599"
+    quote: "Forfeiture might be seen as a symptom of the overloading of crystal rules."
+    says: "A crisp rule is attractive because its consequences are fixed, and for that reason it gets used by more people, and for more purposes, than it was made for."
+    read: 2026-12-12
+  rose-forfeiture:
+    source: rose-crystals-mud
+    pin: "page 601"
+    quote: "It is forfeiture, the prospect of dramatic or disproportionate loss, that brings this home"
+    says: "Simple boundaries and simple remedies can yield results nobody expected, and such losses can only be seen after the fact."
+    read: 2026-12-12
+  rose-fools:
+    source: rose-crystals-mud
+    pin: "page 600"
+    quote: "Fools on the one side and sharp dealers on the other"
+    says: "Rose's two characters: the careless or unsuspecting party who loses far more than the lapse deserves, and the party who seeks such people out."
+    read: 2026-12-12
+  rose-title-insurance:
+    source: rose-crystals-mud
+    pin: "page 588"
+    quote: "once again makes crystals out of the recording system's mud"
+    says: "After courts began asking what a buyer of land should have known, a title was judged by whether it was open to reasonable doubt, and a title insurance industry grew up to calm buyers' fears."
+    read: 2026-12-12
+  rose-remedy-fault:
+    source: rose-crystals-mud
+    pin: "page 599, note 123"
+    quote: "the remedy must be tailored to the fault, or it will not be enforced"
+    says: "Rose ties this to contract law's line between liquidated damages, which courts accept, and penalties, which they do not."
+    read: 2026-12-12
+  rose-judges-lean:
+    source: rose-crystals-mud
+    pin: "page 603"
+    quote: "They lean ever so slightly to mud"
+    says: "Judges see every case after the fact and lean to mud to save the careless from forfeiture; legislatures, like private parties writing contracts, lean to crystal."
+    read: 2026-12-12
+  rose-strangers:
+    source: rose-crystals-mud
+    pin: "page 603"
+    quote: "a wedge appears that splits a trading relationship into ex ante and ex post"
+    says: "Rose finds both kinds of rule at work in one-time dealings between strangers: crisp rules stand in for the trust they lack before the deal, and muddy ones for the adjustments partners would make after it."
+    read: 2026-12-12
+  rose-long-tie:
+    source: rose-crystals-mud
+    pin: "page 610"
+    quote: "where we establish some longterm tie, that crystals and mud dissolve into each other"
+    read: 2026-12-12
+  dao-hack:
+    source: fortune-dao-hack
+    pin: "the article's opening paragraphs"
+    says: "Fortune reported in June 2016 that the DAO, a blockchain-based venture capital fund, had been robbed of more than $60 million worth of ether, about a third of its value."
+    read: 2026-12-12
+  dao-fork:
+    source: ethereum-hard-fork
+    pin: "the post's opening paragraphs"
+    quote: "roughly 85% of miners mining on the fork"
+    says: "The post says block 1920000 carried an irregular state change that moved about 12 million ether from the 'Dark DAO' and 'Whitehat DAO' contracts into a recovery contract, which was already returning DAO token holders' ether."
+    read: 2026-12-12
+  ontario-adjudication-time:
+    source: ontario-construction-act
+    pin: "section 13.13(1)"
+    quote: "no later than 30 days after receiving the documents required by section 13.11"
+    says: "The adjudicator's deadline can be extended (section 13.13(2)). Part II.1 has applied since 1 October 2019."
+    read: 2026-12-12
+  ontario-adjudication-binding:
+    source: ontario-construction-act
+    pin: "section 13.15(1)"
+    quote: "binding on the parties to the adjudication until a determination of the matter"
+    says: "The binding effect ends with a court's determination, an arbitrator's decision or a written agreement between the parties."
+    read: 2026-12-12
+  ontario-adjudication-matters:
+    source: ontario-construction-act
+    pin: "section 13.5(1), item 7"
+    quote: "Any other matter that the parties to the adjudication agree to"
+    says: "The matters listed before it include the valuation of services or materials, and payment under the contract, change orders included."
+    read: 2026-12-12
+  uk-adjudication:
+    source: hgcra-1996
+    pin: "section 108(2)(c) and (3)"
+    quote: "require the adjudicator to reach a decision within 28 days of referral or such longer period as is agreed by the parties after the dispute has been referred"
+    says: "The contract must also provide that the decision binds until the dispute is finally decided by legal proceedings, by arbitration or by agreement (section 108(3)). The adjudicator may extend the 28 days by up to 14 with the consent of the party that referred the dispute (section 108(2)(d))."
+    read: 2026-12-12
+  reader-human-discretion:
+    source: reader-stark-hardness
+    pin: "section 3, 'Blockchains' (text of the Reader)"
+    quote: "Without the convenience of human discretion (as exists in institutions), small mistakes that differ from our intent can be severe."
+    read: 2026-12-12
+  reader-hardness-tool:
+    source: reader-stark-hardness
+    pin: "section 2 (text of the Reader)"
+    quote: "Hardness is just a tool, not an end in itself."
+    says: "Stark adds that the thing which makes a promise hard, an institution or a blockchain, may itself have to adapt to keep it hard, as democracies do."
+    read: 2026-12-12
+  levy-what-code-drops:
+    source: levy-book-smart
+    pin: "the article's argument"
+    says: "Levy argues that smart contracts misread how contracts work among people, who write terms a court would not enforce, leave terms vague on purpose, and often choose not to enforce terms they could; code that executes itself leaves room for none of these."
+    read: 2026-12-11
+  werbach-remedial:
+    source: werbach-cornell
+    pin: "page 318"
+    says: "Werbach and Cornell argue that contract law is a remedial institution, and predict that when a smart contract does something nobody intended, the parties or the state will bring back the machinery of contract adjudication."
+    read: 2026-12-11
+  sklaroff-flexibility:
+    source: sklaroff-inflexibility
+    pin: "the article's argument"
+    says: "Sklaroff argues that smart contracts give up two kinds of flexibility that ordinary contracts rely on: language that can leave terms open, and enforcement that can correct a mistake after the fact."
+    read: 2026-12-11
+  smith-safety-valve:
+    source: smith-equity
+    pin: "the article's opening parts"
+    says: "Smith describes equity as law about law: a second-order safety valve aimed at opportunism, which opens on triggers such as fraud, accident, mistake and disproportionate hardship."
+    read: 2026-12-11
+  kaplow-frequency:
+    source: kaplow-rules
+    pin: "page 577"
+    says: "Kaplow argues that a rule costs more to write and less to apply than a standard, so rules pay for conduct that recurs often and standards for conduct that is rare."
+    read: 2026-12-11
+  hart-moore-price-first:
+    source: hart-moore-reference
+    pin: "the paper's introduction"
+    says: "Hart and Moore argue that a contract struck in a competitive market sets a reference point for what each side feels entitled to later, which favours fixing terms such as the price in advance, at some cost in flexibility."
+    read: 2026-12-11
+  braiding-process:
+    source: braiding
+    pin: "the article's argument"
+    says: "Gilson, Sabel and Scott describe contracts in which courts enforce the process terms, such as the duty to share information and meet, with low-powered sanctions, while trust built through that process carries the rest of the deal."
+    read: 2026-12-11
+  hadfield-incomplete:
+    source: hadfield-alignment
+    pin: "the abstract"
+    says: "Hadfield-Menell and Hadfield compare aligning an AI system's behaviour with what people want to the problem of incomplete contracts, which people complete with outside structures such as law and social norms, and argue that AI systems will need comparable structures."
+    read: 2026-12-11
+  dao-attacker-letter:
+    source: fortune-dao-hack
+    pin: "the article's account of the open letter"
+    says: "Fortune reports an open letter attributed to the attacker, which argued that the ether had been taken through a feature of the DAO's code and so had been rightfully claimed; the article does not adopt that view. It quotes Ethereum's creator, Vitalik Buterin, calling the flaw a recursive calling vulnerability."
+    read: 2026-12-12

@@ -10,7 +10,7 @@ summary: >
   would have read, as the reasonable person is the measure for people. It is a proposal; no standard
   bot has been adopted and its test has not been run. Earlier versions of this edition called it the
   reference bot.
-updated: 2026-12-05
+updated: 2026-12-12
 audience: [lawyers, standard writers, buyers, researchers, AI vendors]
 questions:
   - What is a standard bot in construction procurement?
@@ -30,6 +30,7 @@ related:
   - {id: bp-stakeholder-lawyers, relation: see-also}
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
+  - {id: bp-crystals-and-mud, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 17, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
   - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
@@ -55,6 +56,10 @@ terms: [Standard bot, Reasonable bot, Record, Template, Tool test, Sign-off, Mod
 Courts already have a fiction for judging conduct: the reasonable person. The fiction works because people share an intuition of reasonableness. A bot's reading has no such intuition behind it. Two models can read the same drawing differently; the same model can read it differently twice. The standard bot makes the fiction concrete for bots: the standard says which reading binds, so a reasonable reading can be pointed at, rerun and argued about. Nobody is asked to trust the bot. They are given a reasonable reader they can cite.
 
 This also moves the project from the "innovation" bucket, where public buyers are cautious, into the "standards" bucket, where they already know how to take part.
+
+In Carol Rose's terms, the reasonable person is mud: a standard such as reasonableness, under which nobody can say exactly what they are entitled to until the consequences arrive. The project reads the standard bot as mud made reproducible. "Reasonable" stays a standard, but anyone can rerun the bot before the bid and see the range, so less is left for a court to settle afterwards ([crystals and mud](bp-crystals-and-mud.md)).
+
+{{cite: rose-reasonableness}}
 
 ## What it needs to work
 

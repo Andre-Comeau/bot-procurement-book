@@ -7,7 +7,7 @@ summary: >
   The insurance and risk terms used across the Bot Procurement modules on margin insurance and on insuring
   AI products, each with one meaning: the premium and its parts, the dials that split a loss, shared risk and
   capital, and the measures of an AI's error. Margin insurance is a proposal; no insurer offers it.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [insurers, AI vendors, actuaries, researchers, everyone]
 questions:
   - What do deductible, basis risk and aggregate limit mean for AI insurance?
@@ -132,6 +132,9 @@ The gap between what a policy that pays on published numbers pays and what the c
 
 ### Margin Protection {#margin-protection}
 A US crop insurance plan that pays a farmer when the expected margin per acre in the county, worked out from published yields and futures prices, falls below a trigger. The farm's own results do not set the payment. Margin insurance for construction bids borrows its shape ([the crop model](bp-insurance-crop-model.md)).
+
+### Title insurance {#title-insurance}
+Insurance that pays a buyer of land if the title turns out to be defective. Carol Rose's essay on crystals and mud credits it with making land purchases crisp again after courts had muddied the land records; the book reads margin insurance as the same move for a bot's bid ([crystals and mud](bp-crystals-and-mud.md)).
 
 ### Tolerance band {#tolerance-band}
 The margin of error the customer agrees to live with. A miss inside the band does not count as a failure.

@@ -7,7 +7,7 @@ summary: >
   The terms used across the Bot Procurement modules for tenders, bids, the proposed standards and the project's tools, each with one meaning.
   Where a module uses one of these terms, it means what this glossary says. The insurance and risk terms are in a second glossary.
   Bot Procurement itself is a proposal; its test has not been run.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [everyone]
 questions:
   - What does a term used in Bot Procurement mean?
@@ -18,6 +18,8 @@ questions:
   - What is a construction surety?
   - What is autonomous bidding?
   - What are the three standards in Bot Procurement?
+  - What do crystals and mud mean, and what is forfeiture?
+  - What is construction adjudication?
 related:
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-overview, relation: see-also}
@@ -125,6 +127,15 @@ A proposed buyer-side bot that collects bidders' questions during a tender, whet
 
 ### Patent and latent errors {#patent-latent}
 Errors in tender documents that a careful bidder should see (patent) and those it could not reasonably find (latent). Tender law treats them differently, and a standard bot would sharpen the line between them.
+
+### Crystals and mud {#crystals-and-mud}
+Carol Rose's names, in a 1988 essay on property law, for hard-edged rules that say in advance where everyone stands (crystals) and standards settled after the fact, such as "reasonable" (mud). The law swings between them, and a loss far out of proportion to the lapse tends to push it toward mud. In the book, the bid that binds is a crystal, and margin insurance is meant to keep it one ([crystals and mud](bp-crystals-and-mud.md)).
+
+### Forfeiture {#forfeiture}
+A loss far out of proportion to the lapse that caused it, such as losing land for a payment made a day late. Courts soften crisp rules to avoid it; in Bot Procurement, margin insurance pays part of such a loss at a price fixed in advance, so the bid that binds can stay crisp.
+
+### Adjudication {#adjudication}
+A quick, interim decision on a construction dispute by an adjudicator who reads the parties' documents. In Ontario, since 2019, the adjudicator decides within 30 days of receiving the documents, and the decision binds until a court, an arbitrator or the parties' written agreement settles the matter. The book suggests it for deciding whether a buyer's reference price was wrong.
 
 ### Bill of quantities {#bill-of-quantities}
 A list of every item of work in a tender with its measured quantity, so that each bidder prices the same list. Highway agencies call the items pay items, and their bids already travel as a price per item.

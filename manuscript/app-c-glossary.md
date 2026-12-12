@@ -42,6 +42,8 @@
 
 **Cost plus.** A contract that pays the builder what the work costs plus a fee, instead of a price fixed in advance (chapter 4).
 
+**Crystals and mud.** Carol Rose's names for hard-edged rules that say in advance where everyone stands (crystals) and standards settled after the fact, such as "reasonable" (mud). The law swings between them, and a loss far out of proportion to the lapse tends to push it toward mud. The bid that binds is a crystal, and margin insurance is meant to keep it one (chapters 12 and 17).
+
 **Deductible.** The first part of a loss, which the customer pays; in the book's design, the first 5% of the contract price (chapter 3, Appendix H).
 
 **Design-Bid-Build.** The traditional order: the owner's designers finish the drawings, builders bid on them, and the winner builds what was drawn (chapter 4).
