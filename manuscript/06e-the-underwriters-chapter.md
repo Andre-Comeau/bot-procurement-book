@@ -162,4 +162,4 @@ Any rule that pays money will be gamed, and four games are easy to foresee.
 
 With these in mind, the aim is to make an uncertain price insurable inside a bidding system that pretends every price is certain. The courts would not need to move for this to happen. Underwriters would.
 
-The project does not need to invent a framework for AI. Several already exist, and [chapter 17](09-the-protocol-that-follows.md) lists the ones it follows and what its own test adds to them. Who is already insuring AI, and what the project would ask of an insurer, is [chapter 13](06f-the-insurers.md).
+The project does not need to invent a framework for AI. Several already exist, and [chapter 17](09-the-protocol-that-follows.md) names the ones it follows and what its own test adds to them. Who is already insuring AI, and what the project would ask of an insurer, is [chapter 13](06f-the-insurers.md).
