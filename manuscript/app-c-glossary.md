@@ -6,7 +6,7 @@
 
 **Adverse selection.** The firms keenest to buy a policy tend to be the ones most likely to claim; insurance sold with the bot, for every bid it prices, leaves none to pick (chapter 3, Appendix H).
 
-**Aggregate limit.** The most an insurer will pay in a year across every customer of one bot; with it, a shared bad year cuts every claim in proportion (chapter 3, Appendix H).
+**Aggregate limit.** The most an insurer will pay in a year across every customer of one bot, which the book calls a yearly cap; with it, a shared bad year cuts every claim in proportion (chapter 3, Appendix H).
 
 **Autonomous bidding.** A bot that prices and sends a bid with nobody checking each line. It is the book's long-term goal; the person who signs today is a step on the way (chapters 12 and 19).
 
@@ -102,7 +102,7 @@
 
 **PDF zombie.** The tender document that died as a technology but kept walking as a protocol, because it carries the seal and the signatures the law still asks for (chapters 1, 5 and 15).
 
-**Pooling.** Many customers each paying a small premium into one fund that pays the few who have a loss. It works because their losses do not all come at once; one bot wrong for every customer in the same year is the risk that does not pool (Appendix H).
+**Pooling.** Many customers each paying a small premium into one fund that pays the few who have a loss. It works because their losses do not all come at once; one bot wrong for every customer in the same year is the risk that does not pool (the companion primer, Part 1).
 
 **Premium.** The price of a policy. In the book's design it is paid on each job won, as a share of the contract, the way a bond premium is, and it covers the expected payments, the cost of running the policy and a return on the insurer's capital (chapter 3, Appendix H).
 
