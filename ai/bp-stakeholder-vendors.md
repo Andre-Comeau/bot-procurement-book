@@ -24,6 +24,7 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
+  - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
   - {title: "Shreeda Segan, 'Dangerous Dating Protocols', in The Protocol Reader (2025)"}
@@ -58,7 +59,7 @@ Sit the [tool test](bp-tool-test.md) in public, with a version of the bot that i
 
 ## The objection vendors raise
 
-Some vendors hold that a tool right nine times in ten is good enough, as long as a person checks the tenth, and that a bot bidding on its own is hype. The book answers that the person's check is the estimating cost the bot was meant to cut ([autonomous bidding](bp-autonomous-bidding.md)).
+Some vendors hold that a tool right nine times in ten is good enough, as long as a person checks the tenth, and that a bot bidding on its own is hype. The book answers that the person's check is the estimating cost the bot was meant to cut ([autonomous bidding](bp-autonomous-bidding.md)). What vendors sell and what the proposal adds are set side by side on their own page ([how Bot Procurement differs from what vendors sell](bp-vs-vendor-playbooks.md)).
 
 ## Aside: a private reference price before a public one
 

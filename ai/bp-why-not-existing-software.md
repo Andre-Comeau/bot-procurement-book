@@ -9,7 +9,7 @@ summary: >
   has already paid. The tools also need structured data that owners' records rarely provide, and no
   vendor publishes how far its prices miss. Bot Procurement is a proposal to fill that gap, not to
   replace the tools.
-updated: 2026-12-06
+updated: 2026-12-12
 audience: [buyers, estimators, AI vendors, everyone]
 questions:
   - Why not use existing construction estimating software to check prices?
@@ -25,6 +25,7 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
+  - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/07-building-an-estimator-in-public/"}
   - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
@@ -70,3 +71,5 @@ Company names and dated terms are not given here and have not been checked for t
 ## How Bot Procurement relates to them
 
 The project's proposal sits beside the tools, not against them: a public test any tool can take, a published error, and a [second opinion](bp-glossary.md#second-opinion) for the buyer. For vendors it would be a target to build to and a measured error an insurer could price from ([stakeholders: AI vendors](bp-stakeholder-vendors.md)). A vendor could also sell the insurance itself: the platform Procore already runs an insurance brokerage that sells job insurance to its own customers ([stakeholders: AI vendors](bp-stakeholder-vendors.md)). Bot Procurement is a proposal; its test has not been run.
+
+What vendors sell and what the proposal adds are set side by side on their own page ([how Bot Procurement differs from what vendors sell](bp-vs-vendor-playbooks.md)).

@@ -27,6 +27,7 @@ related:
   - {id: bp-why-not-existing-software, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-future, relation: see-also}
+  - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
 book: [10-the-meta-goal.md]
