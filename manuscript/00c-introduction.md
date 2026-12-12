@@ -46,7 +46,7 @@ Then there is the industry's transition to digital tools. BIM, the three-dimensi
 
 ## What can go wrong
 
-The danger is anachronistic technology crushing innovation, as maintaining the system becomes a way to collect rent. The impulse to innovate becomes buried under the desire to slow the velocity and raise the margins. Meanwhile, the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort does not vanish: it comes back as overhead in the next bid, and the buyers pay for it in the end. Chapter 5 gave one measure of the waste: on one office building in 1969, the takeoffs of everyone bidding cost about 11% of the building's value.
+The danger is anachronistic technology crushing innovation, as maintaining the system becomes a way to collect rent. The impulse to innovate becomes buried under the desire to slow the velocity and raise the margins. Meanwhile, the waste goes on in plain sight. Every bidder reads the same drawings, takes off the same quantities and prices the same work, and on a job with six bidders, five of them do it for nothing. Their effort does not vanish: it comes back as overhead in the next bid, and the buyers pay for it in the end. Chapter 5 gave one measure of the waste: on one office building around 1969, the takeoffs of everyone bidding cost about 11% of the building's value.
 
 ## The plan
 

@@ -179,7 +179,7 @@ ONE_COPY_BOTH = [  # the appendix's wording, then the companion's
 ONE_COPY_APPENDIX_ONLY_PARAGRAPHS = [
     "The companion primer sets out the simulation behind this price",
     "Twelve runs of the model, each with fresh random numbers,",
-    "The dashed line is the same policy when a reinsurer carries the worst years:",
+    "The dashed line is the same policy when a reinsurer carries the worst years at twice",
 ]
 FIGURE = r"\$\d[\d,.]*\d(?: million| billion)?|\$\d|\d[\d,.]*%"
 
