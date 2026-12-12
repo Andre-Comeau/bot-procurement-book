@@ -51,7 +51,7 @@ The package a buyer issues to invite priced offers for construction work (drawin
 Also called: solicitation, bid package, invitation to tender.
 
 ### The tender as the interface {#tender-as-interface}
-The book's picture of the tender as the single point of contact between the design side and the building side, like a software interface: each side answers through it and neither has to show the other its internal workings. The bill of quantities is the call; the bid is the answer.
+The book's picture of the tender as the single point of contact between the design side and the building side, like a software interface: each side answers through it and neither has to show the other its internal workings. In software a call is one request sent to an interface, and in the book each bid is a call on the tender.
 
 ### Change (change order) {#change}
 A priced alteration to the work after the contract is signed. Because only the builder already on site can practically do the work, every change is a purchase from a supplier of one, and the buyer has to justify the price without a market.

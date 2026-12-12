@@ -6,10 +6,10 @@ status: draft
 summary: >
   The book redescribes construction procurement as software: the design, the tender as the interface
   (API), and construction as the compilation. One interface means one builder answers for everything
-  behind it, usually with a bonding company behind the builder. But the interface is a stack of PDFs, called once
+  behind it, usually with a bonding company behind the builder. But the interface is a stack of PDFs, tried once
   by each bidder, and AI is about to flood it with cheap bids. The book's answer is a check anyone can run:
   AI to read every bid against the market's public record, a standard that says how, and cover for the times it misses.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [everyone, buyers, bidders, AI vendors, researchers]
 questions:
   - How is a construction tender like a software API?
@@ -43,14 +43,14 @@ terms: [The tender as the interface, Tender]
 
 # The tender is the interface: construction procurement as software
 
-> Design, interface, compilation. The tender is the call every bidder makes, and the bid is the answer that comes back.
+> Design, interface, compilation. The tender is the interface between the design and the builder, and each bid is a call on it.
 
 ## In short
 
 - **Three components:** the design; the tender, which is the interface; and construction, which compiles the design. The builder agrees, in an auction, to provide everything needed to compile it.
 - **The virtue of an interface:** neither side reads the other's source code. The designer need not know how the builder schedules crews; the builder need not know why the engineer chose that beam.
 - **The second virtue:** one door means one builder answers for everything behind it, and on most North American public work a bonding company stands behind that builder.
-- **The flaw:** the interface is a stack of PDFs, and unlike software interfaces it is called once per bidder, in a few weeks, with its errors found by the people least placed to say so.
+- **The flaw:** the interface is a stack of PDFs, and unlike software interfaces it is tried once by each bidder, in a few weeks, with its errors found by the people least placed to say so.
 - **The threat:** when writing a bid becomes nearly free, the door floods.
 - **What still counts:** the price, read against the market's public record by more than one bot, under a standard that nobody owns.
 
@@ -60,7 +60,7 @@ The book borrows the 2002 Amazon mandate as told by Steve Yegge: every team expo
 
 ## Where the software metaphor stops
 
-The book says plainly where its own metaphor fails. An API returns the same answer to the same call. A tender returns a different price from every bidder, and that difference is the information the buyer paid for. The metaphor holds at the door and fails at the answer. Chapter 1 takes two phrases from The Protocol Reader, a collection of essays edited by Venkatesh Rao, to name the difference: an API is an engineered agreement, in Tim Beiko's phrase, and a protocol is an engineered argument. One party sets an agreement, and no one party settles an argument. The tender is the buyer's agreement, and the bids are the argument, which is why the standard the project asks for is a check on the call and not a bot that answers it ([ideas from The Protocol Reader](bp-protocol-ideas.md)).
+The book says plainly where its own metaphor fails. Two programs that send an API the same call get the same answer. Two bidders that price the same tender send different prices, and that difference is the information the buyer paid for. The metaphor holds at the door and fails at the price. Chapter 1 takes two phrases from The Protocol Reader, a collection of essays edited by Venkatesh Rao, to name the difference: an API is an engineered agreement, in Tim Beiko's phrase, and a protocol is an engineered argument. One party sets an agreement, and no one party settles an argument. The tender is the buyer's agreement, and the bids are the argument, which is why the standard the project asks for is a check on each bid, and not a bot that writes one ([ideas from The Protocol Reader](bp-protocol-ideas.md)).
 
 {{cite: reader-engineered-argument}}
 
@@ -68,7 +68,7 @@ The book says plainly where its own metaphor fails. An API returns the same answ
 
 ## An untested interface
 
-Every other interface in the world is called thousands of times before anyone depends on it. A tender is called once by each bidder before close. BIM, AI review and licensed professionals help screen designs for errors, but bug-free drawings remain a mythical beast. The errors surface during construction, which is where the book's chapter on [who is liable](bp-liability-gap.md) begins.
+Every other interface in the world is tried thousands of times before anyone depends on it. A tender is tried once, by each bidder, before the bids close. BIM, AI review and licensed professionals help screen designs for errors, but bug-free drawings remain a mythical beast. The errors surface during construction, which is where the book's chapter on [who is liable](bp-liability-gap.md) begins.
 
 ## The flood
 
