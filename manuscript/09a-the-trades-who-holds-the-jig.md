@@ -12,7 +12,7 @@ A tradesperson would call that a jig.
 
 A jig is a device that holds the work and the tool in the right relation to each other, so that a hard or dangerous cut can be made again, safely, by anyone on the crew. The best jigs are often not bought. The person who knows the cut builds one, and the setting stays theirs.
 
-This chapter carries that one image, because the trades are the part of construction that already knows how to make one. The depository is a jig for prices. The machines that may one day arrive on site could be jigs too, or they could be something else, and the difference matters more to the trades than to anyone else in this book.
+This chapter keeps to that image, because the trades are the part of construction that already knows how to make one. The depository is a jig for prices. The machines that may one day arrive on site could be jigs too, or they could be something else, and the difference matters more to the trades than to anyone else in this book.
 
 "The trades" here means three groups. Trade contractors are the firms that price and build one part of the job, mechanical, electrical, concrete, drywall, and bid to the general contractor rather than to the owner. Tradespeople are the people who do the work with their hands, many of them in unions. And the trades have their own institutions: the contractor associations, the depositories, the unions and the training bodies. Each meets this project at a different distance.
 
@@ -22,7 +22,7 @@ Chapter 4's map has the owner tendering to a general contractor, and the general
 
 That has a consequence for any machine that reads a tender. When a bot misreads the drawings, the error does not stay where it was made. The general contractor's reading and the trade's reading can differ, and the gap between two trades' work, the duct nobody priced because each thought it was in the other's scope, is the oldest argument on a job site. The cost of a misreading runs downhill. Trade contractors are also near the back of the line when a contractor fails. They are usually the last ones left holding it.
 
-One limit is worth saying plainly. The project's price method will read public bids, the prime bids that owners publish. Trade prices are private, and the project has no data on them. Whatever this chapter says about the trades' own prices comes from people, not from the method.
+The project's price method will read only public bids, the general contractors' bids that owners publish. Trade prices are private, and the project has no data on them. Whatever this chapter says about the trades' own prices comes from people, not from the method.
 
 ## More people manage than build
 
@@ -70,7 +70,7 @@ The idea has a history. Just after the Second World War, some machine tools coul
 
 Setting up a jig makes you its author. It should not make you its insurer. If the teaching was sound and the machine still went wrong, the bill should not land on the person who set it up simply because they were the last one to touch it. The trades already live with this arrangement for their tools: training, a ticket to show for it, and rules on who answers for what. A machine that learns needs the same three things, and the trades' own training bodies are the people best placed to write the ticket.
 
-Two honest limits. A jig only repeats, and the machines people picture would do more than repeat; nobody yet knows how a crew keeps the setting in its hands when the machine learns. And a jig holds still, while the work between a person and a machine will be a back-and-forth. The image is not perfect. It is the best one the trades have offered so far, and it is theirs.
+The image has two limits. A jig only repeats, and the machines people picture would do more than repeat; nobody yet knows how a crew keeps the setting in its hands when the machine learns. And a jig holds still, while the work between a person and a machine will be a back-and-forth. It is the best image the trades have offered so far, and it is theirs.
 
 Not everyone will hold the jig. Some workers will set the machines up. Some will end up assisting them, which is the arrangement unions will rightly worry about most, if it comes with less skill and less pay. Some may find in a patient machine the teacher they never had. The last chapter of this book comes back to where each of them might stand.
 
