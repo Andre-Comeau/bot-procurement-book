@@ -25,8 +25,8 @@ related:
   - {id: bp-tender-as-interface, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
-  - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/02c-the-bidders/"}
-book: [02b-the-buyers.md, 02c-the-bidders.md, 06e-the-underwriters-chapter.md, 06c-the-blessing-of-the-legal-department.md]
+  - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}
+book: [the-buyers.md, the-bidders.md, insuring-the-bidders-margin.md, the-legal-department.md]
 terms: [Standard bot, Reference price]
 allow_words: [tested]
 ---

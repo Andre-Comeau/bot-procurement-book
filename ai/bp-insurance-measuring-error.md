@@ -37,7 +37,7 @@ sources:
   - {title: "ISO 5725-1:1994, accuracy (trueness and precision) of measurement methods. The primer marks it read in part"}
   - {title: "The credibility standard of 1,082 claims and the square-root rule, given in the primer as actuarial textbooks state them. No source was read for the primer"}
   - {title: "This project's own test of its prototype estimator on 224 Texas highway contracts, a development self-test and not an independent audit"}
-book: [companion-ai-insurance-primer.md]
+book: [ai-insurance-primer.md]
 terms: [Tolerance band, Failure rate, Lean, Spread, Typical miss, Gross miss, Calibrated, Credibility, Conformal prediction, Drift]
 ---
 

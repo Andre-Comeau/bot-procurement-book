@@ -33,12 +33,12 @@ related:
   - {id: bp-deleting-a-failed-bot, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/10-the-meta-goal/"}
-  - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/09a-the-trades-who-holds-the-jig/"}
-  - {title: "Bot Procurement, How high the bots can climb", url: "https://books.andrecomeau.xyz/bot-procurement/02a-how-high-the-bots-can-climb/"}
-  - {title: "Bot Procurement, chapter 14, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/00c-introduction/"}
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-book: [10-the-meta-goal.md, 09a-the-trades-who-holds-the-jig.md, 02a-how-high-the-bots-can-climb.md, 00c-introduction.md, 09-the-protocol-that-follows.md]
+  - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
+  - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/the-trades/"}
+  - {title: "Bot Procurement, How high the bots can climb", url: "https://books.andrecomeau.xyz/bot-procurement/how-high-the-bots-can-climb/"}
+  - {title: "Bot Procurement, chapter 14, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/what-ai-gets-right/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+book: [the-goal.md, the-trades.md, how-high-the-bots-can-climb.md, what-ai-gets-right.md, three-standards.md]
 terms: [Bot Construction, Bot Procurement, Jigbot, Keyholder, Autonomous bidding]
 ---
 

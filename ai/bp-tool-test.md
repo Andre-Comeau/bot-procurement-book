@@ -43,7 +43,7 @@ sources:
   - {title: "Sarah Friend, 'Good Death', in The Protocol Reader (2025)"}
   - {title: "Steve Powers, 'Protocolized Economics', in The Protocol Reader (2025)"}
   - {title: "Eric Alston, Seth Killian and Garrette David, 'Killswitch Protocols, or On Engineering Recursive Safety', in The Protocol Reader (2025)"}
-book: [09-the-protocol-that-follows.md, 07-building-an-estimator-in-public.md]
+book: [three-standards.md, the-estimator-and-the-evaluator.md]
 terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid spread]
 ---
 

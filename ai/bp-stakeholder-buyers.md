@@ -26,11 +26,11 @@ related:
   - {id: bp-stakeholder-designers, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 6, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/02b-the-buyers/"}
+  - {title: "Bot Procurement, chapter 6, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/the-buyers/"}
   - {title: "Sarah Friend, 'Good Death', in The Protocol Reader (2025)"}
   - {title: "Kara Kittel and Toby Shorin, 'Unprotocolized Knowledge', in The Protocol Reader (2025)"}
   - {title: "Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement, Articles 58 and 69"}
-book: [02b-the-buyers.md]
+book: [the-buyers.md]
 ---
 # Stakeholders: what construction buyers stand to gain
 

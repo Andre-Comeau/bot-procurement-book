@@ -3,8 +3,12 @@
 Copies the chapters listed in PUBLISHED into _site_src/docs, strips the hidden
 <!-- --> notes, writes the home page and mkdocs.yml, then `mkdocs build`
 writes the site to _site/bot-procurement/. A _redirects file sends
-the bare books.andrecomeau.xyz to the book until there is a shelf page. Chapters not yet published still appear in the
-home page's contents, marked "in progress".
+the bare books.andrecomeau.xyz to the book until there is a shelf page, and every old
+address of a renamed or removed chapter (MOVED) to the page that took its place.
+Chapters not yet published still appear in the home page's contents, marked "in progress".
+
+A chapter's web address is its file name without the .md, so renaming a file in
+manuscript/ moves its page: add the old name to MOVED when you do.
 
 Every chapter is also built into a "Working copy" section
 (docs/working/), so the draft can be read without GitHub. The hidden notes are
@@ -27,57 +31,68 @@ DESCRIPTION = ("A free, open book on AI that prices construction bids: a public 
 # made by images/social_card.py) and their opening line as the description, in the
 # working copy too. Every other page uses DESCRIPTION and images/social-card.png.
 PREVIEWS = {
-    "00c-introduction.md": ("social-card.png",
+    "what-ai-gets-right.md": ("social-card.png",
         "The zombie garden: construction documents shamble as zombies between the designer and the buyer, with the bidders all round the wall"),
-    "03-how-a-price-is-judged-today.md": ("social-card-delivery-methods.png",
+    "why-does-the-hard-bid-survive.md": ("social-card-delivery-methods.png",
         "Who works for whom, and how they deal: the delivery methods on two axes, Principal to Principal or to Agent, and competitive or cooperative"),
-    "03b-what-do-we-do-with-a-drunken-sailor.md": ("social-card-failure-modes.png",
+    "how-ai-fails.md": ("social-card-failure-modes.png",
         "How words and deeds go wrong: a stained-glass window of the Serpent, the Dragon, the Drunken Sailor and Who's on First, with the standard bot at its centre"),
-    "07-building-an-estimator-in-public.md": ("social-card-second-opinion.png",
+    "the-estimator-and-the-evaluator.md": ("social-card-second-opinion.png",
         "Bot Procurement World: an overworld map from tender to change order, with the estimator's and evaluator's huts, the slow road of haunted fortresses, and the Standard in the next world"),
-    "09-the-protocol-that-follows.md": ("social-card-world-2.png",
+    "three-standards.md": ("social-card-world-2.png",
         "The Standard, World 2 of the overworld map: existing standards as levels, each with the change the book would ask of it, leading to a castle and a courthouse"),
-    "06e-the-underwriters-chapter.md": ("social-card-trigger-split.png",
+    "insuring-the-bidders-margin.md": ("social-card-trigger-split.png",
         "Insuring the bidder's margin: on one $8 million bid, the bot's error is split from price rises, the bidder keeps the first 5% of the contract, and the policy pays 80% of the rest"),
-    "02-the-tender-is-the-api.md": ("social-card-oak-pruned.png",
+    "the-tender-and-the-flood-of-ai-bids.md": ("social-card-oak-pruned.png",
         "The oak is pruned: the cost of bidding shaded the market for a century; AI cut that limb, the tender still stands, and a thicket races for the light"),
-    "02b-the-buyers.md": ("social-card-three-parties.png",
+    "the-buyers.md": ("social-card-three-parties.png",
         "Three parties at the door: the buyers with more bids than eyes, the bidders racing for the light, the vendors selling shovels; what each needs, what a published check gives them, and the standard and the insurer beneath them"),
-    "app-h-ai-insurance-primer.md": ("social-card-trigger-split.png",
+    "insuring-an-ai-estimator.md": ("social-card-trigger-split.png",
         "Insuring an AI estimator, on one $8 million bid: the bot's error is split from price rises, the contractor keeps the first 5%, and the policy pays 80% of the rest"),
-    "companion-ai-insurance-primer.md": ("social-card-pooling.png",
+    "ai-insurance-primer.md": ("social-card-pooling.png",
         "AI insurance, a primer: why pooling makes a risk insurable, and what it takes for an AI product's mistakes to be insured"),
-    "app-e-pilot-term-sheet.md": ("social-card-trigger-split.png",
+    "pilot-term-sheet.md": ("social-card-trigger-split.png",
         "A draft term sheet for a pilot policy insuring an estimating bot's margin, for an underwriter to mark up"),
 }
 
 # Descriptions for pages whose first paragraph does not say what they are.
 DESCRIPTIONS = {
-    "00a-the-proposal-in-brief.md": "Bot Procurement in brief: the problem, three standards, margin insurance "
-                                       "on one $8 million job, the rungs to a bot that bids on its own, and what exists today.",
-    "00b-prologue.md": "The prologue of Bot Procurement: once AI can read a tender and price it, the hard question "
-                       "is liability. Construction will need documents written for machines and a standard bot to read them.",
-    "02a-how-high-the-bots-can-climb.md": "The opening of Part IV of Bot Procurement: automated procurement has "
-                                          "an economic height, as a skyscraper does, and six parties decide "
-                                          "how high it goes.",
-    "03-how-a-price-is-judged-today.md": "Five ways to hire a builder on one map, from the hard bid to the partnership, "
-                                         "with the General Contractor in the centre. What each trades away, and why "
-                                         "public work returns to the hard bid.",
-    "02d-the-vendors.md": "What construction software makers are building with AI, who carries the risk under their "
-                          "terms today, and why a public test and insurance sold with the tool would suit them.",
-    "03b-what-do-we-do-with-a-drunken-sailor.md": "Four ways AI goes wrong in a tender: manipulation, miscommunication, "
-                                                  "malice and misadventure. Each has its own remedy, and a standard "
-                                                  "bot has a part to play in all four.",
-    "00c-introduction.md": "What a bot does well in a tender: it finds averages, it works fast, and it reads. What that "
-                           "makes possible, from sealed alternates to robots that program themselves, and what can go wrong.",
-    "app-c-glossary.md": "Glossary of Bot Procurement: the terms used for AI that prices and checks construction "
-                         "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
-    "app-d-bibliography.md": "Bibliography of Bot Procurement: the works the book draws on, on construction tendering, "
-                             "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
-    "app-h-ai-insurance-primer.md": "A worked example of insuring an AI estimator, in brief: one $8 million construction bid, "
-                                    "the policy, the price, whether the insurance is worth buying and where the design strains.",
-    "companion-ai-insurance-primer.md": "How insurance works and how it could cover an AI product: a primer for "
-                                        "builders of AI construction estimating tools and the bidders who use them.",
+    "the-proposal-in-brief.md":
+        "Bot Procurement in brief: the problem, three standards, margin insurance "
+        "on one $8 million job, the rungs to a bot that bids on its own, and what exists today.",
+    "prologue.md":
+        "The prologue of Bot Procurement: once AI can read a tender and price it, the hard question "
+        "is liability. Construction will need documents written for machines and a standard bot to read them.",
+    "how-high-the-bots-can-climb.md":
+        "The opening of Part IV of Bot Procurement: automated procurement has "
+        "an economic height, as a skyscraper does, and six parties decide "
+        "how high it goes.",
+    "why-does-the-hard-bid-survive.md":
+        "Five ways to hire a builder on one map, from the hard bid to the partnership, "
+        "with the General Contractor in the centre. What each trades away, and why "
+        "public work returns to the hard bid.",
+    "the-vendors.md":
+        "What construction software makers are building with AI, who carries the risk under their "
+        "terms today, and why a public test and insurance sold with the tool would suit them.",
+    "how-ai-fails.md":
+        "Four ways AI goes wrong in a tender: manipulation, miscommunication, "
+        "malice and misadventure. Each has its own remedy, and a standard "
+        "bot has a part to play in all four.",
+    "what-ai-gets-right.md":
+        "What a bot does well in a tender: it finds averages, it works fast, and it reads. What that "
+        "makes possible, from sealed alternates to robots that program themselves, and what can go wrong.",
+    "glossary.md":
+        "Glossary of Bot Procurement: the terms used for AI that prices and checks construction "
+        "bids, tenders and change orders, each with one meaning and the chapter that uses it most.",
+    "bibliography.md":
+        "Bibliography of Bot Procurement: the works the book draws on, on construction tendering, "
+        "cost estimating, AI liability, insurance and standards, with the chapters that use each.",
+    "insuring-an-ai-estimator.md":
+        "A worked example of insuring an AI estimator, in brief: one $8 million construction bid, "
+        "the policy, the price, whether the insurance is worth buying and where the design strains.",
+    "ai-insurance-primer.md":
+        "How insurance works and how it could cover an AI product: a primer for "
+        "builders of AI construction estimating tools and the bidders who use them.",
 }
 
 
@@ -85,19 +100,19 @@ DESCRIPTIONS = {
 # passages laid out for writing). Add a file here once its text is drafted; every
 # other chapter is marked "Outline" on the contents pages and at the top of the page.
 DRAFTED = {
-    "00a-the-proposal-in-brief.md", "02a-how-high-the-bots-can-climb.md",
-    "00b-prologue.md", "07-building-an-estimator-in-public.md",
-    "03-how-a-price-is-judged-today.md", "03b-what-do-we-do-with-a-drunken-sailor.md",
-    "00c-introduction.md", "06e-the-underwriters-chapter.md",
-    "09-the-protocol-that-follows.md", "app-d-bibliography.md", "app-e-pilot-term-sheet.md",
-    "02-the-tender-is-the-api.md", "02b-the-buyers.md", "02c-the-bidders.md", "02d-the-vendors.md", "02e-the-designers.md", "06f-the-insurers.md",
-    "06c-the-blessing-of-the-legal-department.md", "08b-the-zombie-lost-to-a-file-format.md",
-    "09a-the-trades-who-holds-the-jig.md", "09b-the-monsters-we-kept.md",
-    "00-front-matter.md",
-    "04-two-centuries-of-one-loop.md", "10-the-meta-goal.md",
-    "app-a-the-cards.md", "app-b-reading-list.md", "app-c-glossary.md",
-    "app-f-who-to-talk-to-first.md", "app-g-one-pagers.md",
-    "app-h-ai-insurance-primer.md", "companion-ai-insurance-primer.md",
+    "the-proposal-in-brief.md", "how-high-the-bots-can-climb.md",
+    "prologue.md", "the-estimator-and-the-evaluator.md",
+    "why-does-the-hard-bid-survive.md", "how-ai-fails.md",
+    "what-ai-gets-right.md", "insuring-the-bidders-margin.md",
+    "three-standards.md", "bibliography.md", "pilot-term-sheet.md",
+    "the-tender-and-the-flood-of-ai-bids.md", "the-buyers.md", "the-bidders.md", "the-vendors.md", "the-designers.md", "the-insurers.md",
+    "the-legal-department.md", "where-bids-already-travel-as-data.md",
+    "the-trades.md", "bigger-ideas-set-aside.md",
+    "front-matter.md",
+    "two-centuries-of-tendering.md", "the-goal.md",
+    "procurement-machines.md", "reading-list.md", "glossary.md",
+    "who-to-talk-to-first.md", "one-page-for-each-stakeholder.md",
+    "insuring-an-ai-estimator.md", "ai-insurance-primer.md",
 }
 
 # The labels, in plain words, and the line at the top of each working-copy page.
@@ -119,49 +134,50 @@ def badge(name):
     return BADGE.format(kind=kind, label=STATUS[kind][0])
 
 PARTS = [
-    # File names keep their first numbers; this list is the reading order.
+    # A file's name is its page's web address, so it carries no chapter number or appendix
+    # letter and stays the same when chapters move. This list is the reading order.
     # The part names are the book's questions, and each stakeholder has its own chapter number.
-    ("Front matter", [("00-front-matter.md", "Front matter")]),
+    ("Front matter", [("front-matter.md", "Front matter")]),
     ("Overview. Why do we need a standard?", [
-        ("00a-the-proposal-in-brief.md", "The proposal in brief"),
-        ("00b-prologue.md", "Prologue")]),
+        ("the-proposal-in-brief.md", "The proposal in brief"),
+        ("prologue.md", "Prologue")]),
     ("Part I. What is the problem?", [
-        ("02-the-tender-is-the-api.md", "1. The tender and the flood of AI bids")]),
+        ("the-tender-and-the-flood-of-ai-bids.md", "1. The tender and the flood of AI bids")]),
     ("Part II. How should we solve it?", [
-        ("06e-the-underwriters-chapter.md", "2. Insuring the bidder's margin")]),
+        ("insuring-the-bidders-margin.md", "2. Insuring the bidder's margin")]),
     ("Part III. Why not use other tools? Why not change the contract type?", [
-        ("03-how-a-price-is-judged-today.md", "3. Why does the hard bid survive?"),
-        ("08b-the-zombie-lost-to-a-file-format.md", "4. Where bids already travel as data"),
-        ("09b-the-monsters-we-kept.md", "5. Bigger ideas set aside for now")]),
+        ("why-does-the-hard-bid-survive.md", "3. Why does the hard bid survive?"),
+        ("where-bids-already-travel-as-data.md", "4. Where bids already travel as data"),
+        ("bigger-ideas-set-aside.md", "5. Bigger ideas set aside for now")]),
     ("Part IV. What do the stakeholders stand to gain?", [
-        ("02a-how-high-the-bots-can-climb.md", "How high the bots can climb"),
-        ("02b-the-buyers.md", "6. The buyers: more bids than they can read"),
-        ("02c-the-bidders.md", "7. The bidders: what a check and insurance change"),
-        ("09a-the-trades-who-holds-the-jig.md", "8. The trades: who sets up the machines"),
-        ("02e-the-designers.md", "9. The designers and consultants: checking the documents before issue"),
-        ("02d-the-vendors.md", "10. The software vendors: why a shared test suits them"),
-        ("06c-the-blessing-of-the-legal-department.md", "11. What a legal department needs before relying on a bot"),
-        ("06f-the-insurers.md", "12. The insurers: a pilot, then a standard")]),
+        ("how-high-the-bots-can-climb.md", "How high the bots can climb"),
+        ("the-buyers.md", "6. The buyers: more bids than they can read"),
+        ("the-bidders.md", "7. The bidders: what a check and insurance change"),
+        ("the-trades.md", "8. The trades: who sets up the machines"),
+        ("the-designers.md", "9. The designers and consultants: checking the documents before issue"),
+        ("the-vendors.md", "10. The software vendors: why a shared test suits them"),
+        ("the-legal-department.md", "11. What a legal department needs before relying on a bot"),
+        ("the-insurers.md", "12. The insurers: a pilot, then a standard")]),
     ("Part V. How are we going to get there?", [
-        ("03b-what-do-we-do-with-a-drunken-sailor.md", "13. How AI fails, and a remedy for each"),
-        ("00c-introduction.md", "14. What AI gets right"),
-        ("07-building-an-estimator-in-public.md", "15. The estimator and the evaluator: a second opinion on every price"),
-        ("09-the-protocol-that-follows.md", "16. Three standards, and how they could stick")]),
+        ("how-ai-fails.md", "13. How AI fails, and a remedy for each"),
+        ("what-ai-gets-right.md", "14. What AI gets right"),
+        ("the-estimator-and-the-evaluator.md", "15. The estimator and the evaluator: a second opinion on every price"),
+        ("three-standards.md", "16. Three standards, and how they could stick")]),
     ("Part VI. How have things changed in the past?", [
-        ("04-two-centuries-of-one-loop.md", "17. Two centuries of tendering")]),
+        ("two-centuries-of-tendering.md", "17. Two centuries of tendering")]),
     ("Part VII. Where does this end up?", [
-        ("10-the-meta-goal.md", "18. The goal: more autonomy for the people who build")]),
+        ("the-goal.md", "18. The goal: more autonomy for the people who build")]),
     ("Appendices", [
-        ("app-a-the-cards.md", "A. Procurement Machines"),
-        ("app-b-reading-list.md", "B. Reading list"),
-        ("app-c-glossary.md", "C. Glossary"),
-        ("app-d-bibliography.md", "D. Bibliography"),
-        ("app-e-pilot-term-sheet.md", "E. A draft term sheet for a pilot policy"),
-        ("app-f-who-to-talk-to-first.md", "F. Who to talk to first"),
-        ("app-g-one-pagers.md", "G. One page for each stakeholder"),
-        ("app-h-ai-insurance-primer.md", "H. Insuring an AI estimator: the worked example in brief")]),
+        ("procurement-machines.md", "A. Procurement Machines"),
+        ("reading-list.md", "B. Reading list"),
+        ("glossary.md", "C. Glossary"),
+        ("bibliography.md", "D. Bibliography"),
+        ("pilot-term-sheet.md", "E. A draft term sheet for a pilot policy"),
+        ("who-to-talk-to-first.md", "F. Who to talk to first"),
+        ("one-page-for-each-stakeholder.md", "G. One page for each stakeholder"),
+        ("insuring-an-ai-estimator.md", "H. Insuring an AI estimator: the worked example in brief")]),
     ("Companion", [
-        ("companion-ai-insurance-primer.md", "AI insurance: a primer")]),
+        ("ai-insurance-primer.md", "AI insurance: a primer")]),
 ]
 
 
@@ -169,6 +185,59 @@ PARTS = [
 # Version 0.9: every chapter and appendix.
 # Not yet version 1.0: the author reads the whole book first. Move up the 0.x numbers until then.
 PUBLISHED = {p for _, items in PARTS for p, _ in items}
+
+# Old addresses. A chapter that is renamed, folded into another or removed leaves its old
+# file name here, with the page (and, after "/#", the heading) that took its place. The build
+# writes a permanent redirect for each one, from its published address and from its draft
+# address. Point an entry at a page that exists today, never at another old name;
+# tools/release_check.py checks that every redirect lands on a page.
+MOVED = {
+    # December 2026: every address became the page's plain name. The numbers at the front of
+    # the old names had stopped matching the chapter numbers, and some names still carried
+    # titles the chapters no longer have.
+    "00-front-matter": "front-matter",
+    "00a-the-proposal-in-brief": "the-proposal-in-brief",
+    "00b-prologue": "prologue",
+    "02-the-tender-is-the-api": "the-tender-and-the-flood-of-ai-bids",
+    "06e-the-underwriters-chapter": "insuring-the-bidders-margin",
+    "03-how-a-price-is-judged-today": "why-does-the-hard-bid-survive",
+    "08b-the-zombie-lost-to-a-file-format": "where-bids-already-travel-as-data",
+    "09b-the-monsters-we-kept": "bigger-ideas-set-aside",
+    "02a-how-high-the-bots-can-climb": "how-high-the-bots-can-climb",
+    "02b-the-buyers": "the-buyers",
+    "02c-the-bidders": "the-bidders",
+    "09a-the-trades-who-holds-the-jig": "the-trades",
+    "02e-the-designers": "the-designers",
+    "02d-the-vendors": "the-vendors",
+    "06c-the-blessing-of-the-legal-department": "the-legal-department",
+    "06f-the-insurers": "the-insurers",
+    "03b-what-do-we-do-with-a-drunken-sailor": "how-ai-fails",
+    "00c-introduction": "what-ai-gets-right",
+    "07-building-an-estimator-in-public": "the-estimator-and-the-evaluator",
+    "09-the-protocol-that-follows": "three-standards",
+    "04-two-centuries-of-one-loop": "two-centuries-of-tendering",
+    "10-the-meta-goal": "the-goal",
+    "app-a-the-cards": "procurement-machines",
+    "app-b-reading-list": "reading-list",
+    "app-c-glossary": "glossary",
+    "app-d-bibliography": "bibliography",
+    "app-e-pilot-term-sheet": "pilot-term-sheet",
+    "app-f-who-to-talk-to-first": "who-to-talk-to-first",
+    "app-g-one-pagers": "one-page-for-each-stakeholder",
+    "app-h-ai-insurance-primer": "insuring-an-ai-estimator",
+    "companion-ai-insurance-primer": "ai-insurance-primer",
+    # Chapters folded into others, or removed, before that.
+    "05-liability-shifts": "the-legal-department/#who-answers-for-the-reading",
+    "06-the-banana-peel": "how-ai-fails/#the-banana-peel",
+    "06b-the-bot-in-the-witness-box": "three-standards/#the-bot-in-the-witness-box",
+    # "Tensions built into the tender" was removed; its Texas evidence is in the chapter on bids as data.
+    "01-expecting-a-divorce": "where-bids-already-travel-as-data",
+    # The insurance overview became Appendix H's worked example; the full primer became the companion.
+    "app-f-ai-insurance-overview": "insuring-an-ai-estimator",
+    "app-h-ai-insurance-overview": "insuring-an-ai-estimator",
+    "app-g-ai-insurance-full-primer": "ai-insurance-primer",
+    "app-i-ai-insurance-full-primer": "ai-insurance-primer",
+}
 
 HOME = """# Bot Procurement Book
 
@@ -188,7 +257,7 @@ The same ideas are written twice: once as a book for people to read from start t
 
     Chapters that build one argument, from the problem through the people who gain to the road there. Read it in order, or start with your own chapter.
 
-    [The proposal in brief](00a-the-proposal-in-brief.md) · [Prologue](00b-prologue.md) · [Contents](#contents) · [Outline](working/outline.md)
+    [The proposal in brief](the-proposal-in-brief.md) · [Prologue](prologue.md) · [Contents](#contents) · [Outline](working/outline.md)
 
 -   **For AI assistants: the AI edition**
 
@@ -507,6 +576,23 @@ def build_ai(docs):
         p.write_text(with_meta(p.read_text(encoding="utf-8"), title=title, description=desc), encoding="utf-8")
 
 
+def redirects():
+    """Cloudflare's _redirects file: the bare domain goes to the book, and each old address in
+    MOVED goes to the page that took its place. Cloudflare matches the path as written, so each
+    old address is listed with and without its closing slash."""
+    lines = [f"/ /{SLUG}/ 302",
+             # The oak figure was renamed when its title became "The oak is pruned".
+             f"/{SLUG}/images/oak-falls.png /{SLUG}/images/oak-pruned.png 301",
+             f"/{SLUG}/images/social-card-oak-falls.png /{SLUG}/images/social-card-oak-pruned.png 301"]
+    for old, new in MOVED.items():
+        stem, _, anchor = new.partition("/#")
+        # The page's address today: published, or still in the draft only.
+        target = f"/{SLUG}/" + ("" if stem + ".md" in PUBLISHED else "working/") + f"{stem}/" + (f"#{anchor}" if anchor else "")
+        for source in (f"/{SLUG}/{old}", f"/{SLUG}/working/{old}"):
+            lines += [f"{source}/ {target} 301", f"{source} {target} 301"]
+    return "\n".join(lines) + "\n"
+
+
 def chapter_dates():
     """The date of the last commit to each chapter's source, for the sitemap. A shallow clone
     gives every chapter the same date, which is still better than the build time."""
@@ -591,22 +677,7 @@ def main():
     site = ROOT / "_site"
     shutil.rmtree(site, ignore_errors=True)
     site.mkdir()
-    (site / "_redirects").write_text(
-        f"/ /{SLUG}/ 302\n"
-        # The liability-shifts chapter was folded into the legal department's chapter.
-        f"/{SLUG}/working/05-liability-shifts/ /{SLUG}/06c-the-blessing-of-the-legal-department/#who-answers-for-the-reading 301\n"
-        # The oak figure was renamed when its title became "The oak is pruned".
-        f"/{SLUG}/images/oak-falls.png /{SLUG}/images/oak-pruned.png 301\n"
-        f"/{SLUG}/images/social-card-oak-falls.png /{SLUG}/images/social-card-oak-pruned.png 301\n"
-        # The banana-peel and witness-box chapters were folded into the chapters on how AI fails and on the three standards.
-        f"/{SLUG}/working/06-the-banana-peel/ /{SLUG}/03b-what-do-we-do-with-a-drunken-sailor/#the-banana-peel 301\n"
-        f"/{SLUG}/working/06b-the-bot-in-the-witness-box/ /{SLUG}/09-the-protocol-that-follows/#the-bot-in-the-witness-box 301\n"
-        # The insurance overview became Appendix H's worked example; the full primer became the companion.
-        f"/{SLUG}/working/app-f-ai-insurance-overview/ /{SLUG}/app-h-ai-insurance-primer/ 301\n"
-        f"/{SLUG}/working/app-g-ai-insurance-full-primer/ /{SLUG}/companion-ai-insurance-primer/ 301\n"
-        # "Tensions built into the tender" was removed; its Texas evidence is in the chapter on bids as data.
-        f"/{SLUG}/working/01-expecting-a-divorce/ /{SLUG}/08b-the-zombie-lost-to-a-file-format/ 301\n",
-        encoding="utf-8")
+    (site / "_redirects").write_text(redirects(), encoding="utf-8")
     (site / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (site / "_headers").write_text(headers(docs), encoding="utf-8")
     write_llms(site, docs)

@@ -42,7 +42,7 @@ sources:
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
   - {title: "Legal 500, 'Focus on construction: liability of consultants in tendering process' (quoting Cardinal Construction v Brockville, 1984)", url: "https://www.legal500.com/intelligence/canada/real-estate-and-construction/focus-on-construction-liability-of-consultants-in-tendering-process"}
-book: [02d-the-vendors.md, 06e-the-underwriters-chapter.md, 09-the-protocol-that-follows.md, 06c-the-blessing-of-the-legal-department.md, 09b-the-monsters-we-kept.md]
+book: [the-vendors.md, insuring-the-bidders-margin.md, three-standards.md, the-legal-department.md, bigger-ideas-set-aside.md]
 terms: [Reasonable bot, Patent and latent errors]
 allow_words: [certified]
 ---

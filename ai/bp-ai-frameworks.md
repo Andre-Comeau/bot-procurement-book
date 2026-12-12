@@ -35,9 +35,9 @@ sources:
   - {title: "MITRE ATLAS, Adversarial Threat Landscape for Artificial-Intelligence Systems", url: "https://atlas.mitre.org/"}
   - {title: "AIUC-1, the Artificial Intelligence Underwriting Company's standard for AI agents", url: "https://standard.aiuc-1.com/"}
   - {title: "RICS, Responsible use of artificial intelligence in surveying practice, professional standard, 1st edition, mandatory from 9 March 2026", url: "https://www.rics.org/profession-standards/rics-standards-and-guidance/conduct-competence/responsible-use-of-ai"}
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
-book: [09-the-protocol-that-follows.md, 06f-the-insurers.md]
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+  - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/the-insurers/"}
+book: [three-standards.md, the-insurers.md]
 terms: [Tool test, Sign-off, Estimate file, Tolerance band, Standard bot]
 allow_words: [certified]
 ---

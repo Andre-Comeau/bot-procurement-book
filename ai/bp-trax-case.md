@@ -23,8 +23,8 @@ related:
   - {id: bp-procurement-loop, relation: see-also}
 sources:
   - {title: "Washington Technology, 'Trax loses White Sands protest, but judge hits government over AI disclosures' (2026)"}
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick', section 'The bot in the witness box'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/#the-bot-in-the-witness-box"}
-book: [09-the-protocol-that-follows.md, 02-the-tender-is-the-api.md]
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick', section 'The bot in the witness box'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/#the-bot-in-the-witness-box"}
+book: [three-standards.md, the-tender-and-the-flood-of-ai-bids.md]
 ---
 
 # TRAX v United States (2026): an agency's AI evaluation goes on the record

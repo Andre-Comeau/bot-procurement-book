@@ -24,10 +24,10 @@ related:
   - {id: bp-stakeholder-trades, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/02-the-tender-is-the-api/"}
-  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
-  - {title: "Bot Procurement, chapter 14, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/00c-introduction/"}
-book: [02-the-tender-is-the-api.md, 08b-the-zombie-lost-to-a-file-format.md, 00c-introduction.md]
+  - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}
+  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}
+  - {title: "Bot Procurement, chapter 14, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/what-ai-gets-right/"}
+book: [the-tender-and-the-flood-of-ai-bids.md, where-bids-already-travel-as-data.md, what-ai-gets-right.md]
 terms: [PDF zombie (the zombie garden)]
 ---
 

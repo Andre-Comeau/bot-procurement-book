@@ -20,9 +20,9 @@ related:
   - {id: bp-stakeholder-trades, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
 sources:
-  - {title: "Bot Procurement, prologue, closing paragraph", url: "https://books.andrecomeau.xyz/bot-procurement/00b-prologue/"}
+  - {title: "Bot Procurement, prologue, closing paragraph", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}
   - {title: "Jan de Vries, 'The Industrial Revolution and the Industrious Revolution', Journal of Economic History 54(2), 1994, pp. 252-254 (the 'Revolt of the Medievalists')"}
-book: [00b-prologue.md, 10-the-meta-goal.md]
+book: [prologue.md, the-goal.md]
 terms: [Bot Procurement, Bot Construction]
 allow_words: [tested]
 ---

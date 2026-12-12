@@ -30,7 +30,7 @@ related:
 sources:
   - {title: "This project's insurance analysis of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
   - {title: "This project's own test of its prototype estimator on 224 Texas highway contracts, a development self-test and not an independent audit"}
-book: [06e-the-underwriters-chapter.md, 07-building-an-estimator-in-public.md, app-h-ai-insurance-primer.md, companion-ai-insurance-primer.md]
+book: [insuring-the-bidders-margin.md, the-estimator-and-the-evaluator.md, insuring-an-ai-estimator.md, ai-insurance-primer.md]
 terms: [Typical miss, Lean, Spread, Gross miss, Deductible, Range, Reference price, Bid spread, Engineer's estimate]
 ---
 

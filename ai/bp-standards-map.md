@@ -33,11 +33,11 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/app-f-who-to-talk-to-first/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+  - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/who-to-talk-to-first/"}
   - {title: "David Lang, 'Standards Make the World', essay for the Summer of Protocols"}
   - {title: "Venkatesh Rao, 'Afterword', The Protocol Reader (2025)"}
-book: [09-the-protocol-that-follows.md, app-f-who-to-talk-to-first.md]
+book: [three-standards.md, who-to-talk-to-first.md]
 terms: [Three standards, Documents standard, Template, Tool test, Sign-off, Listener]
 ---
 

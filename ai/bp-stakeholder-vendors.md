@@ -26,10 +26,10 @@ related:
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/02d-the-vendors/"}
+  - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/the-vendors/"}
   - {title: "Shreeda Segan, 'Dangerous Dating Protocols', in The Protocol Reader (2025)"}
   - {title: "Chenoe Hart, 'Addressable Space', in The Protocol Reader (2025)"}
-book: [02d-the-vendors.md]
+book: [the-vendors.md]
 allow_words: [certified]
 ---
 # Stakeholders: what construction software vendors stand to gain

@@ -25,8 +25,9 @@ The book began in public during the Protocol Institute's [PiBoWriMo 2026](https:
 ## Layout
 
 - `manuscript/`: one Markdown file per chapter. Working notes for each chapter (brief, sources, open questions) are kept outside this repository.
-  - File names keep their first numbers, so they no longer follow reading order: `PARTS` in `build_site.py` holds the order and the chapter numbers.
-  - `00b-prologue.md` is the author's status write-up for the Institute, placed as the prologue.
+  - A file's name is its page's web address: `the-buyers.md` is read at `/bot-procurement/the-buyers/`. The names carry no chapter numbers, so they stay the same when chapters move. `PARTS` in `build_site.py` holds the reading order and the chapter numbers.
+  - Renaming a file moves its page. Add the old name to `MOVED` in `build_site.py`, and the site redirects the old address to the new one.
+  - `prologue.md` is the author's status write-up for the Institute, placed as the prologue.
 - `outline.md`: a map of the book in reading order, one paragraph per chapter.
 - `ai/`: the AI-first edition, written for AI assistants and search engines: one short Markdown module per question, with its sources beside each claim. `ai/README.md` explains the format, and `ai/sources.yaml` holds the sources and the passages quoted from them.
 - `tools/`: `build_ai.py` checks the modules and writes their index, FAQ and sources page; `ai_sync.py` reports which modules to revisit after the book has changed; `release_check.py` runs the checks before a release; `build_book.py` builds the whole book as one Markdown file, plain text, EPUB and PDF.

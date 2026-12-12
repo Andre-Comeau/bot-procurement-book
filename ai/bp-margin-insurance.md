@@ -40,7 +40,7 @@ related:
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
 sources: []
-book: [06e-the-underwriters-chapter.md, app-e-pilot-term-sheet.md, app-h-ai-insurance-primer.md, 06c-the-blessing-of-the-legal-department.md]
+book: [insuring-the-bidders-margin.md, pilot-term-sheet.md, insuring-an-ai-estimator.md, the-legal-department.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
 ---
 
@@ -79,7 +79,7 @@ The policy in this module borrows all three habits, and the basis risk comes wit
 | $9.41 million | 15 percent below, at the edge of the range | Pays the most it can, about $810,000 |
 | More than $9.41 million | More than 15 percent below, outside the range | Pays nothing: a bid sent in outside the range is not covered |
 
-[The companion primer](https://books.andrecomeau.xyz/bot-procurement/companion-ai-insurance-primer/) works this bid through in full, and [Appendix H](https://books.andrecomeau.xyz/bot-procurement/app-h-ai-insurance-primer/) sums it up.
+[The companion primer](https://books.andrecomeau.xyz/bot-procurement/ai-insurance-primer/) works this bid through in full, and [Appendix H](https://books.andrecomeau.xyz/bot-procurement/insuring-an-ai-estimator/) sums it up.
 
 ## "Right nine times in ten is good enough"
 

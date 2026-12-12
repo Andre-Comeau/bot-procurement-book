@@ -30,7 +30,7 @@ sources:
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
   - {title: "American Institute of Architects, AIA Document A701-2018, Instructions to Bidders, section 3.2.1"}
   - {title: "Triax Pacific, Inc. v. West, 130 F.3d 1469 (Fed. Cir. 1997)"}
-book: [06c-the-blessing-of-the-legal-department.md]
+book: [the-legal-department.md]
 terms: [Keyholder]
 allow_words: [conforming]
 ---

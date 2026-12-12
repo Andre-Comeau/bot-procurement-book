@@ -39,9 +39,9 @@ sources:
   - {title: "UK BIM Alliance, Centre for Digital Built Britain and BSI, Information Management according to BS EN ISO 19650, Guidance Part 1: Concepts, April 2019"}
   - {title: "Centre for Digital Built Britain, The Gemini Principles, 2018", url: "https://doi.org/10.17863/CAM.32260"}
   - {title: "buildingSMART International, Information Delivery Specification (IDS), version 1.0, 4 June 2024", url: "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/"}
-  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-book: [09-the-protocol-that-follows.md, 08b-the-zombie-lost-to-a-file-format.md]
+  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+book: [three-standards.md, where-bids-already-travel-as-data.md]
 terms: [Template, Three standards, Bill of quantities]
 allow_words: [certified, certifies]
 ---

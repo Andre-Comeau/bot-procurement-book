@@ -26,9 +26,9 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
+  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/"}
   - {title: "Josh Stark, 'Atoms, Institutions, Blockchains', in The Protocol Reader (2025)"}
-book: [06c-the-blessing-of-the-legal-department.md]
+book: [the-legal-department.md]
 terms: [Crystals and mud, Record, Trigger, Reference price, Sign-off, Margin insurance, Autonomous bidding]
 ---
 

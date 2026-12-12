@@ -27,14 +27,14 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-margin-insurance, relation: contrasts}
 sources:
-  - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/06f-the-insurers/"}
+  - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/the-insurers/"}
   - {title: "Surety & Fidelity Association of America, Surety Results 2023Y (preliminary)", url: "https://mbasurety.com/wp-content/uploads/2024/04/SFAA-Surety-Results_2023Y.pdf"}
   - {title: "AM Best special report on US surety, 19 January 2026 (summary)", url: "https://www.businesswire.com/news/home/20260119512086/en/"}
   - {title: "Old Republic Surety, Can you explain your bid spread?", url: "https://orsurety.com/blog/can-you-explain-your-bid-spread"}
   - {title: "Surety Information Office, Modern Contractor Solutions, October 2007 (SFAA review of 86 claims)", url: "https://suretyinfo.org/pdf/WhyContractorsFailMCS.pdf"}
   - {title: "Congressional Research Service, SBA Surety Bond Guarantee Program, R42037, updated 18 July 2025", url: "https://www.everycrsreport.com/reports/R42037.html"}
   - {title: "US Small Business Administration, news release 26-20, 13 January 2026 (FY2025 results)", url: "https://legacy.sba.gov/article/2026/01/13/growth-demand-manufacturing-drives-record-surety-bond-guarantees-fy25"}
-book: [06f-the-insurers.md, 02c-the-bidders.md, 06e-the-underwriters-chapter.md]
+book: [the-insurers.md, the-bidders.md, insuring-the-bidders-margin.md]
 terms: [Surety, Bid spread]
 ---
 

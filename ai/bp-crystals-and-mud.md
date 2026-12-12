@@ -33,10 +33,10 @@ related:
   - {id: bp-protocol-ideas, relation: see-also}
 sources:
   - {title: "Carol M. Rose, 'Crystals and Mud in Property Law', 40 Stanford Law Review 577 (1988)", url: "https://openyls.law.yale.edu/handle/20.500.13051/1088"}
-  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/06c-the-blessing-of-the-legal-department/"}
-  - {title: "Bot Procurement, chapter 6, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/02b-the-buyers/"}
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-book: [06c-the-blessing-of-the-legal-department.md, 02b-the-buyers.md, 09-the-protocol-that-follows.md, app-c-glossary.md]
+  - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/"}
+  - {title: "Bot Procurement, chapter 6, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/the-buyers/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+book: [the-legal-department.md, the-buyers.md, three-standards.md, glossary.md]
 terms: [Crystals and mud, Forfeiture, Adjudication, Margin insurance, Reference price, Reasonable bot, Patent and latent errors, Floor, Range, Record, Sign-off, Buyer as its own insurer]
 ---
 

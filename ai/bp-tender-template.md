@@ -31,12 +31,12 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
 sources:
-  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/09-the-protocol-that-follows/"}
-  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/08b-the-zombie-lost-to-a-file-format/"}
+  - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+  - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}
   - {title: "GAEB, certification of data-exchange software", url: "https://www.gaeb.de/de/produkte/gaeb-datenaustausch/zertifizierung/"}
   - {title: "Dorian Taylor, 'Retrofitting the Web', in The Protocol Reader (2025)"}
   - {title: "Chenoe Hart, 'Addressable Space', in The Protocol Reader (2025)"}
-book: [09-the-protocol-that-follows.md, 08b-the-zombie-lost-to-a-file-format.md, 00c-introduction.md]
+book: [three-standards.md, where-bids-already-travel-as-data.md, what-ai-gets-right.md]
 terms: [Template, PDF zombie (the zombie garden), Tender]
 allow_words: [certified, certifies]
 ---

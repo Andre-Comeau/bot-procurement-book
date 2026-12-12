@@ -139,6 +139,9 @@ def check_sitemap():
     report("sitemap", problems)
 
 
+# The companion primer: the numbers check leaves it out, and the one-copy check below
+# compares Appendix H with it.
+COMPANION = MS / "ai-insurance-primer.md"
 CURRENT = ["0.037%", "4.5%"]
 RETIRED = [r"0\.15%", r"\$12,000", r"\$8,800", r"0\.11%", r"\$12\.80", r"\$11\.24"]
 
@@ -148,7 +151,7 @@ def check_numbers():
     texts = {}
     for d in [ROOT / "ai", MS]:
         for f in d.glob("*.md"):
-            if f.name.startswith("companion"):
+            if f == COMPANION:
                 continue
             texts[f] = f.read_text(encoding="utf-8")
     joined = "\n".join(texts.values())
@@ -166,7 +169,7 @@ def check_numbers():
 # numbers: every dollar or percent figure in the appendix, and every count of three digits or
 # more, must also be in the companion. The appendix's table is the companion's own, so each of its
 # rows must read the same there.
-ONE_COPY = (MS / "app-h-ai-insurance-primer.md", MS / "companion-ai-insurance-primer.md")
+ONE_COPY = (MS / "insuring-an-ai-estimator.md", COMPANION)
 FIGURE = r"\$\d[\d,.]*\d(?: million| billion)?|\$\d|\d[\d,.]*%|\b\d{1,3}(?:,\d{3})+\b|\b\d{3,}\b"
 
 
