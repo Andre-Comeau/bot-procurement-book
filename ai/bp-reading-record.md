@@ -60,7 +60,7 @@ Chapter 17 of the book imagines a case that has not happened yet: a tender with 
 
 ## Where the record could be kept
 
-Two existing standards offer a home. An extension to the Open Contracting Data Standard for signed readings would put them beside the contract data governments already publish. The ISO 19650 common data environment gives each file a status, a revision and an approval, and the book maps the bid as sent onto its published state and the record a court or insurer reads later onto its archived one ([existing standards](bp-existing-standards.md), [where the standards would attach](bp-standards-map.md)).
+Two existing standards offer a home. An extension to the Open Contracting Data Standard for signed readings would put them beside the contract data governments already publish. The ISO 19650 common data environment gives each file a status, a revision and an approval, and the project's reading maps the bid as sent onto its published state and the record a court or insurer reads later onto its archived one ([existing standards](bp-existing-standards.md), [where the standards would attach](bp-standards-map.md)).
 
 ## What the evaluator records
 
