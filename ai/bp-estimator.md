@@ -11,7 +11,7 @@ summary: >
   typically misses by about 18 percent and leans about 8 percent high; the two were scored in different
   ways and cannot be set side by side. Nobody outside the project has rerun these figures, the check on
   newer contracts has not been run, and the estimator should not be bid from yet.
-updated: 2026-12-05
+updated: 2026-12-12
 audience: [researchers, estimators, buyers, AI vendors, insurers]
 questions:
   - How accurate is an AI estimator on highway bids?
@@ -54,7 +54,7 @@ terms: [Estimator (the project's), Engineer's estimate, Second opinion]
 
 ## How to read the numbers
 
-The checks used contracts the estimator had not learned from, so they show the method works beyond its training data and that its error is known on that set. But each version was chosen knowing how the previous one scored, so the figures probably flatter it a little, by an amount nobody has measured. A check on newer bid results that the project has left alone will come once there is a product and someone who wants the answer. The figures do not show that someone outside the project can rerun them, or that a court would accept the number.
+The checks used contracts the estimator had not learned from, so they show how far it misses on contracts outside its training data. But each version was chosen knowing how the previous one scored, so the figures probably flatter it a little, by an amount nobody has measured. A check on newer bid results that the project has left alone will come once there is a product and someone who wants the answer. The figures do not show that someone outside the project can rerun them, or that a court would accept the number.
 
 Three data sets, in plain words, for the version checked in October:
 

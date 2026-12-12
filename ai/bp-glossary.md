@@ -106,7 +106,7 @@ The proposed form of a tender written for machines: plain text, Markdown for the
 In the book: Template (tender template).
 
 ### Record {#record}
-The entry kept for each bot reading someone relies on: which documents were read (by fingerprint), which bot and version, with what settings, what it found, when, and who chose to rely on it. It is what lets a dispute be settled after a loss. A proposal; it is a clause in the tool test and the sign-off rather than a standard of its own.
+The entry kept for each bot reading someone relies on: which documents were read (by fingerprint), which bot and version, with what settings, what it found, when, and who chose to rely on it. It is what lets a dispute be settled after a loss. A proposal; it is a clause in the tool test and the sign-off rather than a standard of its own. The market's record is a different thing: the past prices that buyers publish, which the estimator learns from.
 
 In the book: Record (run record).
 

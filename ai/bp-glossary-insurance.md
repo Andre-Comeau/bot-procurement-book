@@ -58,6 +58,9 @@ The record of an estimate and what went into it, with the costs the bidder decla
 ### Pure economic loss {#pure-economic-loss}
 A loss of money with no injury to anyone and no damage to property, which is what a low price causes. Products liability does not cover it and negligence rarely reaches it, which is why the book carries it with margin insurance instead.
 
+### Insurance business analysis {#insurance-business-analysis}
+The book's name for the project's working-out of what margin insurance would cost and when it is worth buying, done by simulation on stated assumptions. These modules and the book's Appendix H call its engine the pricing model. It is not the [Model](bp-model.md), the project's four prices for a job.
+
 ### Expected loss {#expected-loss}
 The average loss over a very long run: the size of the loss multiplied by its chance. A house worth $200,000 with a one-in-200 chance of burning each year has an expected loss of $1,000 a year.
 

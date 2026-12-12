@@ -9,7 +9,7 @@ summary: >
   the project's design the check flags and never sets a price, each firm runs it privately on its own
   bid, and nobody else sees the result before the bids are in. The question is open and belongs with
   competition lawyers.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [lawyers, bidders, buyers, standard writers, researchers]
 questions:
   - Could a shared AI reference price help bidders collude?

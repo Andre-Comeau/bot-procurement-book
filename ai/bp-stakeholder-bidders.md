@@ -9,7 +9,7 @@ summary: >
   margin. Bidders would gain a check before the bid goes in, a way for managers to trust bids they did
   not build, and a fair hearing; they fear a record that proves what they knew and everyone leaning on
   the same bot.
-updated: 2026-12-11
+updated: 2026-12-12
 audience: [bidders, contractors, estimators, sureties]
 questions:
   - What does Bot Procurement offer construction bidders?
