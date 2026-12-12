@@ -53,6 +53,7 @@ terms: [Estimator (the project's), Engineer's estimate, Second opinion]
 - **Not yet a price to bid from:** as the tools stand, a check would send about one bid in ten back to be priced by hand, and cover on a checked bid would cost about 2.3 percent of the contract, about $188,000 on an $8 million job, against about 0.037 percent for a bot at the 4.5 percent target ([margin insurance](bp-margin-insurance.md)).
 - **Not public yet:** the estimator and the Model behind it are private while they are being built, and a public version is expected in spring 2027. Until then nobody outside the project can run the estimator or rerun the figures on this page.
 - **Aim:** not to match the winning bid to within two or three percent, which no estimate can, because bidders pricing the same drawings differ by 5 to 8 percent. The aim is to pass the proposed [tool test](bp-tool-test.md). Until then its price is a [second opinion](bp-glossary.md#second-opinion), not a decision.
+- **The goal, in the author's terms:** an estimator that lands within 4.5 percent of bidders' costs, on the low side. That stands for the largest bidders' cost plus their net profit. Some items may come out lower, to reflect the larger margins, or the owner's or manager's salary, on work usually done by lower-cost contractors. It is the same 4.5 percent the insurance is priced at ([margin insurance pricing](bp-margin-insurance-pricing.md)).
 
 ## How to read the numbers
 
