@@ -4,7 +4,7 @@
 
 *Each term names the chapter where it is used most.*
 
-**Adverse selection.** The firms keenest to buy a policy tend to be the ones most likely to claim; cover sold with the bot, for every bid it prices, leaves none to pick (chapter 3, Appendix H).
+**Adverse selection.** The firms keenest to buy a policy tend to be the ones most likely to claim; insurance sold with the bot, for every bid it prices, leaves none to pick (chapter 3, Appendix H).
 
 **Aggregate limit.** The most an insurer will pay in a year across every customer of one bot; with it, a shared bad year cuts every claim in proportion (chapter 3, Appendix H).
 
@@ -36,7 +36,7 @@
 
 **Capital.** Money an insurer holds beyond the premiums it expects to pay out, so that it can survive a bad year. Its owners want a return on it, and that return is part of every premium (Appendix H).
 
-**Change order.** A signed change to the work after the contract is let, with its price. Every change is a purchase from a supplier of one, because only the builder already on site can do it (chapter 16).
+**Change order.** A signed change to the work after the contract is awarded, with its price. Every change is a purchase from a supplier of one, because only the builder already on site can do it (chapter 16).
 
 **Construction Manager.** A builder hired early, for its qualifications, to advise on the design and then manage the building of it, usually at a price agreed with open books (chapter 4).
 
@@ -58,7 +58,7 @@
 
 **Estimator.** A bot the project is building that will put a price on each line of a tender from what bidders have charged before, as a second opinion before the tender closes (chapter 16).
 
-**Evaluator.** The estimator pointed the other way: a tool that will check the price of a change after the contract is let, draft the memo that says whether it is fair and reasonable, and hand it to a person to sign (chapter 16).
+**Evaluator.** The estimator pointed the other way: a tool that will check the price of a change after the contract is awarded, draft the memo that says whether it is fair and reasonable, and hand it to a person to sign (chapter 16).
 
 **Fair and reasonable.** The test a public buyer has to meet, in writing, before paying a price nobody competed for, such as the price of a change (chapter 16).
 
@@ -74,6 +74,8 @@
 
 **Hard bid.** A tender won on price alone, usually a lump sum, by the lowest bidder that meets the terms (chapter 4).
 
+**Insurance business analysis.** The project's working-out of what margin insurance would cost and when it is worth buying, done by simulation on stated assumptions. Appendix H calls its engine the pricing model (chapter 3, Appendix H).
+
 **Jig, jigbot.** A jig holds the work and the tool in the right relation so a hard cut can be made again, safely, by anyone on the crew. A jigbot is what a tradesperson will build when they set up and teach a robot for the task at hand, the way they would build a jig (chapter 9).
 
 **Key.** One of the four answers to a flood of requests: deciding who may send one. Construction's keys are prequalification and capacity ratings (chapter 1).
@@ -86,7 +88,7 @@
 
 **Lump sum.** One price for the whole of the work, or for a few large parts, instead of a price for each line (chapters 4 and 16).
 
-**Margin insurance.** The bidder's cover in the book's plan: a policy that would pay part of the shortfall on a job won at a bot's price, when the bid sat more than 5% of the contract price below a published reference price on the day of award. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendices E and H).
+**Margin insurance.** The bidder's insurance in the book's plan: a policy that would pay part of the shortfall on a job won at a bot's price, when the bid sat more than 5% of the contract price below a published reference price on the day of award. The premium is paid on each job won, as a share of the contract, the way a bond premium is. No insurer offers it yet (chapter 3 and Appendices E and H).
 
 **Margin Protection.** A US crop insurance plan that pays a farmer when the expected margin per acre in the county, worked out from published yields and futures prices, falls below a trigger. The farm's own results do not set the payment. Margin insurance for construction bids borrows its shape (Appendix H).
 
@@ -110,11 +112,11 @@
 
 **Pure economic loss.** A loss of money with no injury to anyone and no damage to property, which is what a low price causes. Products liability does not cover it and negligence rarely reaches it, which is why the book carries it with margin insurance instead (chapter 12).
 
-**Range.** The published band around the standard's answer inside which another answer counts as reasonable. A tool whose answers land inside it on the test set can be deemed reasonable, and a policy covers only a price inside it. In the book's insurance design the range ends at a bid 15% below the reference price (chapters 3 and 17).
+**Range.** The published band around the standard's answer inside which another answer counts as reasonable. A tool whose answers land inside it on the test set can be treated as reasonable, and a policy covers only a price inside it. In the book's insurance design the range ends at a bid 15% below the reference price (chapters 3 and 17).
 
 **Reasonable bot.** The bot a judge would compare others against when asking what a careful reader should have understood from a tender, the way the law already asks what a reasonable bidder would have understood (prologue and chapters 14 and 17).
 
-**Record.** What is kept each time a bot's reading is relied on: the tender, the version of the standard it was read against, and the reading, so a court can check it later. It is a clause in the tool test and the sign-off rather than a standard of its own (chapters 12 and 17).
+**Record.** What is kept each time a bot's reading is relied on: the tender, the version of the standard it was read against, and the reading, so a court can check it later. It is a clause in the tool test and the sign-off rather than a standard of its own (chapters 12 and 17). The market's record is a different thing: the past prices that buyers publish, which the estimator learns from (chapter 7).
 
 **Reference price.** A published price for a job, worked out by a published method from dated public prices, that a claim is settled against. The Model is the project's first attempt at one (chapter 3 and Appendix H).
 
@@ -150,7 +152,7 @@
 
 **Three standards.** The book's proposal for the documents a bot reads (the template), the test a pricing bot sits (the tool test) and the person who signs for what it found (the sign-off) (chapter 17).
 
-**Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. A bot that lands inside the tolerance on that set passes, and the tolerance is not set yet. The first prices it measures are the Model's four, from the floor up to the price of a large firm. Drafted now and fixed when the estimator has earned it (chapter 17).
+**Tool test.** The second of the three standards: a public set of tenders a bot has never seen, one fixed way of scoring its prices against what bidders bid, and a published miss rate with a tolerance. A bot that lands inside the tolerance on that set passes, and the tolerance is not set yet. The first prices it measures are the Model's four, from the floor up to the price of a large firm. Drafted now and fixed once the evidence is in (chapter 17).
 
 **Trigger.** What sets off a payment under a policy. In the book's design it is a bid more than 5% of the contract price below the reference price on the day of award, on a job that goes on to lose money (chapter 3 and Appendix H).
 
@@ -175,8 +177,8 @@
 - **CCDC.** Canadian Construction Documents Committee, which publishes Canada's standard construction contracts.
 - **FAR.** The US Federal Acquisition Regulation.
 - **GAEB.** The German standard for exchanging bills of quantities as data.
-- **GAN.** Generative adversarial network: a pair of programs trained against each other, one making fakes and the other trying to catch them (chapters 7 and 12).
 - **IDS.** Information Delivery Specification, a buildingSMART format that says what information a model must contain.
+- **IETF.** The Internet Engineering Task Force, the group that writes the Internet's standards.
 - **IFC, IFCX.** Industry Foundation Classes, the open format for building models; IFCX is the next version, being written as small JSON records.
 - **ISO 10845.** The international standard for construction procurement procedure.
 - **JSON.** A plain-text format for structured data that both people and programs can read.
