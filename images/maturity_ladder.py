@@ -1,5 +1,5 @@
 """From signer to autonomous bidding: the maturity ladder (schematic, not data).
-Rungs follow chapter 17's versions and chapter 19's goal; the insurance column follows chapters 3 and 13.
+Rungs follow chapter 17's three rungs and chapter 19's goal; the insurance column follows chapters 3 and 13.
 Usage: python images/maturity_ladder.py images/maturity-ladder  (writes .svg and .html)
 """
 import sys, html
@@ -9,14 +9,14 @@ def t(x, y, s, cls, fill=None, anchor="start"):
     f = f' fill="{fill}"' if fill else ""
     return f'<text x="{x:.0f}" y="{y:.0f}" class="{cls}" text-anchor="{anchor}"{f}>{html.escape(s)}</text>'
 RUNGS = [  # bottom to top
-    ("Version 1.0", "Momentum", ["One trade first. The template published,", "and every reading signed by a person."],
+    ("First rung", "Momentum", ["One kind of work first, with a public version", "of the estimator that people can use."],
      "A person signs every line", "The bidder carries every miss"),
-    ("Version 2.0", "Proof of work", ["The evaluator in an owner's hands, and the", "first tenders issued with the template."],
+    ("Second rung", "Proof of work", ["The evaluator in an owner's hands, and the", "first tenders issued with the template."],
      "A named person signs each reading", "A pilot policy, on a few bidders"),
-    ("Version 3.0", "The working model", ["The tool test built from the signed readings,", "with a published range."],
+    ("Third rung", "The test", ["The tool test built from the signed readings,", "with a published range."],
      "A person looks at what the test flags", "Margin insurance on checked bids"),
-    ("The goal", "Autonomous bidding", ["The bot bids on its own, backed by the test,", "a public reference price and cover."],
-     "Signing is a choice, not a rule", "Cover sold with the bot"),
+    ("The goal", "Autonomous bidding", ["The bot bids on its own, backed by the test,", "a public reference price and insurance."],
+     "Signing is a choice, not a rule", "Insurance sold with the bot"),
 ]
 o = [f'<rect width="{W}" height="{H}" fill="{C["canvas"]}"/>',
      t(80, 70, "SCHEMATIC, NOT DATA", "eyebrow"),

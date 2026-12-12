@@ -83,7 +83,7 @@ A reading has to be rerunnable next year for a dispute to be settled, and hosted
 
 ## The flywheel
 
-The version numbers count stages of the project, not editions of the book. Version 1.0 builds momentum by being usable. Version 2.0 shows benefits a buyer can count (claims never started, reviews not paid for), which is the evaluator's job. Version 3.0 is a working model from which a first standard can be reverse-engineered. Owners who adopt it produce standard records, which make the next tool cheaper and more accurate.
+The project is still working toward the estimator's first public version, expected in spring 2027. That version is meant to build momentum by being usable, and to be the working tool from which a first standard can be reverse-engineered. The evaluator's job is to show benefits a buyer can count (claims never started, reviews not paid for). Owners who adopt it produce standard records, which make the next tool cheaper and more accurate. Earlier drafts of the book numbered three stages, versions 1.0 to 3.0; the book no longer does.
 
 ## Aside: what the estimator costs bidders
 

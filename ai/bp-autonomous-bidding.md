@@ -60,13 +60,13 @@ Its answer is to make the signature cheaper to give and safer to rely on, until 
 
 ## The rungs
 
-The book sets out four rungs between today's signer and a bot that bids on its own, each trusting the bot a little further. The version numbers count stages of the project, not editions of the book, and the project is working toward the first rung now. Its estimator and the Model behind it are not public yet, and a public version is expected in spring 2027.
+The book sets out four rungs between today's signer and a bot that bids on its own, each trusting the bot a little further. The rungs carry no version numbers. The project is working toward the first rung now: its estimator and the Model behind it are not public yet, and a public version is expected in spring 2027.
 
 | Rung | Who signs | Who carries a miss | Reached when |
 |---|---|---|---|
-| Version 1.0, momentum | A person signs every line | The bidder carries every miss | The template is published for one trade, and every reading is signed |
-| Version 2.0, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, and a first tender goes out with the template beside the PDF |
-| Version 3.0, the working model | A person looks at what the test flags | Margin insurance covers checked bids | The tool test is built from the signed readings, and its range is published |
+| First rung, momentum | A person signs every line | The bidder carries every miss | A public version of the estimator is out for one kind of work |
+| Second rung, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, and a first tender goes out with the template beside the PDF |
+| Third rung, the test | A person looks at what the test flags | Margin insurance covers checked bids | The tool test is built from the signed readings, and its range is published |
 | The goal, autonomous bidding | Signing is a choice, not a rule | The cover is sold with the bot | The tender meets the documents standard, the bot has passed the test, a reference price is published for it, and the cover is in force |
 
 For the third rung, the book's insurance primer puts the test record the cover would need at about 540 bids to measure a bot's typical miss, and about 4,300 to count its very large misses.
