@@ -1,6 +1,6 @@
 # The designers and consultants: checking the documents before issue
 
-A design firm makes its fee on the documents and loses it after them. The drawings and the specification go out to tender, and the questions start. Bidders ask what a detail means. Addenda go out. During construction come requests for information, submittal reviews, change pricing and the occasional claim. Most fees pay for all of this with a fixed slice, and a good share of the work traces back to gaps and conflicts in the documents themselves.
+A design firm makes its fee on the documents and loses it after them. The drawings and the specification go out to tender, and the questions start. Bidders ask what a detail means. Addenda go out. During construction come requests for information, submittal reviews (checks of the product data and shop drawings the builder sends in), change pricing and the occasional claim. Most fees pay for all of this with a fixed slice, and a good share of the work traces back to gaps and conflicts in the documents themselves.
 
 The offer to designers and consultants is less administration, earned by checking the documents before they are issued. The check is a second reading, by machines that have no stake in the answer.
 
@@ -34,9 +34,9 @@ Designers already trust this logic. On British highway structures, the checker's
 
 The check starts with what a bid prices: counts and quantities, such as how many doors, how much concrete, how many metres of pipe. Positions and shapes come next, and a full model last.
 
-The bots cannot do the full version yet. A 2026 benchmark gave seven leading models 324 small changes to make in existing building models. The best averaged about half, and none fully solved more than one task in thirty. Those tasks start from a finished model and a plain instruction. Building a model from drawings and a specification is harder.
+The bots cannot do the full version yet. A 2026 benchmark gave seven leading AI systems 324 small changes to make in existing building models. The best averaged about half, and none fully solved more than one task in thirty. Those tasks start from a finished model and a plain instruction. Building a model from drawings and a specification is harder.
 
-A failed reading has two possible causes, weak documents or a weak bot. So each bot sits a set of reference projects first, where the right model is already known, and only bots that pass count as readers. Agreement among them shows that the documents are clear, not that the design is right. Bots from different makers can also share one blind spot if they run on the same underlying model, so "independent" needs a written meaning, as it already has for the checking engineer.
+A failed reading has two possible causes, weak documents or a weak bot. So each bot sits a set of reference projects first, where the right model is already known, and only bots that pass count as readers. Agreement among them shows that the documents are clear, not that the design is right. Bots from different makers can also share one blind spot if they are built on the same underlying AI, so "independent" needs a written meaning, as it already has for the checking engineer.
 
 ## What they need
 
