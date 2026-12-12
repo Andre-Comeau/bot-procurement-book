@@ -72,6 +72,8 @@ Construction Financial Management Association and Industry Insights. "CFMA's 202
 
 Consumer Financial Protection Bureau. "Quality Control Standards for Automated Valuation Models." Final rule page, and *Fast Facts*, July 2024. https://www.consumerfinance.gov/rules-policy/final-rules/quality-control-standards-for-automated-valuation-models/. Issued with five other federal regulators and published in the *Federal Register*, 7 August 2024: https://www.federalregister.gov/documents/2024/08/07/2024-16197/quality-control-standards-for-automated-valuation-models. (The five quality-control standards, in force 1 October 2025; chapter 16.)
 
+Cook, Richard I. "How Complex Systems Fail." Cognitive Technologies Laboratory, University of Chicago, 1998; revision D, 2000. https://how.complexsystems.fail/. (No failure has a single root cause; Appendix H.)
+
 Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they are evaluated. *Silicon Republic*, 26 May 2026. https://www.siliconrepublic.com/business/opinion-ai-transforming-how-tenders-are-written-but-not-how-theyre-evaluated. (Chapters 1 and 7.)
 
 Dark Reading. "Google's DMARC Push Pays Off, but Email Security Challenges Remain." February 2025. https://www.darkreading.com/remote-workforce/google-dmarc-push-email-security-challenges. (Chapters 1 and 10.)
