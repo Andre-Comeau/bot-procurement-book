@@ -125,7 +125,15 @@ The first hammer's figures were checked on 13 December 2026 against Sydney Freed
 
 **Wrong:** Price the error in silently, or report it to the buyer without the firm's decision.
 
-**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error: once a reasonable bidder's bot would have found it, the error is patent. The book's chapter 4 gives the public evidence that such errors are seen and priced: Texas publishes the quantity it tendered on each line of its highway contracts and the quantity it later paid, and on the lines where the state paid for far less than it had tendered, every bidder had priced the line cheap, well under the state's own estimate. The book's chapter 11 gives the case against compelling a bidder to report what its bot finds, in five reasons, and notes that the honest bidder who asks can lose to the strategic one who stays quiet.
+**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error: once a reasonable bidder's bot would have found it, the error is patent. The book's chapter 4 gives the public evidence that such errors are seen and priced: Texas publishes the quantity it tendered on each line of its highway contracts and the quantity it later paid, and on the lines where the state paid for far less than it had tendered, every bidder had priced the line cheap, well under the state's own estimate. The book's chapter 11 gives the case against compelling a bidder to report what its bot finds, in five reasons:
+
+1. Bidders are not the designers, and a duty to find errors hands them a licensed professional's liability.
+2. Nobody pays them for the review, and paying for it invites bidders who bid for the fee.
+3. A flood of minor issues would hide the major one and push tenders into the building season.
+4. Anyone can be made to ask a question, but nobody can be made to ask a useful one.
+5. Designers would have less reason to get the drawings right if the bidders were made to check them.
+
+Chapter 13 adds a sixth: a scrupulous bidder's tidy log would be read as a sign that the documents had no defects. The book grants the critics a point. They call this a guild protecting its habits, and the honest bidder who asks can lose to the strategic one who stays quiet. Its answer is that the best reason to raise an error is to stop a rival from exploiting it, which works for a firm that would rather win on its location, its crew or its capital than on the buyer's mistakes. A bot does not create that motive. It makes acting on it cheap, because a question that took an estimator half a day can be found, written and sent in minutes, and it does not change who gains from staying quiet.
 
 **Related:** [the liability gap](bp-liability-gap.md).
 

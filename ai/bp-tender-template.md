@@ -31,6 +31,7 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
   - {id: bp-tenders-as-data, relation: see-also}
+  - {id: bp-stakeholder-lawyers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}

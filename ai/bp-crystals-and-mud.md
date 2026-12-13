@@ -10,7 +10,7 @@ summary: >
   pushes courts toward mud. The book uses her for the bid that binds, which a small firm's hard case
   could soften, and for margin insurance, meant to keep that rule crisp as title insurance did for land.
   The map of the proposal as crystal and mud, and most design notes here, are the project's reading.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [lawyers, researchers, insurers, buyers, AI vendors, standards bodies]
 questions:
   - What do crystals and mud mean in law?
@@ -31,6 +31,7 @@ related:
   - {id: bp-stakeholder-lawyers, relation: see-also}
   - {id: bp-stakeholder-designers, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
 sources:
   - {title: "Carol M. Rose, 'Crystals and Mud in Property Law', 40 Stanford Law Review 577 (1988)", url: "https://openyls.law.yale.edu/handle/20.500.13051/1088"}
   - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/"}

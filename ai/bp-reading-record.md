@@ -35,6 +35,8 @@ related:
   - {id: bp-why-not-smart-contracts, relation: see-also}
   - {id: bp-ai-failure-modes, relation: see-also}
   - {id: bp-stakeholder-trades, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}

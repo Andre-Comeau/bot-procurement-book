@@ -39,10 +39,16 @@ related:
   - {id: bp-why-not-smart-contracts, relation: see-also}
   - {id: bp-vs-vendor-playbooks, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
 sources:
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
   - {title: "Legal 500, 'Focus on construction: liability of consultants in tendering process' (quoting Cardinal Construction v Brockville, 1984)", url: "https://www.legal500.com/intelligence/canada/real-estate-and-construction/focus-on-construction-liability-of-consultants-in-tendering-process"}
+  - {title: "United States v. Spearin, 248 U.S. 132 (1918), Supreme Court of the United States"}
+  - {title: "MT Højgaard A/S v E.ON Climate & Renewables UK Robin Rigg East Ltd, [2017] UKSC 59, Supreme Court of the United Kingdom, 3 August 2017, paragraph 22"}
+  - {title: "Martel Building Ltd. v. Canada, 2000 SCC 60, [2000] 2 S.C.R. 860, Supreme Court of Canada"}
+  - {title: "Don Jergler, 'Insurer Interest in AI Coverage Exclusions Growing as Risk Becomes Omnipresent', Insurance Journal, 17 August 2026", url: "https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881424.htm"}
+  - {title: "Calgary (City) v. Northern Construction Co., [1987] 2 S.C.R. 757, Supreme Court of Canada (a bidder held to a mistaken price it disclosed before award)"}
 book: [the-vendors.md, insuring-the-bidders-margin.md, three-standards.md, the-legal-department.md, bigger-ideas-set-aside.md]
 terms: [Reasonable bot, Patent and latent errors]
 allow_words: [certified]
@@ -69,7 +75,7 @@ The project read the AI terms of the major construction software platforms in No
 
 ### Insurers
 
-Verisk's CG 40 47 excludes bodily injury, property damage and personal and advertising injury arising from generative AI; CG 40 48 and CG 35 08 are narrower variants. A pricing loss is a pure economic loss, which general liability policies never covered, so the gap for a bot's price was always there; the exclusions show insurers moving away from AI risk rather than toward it. Specialist AI insurance exists for some products (for example performance guarantees underwritten one product at a time), but each needs its own validation.
+Verisk's CG 40 47 excludes bodily injury, property damage and personal and advertising injury arising from generative AI; CG 40 48 and CG 35 08 are narrower variants. A pricing loss is a pure economic loss, which general liability policies never covered, so the gap for a bot's price was always there; the exclusions show insurers moving away from AI risk rather than toward it. The book's source for how fast liability policies, and some professional ones, are being written with these exclusions is Don Jergler's article in Insurance Journal of 17 August 2026, "Insurer Interest in AI Coverage Exclusions Growing as Risk Becomes Omnipresent". Specialist AI insurance exists for some products (for example performance guarantees underwritten one product at a time), but each needs its own validation.
 
 A contractor might expect one of its ordinary policies to answer for a bid its bot priced too low. The book says none does, and none did before AI. The standard American liability form, CG 00 01, pays what the contractor becomes legally obligated to pay others as damages for bodily injury or damage to property, and a low price is neither.
 
@@ -83,7 +89,7 @@ The bond protects the owner and not the bidder ([sureties](bp-sureties.md)). The
 
 ### Bidders
 
-In common-law tendering, a bidder answers for its reading of the documents. A bot does not change that: the bidder that bids on its bot's number answers for the number. A bidder's bot that sees an error in the tender raises a second question, whether to tell the buyer; the book gives the case for and against ([worked case: the quantity everyone saw](bp-cases.md#the-quantity-everyone-saw)).
+In common-law tendering, a bidder answers for its reading of the documents. A bot does not change that: the bidder that bids on its bot's number answers for the number. The book expects liability for what a bot reads to sit with the bot's user, not with the owner of a bot that supplied the information, which matches how contract law already works. An AI vendor can tell its own customer to use the tool at their own risk. A company whose bot answers strangers cannot so easily, because a bot's answer can bind its owner when someone reasonably relies on it. Two statements are true at once: the bidder's bot's reading is the bidder's responsibility, and the buyer and its designers still answer for documents free of errors. Those documents are written for people today, which is why the book says a move to documents written for bots needs a standard, and that until one limits what a designer answers for, few designers will write for machines. A bidder's bot that sees an error in the tender raises a second question, whether to tell the buyer; the book gives the case for and against ([worked case: the quantity everyone saw](bp-cases.md#the-quantity-everyone-saw)).
 
 In Canada the bid also binds. In *Ron Engineering* (1981), the Supreme Court of Canada held that submitting a tender creates a contract of its own, and that a bidder who had made an error in its calculation could not take the bid back without losing its deposit, even though it told the owner of the error soon after the tenders were opened.
 
@@ -103,7 +109,7 @@ The Supreme Court of Canada held in *Edgeworth Construction v N.D. Lea & Associa
 
 ### A buyer's bot that answers bidders (Canada)
 
-The book argues that a buyer should not run a bot that answers bidders' questions about a tender. Bidders would each ask differently, a bot answers from probabilities, and the answers would differ from one bidder to the next. In Canada the buyer has to treat bidders equally, and a bidder who lost could say it relied on what it was told.
+The book argues that a buyer should not run a bot that answers bidders' questions about a tender. Bidders would each ask differently, a bot answers from probabilities, and the answers would differ from one bidder to the next. In Canada the buyer has to treat bidders equally (the book's source is *Martel Building v. Canada*, Supreme Court of Canada, 2000, on a buyer's implied duty to treat all bids fairly and equally), and a bidder who lost could say it relied on what it was told. A shared bot would turn every answer into a liability.
 
 Canada's federal buying site shows the caution in practice. CanadaBuys offers suppliers a chatbot called Procura, in beta in 2026. Its page says the tool gives generic answers about the federal procurement process, cannot give information that applies to a user's particular circumstances, and can make mistakes, and that the Crown is not responsible for the content generated.
 
@@ -111,11 +117,13 @@ Canada's federal buying site shows the caution in practice. CanadaBuys offers su
 
 Procura is the nearest thing the project found to a buyer's bot that talks to bidders. It keeps to general answers and leaves the risk of relying on them with the supplier, the same pattern as the software vendors' terms. Whether such a notice would hold against a bidder who relied on an answer has not come before a court, as far as the project found. The book's own design for the buyer is a different thing: the [Listener](bp-glossary.md#listener), a bot that collects bidders' questions so that each one is answered once, to every bidder, by a new version of the [template](bp-tender-template.md).
 
-### Following a standard (Canada)
+### Following a standard (Canada, United States, England)
 
 Meeting a published standard is evidence of reasonable care, not automatically a complete defence. The Supreme Court of Canada held in *Ryan v Victoria (City)* (1999) that following a statutory standard does not displace the common-law duty to act reasonably, though in some circumstances it fully satisfies it.
 
 {{cite: liability-standard-not-a-defence}}
+
+The book sets two more decisions beside it. In the United States, an owner who hands a contractor a specification generally carries the risk that the specification is wrong: in *United States v. Spearin* (Supreme Court, 1918), a contractor did not answer for defects in the plans and specifications the owner supplied. In England, a contractor who promised a working result paid for the failure even though the industry standard it followed was itself wrong, by a factor of about ten (*MT Højgaard v E.ON*, Supreme Court of the United Kingdom, 2017). The book calls these answers uncomfortable ones.
 
 So a standard alone does not limit liability; contracts, insurance or legislation do.
 

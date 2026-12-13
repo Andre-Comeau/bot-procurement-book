@@ -37,6 +37,9 @@ related:
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-vs-vendor-playbooks, relation: see-also}
   - {id: bp-tenders-as-data, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
+  - {id: bp-stakeholder-lawyers, relation: see-also}
 sources:
   - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}

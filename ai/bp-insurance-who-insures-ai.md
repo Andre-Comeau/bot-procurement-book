@@ -30,6 +30,7 @@ related:
   - {id: bp-ai-frameworks, relation: see-also}
   - {id: bp-model-checks-elsewhere, relation: see-also}
   - {id: bp-stakeholder-vendors, relation: see-also}
+  - {id: bp-stakeholder-lawyers, relation: see-also}
 sources:
   - {title: "Testudo, Relm, HSB, Cowbell and Beazley: their own pages and news reports, read in part by a research agent for the primer; six of the primer's sources were opened a second time to check the numbers used"}
   - {title: "Trades Coverage data on exclusions, as reported by PHCP Pros, and Gallagher's note on the exclusion form for contractors. The primer marks them read in part"}

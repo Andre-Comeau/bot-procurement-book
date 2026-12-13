@@ -9,7 +9,7 @@ summary: >
   code breaks where Carol Rose says crisp rules break, after a loss far out of proportion to the lapse,
   as when the Ethereum network reversed the DAO hack in 2016. Bot Procurement, itself a proposal, keeps
   code for the facts and the trigger and leaves the payment ceiling, the sign-off and disputes to people.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [researchers, AI vendors, lawyers, standards bodies, insurers]
 questions:
   - Why not use smart contracts or a blockchain for construction tenders?
@@ -25,6 +25,7 @@ related:
   - {id: bp-protocol-ideas, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/"}
   - {title: "Josh Stark, 'Atoms, Institutions, Blockchains', in The Protocol Reader (2025)"}

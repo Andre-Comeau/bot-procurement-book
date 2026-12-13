@@ -35,6 +35,7 @@ related:
   - {id: bp-stakeholder-insurers, relation: see-also}
   - {id: bp-tenders-as-data, relation: see-also}
   - {id: bp-one-bid-walkthrough, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Texas Department of Transportation, public bid tabulations"}

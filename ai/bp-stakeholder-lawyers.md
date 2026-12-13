@@ -18,6 +18,8 @@ questions:
   - Can a bidder recover its loss when its own AI prices a bid too low?
   - What should the harm from an AI's error be measured against?
   - How long does a supplier have to complain about a Canadian federal tender?
+  - What two contract clauses does a legal department need before piloting an AI price check?
+  - Which copy governs when a machine-readable tender and the PDF disagree?
 related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-reading-record, relation: see-also}
@@ -27,10 +29,19 @@ related:
   - {id: bp-sign-off, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: has-part}
+  - {id: bp-bot-bids-alone-law, relation: has-part}
+  - {id: bp-tender-template, relation: see-also}
+  - {id: bp-tool-test, relation: see-also}
+  - {id: bp-insurance-who-insures-ai, relation: see-also}
 sources:
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
   - {title: "American Institute of Architects, AIA Document A701-2018, Instructions to Bidders, section 3.2.1"}
   - {title: "Triax Pacific, Inc. v. West, 130 F.3d 1469 (Fed. Cir. 1997)"}
+  - {title: "Safarian v. Canada (Citizenship and Immigration), 2023 FC 775, Federal Court of Canada, 2 June 2023"}
+  - {title: "Ledcor Construction Ltd. v. Northbridge Indemnity Insurance Co., 2016 SCC 37, [2016] 2 S.C.R. 23, Supreme Court of Canada, paragraph 4 (the meaning of a standard-form contract as a question of law)"}
+  - {title: "Canadian Free Trade Agreement, Chapter Five, 'Government Procurement', Article 509, 'Technical Specifications' (a buyer that names a brand must consider equivalents)", url: "https://www.cfta-alec.ca/cfta-agreement/chapter-five-government-procurement"}
+  - {title: "Martel Building Ltd. v. Canada, 2000 SCC 60, [2000] 2 S.C.R. 860, Supreme Court of Canada (a buyer's implied duty to treat all bids fairly and equally)"}
 book: [the-legal-department.md]
 terms: [Keyholder]
 allow_words: [conforming]
@@ -42,6 +53,7 @@ allow_words: [conforming]
 ## In short
 
 - A deck builder can price a job with a chatbot and eat the difference if it is wrong; nobody calls a lawyer. Buyers who let contracts worth millions cannot.
+- **The order of the road:** the book says that deck builder was long the picture behind the project (build a working tool, let rough consensus form, deal with legal questions as they appear), and that writing the book changed it. For this audience legal questions are the gate to adoption: a legal department blesses a method only when it can see how the method will hold up in front of a tribunal, under today's law.
 - A legal department is not there to stop things. It is there to make sure that, when a decision is challenged, the organisation can show it was made properly, by someone entitled to make it, for reasons recorded at the time.
 - **Its checklist:** a person must decide and be seen to decide; the reasons must be the person's own and make sense without the tool; whatever the tool contributed must be disclosed, because a court can order it into the record anyway.
 - **Procedure comes first.** A complaint about a Canadian federal tender has ten working days, and a damages claim against the Ontario government needs 60 days' notice. So the record has to be ready on the first day, and readable by a claim committee or an adjudicator, not only by a judge.
@@ -49,7 +61,7 @@ allow_words: [conforming]
 
 ## What the courts have taught so far (Canada and the US)
 
-**A person decided, so the tool did not matter.** In *Haghshenas v Canada* (2023), a Federal Court judge reviewed an immigration refusal made with the help of a software tool called Chinook. The applicant argued that a machine had decided his case. The court held that an officer had decided, and that the decision stands or falls on its reasons. A later refusal was set aside because its reasons conflicted with the applicant's evidence, not because of the tool. The tool was never the problem; thin reasons were.
+**A person decided, so the tool did not matter.** In *Haghshenas v Canada* (2023), a Federal Court judge reviewed an immigration refusal made with the help of a software tool called Chinook. The applicant argued that a machine had decided his case. The court held that an officer had decided, and that the decision stands or falls on its reasons. A later refusal, *Safarian v Canada* (2023), was set aside because the officer's main finding was unreasonable on the applicant's evidence, not because of the tool; its notes appeared to come from Chinook. The tool was never the problem; thin reasons were.
 
 {{cite: lawyers-officer-decided}}
 
@@ -101,7 +113,7 @@ Under today's law, a bidder whose bot prices a job too low carries its own loss.
 - **The bid binds.** In Canada a bidder is held to a price it did not mean, even when it tells the owner about the error before the contract is awarded ([the liability gap](bp-liability-gap.md)). American law is often kinder to a proven clerical slip, and where it lets the bidder withdraw, the bonding company is released from the bid bond too ([sureties](bp-sureties.md)). A price that is plausible but wrong is not a slip.
 - **A well-informed user carries more.** The better a user knows a tool's risks, the more of the loss it is expected to carry, and a published test with known error rates makes a bidder very well informed. That is the project's own reading, and it is the reason a bidder would buy insurance, not an argument against the test.
 
-So the realistic routes are contract terms and insurance, not a claim against the vendor. The vendor knows its own bot's error record better than anyone, which makes it the natural seller of the insurance even when the bidder carries the loss ([margin insurance](bp-margin-insurance.md)). The book does not ask for the insurance to be made mandatory: most of the benefit goes to the bidder and the buyer, and they can price it between themselves.
+So the realistic routes are contract terms and insurance, not a claim against the vendor. The vendor knows its own bot's error record better than anyone, which makes it the natural seller of the insurance even when the bidder carries the loss ([margin insurance](bp-margin-insurance.md)). The book does not ask for the insurance to be made mandatory. The case for mandatory insurance rests on benefits that spill over to everyone, such as safer roads. In bidding, most of the benefit goes to the bidder and the buyer, and they can price it between themselves, so a voluntary policy priced per job is enough. The book adds that the insurance that does exist for AI is priced the way a scientist would test a tool: the insurer wants to know where the tool is valid, how large its errors are and how often they come, and whether the tests behind those numbers are sound ([who insures AI](bp-insurance-who-insures-ai.md)).
 
 The book also expects a hard case to challenge the bid that binds. In Carol Rose's terms that rule is a crystal, and Rose found that such rules soften after a forfeiture, a loss far out of proportion to the lapse. Her example of the way back is title insurance, which made buying land crisp again after courts had muddied the land records, and the book reads margin insurance the same way ([crystals and mud](bp-crystals-and-mud.md)).
 
@@ -122,6 +134,25 @@ The book raises three questions here and leaves them to counsel.
 - **A sealed record and a duty to speak.** Some duties to speak already exist, and the book proposes no new one. The American Institute of Architects' standard instructions to bidders, A701, have the bidder notify the architect of the errors, inconsistencies or ambiguities it discovers. On American federal contracts, a patent ambiguity, one a reasonable bidder should have seen, is read against a contractor who did not ask about it before bidding (*Triax Pacific v. West*, 1997). A bot's record can show what the bidder discovered, and once a reasonable bidder's bot would have found an error, the error is patent. How a sealed record sits with a duty to report what was discovered is a question for the bidder's counsel.
 - **The signer's own insurance.** Whether a signer's professional insurance answers for a signature on a bot's reading, and whether an employee who signs stands differently from a consultant, depends on policies being rewritten now. Each signer would have to ask their own insurer ([the sign-off](bp-sign-off.md)).
 - **Competition.** A reference that many bidders check their prices against could pull their bids toward one number. The book does not claim the question is settled: it is one for competition counsel, and one to put to a competition authority before any part of the standard goes beyond trial use ([the competition risk](bp-competition-risk.md)).
+
+## What a legal department needs to start: two clauses
+
+The book says a survey of who is liable under today's law is useful but is not what a legal department needs to start. It needs two clauses.
+
+- **A scope written as a contract term:** which kinds of contract, which sizes and which kinds of line the method applies to, in words the buyer's procurement policy can adopt and a tribunal can read. "This is what the tool is not for" in a manual is a description. In a policy it is a limit.
+- **A clause for a trial run** that says who carries the risk when the method is wrong. Without it, a pilot is a liability nobody has priced, sitting on the buyer's books.
+
+From the same chapter, a list of what the standard must do so that a legal department and its insurer can live with it: say clearly who is relying on what; make the human decision visible; come with tests good enough to price, tails included; and be written so that following it is strong evidence of care, even though it can never be a shield ([who is liable](bp-liability-gap.md)).
+
+## Each of the three standards has to hold up in law
+
+- **The documents standard** has to settle which copy wins when the machine-readable tender and the PDF disagree. Courts often treat the meaning of a standard-form contract as a question of law (*Ledcor Construction v. Northbridge Indemnity*, Supreme Court of Canada, 2016), and a court will want to know which words the parties agreed to ([the tender template](bp-tender-template.md)).
+- **The tool test** has to be one any vendor's bot can pass, not a mandate to use one particular bot, because Canada's trade agreements bar a buyer from naming one brand without accepting equivalents (Canadian Free Trade Agreement, Article 509). The bot that sits it has to be a fixed and identified version, scoped, with what it is not for written down so the scope can go into a contract ([the tool test](bp-tool-test.md)).
+- **The sign-off** has to name the person who relied on the reading and record what they checked, because that is the decision a tribunal will review ([the sign-off](bp-sign-off.md)).
+
+The book's summary: none of this makes the bot more accurate, and all of it makes the bot's accuracy something a legal department can point to. In its words, "The deck builder can keep his chatbot. The legal department needs a witness."
+
+How a court would treat the bot's own reasoning is on [a bot's reasoning in court](bp-bot-evidence-in-court.md), and what contract law makes of a bid nobody signed is on [when a bot bids on its own](bp-bot-bids-alone-law.md).
 
 ## What this means for the design
 

@@ -21,6 +21,7 @@ related:
   - {id: bp-sign-off, relation: see-also}
   - {id: bp-procurement-machines, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: see-also}
 sources:
   - {title: "Washington Technology, 'Trax loses White Sands protest, but judge hits government over AI disclosures' (2026)"}
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick', section 'The bot in the witness box'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/#the-bot-in-the-witness-box"}
