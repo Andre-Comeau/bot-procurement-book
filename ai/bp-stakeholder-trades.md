@@ -22,6 +22,7 @@ related:
   - {id: bp-two-names, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
+  - {id: bp-one-bid-walkthrough, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/the-trades/"}
 book: [the-trades.md]

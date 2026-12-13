@@ -16,6 +16,9 @@ questions:
   - Which contractors would use an AI bid check?
   - What do contractors fear about AI records?
   - What does a bid evaluation by AI look like to the bidder?
+  - How would margin insurance work on one $8 million bid?
+  - Which contractors gain and which lose from a published check on bids?
+  - What is a surgical team in construction bidding?
 related:
   - {id: bp-tender-as-interface, relation: part-of}
   - {id: bp-competition-risk, relation: see-also}
@@ -29,10 +32,16 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-bid-flood-evidence, relation: see-also}
   - {id: bp-slack-and-capacity, relation: see-also}
+  - {id: bp-one-bid-walkthrough, relation: has-part}
 sources:
   - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}
   - {title: "Nadia Asparouhova, 'Dangerous Protocols', in The Protocol Reader (2025)"}
   - {title: "Angela Walch, 'The Protocol System Experience', in The Protocol Reader (2025)"}
+  - {title: "Leslie Guajardo, 'Bid-Hit Ratios Provide Valuable Road Map', Engineering News-Record, 1 January 2010", url: "https://www.enr.com/articles/23952-bid-hit-ratios-provide-valuable-road-map"}
+  - {title: "Federal Highway Administration, Performance-Based Contractor Prequalification as an Alternative to Performance Bonds, FHWA-HRT-14-034, August 2014, chapter 4, 'Benefit-Cost Analysis of Performance Bonds'", url: "https://www.fhwa.dot.gov/publications/research/infrastructure/14034/005.cfm"}
+  - {title: "Construction Financial Management Association and Industry Insights, 'CFMA's 2024 Construction Financial Benchmarker Executive Summary'", url: "https://beta.cfma.org/articles/cfma-s-2-24-construction-financial-benchmarker-executive-summary"}
+  - {title: "Frederick P. Brooks Jr., The Mythical Man-Month: Essays on Software Engineering, Addison-Wesley, 1975, chapter 3, 'The Surgical Team'"}
+  - {title: "Tony Corrigan, opinion piece on AI transforming how tenders are written but not how they are evaluated, Silicon Republic, 26 May 2026", url: "https://www.siliconrepublic.com/business/opinion-ai-transforming-how-tenders-are-written-but-not-how-theyre-evaluated"}
 book: [the-bidders.md]
 ---
 # Stakeholders: what bidders stand to gain
@@ -42,14 +51,21 @@ book: [the-bidders.md]
 ## In short
 
 - Public work runs at about one win in six to ten bids, and estimating is overhead paid from the jobs won.
-- On a typical public highway job the gap between the lowest and second-lowest bid is about 5 to 8 percent, about the same as a well-run contractor's profit after all costs. Bid 5 percent high and the job goes elsewhere; bid 5 percent low and the job pays nothing.
+- On a typical public highway job the gap between the lowest and second-lowest bid is about 5 to 8 percent, and an American contractor's profit after all costs averages about 5 to 6 percent, in the same range. An estimating error the size of the winner's lead is the size of the whole profit on that job. Bid 5 percent high and the job goes elsewhere, and the cost of bidding is lost; bid 5 percent low and the firm wins a job that pays nothing.
+- **The bidder's question is not the buyer's.** The buyer asks what the work should cost. The bidder asks what it will cost them, and what it will take to win.
 - **The pitch:** a check before the bid goes in; trust between offices; fewer wasted bids; a fair, predictable hearing; and room to set the price their own way, since a check flags a line for the firm's review and never sets it.
 - **The long-term goal:** a bot that prices a tender and sends in the bid without a person checking every line, with a test, a reference price and insurance behind it ([autonomous bidding](bp-autonomous-bidding.md)). Today a named person signs every bid.
 - **Who would buy insurance for a bot's misses:** the policy is most useful to the smaller firm reaching for a bigger job, since a firm with a handful of bids a year cannot carry its own misses. For a mid-sized firm, in the project's insurance analysis, it is worth about what it costs, and about a third more if a yearly cap or a reinsurer takes the worst years. The large private firm that trades risk for profit can carry its own misses, but may still buy, to have the risk side handled for it ([margin insurance](bp-margin-insurance.md)).
 - **Before the bid goes in:** the bidder runs the public standard on its own bid, privately, and nobody else sees the result before the bids are in. A price more than 15 percent below the reference price goes back to be priced by hand, and a bid sent in at that price anyway is not covered.
 - **None of this can be bought today:** no insurer sells the policy, the reference price is not built, and the project's own estimator should not be bid from yet ([the estimator](bp-estimator.md)). The estimator is not public yet either. A public version is expected in spring 2027, and once it is out a bidder's first step is to run it beside its own estimate on live tenders and compare.
 
+## Where the opening figures come from
+
+The book's bibliography gives three sources for the chapter's opening. Leslie Guajardo's 2010 article in Engineering News-Record, "Bid-Hit Ratios Provide Valuable Road Map", is the source for general contractors on public works winning about one bid in six to ten. A 2014 Federal Highway Administration report on contractor prequalification as an alternative to performance bonds (FHWA-HRT-14-034) estimated the gap between the lowest and the second-lowest bid at 7 percent. The 2024 Construction Financial Benchmarker of the Construction Financial Management Association put contractors' net income before taxes at 6.3 percent of revenue in 2023 and 5.0 percent in 2022.
+
 ## Who is racing
+
+The book pictures the cost of preparing a bid as the heaviest limb of an old oak. AI has cut that limb, light reaches the ground where the shade was deepest, and a thicket of new bidders is racing for it ([what has been counted so far](bp-bid-flood-evidence.md)).
 
 | Bidder | What they need |
 |---|---|
@@ -60,11 +76,42 @@ book: [the-bidders.md]
 | **Surgical teams** (in Fred Brooks's sense) | The bidder the project is for in the long run: small teams that stay principals on larger projects, without the paperwork that growth usually demands. |
 | **New entrants** feeding sales material to bid-writing tools | A hearing on what they can build, not on how well their tool writes. |
 
+Some of the book's detail on each:
+
+- **The small firm.** Its whole picture, the crews, the equipment, the costs and the appetite for risk, fits in one head. A tool with insurance on top would turn profit into overhead.
+- **The ambitious smaller firm.** Firms cannot discuss prices with other bidders under collusion legislation, so this firm would either take a massive amount of risk when bidding a bigger project or use AI to confirm its hand calculation. The check is the second option made respectable.
+- **The medium and large firm.** It bids the largest jobs, where a losing bid wastes the most work and where no single person can check everything. For the large private firm that trades risk for profit, autonomous bidding is one more capacity tool with risks to manage, and a turnkey way to manage them is worth paying for.
+- **The largest firms.** For them, the book says, velocity has been replaced by speed. There is not much market share left to share, and the velocity of younger firms makes margin growth difficult to sustain.
+- **The surgical team.** The term is from chapter 3 of Fred Brooks's *The Mythical Man-Month* (1975): a small team built around one lead, with everyone else there in support. The author writes of having mapped out the documentation needed to go from a single small crew, self-employment with assistants, to an actual business, and of being discouraged to see how much paperwork growth takes. The problem is not a lack of intermediate solutions. It is that every shortcut adopted while growing is an expensive change once the company starts scaling. The book's claim is that AI fixes this, and part of the project's motivation is the need for tools that help surgical teams work together while staying principals on larger projects.
+- **The new entrants.** Firms that had never tendered are now feeding their sales material to a bid-writing tool and submitting to everything. The book says they are the thicket.
+
+## One bid, followed through
+
+The book sets four of these bidders side by side and follows one $8 million bid through the check and the insurance. Both are on [one bid, with the check and the insurance](bp-one-bid-walkthrough.md).
+
+## Six things a bidder wants from the tender's door
+
+1. A check before the bid goes in, because the money is in the gap.
+2. A way for managers to trust bids they did not build.
+3. Fewer wasted bids: clean documents, questions answered before the bids close, and the five losing bids in six costing less to prepare.
+4. A fair and predictable hearing, where the same bid gets a consistent answer within a published range and the reasons are given.
+5. Room to spread the price their own way, so that a check flags a line for the firm's own review and never sets the price.
+6. Their own data kept their own.
+
 ## What they fear
 
 - **The record proves what they knew.** A record that proves a clerical slip also proves the firm's bot saw an error in the drawings and the firm said nothing. Bidders will keep a record only if it is theirs and sealed, with the buyer keeping its own ([the reading record](bp-reading-record.md)).
-- **Everyone leaning on the same bot.** The winner's curse depends on independent errors; a shared bot correlates them ([the competition risk](bp-competition-risk.md)).
+- **Everyone leaning on the same bot.** The winner's curse depends on independent errors; a shared bot correlates them. If the reference runs too low, bidders lose as a group; if it runs too high, buyers lose. The book's answer is more bots, not fewer ([the competition risk](bp-competition-risk.md)).
+- **Margins squeezed, and judgment made to look like error.** A firm that spreads its price for good reasons does not want a buyer's tool calling the spread a mistake.
 - **Their data.** A firm's bid history is its own record; it will share the market's, not its own.
+
+## What a standard would change for them
+
+- **The cost to bid drops,** the book says, especially with margin insurance on the use of the software. That would reduce firms' overhead while sharpening competition in their niche.
+- **The pitch to large companies is a growing pie:** faster tenders, faster life cycles, more projects built, and the capacity to hold a multi-billion dollar project in more than one head.
+- **Not every bidder gains.** Firms that win on skill and good cost control gain from clean tenders and a fair check. Firms whose margin comes from unclear documents and the claims that follow lose, and the book expects them to say so.
+- **For the surgical team the gain is status.** Cheap paperwork gets a team in the door. A bid the owner can check on the same terms as a large firm's is what makes the team a principal and not a subcontractor, and a public check leaves no shortcut to unwind later when the team grows.
+- **In the thicket, a polished bid is a sign of life, and the buyer has stopped reading signs.** A bid that read the same documents, priced the same quantities and pointed its claims at evidence is the bidder showing that it is alive. The book ends the chapter on that: it is what the race for the light turns into once somebody can measure who reached it.
 
 ## Aside: read by a machine they cannot see into
 

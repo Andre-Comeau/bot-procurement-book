@@ -40,6 +40,7 @@ related:
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
   - {id: bp-margin-insurance-open-questions, relation: has-part}
+  - {id: bp-one-bid-walkthrough, relation: see-also}
 sources: []
 book: [insuring-the-bidders-margin.md, pilot-term-sheet.md, insuring-an-ai-estimator.md, the-legal-department.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
