@@ -27,12 +27,15 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-future, relation: see-also}
   - {id: bp-ai-failure-modes, relation: see-also}
+  - {id: bp-reading-list, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'Deleting a bot that fails'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
   - {title: "Federal Trade Commission, press release of 7 May 2021 on the Everalbum settlement", url: "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology"}
   - {title: "Federal Trade Commission, press release of 4 March 2022 on WW International and Kurbo", url: "https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive"}
   - {title: "Alice Noujaim, 'The Death and the Death of Orkut', in The Protocol Reader (2025)"}
   - {title: "Eric Alston, Seth Killian and Garrette David, 'Killswitch Protocols, or On Engineering Recursive Safety', in The Protocol Reader (2025)"}
+  - {title: "In the Matter of Everalbum, Inc., US Federal Trade Commission, File No. 192-3172, decision and order, 2021"}
+  - {title: "United States v. Kurbo, Inc. and WW International, Inc., US District Court, Northern District of California, stipulated order, 2022"}
 book: [the-goal.md]
 terms: [Liability]
 ---
@@ -43,7 +46,7 @@ terms: [Liability]
 
 ## In short
 
-- **The idea:** when a bot causes harm, switch it off, and for a branded bot let the sentence fall on the brand: its code, its files and its weights. The book's prologue opens in Babylon, where the builder answered with his life, and the book says it is tempting to bring that rule back for bots.
+- **The idea:** when a bot causes harm, switch it off, and for a branded bot let the sentence fall on the brand: its code, its files and its weights, the numbers it learned in training. The book's prologue opens in Babylon, where the builder answered with his life, and the book says it is tempting to bring that rule back for bots.
 - **A version exists:** in 2021 the US Federal Trade Commission finalized an order requiring Everalbum, the maker of the Ever photo app, to delete the models and algorithms it had built from users' photos and videos. In 2022 a federal court approved an order requiring WW International and its subsidiary Kurbo, a weight-loss app for children, to destroy algorithms derived from children's data that the FTC said had been collected illegally.
 - **Why the book does not rely on it:** deleting a bot punishes nothing in the bot. It punishes whoever owned it, and a brand can be rebuilt overnight as a twin.
 - **A second worry:** a rule that makes the destruction of intelligence routine may leak into how people treat each other.
@@ -62,7 +65,7 @@ The second is Kurbo, the children's weight-loss app made by a subsidiary of WW I
 
 {{cite: deleting-kurbo}}
 
-Both cases concerned data collected from people, and neither concerned a price.
+Both cases concerned data collected from people, and neither concerned a price. The book's bibliography cites the orders themselves and not the press releases: *In the Matter of Everalbum, Inc.*, Federal Trade Commission File No. 192-3172, decision and order, 2021, and *United States v. Kurbo, Inc. and WW International, Inc.*, United States District Court for the Northern District of California, stipulated order, 2022. The notes on this page were read from the press releases.
 
 ## Why the book does not rely on it
 

@@ -851,6 +851,20 @@ sources:
     year: 2025
     url: https://dbia.org/blog/new-fmi-report-2024/
     kind: reserved
+  scitovsky-asymmetric:
+    title: "Tibor Scitovsky, 'The Benefits of Asymmetric Markets', Journal of Economic Perspectives 4, no. 1 (1990): 135-148"
+    short: "Scitovsky"
+    by: American Economic Association, Journal of Economic Perspectives
+    year: 1990
+    url: https://www.aeaweb.org/articles?id=10.1257/jep.4.1.135
+    kind: reserved
+  kolt-governing-agents:
+    title: "Noam Kolt, 'Governing AI Agents', Notre Dame Law Review 101 (2026): 335; preprint arXiv:2501.07913"
+    short: "Kolt"
+    by: Noam Kolt; arXiv preprint, later Notre Dame Law Review
+    year: 2025
+    url: https://arxiv.org/abs/2501.07913
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1712,4 +1726,16 @@ cites:
     pin: "the opening paragraphs"
     quote: "design-build will represent over 47% of U.S. construction spending by 2028"
     says: "The post, dated 7 January 2025, reports FMI's 2024 Design-Build Utilization Study. It says manufacturing, highways and streets, and education are expected to see the largest design-build investments."
+    read: 2026-12-13
+  reading-scitovsky-abstract:
+    source: scitovsky-asymmetric
+    pin: "the abstract on the journal's page"
+    quote: "Economists are often so mesmerized by the magic of perfect competition"
+    says: "Only the abstract was read, not the article. The abstract says economics has neglected markets in which buyers and sellers are unequally informed, that the division of labour creates the difference, and that the better informed side can exploit the other. The abstract does not use the words price maker or price taker; the book's one-line description is the book's own."
+    read: 2026-12-13
+  reading-kolt-abstract:
+    source: kolt-governing-agents
+    pin: "the abstract of the preprint, version 2 of 11 February 2025"
+    quote: "inclusivity, visibility, and liability"
+    says: "Only the abstract was read, not the article. The preprint was first submitted on 14 January 2025. The abstract says conventional methods of governing agents, which it names as incentive design, monitoring and enforcement, might not be effective for AI agents that make uninterpretable decisions and operate at unprecedented speed and scale, and it argues for new technical and legal infrastructure on the three principles quoted. The fetch tool served a copy of the page stored on 7 October 2026. The journal citation is the book's and was not shown on the page."
     read: 2026-12-13

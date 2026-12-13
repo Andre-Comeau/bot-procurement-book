@@ -25,6 +25,7 @@ related:
   - {id: bp-sign-off, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
+  - {id: bp-reading-list, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "ASTM International, 'The History of ASTM International' (page retired; archived copy)", url: "https://webarchive.library.unt.edu/web/20170125133247/https://www.astm.org/ABOUT/history_book.html"}

@@ -24,6 +24,7 @@ related:
   - {id: bp-flooded-door-answers, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-stakeholder-bidders, relation: see-also}
+  - {id: bp-reading-list, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids', sections 'Slack, and the other option' and 'A point of convergence'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/#slack-and-the-other-option"}
   - {title: "J. R. Galbraith, 'Achieving Integration through Information Systems', working paper 364-68, MIT Sloan School of Management, December 1968"}

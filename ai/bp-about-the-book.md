@@ -25,6 +25,7 @@ related:
   - {id: bp-two-names, relation: see-also}
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-reading-list, relation: has-part}
 sources:
   - {title: "Bot Procurement, front matter, 'How to read this book' and 'Author's note on method'", url: "https://books.andrecomeau.xyz/bot-procurement/front-matter/"}
   - {title: "Bot Procurement, 'The proposal in brief'", url: "https://books.andrecomeau.xyz/bot-procurement/the-proposal-in-brief/"}

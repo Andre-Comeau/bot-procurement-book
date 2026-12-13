@@ -10,7 +10,7 @@ summary: >
   Pricing stays with people and the rules in the firm's own systems. A public client may ask how a price
   was built. The book grants part of each point and answers the rest with a published test of the bot, a
   public reference price and insurance for the bot's errors.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - What are the strongest objections to autonomous AI bidding on construction tenders?
@@ -30,6 +30,10 @@ related:
   - {id: bp-vs-vendor-playbooks, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'The case against'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
+  - {title: "Scalera (RA Scale AG), guides on AI for tenders and quotes, including 'ChatGPT for Bills of Quantities: What Works and What Doesn't', 'Piloting AI tender software: a test plan' and 'Construction tender pricing: how a unit rate is built', read by the book on 25 November 2026", url: "https://scalera.ai/en/"}
+  - {title: "Federal Office for Information Security (BSI), Germany, Generative AI Models: Opportunities and Risks for Industry and Authorities, version 2.0, 17 January 2025", url: "https://arxiv.org/abs/2406.04734"}
+  - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
+  - {title: "Madeleine Clare Elish, 'Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction', Engaging Science, Technology, and Society 5 (2019): 40 to 60", url: "https://doi.org/10.17351/ests2019.260"}
 book: [the-goal.md]
 terms: [Autonomous bidding, Documents standard, Model, Tool test, Reference price, Margin insurance, Bill of quantities, Unit price, Floor]
 ---
@@ -53,7 +57,7 @@ Scalera sells AI for suppliers' quotes. Scalera's home page describes software t
 
 {{cite: case-scalera-home}}
 
-The book read Scalera's guides in November 2026 and says they make the case well. The four sections below each give the objection, with the page of the guide it rests on, and then the book's answer.
+The book says that not everyone wants its destination: Scalera calls autonomous bidding hype, and its guides make the case well. The book read the guides in November 2026 and answers them point by point because, in its words, the goal is only as strong as its answers. Its bibliography names three of the guides: "ChatGPT for Bills of Quantities: What Works and What Doesn't", "Piloting AI tender software: a test plan" and "Construction tender pricing: how a unit rate is built", and gives the firm's legal name as RA Scale AG. The four sections below each give the objection, with the page of the guide it rests on, and then the book's answer.
 
 ## Objection 1: tender data is not structured enough
 
@@ -115,7 +119,7 @@ Scalera's guide to reviewing bid tabulations says public clients have to clarify
 
 {{cite: case-low-bids}}
 
-The book's version of the objection is that a public client may ask a bidder to show how each unit rate was built, so a bot that bids alone has to explain every line. Its answer is that the Model's four prices give the bot a breakdown for each one, and that the rules on abnormally low bids support the floor from outside ([the tool test](bp-tool-test.md), [stakeholders: buyers](bp-stakeholder-buyers.md)). The Model is not finished: today it can price the whole job on only about one large contract in eight, so this answer is a design and not a result ([the Model](bp-model.md)).
+The book's version of the objection is that a public client may ask a bidder to show how each unit rate was built, so a bot that bids alone has to explain every line. Its answer is that the Model's four prices would give the bot a breakdown for each one, and that the rules on abnormally low bids are outside support for the floor ([the tool test](bp-tool-test.md), [stakeholders: buyers](bp-stakeholder-buyers.md)). The Model is not finished: today it can price the whole job on only about one large contract in eight, so this answer is a design and not a result ([the Model](bp-model.md)).
 
 ## Where the book says it and the guides agree
 
