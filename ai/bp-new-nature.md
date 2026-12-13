@@ -26,6 +26,7 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-delivery-methods, relation: see-also}
   - {id: bp-reading-list, relation: see-also}
+  - {id: bp-glossary-construction, relation: see-also}
 sources:
   - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}

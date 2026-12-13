@@ -7,7 +7,7 @@ summary: >
   The insurance and risk terms used across the Bot Procurement modules on margin insurance and on insuring
   AI products, each with one meaning: the premium and its parts, the dials that split a loss, shared risk and
   capital, and the measures of an AI's error. Margin insurance is a proposal; no insurer offers it.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [insurers, AI vendors, actuaries, researchers, everyone]
 questions:
   - What do deductible, basis risk and aggregate limit mean for AI insurance?
@@ -26,6 +26,7 @@ related:
   - {id: bp-insurance-measuring-error, relation: see-also}
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
+  - {id: bp-glossary-construction, relation: see-also}
 sources:
   - {title: "Bot Procurement, companion 'AI insurance: a primer', glossary", url: "https://books.andrecomeau.xyz/bot-procurement/ai-insurance-primer/"}
 book: [glossary.md, ai-insurance-primer.md]
@@ -86,7 +87,7 @@ How a loss above the deductible is split between the insurer and the customer. I
 The most a policy will pay, on one claim or in total.
 
 ### Aggregate limit {#aggregate-limit}
-The most an insurer will pay in a year across every customer of one bot. With it, a shared bad year cuts every claim in proportion.
+The most an insurer will pay in a year across every customer of one bot, which the book calls a yearly cap. With it, a shared bad year cuts every claim in proportion.
 
 ### Moral hazard {#moral-hazard}
 Being insured can make a customer less careful. A deductible, and a share of the rest kept by the customer, are the usual repair.

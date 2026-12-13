@@ -36,6 +36,7 @@ related:
   - {id: bp-tenders-as-data, relation: see-also}
   - {id: bp-stakeholder-vendors, relation: see-also}
   - {id: bp-how-standards-get-made, relation: see-also}
+  - {id: bp-glossary-construction, relation: see-also}
 sources:
   - {title: "ISO 10845-1:2020, Construction procurement, Part 1: Processes, methods and procedures (first published 2010)", url: "https://www.iso.org/standard/72467.html"}
   - {title: "Open Contracting Data Standard", url: "https://standard.open-contracting.org/"}

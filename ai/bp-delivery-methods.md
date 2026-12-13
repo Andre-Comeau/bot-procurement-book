@@ -26,6 +26,7 @@ related:
   - {id: bp-procurement-loop, relation: see-also}
   - {id: bp-cases, relation: see-also}
   - {id: bp-new-nature, relation: see-also}
+  - {id: bp-glossary-construction, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}
   - {title: "Ram Charan, What the CEO Wants You to Know: How Your Company Really Works, Crown Business, 2001 (margin times velocity)"}
