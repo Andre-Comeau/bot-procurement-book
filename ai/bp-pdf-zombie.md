@@ -23,6 +23,7 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-stakeholder-trades, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}
   - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}

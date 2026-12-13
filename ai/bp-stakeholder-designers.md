@@ -9,7 +9,7 @@ summary: >
   bots each build their own model of the project from the tender documents. Where the models agree, the
   documents say one thing. Where they differ, a bidder would have asked a question or priced a risk.
   Today's bots cannot do the full version.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [designers, architects, engineers, consultants, testers]
 questions:
   - What would Bot Procurement offer architects and engineers?
@@ -21,6 +21,7 @@ related:
   - {id: bp-tender-template, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
 sources: []
 book: [the-designers.md]
 terms: [Tender, Bill of quantities]

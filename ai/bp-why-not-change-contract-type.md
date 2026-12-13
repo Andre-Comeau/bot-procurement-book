@@ -24,10 +24,13 @@ related:
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
   - {id: bp-delivery-methods, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}
   - {title: "Bolotnyy and Vasserman, Econometrica, 2023 (model of 440 Massachusetts bridge projects, 1998 to 2015)"}
   - {title: "Ellis et al., University of Florida, study of lump-sum and unit-price contracts for the Florida Department of Transportation, 2007"}
+  - {title: "Constructing Excellence, 'Bid Cost Survey Blog 1: Bid Cost as % of Project Value', blog post by Philip Collard, 28 January 2016, on a MarketingWorks survey of bids made in 2014", url: "https://constructingexcellence.org.uk/4015-2/"}
+  - {title: "National Bureau of Standards (United States), A Cost Analysis/Cost Synthesis System, NBS Report 9691, prepared for the Veterans Administration, about 1969", url: "https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport9691.pdf"}
 book: [why-does-the-hard-bid-survive.md, where-bids-already-travel-as-data.md]
 terms: [Change (change order), Engineer's estimate]
 ---
