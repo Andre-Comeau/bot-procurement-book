@@ -67,7 +67,7 @@ The book adds a rule of thumb of the author's: a procurement machine takes a few
 
 ## What the sources say
 
-The book's bibliography gives a source for most of these dates. Dionysius of Halicarnassus, in book 6 of his Roman Antiquities, is the source for the temple contracts of about 495 BCE: he writes that the Roman commander Postumius let contracts for the building of temples to Ceres, Liber and Libera.
+The book's bibliography gives a source for most of these dates. Dionysius of Halicarnassus, in book 6 of the Roman Antiquities, is the source for the temple contracts of about 495 BCE: the passage says that the Roman commander Postumius let contracts for the building of temples to Ceres, Liber and Libera.
 
 {{cite: loop-dionysius-temples}}
 

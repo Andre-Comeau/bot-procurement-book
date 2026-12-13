@@ -63,7 +63,7 @@ allow_words: [conforming]
 
 ## What the courts have taught so far (Canada and the US)
 
-**A person decided, so the tool did not matter.** In *Haghshenas v Canada* (2023), a Federal Court judge reviewed an immigration refusal made with the help of a software tool called Chinook. The applicant argued that a machine had decided his case. The court held that an officer had decided, and that the decision stands or falls on its reasons. A later refusal, *Safarian v Canada* (2023), was set aside because the officer's main finding was unreasonable on the applicant's evidence, not because of the tool; its notes appeared to come from Chinook. The tool was never the problem; thin reasons were.
+**A person decided, so the tool did not matter.** In *Haghshenas v Canada* (2023), a Federal Court judge reviewed an immigration refusal made with the help of a software tool called Chinook. The applicant argued that a machine had decided the case. The court held that an officer had decided, and that the decision stands or falls on its reasons. A later refusal, *Safarian v Canada* (2023), was set aside because the officer's main finding was unreasonable on the applicant's evidence, not because of the tool; its notes appeared to come from Chinook. The tool was never the problem; thin reasons were.
 
 {{cite: lawyers-officer-decided}}
 

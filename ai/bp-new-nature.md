@@ -55,7 +55,7 @@ terms: [Reasonable bot, Standard bot, Bot Procurement, Bot Construction]
 
 ## The Stevenson Test and New Nature
 
-The prologue opens with one sentence: "The Stevenson Test says that New Nature is wherever there is nobody to appeal to." The test is named for Sean Stevenson. The book's bibliography gives two sources for it: his talk at the Protocol Symposium on 23 September 2026, "De-Dramatizing the Digital: How AI Descends Into New Nature", and his blog post of 1 October 2026 on having a test named after him.
+The prologue opens with one sentence: "The Stevenson Test says that New Nature is wherever there is nobody to appeal to." The test is named for Sean Stevenson. The book's bibliography gives two sources for it: Stevenson's talk at the Protocol Symposium on 23 September 2026, "De-Dramatizing the Digital: How AI Descends Into New Nature", and Stevenson's blog post of 1 October 2026 on having a test of that name.
 
 New Nature is Venkatesh Rao's term. The prologue says Rao, Aneesh Sathe and SIGPSY (the Special Interest Group in Psychohistory), with the World Machines and Prime Radiant projects, have been mapping out humanity's recent efforts, and that Rao calls the result New Nature: laws made by technology that are nearly as hard to appeal as nature's own, with AI the newest and wildest of them. The bibliography cites Rao's essay "New Nature: Contours of Can't-Be-Evil Futures" (January 2026), World Machines, a project of SIGPSY at the Protocol Institute led by Rao and Sathe, and Sathe's Prime Radiant.
 

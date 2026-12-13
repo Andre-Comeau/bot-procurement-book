@@ -60,7 +60,7 @@ terms: [The tender as the interface, Tender]
 
 ## The Amazon mandate, in construction
 
-The book borrows the 2002 Amazon mandate as Steve Yegge told it years later, in a post that the book says escaped onto the open internet (his "Google Platforms Rant" of October 2011): every team exposes its data and functions through a service interface, no team reaches into another's code, and anyone who does not comply will be fired. The book gives the two software terms in plain words. An API is the fixed set of requests one program agrees to answer for another, and compiling turns written code into a program that runs. In construction the teams are a design consultant and a builder, and the interface is the tender package. Exposing one's own workings to strangers invites exploitation, so neither side wants to.
+The book borrows the 2002 Amazon mandate as Steve Yegge told it years later, in a post that the book says escaped onto the open internet (the "Google Platforms Rant" of October 2011): every team exposes its data and functions through a service interface, no team reaches into another's code, and anyone who does not comply will be fired. The book gives the two software terms in plain words. An API is the fixed set of requests one program agrees to answer for another, and compiling turns written code into a program that runs. In construction the teams are a design consultant and a builder, and the interface is the tender package. Exposing one's own workings to strangers invites exploitation, so neither side wants to.
 
 ## Where the software metaphor stops
 

@@ -91,7 +91,7 @@ Lang describes two paths, as the book tells it. The formal one has numbered step
 
 The formal path has a famous failure, the Open Systems Interconnection plan of 1977, which was complete on paper and was overtaken by the Internet's own protocols, free and already running ([the standard bot](bp-reference-bot.md#how-a-standard-like-this-gets-made)).
 
-Construction procurement has walked both paths before. Ron Watermeyer built ISO 10845 (2010), the international standard for construction procurement, on South Africa's working national standards, and the book's bibliography lists his 2005 article making the case for an international standard. The Open Contracting Data Standard grew from a small team's data format that governments picked up one at a time. The book notes that neither computes anything: one fixes the procedure and the other the record of the contract, and both stop at the edge of the question the book asks ([existing standards](bp-existing-standards.md)).
+Construction procurement has walked both paths before. Ron Watermeyer built ISO 10845 (2010), the international standard for construction procurement, on South Africa's working national standards, and the book's bibliography lists Watermeyer's 2005 article making the case for an international standard. The Open Contracting Data Standard grew from a small team's data format that governments picked up one at a time. The book notes that neither computes anything: one fixes the procedure and the other the record of the contract, and both stop at the edge of the question the book asks ([existing standards](bp-existing-standards.md)).
 
 ## Why the project builds first
 

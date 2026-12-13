@@ -87,7 +87,7 @@ The book says the flood arrived first where the door was smallest. Its examples 
 
 **Research funding, 2024.** By the end of 2024, about 40 percent of the text in the summaries of firms' proposals to the European Union's research program, Horizon Europe, showed signs of AI writing. The heaviest users were young firms and firms with no patents, which used it to get past the language and the paperwork that keep them from applying. The source is a working paper of the European Commission's Joint Research Centre by Pietro Santoleri, Francesco Rentocchini and Francesco Lelli, "LLM-Assisted Proposal Writing in Competitive R&D Funding: Evidence from Horizon Europe" (2026).
 
-**Irish public tenders, on one account.** Tony Corrigan, an Irish tender evaluator, wrote in Silicon Republic in May 2026 that competitions which drew three or four bids in 2023 were drawing twelve to fifteen. The book notes that he also sells an AI bid-review tool.
+**Irish public tenders, on one account.** Tony Corrigan, an Irish tender evaluator, wrote in Silicon Republic in May 2026 that competitions which drew three or four bids in 2023 were drawing twelve to fifteen. The book notes that Corrigan also sells an AI bid-review tool.
 
 ## Why a polished bid stopped proving anything
 
