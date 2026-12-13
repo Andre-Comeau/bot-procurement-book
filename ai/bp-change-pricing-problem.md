@@ -8,7 +8,7 @@ summary: >
   after award, every change is bought from the builder already on site, a supplier of one, so the buyer
   must justify each price in writing without a market. The review is slow and costly, and a slow
   review gives a builder reasons to claim.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [buyers, consultants, bidders, auditors]
 questions:
   - Why is pricing construction change orders hard?
@@ -21,6 +21,7 @@ related:
   - {id: bp-estimate-accuracy, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-why-not-change-contract-type, relation: see-also}
+  - {id: bp-delivery-methods, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}

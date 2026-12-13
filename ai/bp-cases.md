@@ -8,7 +8,7 @@ summary: >
   price, a flag nobody owns, an item seen only twice, two hammers at the same price, an error every
   bidder can see, and a decision with nobody there to sign. Each gives the situation, the right action,
   the wrong action and why. They are illustrations, not a test, and their figures are examples.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [AI vendors, buyers, estimators, researchers, everyone]
 questions:
   - What should an AI do when a construction price looks too low?
@@ -20,6 +20,7 @@ related:
   - {id: bp-estimator, relation: example-of}
   - {id: bp-ai-failure-modes, relation: see-also}
   - {id: bp-procurement-machines, relation: see-also}
+  - {id: bp-delivery-methods, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}
@@ -112,7 +113,7 @@ terms: [Flag, Second opinion]
 
 **Related:** [the change-pricing problem](bp-change-pricing-problem.md).
 
-*The hammer figures are to be checked against the original articles before they are quoted.*
+The first hammer's figures were checked on 13 December 2026 against Sydney Freedberg's 1998 article in Government Executive, "The Myth of the $600 Hammer": a $15 hammer, $420 of overhead from an order in which every spare part was treated the same, $435 in all, and $600 only in later news stories ([the book's map of ways to build](bp-delivery-methods.md)). The second hammer's figures are the author's own.
 
 ## The quantity everyone saw
 

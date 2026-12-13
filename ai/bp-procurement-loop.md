@@ -25,6 +25,7 @@ related:
   - {id: bp-trax-case, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-new-nature, relation: see-also}
+  - {id: bp-delivery-methods, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 17, 'Two centuries of tendering'", url: "https://books.andrecomeau.xyz/bot-procurement/two-centuries-of-tendering/"}
   - {title: "Bot Procurement, appendix A, 'Procurement Machines: the cards'", url: "https://books.andrecomeau.xyz/bot-procurement/procurement-machines/"}

@@ -779,6 +779,14 @@ sources:
     year: 2026
     url: https://socket.dev/blog/arxiv-rate-limiting-slop
     kind: reserved
+  freedberg-600-hammer:
+    title: "Sydney J. Freedberg Jr., 'The Myth of the $600 Hammer', Government Executive, 7 December 1998"
+    short: "Freedberg"
+    also: ["The Myth of the $600 Hammer", "Government Executive"]
+    by: Government Executive
+    year: 1998
+    url: https://www.govexec.com/federal-news/1998/12/the-myth-of-the-600-hammer/5271/
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1568,4 +1576,10 @@ cites:
     pin: "the paragraphs on the new limit and on September's count"
     quote: "September brought a record 40,363 submissions"
     says: "The article gives 20,569 submissions for September 2024. It reports a limit of two submissions for each submitter in a calendar month, across all subject categories, on top of an existing limit of three active submissions at a time. It also reports that arXiv tightened endorsement before the limit: an institutional email address alone no longer qualifies a new submitter."
+    read: 2026-12-13
+  hammer-accounting-artifact:
+    source: freedberg-600-hammer
+    pin: "the paragraphs on how the hammer's price was built"
+    quote: "There never was a $600 hammer."
+    says: "The article says the hammer was originally $15 and was bundled into one bulk purchase of many different spare parts. When the contractor allocated its engineering expenses among the parts it treated every item the same, which gave the hammer $420 of overhead. The article adds that later news stories inflated the $435 figure to $600. The speaker is Steven Kelman, a public policy professor at Harvard and a former administrator of the Office of Federal Procurement Policy, who also calls the hammer an accounting artifact."
     read: 2026-12-13
