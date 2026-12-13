@@ -33,6 +33,7 @@ related:
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-flooded-door-answers, relation: see-also}
   - {id: bp-new-nature, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}

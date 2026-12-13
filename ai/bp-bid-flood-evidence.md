@@ -25,6 +25,7 @@ related:
   - {id: bp-slack-and-capacity, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-stakeholder-bidders, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}
   - {title: "European Court of Auditors, Special Report 28/2023, 'Public Procurement in the EU: Less Competition for Contracts Awarded for Works, Goods and Services in the 10 Years up to 2021' (2023)", url: "https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2023-28/en/body.html"}

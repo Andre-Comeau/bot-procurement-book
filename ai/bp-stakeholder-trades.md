@@ -9,7 +9,7 @@ summary: >
   protocols, such as the bid depository, and the book's image for a robot the trades set up and teach
   is the jigbot. Bot Procurement, a proposal, aims at the office layer that has grown faster than the
   trades.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [trades, trade contractors, unions, bidders]
 questions:
   - How would AI in procurement affect trade contractors?
@@ -21,6 +21,7 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-two-names, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/the-trades/"}
 book: [the-trades.md]
