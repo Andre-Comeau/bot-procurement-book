@@ -12,7 +12,7 @@ summary: >
   ways and cannot be set side by side. Nobody outside the project has rerun these figures, the check on
   newer contracts has not been run, and the estimator should not be bid from yet. It is not public
   yet, and a public version is expected in spring 2027.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [researchers, estimators, buyers, AI vendors, insurers]
 questions:
   - How accurate is an AI estimator on highway bids?
@@ -20,6 +20,7 @@ questions:
   - Why did the project build an estimator before an evaluator?
   - Why use an offline open-weight model?
   - Can a bidder bid from the project's estimator today?
+  - What steps lie between today's estimator and the 4.5 percent target?
 related:
   - {id: bp-evaluator, relation: supports}
   - {id: bp-model, relation: depends-on}
@@ -31,6 +32,7 @@ related:
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-insurance-measuring-error, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
+  - {id: bp-stakeholder-insurers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Texas Department of Transportation, public bid tabulations"}
@@ -72,6 +74,15 @@ Three data sets, in plain words, for the version checked in October:
 The October version started from a floor: the bottom of the market, not its middle. Part of its low lean had a plainer cause. Prices rose during the months it was checked on, and its price history stopped in April 2026. More than a quarter under the three lowest bids happened on 11 percent of the checked contracts, against 6 percent for the engineer's estimate.
 
 The rebuilt estimator leans high, about 8 percent above the winning bid at the median. That is the safer side for a check, because a reference that sits low makes a dangerously low bid look normal, but it is the wrong place to bid from. Trimming the lean does not fix it: the misses are wide (two contracts in three land within about 18 percent of the middle one), and one bid in five already lands more than 10 percent below the winner, so moving the middle down pushes those further into a loss. Later versions will have to narrow the spread and say plainly where they sit.
+
+## Four steps from today's tools to the target
+
+The book says closing the gap between today's estimator and the target takes four steps, and that each can prove the analysis wrong.
+
+1. A fixed version of the bot prices tenders it has never seen, before the bids open, and the prices are stored where nobody can change them.
+2. The reference price is built, published with its method, version and date, and measured the same way, including how far it sits from a given firm's own costs.
+3. A firm's books from finished jobs, set beside the costs it declared on bid day, show whether the bot's prices really sit within 4.5 percent of its cost.
+4. Those books are private, so the last step is a pilot: a small policy on a few bidders that reports its claims and its near misses and feeds the results into the open standard ([the draft term sheet](bp-margin-insurance.md), [insurers](bp-stakeholder-insurers.md), [margin insurance pricing](bp-margin-insurance-pricing.md)).
 
 ## Why the estimator came before the evaluator
 

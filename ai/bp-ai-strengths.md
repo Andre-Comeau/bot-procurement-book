@@ -9,7 +9,7 @@ summary: >
   well enough to match new work to similar past work. Because it works on probabilities, its error can be
   made small and measured but never zero, which is why the project pairs it with a named reviewer and a
   published error.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [everyone, buyers, estimators, insurers, AI vendors]
 questions:
   - What is AI good at in construction procurement?
@@ -21,6 +21,7 @@ related:
   - {id: bp-estimator, relation: see-also}
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-why-not-existing-software, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 2, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/insuring-the-bidders-margin/"}
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}

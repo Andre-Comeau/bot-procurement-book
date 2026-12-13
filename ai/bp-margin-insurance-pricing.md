@@ -18,6 +18,8 @@ questions:
   - How accurate does an AI estimator have to be before margin insurance pays?
   - What do economists say about how much insurance a business should buy?
   - What happens to the price of margin insurance if the analysis's assumptions are wrong?
+  - What does an insurer want to see in an AI estimator's record before pricing a policy?
+  - What steps separate today's estimator from an insurable one?
 related:
   - {id: bp-margin-insurance, relation: depends-on}
   - {id: bp-stakeholder-bidders, relation: see-also}
@@ -28,6 +30,7 @@ related:
   - {id: bp-insurance-how-it-prices, relation: see-also}
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
 sources:
   - {title: "Kenneth J. Arrow, 'Uncertainty and the Welfare Economics of Medical Care', American Economic Review 53, no. 5 (1963): 941-973"}
   - {title: "Jan Mossin, 'Aspects of Rational Insurance Purchasing', Journal of Political Economy 76, no. 4 (1968): 553-568"}
@@ -69,7 +72,17 @@ The project's insurance analysis (28 November 2026) tries the policy on a medium
 - **Most of the gain is cheaper estimating,** about 1.6 percent of the work won, not the insurance.
 - **Most useful is not the same as first to buy.** The system is designed for public buyers and for small firms reaching for capacity, but the likeliest early adopters are large firms that trade risk for profit: they need slack least, treat a bot as a capacity tool, and want the risk side of it handled for them ([stakeholders: bidders](bp-stakeholder-bidders.md)).
 
-These are figures from the project's own analysis, on assumptions that a real bidder's books would replace. The 4.5 percent miss is a target, measured against the bidder's own cost, not a measured result: about two of the bot's prices in three would land within 4.5 percent of that cost.
+**How the premium is paid.** It is paid on each job won, as a share of the contract, the way a bond premium is. The $3,000 is the lowest price at which an insurer still earns 15 percent a year on its capital, and selling with the software saves about a quarter against an ordinary broker. In that arrangement the bidder holds the policy and the vendor acts as the insurer's licensed agent. The draft term sheet in Appendix E sets up the pilot the other way round, with the vendor as the insured and each bidder added to its policy.
+
+**What the price is made of.** About a third of it pays for the capital the insurer holds against a bad year. The share is large because the bad year is shared: when one bot is wrong, it is wrong for every customer at once.
+
+**What "worth" means in the table.** It is the most a firm of this size should be willing to pay: the payments it can expect, plus what being rid of its worst years is worth to it. Whether the policy is worth buying depends on how much a bad year would hurt the firm, and on who carries the shared bad year. The book notes that Arrow, Mossin, Mayers and Smith would have predicted all three rows of the table.
+
+**What the policy adds beyond the arithmetic.** The book calls its own answer modest, and says what the policy adds is harder to count: it puts an outside party's money behind the claim that the bot is as good as its record on the test says.
+
+**The check matters as much as the policy.** Sending the lowest prices back to a person caps what the insurer can pay on any one contract at about 10 percent of the contract price, $810,000 on the $8 million job. It also catches the bot's wildest misses before they become bids, which the book says protects the bidder better than any payment would. The check assumes what the design intends: a bidder can run the public standard on its own bid before the tender closes, privately, with nobody else seeing the result before the bids are in.
+
+These are figures from the project's own analysis, on assumptions that a real bidder's books would replace. The 4.5 percent miss is a target, measured against the bidder's own cost, not a measured result: about two of the bot's prices in three would land within 4.5 percent of that cost. No public record of bids can show that, so it can only be checked on firms' own books, in a pilot.
 
 ## What changes if an assumption is wrong
 
@@ -88,13 +101,19 @@ How deep the shared bad year runs, and how long it lasts before it is caught, mo
 
 ## Where the tools stand today
 
-The project's own estimator is not at the target. Its typical miss is about 18 percent, leaning about 8 percent high, measured against winning bids, the only prices made public. As the tools stand, about one bid in ten would go back to be priced by hand, and the insurance on a checked bid would cost about 2.3 percent of the contract, about $188,000 on an $8 million job. If the Model could price every contract, about one bid in four would go back and the insurance would cost about 0.32 percent, about $26,000. The estimator should not be bid from yet, with or without insurance ([the estimator](bp-estimator.md)).
+The project's own estimator is not at the target. Its typical miss is about 18 percent, leaning about 8 percent high, measured against winning bids, the only prices made public. As the tools stand, about one bid in ten would go back to be priced by hand, and the insurance on a checked bid would cost about 2.3 percent of the contract, about $188,000 on an $8 million job. If the Model could price every contract, about one bid in four would go back and the insurance would cost about 0.32 percent, about $26,000. The estimator should not be bid from yet, with or without insurance. The book names four steps from today's tools to the target, each of which can prove the analysis wrong ([the estimator](bp-estimator.md)).
+
+The book warns that the columns of its comparison are measured against different things. Today's miss is against the winning bids, the only prices made public. The target is against the bidder's own cost, which only a firm's records of finished jobs can show. A typical miss of 18 percent means that two prices in three land within 18 percent of the middle of the bot's prices, which today sits 8 percent above the winning bid, and one price in five would still come in more than 10 percent below the winner.
+
+## What an insurer wants from a record
+
+An insurer prices a record of results, not a promise. The book lists five things it wants from the record: which way the bot leans, how far it misses on an ordinary job, how often it misses by a lot, whether the same tender gives the same price, and a version that stays put, so that the bot that was measured is the bot that is insured. A short record gets only partial weight. A hundred clean runs cannot rule out a failure one time in 34, so the rare, large misses take thousands of bids to count ([measuring an AI's error](bp-insurance-measuring-error.md)).
 
 ## What economists already know about buying insurance
 
 Insurance against a bad price is new. The economics of buying insurance is not, and the book carries four old results over.
 
-- **Keep the small losses.** A policy always costs more than the losses it expects to pay, because the insurer has staff, brokers and capital to pay for. In the 1960s Kenneth Arrow and Jan Mossin showed that a sensible buyer therefore keeps the small losses and insures only the large ones. For a bidder, that means a policy that pays only once a miss is large.
-- **Large firms need it less.** In 1982 David Mayers and Clifford Smith found that large, diversified companies gain less from insurance, because they can absorb a loss that would sink a smaller firm. The policy is most useful to small bidders, and to whoever has the most jobs to spread it over, which is the software vendor.
-- **Prevention is often worth more.** In 1972 Isaac Ehrlich and Gary Becker separated insurance, which moves a loss to someone else, from self-protection, which makes the loss less likely. Checking a bot's price against the lowest prices paid in recent years, and against the reference price, before the bid goes in, is self-protection. In the project's insurance business analysis those checks do more for a bidder than any policy, and leave a remainder small enough to insure cheaply.
+- **Keep the small losses.** A policy always costs more than the losses it expects to pay, because the insurer has staff, brokers and capital to pay for. In the 1960s Kenneth Arrow and Jan Mossin showed that a sensible buyer therefore keeps the small losses and insures only the large ones. A buyer with deep pockets keeps more, and may buy nothing at all. For a bidder, that means a policy that pays only once a miss is large, with the bidder carrying the first part.
+- **Large firms need it less.** In 1982 David Mayers and Clifford Smith found that large, diversified companies gain less from insurance, because they can absorb a loss that would sink a smaller firm. When they buy it, they buy it for other reasons: a lender asks for it, or the insurer handles claims better than they could. A contractor with thirty bids a year can carry most of its own misses, and a firm with a handful cannot. The policy is most useful to small bidders, and to whoever has the most jobs to spread it over, which is the software vendor.
+- **Prevention is often worth more.** In 1972 Isaac Ehrlich and Gary Becker separated insurance, which moves a loss to someone else, from self-protection, which makes the loss less likely. Checking a bot's price against the lowest prices paid in recent years, and against the reference price, before the bid goes in, is self-protection. In the project's insurance business analysis those checks do more for a bidder than any policy, and leave a remainder small enough to insure cheaply. An insurer that charges less for checked bids pays the bidder to check.
 - **The winner's curse.** In 1971 Ed Capen and two colleagues at Atlantic Richfield worked out why the oil leases their company won kept disappointing: the winning bid tended to be the one whose estimate was most wrong. Douglas Dyer and John Kagel later showed how construction firms learn to live with it. A bot that errs the same way for every client brings the curse back, because its mistakes no longer cancel out across the bidders.

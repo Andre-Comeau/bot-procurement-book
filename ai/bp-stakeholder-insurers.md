@@ -9,7 +9,7 @@ summary: >
   product deviates. The project proposes insuring the shortfall in margin on a job won at a bot's
   price, paying only the part the bot caused, measured against a published reference price on the
   day of award.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [insurers, sureties, AI vendors]
 questions:
   - Would insurers cover AI construction estimating?
@@ -27,6 +27,7 @@ related:
   - {id: bp-insurance-how-it-prices, relation: see-also}
   - {id: bp-insurance-who-insures-ai, relation: see-also}
   - {id: bp-ai-frameworks, relation: see-also}
+  - {id: bp-estimator, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 2, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/insuring-the-bidders-margin/"}
   - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/the-insurers/"}

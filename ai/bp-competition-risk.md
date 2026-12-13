@@ -24,6 +24,7 @@ related:
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-tender-as-interface, relation: see-also}
   - {id: bp-flooded-door-answers, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
   - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}

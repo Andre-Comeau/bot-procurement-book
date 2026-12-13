@@ -10,7 +10,7 @@ summary: >
   model version, monitoring and a cap on the total they will pay, and what shared risk remains has to be backed
   with capital, which is the expensive part of a premium. In the project's insurance analysis the shared bad year
   accounts for about a third of the premium.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [insurers, AI vendors, actuaries, researchers, buyers of AI tools]
 questions:
   - Why is AI hard to insure?
@@ -27,6 +27,7 @@ related:
   - {id: bp-margin-insurance-pricing, relation: supports}
   - {id: bp-glossary-insurance, relation: see-also}
   - {id: bp-insurance-crop-model, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
 sources:
   - {title: "Munich Re, published material on its aiSure policies, for the statement that an AI's error is systematic. The primer marks it read in part"}
   - {title: "Li, Sarna and Lin, 'Quantifying Correlations of Machine Learning Models', 2025, by Munich Re staff. The primer marks it read in part"}

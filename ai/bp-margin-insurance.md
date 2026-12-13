@@ -9,7 +9,7 @@ summary: >
   first 5 percent of the contract price, and the policy pays 80 percent of the gap beyond that, never
   more than the job really lost. It is a proposal; no insurer offers it, the reference price is not
   built, and a draft term sheet exists for an underwriter to mark up.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [insurers, AI vendors, bidders, sureties]
 questions:
   - Can you insure an AI construction estimating tool?
@@ -39,6 +39,7 @@ related:
   - {id: bp-protocol-ideas, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: has-part}
 sources: []
 book: [insuring-the-bidders-margin.md, pilot-term-sheet.md, insuring-an-ai-estimator.md, the-legal-department.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
@@ -81,9 +82,9 @@ The policy in this module borrows all three habits, and the basis risk comes wit
 
 [The companion primer](https://books.andrecomeau.xyz/bot-procurement/ai-insurance-primer/) works this bid through in full, and [Appendix H](https://books.andrecomeau.xyz/bot-procurement/insuring-an-ai-estimator/) sums it up.
 
-## "Right nine times in ten is good enough"
+The book adds a made-up claim to show what the policy leaves with the bidder. On an $8 million contract the job cost $1.3 million more than the bid. The policy looks only at the $800,000 that the bot caused, and the $500,000 of price rises after the bid stays with the bidder.
 
-A common view in the software market is that nobody needs this insurance: a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut, so the hours saved are spent again on checking. And checkers miss things too, more so when every firm runs similar bots and the misses line up across bids. Those two costs are what insurance prices. Paying for them is what lets the person stop checking every line.
+Lost margin is where an estimating bot's failure would hurt a bidder most, the book says, so it is the risk a bidder would want insured before relying on an outside AI: anyone can bid low to get the job, and the trick is still making money afterwards. The bot itself would be instructed to design a bid that meets a target margin while understanding the bidder's internal costs. The bidder declares those costs, such as owned equipment, crew rates or a nearby yard, in the estimate file on bid day. The file stays the bidder's own: an insurer, or a vendor settling claims for it, would read the declared costs only to audit them or to settle a claim, and would never show them to another bidder. The book adds that character can still play a role, as it does with bid bonds, in how much the insurer is willing to insure.
 
 ## The draft term sheet (Appendix E, placeholders in brackets)
 
@@ -104,10 +105,7 @@ The project does not sell insurance and has no stake in the terms an insurer cho
 
 ## Four open questions for underwriters
 
-1. Where does a probabilistic product's normal error end and a defect begin? Bringing error to zero would destroy the averaging that makes the tool useful.
-2. Could insurance speed up adoption by replacing long trial periods? (Munich Re's public material makes this argument for AI insurance generally.)
-3. How should the tails be covered: capped, leaving vendor and client exposed, or priced in, making deals harder to close?
-4. Would a shared reference standard lower premiums, by giving every product the same baseline to be measured against?
+The book ends chapter 2 with four questions it cannot answer alone, and with its answer to the view that a tool right nine times in ten needs no insurance. The questions are: where a probabilistic product's normal error ends and a defect begins, whether insurance could speed up adoption by replacing long trial periods (Munich Re's public material makes this argument for AI insurance generally), how the tails should be covered, and whether a shared standard would lower premiums. Each question in full, with the effect on bid prices the book expects and the four games it foresees, is on the page about [the open questions](bp-margin-insurance-open-questions.md).
 
 ## Aside: the trigger has precedents
 
