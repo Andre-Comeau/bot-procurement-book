@@ -827,6 +827,30 @@ sources:
     year: 2018
     url: https://spacenews.com/cubesat-co-inventor-jordi-puig-suari-sails-into-the-sunset/
     kind: reserved
+  dionysius-roman-antiquities:
+    title: "Dionysius of Halicarnassus, Roman Antiquities, book 6, translated by Earnest Cary (Loeb Classical Library, 1940)"
+    short: "Dionysius"
+    also: ["Roman Antiquities"]
+    by: Dionysius of Halicarnassus
+    year: 1940
+    url: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dionysius_of_Halicarnassus/6A*.html
+    kind: reserved
+  infotech-bid-express-history:
+    title: "Bid Express Turns 20: A History"
+    short: "Infotech"
+    also: ["Del Valle", "Bid Express"]
+    by: Hector Del Valle, Infotech
+    year: 2019
+    url: https://www.infotechinc.com/blog/bid-express-turns-20-a-history/
+    kind: reserved
+  dbia-fmi-2024:
+    title: "New FMI Report Highlights Design-Build's Role in Tackling Industry Challenges and Driving Growth"
+    short: "Design-Build Institute of America"
+    also: ["FMI", "DBIA"]
+    by: Design-Build Institute of America
+    year: 2025
+    url: https://dbia.org/blog/new-fmi-report-2024/
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1670,4 +1694,22 @@ cites:
     pin: "Puig-Suari's answer on how long adoption took"
     quote: "It took about ten years for things to really take off."
     says: "Puig-Suari says there were a few launches earlier, and that people needed to gain some comfort that the standards would be around for a while. David Lang's essay 'Standards Make the World' quotes the same passage. Read in a copy served by the fetch tool, which did not show when the copy was stored; the page showed no year."
+    read: 2026-12-13
+  loop-dionysius-temples:
+    source: dionysius-roman-antiquities
+    pin: "book 6, chapter 17, section 2"
+    quote: "let contracts for the building of temples to Ceres, Liber and Libera"
+    says: "Dionysius says Postumius did this in fulfilment of a vow he had made. The page's editor places the start of the book's consular year at 495 B.C. Read in a copy the fetch tool stored on 4 December 2026."
+    read: 2026-12-13
+  loop-infotech-1982:
+    source: infotech-bid-express-history
+    pin: "the entry for 1982"
+    quote: "develops the first iteration of BAMS/DSS for Kansas DOT"
+    says: "The history says the system drew notice for its ability to foil bid riggers. It dates Bid Express to 1996, with Wisconsin's transportation department, and bids sent over the internet to 1999, with Georgia's. The page has no entry for 2014 and names no open data standard."
+    read: 2026-12-13
+  loop-dbia-47:
+    source: dbia-fmi-2024
+    pin: "the opening paragraphs"
+    quote: "design-build will represent over 47% of U.S. construction spending by 2028"
+    says: "The post, dated 7 January 2025, reports FMI's 2024 Design-Build Utilization Study. It says manufacturing, highways and streets, and education are expected to see the largest design-build investments."
     read: 2026-12-13
