@@ -26,6 +26,7 @@ related:
   - {id: bp-estimate-accuracy, relation: see-also}
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-margin-insurance, relation: contrasts}
+  - {id: bp-who-to-talk-to-first, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/the-insurers/"}
   - {title: "Surety & Fidelity Association of America, Surety Results 2023Y (preliminary)", url: "https://mbasurety.com/wp-content/uploads/2024/04/SFAA-Surety-Results_2023Y.pdf"}

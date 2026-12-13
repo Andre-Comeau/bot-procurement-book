@@ -34,6 +34,7 @@ related:
   - {id: bp-slack-and-capacity, relation: see-also}
   - {id: bp-one-bid-walkthrough, relation: has-part}
   - {id: bp-stakeholder-insurers, relation: see-also}
+  - {id: bp-stakeholder-one-pagers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}
   - {title: "Nadia Asparouhova, 'Dangerous Protocols', in The Protocol Reader (2025)"}

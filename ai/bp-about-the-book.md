@@ -26,6 +26,8 @@ related:
   - {id: bp-faq-answers, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-reading-list, relation: has-part}
+  - {id: bp-who-to-talk-to-first, relation: see-also}
+  - {id: bp-stakeholder-one-pagers, relation: has-part}
 sources:
   - {title: "Bot Procurement, front matter, 'How to read this book' and 'Author's note on method'", url: "https://books.andrecomeau.xyz/bot-procurement/front-matter/"}
   - {title: "Bot Procurement, 'The proposal in brief'", url: "https://books.andrecomeau.xyz/bot-procurement/the-proposal-in-brief/"}
@@ -127,7 +129,7 @@ The book adds that the first version is for one kind of work, probably civil wor
 
 ## What each party is asked to do
 
-The proposal in brief gives one line for each party. Each has a chapter in Part IV and a page in Appendix G.
+The proposal in brief gives one line for each party. Each has a chapter in Part IV and a page in Appendix G ([one page for each stakeholder](bp-stakeholder-one-pagers.md)).
 
 - **Bidders:** declare your own costs in the estimate file, the dated record of your estimate, on bid day, and keep your books.
 - **Public buyers and owners:** publish your bid tabulations, the tables of every price in every bid, under an open licence; issue the template beside the PDF; and answer any bot's question to every bidder.

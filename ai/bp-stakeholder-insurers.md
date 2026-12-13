@@ -30,6 +30,8 @@ related:
   - {id: bp-estimator, relation: see-also}
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-pilot-term-sheet, relation: see-also}
+  - {id: bp-who-to-talk-to-first, relation: see-also}
+  - {id: bp-stakeholder-one-pagers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 2, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/insuring-the-bidders-margin/"}
   - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/the-insurers/"}

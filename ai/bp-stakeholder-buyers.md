@@ -32,6 +32,7 @@ related:
   - {id: bp-flooded-door-answers, relation: see-also}
   - {id: bp-competition-risk, relation: see-also}
   - {id: bp-liability-gap, relation: see-also}
+  - {id: bp-stakeholder-one-pagers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 6, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/the-buyers/"}
   - {title: "Sarah Friend, 'Good Death', in The Protocol Reader (2025)"}

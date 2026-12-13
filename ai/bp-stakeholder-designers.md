@@ -27,6 +27,7 @@ related:
   - {id: bp-tenders-as-data, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-future, relation: see-also}
+  - {id: bp-stakeholder-one-pagers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 9, 'The designers and consultants: checking the documents before issue'", url: "https://books.andrecomeau.xyz/bot-procurement/the-designers/"}
   - {title: "Jared Black, 'Investigating the Cause of Requests for Information (RFIs) in Civil Construction Projects', honours dissertation, University of Southern Queensland, 2017", url: "https://sear.unisq.edu.au/40892/"}

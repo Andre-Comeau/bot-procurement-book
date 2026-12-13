@@ -30,6 +30,8 @@ related:
   - {id: bp-vs-vendor-playbooks, relation: see-also}
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-insurance-who-insures-ai, relation: see-also}
+  - {id: bp-who-to-talk-to-first, relation: see-also}
+  - {id: bp-stakeholder-one-pagers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/the-vendors/"}
   - {title: "Shreeda Segan, 'Dangerous Dating Protocols', in The Protocol Reader (2025)"}

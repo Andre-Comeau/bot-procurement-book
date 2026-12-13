@@ -21,6 +21,7 @@ related:
   - {id: bp-stakeholder-insurers, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-insurance-who-insures-ai, relation: see-also}
+  - {id: bp-who-to-talk-to-first, relation: see-also}
 sources:
   - {title: "Bot Procurement, Appendix E, 'A draft term sheet for a pilot policy'", url: "https://books.andrecomeau.xyz/bot-procurement/pilot-term-sheet/"}
   - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/the-insurers/"}

@@ -35,6 +35,7 @@ related:
   - {id: bp-tenders-as-data, relation: see-also}
   - {id: bp-ai-failure-modes, relation: see-also}
   - {id: bp-how-standards-get-made, relation: see-also}
+  - {id: bp-who-to-talk-to-first, relation: has-part}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/who-to-talk-to-first/"}
@@ -97,7 +98,7 @@ Professions already sign. Engineers seal drawings, and a highway engineer signs 
 
 ## Whom the project would ask first
 
-Appendix F of the book names the kinds of bodies, not people, and says none has been approached. For the standards themselves it lists six asks.
+Appendix F of the book names the kinds of bodies, not people, and says none has been approached. For the standards themselves it lists six asks. The appendix puts two groups ahead of these, the people who hold the data and the people who would price the risk ([who the project would talk to first](bp-who-to-talk-to-first.md)).
 
 | Who | Which standard | The ask |
 |---|---|---|
