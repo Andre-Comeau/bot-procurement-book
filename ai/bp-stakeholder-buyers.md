@@ -16,6 +16,9 @@ questions:
   - Which buyers are most exposed to a flood of AI bids?
   - How can a buyer tell whether losing bidders trust a tender read by AI?
   - What should a buyer do when a tender draws only a few bids and all of them are high?
+  - Can a public buyer limit a tender to established firms?
+  - What can a public buyer do about a flood of AI-written bids?
+  - Why should buyers publish their bid tabulations?
 related:
   - {id: bp-tender-as-interface, relation: part-of}
   - {id: bp-change-pricing-problem, relation: see-also}
@@ -26,11 +29,20 @@ related:
   - {id: bp-stakeholder-designers, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
   - {id: bp-bid-flood-evidence, relation: see-also}
+  - {id: bp-flooded-door-answers, relation: see-also}
+  - {id: bp-competition-risk, relation: see-also}
+  - {id: bp-liability-gap, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 6, 'The buyers: more bids than they can read'", url: "https://books.andrecomeau.xyz/bot-procurement/the-buyers/"}
   - {title: "Sarah Friend, 'Good Death', in The Protocol Reader (2025)"}
   - {title: "Kara Kittel and Toby Shorin, 'Unprotocolized Knowledge', in The Protocol Reader (2025)"}
   - {title: "Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement, Articles 58 and 69"}
+  - {title: "World Trade Organization, Agreement on Government Procurement, as revised in 2012 (in force 2014), Articles IV, VIII and IX"}
+  - {title: "European Commission, Proposal for a Regulation on public procurement and concessions (Public Procurement Act), COM(2026) 590, 9 September 2026"}
+  - {title: "Office Design Group v. United States, 951 F.3d 1366 (Fed. Cir. 2020), US Court of Appeals for the Federal Circuit (unequal scoring of indistinguishable proposals)"}
+  - {title: "Battelle Memorial Institute, B-418047.3, B-418047.4, US Government Accountability Office, 2020 (a single scoring inconsistency sustained a protest)", url: "https://www.gao.gov/products/b-418047.3,b-418047.4"}
+  - {title: "United States, Federal Acquisition Regulation, 48 CFR 15.404-1, 'Proposal Analysis Techniques'", url: "https://www.acquisition.gov/far/15.404-1"}
+  - {title: "Ontario, Construction Act, R.S.O. 1990, c. C.30, Part II.1, sections 13.5, 13.13 and 13.15 (adjudication since 2019)", url: "https://www.ontario.ca/laws/statute/90c30"}
 book: [the-buyers.md]
 ---
 # Stakeholders: what construction buyers stand to gain
@@ -39,11 +51,14 @@ book: [the-buyers.md]
 
 ## In short
 
+- **The problem:** AI makes bids cheap to write, so more of them arrive, they look alike, and every small difference in scoring can become a protest, a losing bidder's formal challenge to the award. A public buyer cannot hire its way out, and the law will not let it shut the door.
 - **The pitch:** a published check that keeps its answers on the same bid within a published range, so more bids do not need more eyes; a second opinion on every change price; and a record a legal department can defend.
 - **The catch:** the buyer is the natural first insurer of the reference price, a proposal whose rule is not written and whose saving is not proven ([buyer as insurer](bp-buyer-as-insurer.md)), and a public buyer must keep the door open to all qualified bidders.
 - **Who decides after a loss:** the book points to construction adjudication, which Ontario has run since 2019. An adjudicator decides within 30 days of receiving the documents, the decision binds until a court or an arbitrator decides otherwise, and the parties can agree to send the buyer's promise the same way ([buyer as insurer](bp-buyer-as-insurer.md)).
 
 ## Five buyers, five doors
+
+Chapter 6 of the book sorts buyers by what their door looks like when the thicket arrives, the book's name for the crowd of new bids, because the flood does not land on every buyer the same way ([what has been counted so far](bp-bid-flood-evidence.md)).
 
 | Buyer | Their door | Exposure to the flood |
 |---|---|---|
@@ -53,12 +68,31 @@ book: [the-buyers.md]
 | **Private owner** | Can shut the door and pay a premium for established firms | Low; wants speed and confidence, not protest-proof decisions |
 | **Buyer's agent** (construction manager, owner's consultant) | Answers to the owner for every award | Their discretion is the first thing a losing bidder questions |
 
+The book calls the highway agency's door the best in the industry. Its priced bids have not been shown to flood, and a bot can read them today. Its open question is what it does when its tenders draw twice the bids and the staff does not grow. The public building owner has the worst door: the structure that lets a highway bid be checked by machine is missing, so more bids cost the most eyes. On megaprojects the book expects that the major companies will be able to ask AI to structure their quotes, proposals and the technical portions of their bid packages to near-perfect matches to the criteria. A private buyer can decide that it is willing to pay a premium to consider only established companies. The public sector, doing the same, would find itself in a conflict of principles.
+
 ## What they need
 
 - **Volume without hiring.** Opening tenders to the widest field guards against nepotism and bid-fixing, but staffing up human review is politically sensitive.
-- **Decisions that survive a challenge.** In US protest law, a protester who shows two substantively indistinguishable proposals were scored differently can win; AI makes proposals alike, so small scoring differences matter more. AI may be more essential as a back-checker of claims than as a writer of them.
-- **The door kept open.** Trade law lets a public buyer ask for capacity that fits the job, not for a firm to be established; Europe caps the turnover a buyer may demand at twice the contract value, and a pending proposal would lower that and allow drawing lots among qualified firms.
+- **Decisions that survive a challenge.** In US protest law, a protester who shows two substantively indistinguishable proposals were scored differently can win, and a single inconsistency between two evaluations has been enough to sustain a protest. The book's sources are *Office Design Group v. United States* (Court of Appeals for the Federal Circuit, 2020), on unequal scoring of indistinguishable proposals, and the Government Accountability Office's 2020 decision in *Battelle Memorial Institute*. AI makes proposals alike, so small scoring differences matter more. The book adds that claims made in polished language would need a standard way of being validated, or bidders will argue that the wording of their submission should have earned the same technical scores as the winner's. AI may be more essential as a back-checker of claims than as a writer of them.
+- **The door kept open.** Trade law has settled the conflict of principles that the private owner is spared. Under the World Trade Organization's Agreement on Government Procurement, a public buyer may ask for capacity that fits the job but not for a firm to be established: conditions must be essential, prior contracts cannot be required, and a shortlist is allowed only when it is announced with its criteria. Europe caps the yearly revenue a buyer may demand at twice the contract's value (Directive 2014/24/EU, Article 58). The European Commission's proposal of 9 September 2026 for a Public Procurement Act (COM(2026) 590), now before the parliament and the council, would in the book's words cut that to half, bar most requirements of prior public-sector experience, and let a buyer draw lots when too many qualified firms apply. Of the four answers to a flooded door, a cap, a key, a fee and a published check, the law leaves the public buyer only the fourth ([the four answers](bp-flooded-door-answers.md)).
+- **Time back.** Tenders cost money to run and, more importantly, take time. A buyer has to set aside the funding for the work so that payments can be made, and that money cannot be allocated to other work at the same time. A faster tender shortens the whole project, brings its benefits sooner and lets more projects be built.
+- **Capacity on the largest jobs.** The book says multi-billion dollar projects are already outside the ability of one human to hold in their head. They generate human-based hallucinations on the part of the participants, and those are kept in check by multiple parties, each checking the other's output. AI will add capacity if the risk of its own hallucinations can be reduced or insured, and if the parties checking each other do not all run the same bot ([one bot, many bidders](bp-competition-risk.md)).
 - **Faster change reviews** ([the change-pricing problem](bp-change-pricing-problem.md)).
+
+## What a published check does for them
+
+- **It answers the objection to AI in an evaluation.** A tool that can give two answers to the same bid brings discretion back. A check that is published, keeps its answers on the same bid within a published range, settles near-ties by rules set in the tender, and carries a measured miss rate stays on the rules' side of the line. The person still signs the award, as a highway engineer signs the written justification today, but in the book's words what they sign is "a rule applied, not a judgment made".
+- **It keeps the door open without a cap, a key or a fee.** A buyer that can check a thousand bids the same way does not need to limit who may send one.
+- **It checks claims against evidence, not prose.** A statement of experience points at a contract that exists, and a price points at the market's record of what the work has cost. Polish stops mattering. The book works out the price half of that check and says it does not yet say how a written claim would be traced to its evidence.
+- **It gives time back in the order the budget feels it:** a shorter tender, an earlier award, and funds released sooner for the next project.
+- **The private owner gains the same check as an option** and keeps its freedom to narrow the door. What it gets that it cannot buy today is a bid it can compare across firms on the same terms, and a known answer to who is liable when a bot somewhere in the chain is wrong ([who is liable](bp-liability-gap.md)).
+- **The part buyers will like least:** the market's record is made of theirs. A bid tabulation is the table of every price in every bid opened. Every tabulation a buyer publishes under a licence that lets anyone read it is a line in the record the check reads against, and every one kept behind a paywall or in a PDF is, in the book's image, a line the thicket grows into instead.
+
+## After the award
+
+The check does not stop at the award. Once the contract is signed the market leaves the room, and every change after that is a purchase from a supplier of one. A public buyer cannot simply accept the builder's price for a change. It has to show, in writing, that the price is fair and reasonable. For United States federal buying the book's source for the techniques is the Federal Acquisition Regulation, 48 CFR 15.404-1 ([the change-pricing problem](bp-change-pricing-problem.md)).
+
+The project's second tool, the [evaluator](bp-evaluator.md), is designed to draft that memo and is not built yet. It would price each line of a change from past tenders, cite the contracts behind every price, flag the items it has seen too rarely, and hand the draft to a named reviewer, who decides and signs with a reason. The book estimates the bill for reviewing changes by hand at between $7,500 and $20,000 for every million dollars of work, a figure from experience on the job and not from a study. These are the savings a buyer can count before any standard exists: the reviews not paid for and the claims never started. That is why the evaluator is the project's second stage, and why an owner could try it with no insurance policy at all.
 
 ## Do the losing bidders keep faith?
 

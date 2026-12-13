@@ -38,6 +38,7 @@ related:
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
   - {id: bp-vs-vendor-playbooks, relation: see-also}
+  - {id: bp-stakeholder-buyers, relation: see-also}
 sources:
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
