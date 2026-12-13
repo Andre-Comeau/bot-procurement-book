@@ -9,7 +9,7 @@ summary: >
   the project's design the check flags and never sets a price, each firm runs it privately on its own
   bid, and nobody else sees the result before the bids are in. The question is open and belongs with
   competition lawyers.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [lawyers, bidders, buyers, standard writers, researchers]
 questions:
   - Could a shared AI reference price help bidders collude?
@@ -23,6 +23,7 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-tender-as-interface, relation: see-also}
+  - {id: bp-flooded-door-answers, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
   - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}

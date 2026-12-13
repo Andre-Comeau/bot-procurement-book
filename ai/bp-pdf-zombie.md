@@ -8,7 +8,7 @@ summary: >
   place in law: it is the frozen copy a court reads. The book calls it an undead protocol, safe but
   without liveness, and the practices built around it a walled garden. Bots read it unreliably, which
   is why the project proposes a machine-readable copy beside it.
-updated: 2026-12-11
+updated: 2026-12-13
 audience: [everyone, buyers, designers, AI vendors]
 questions:
   - Why do construction tenders still use PDF documents?
@@ -27,6 +27,8 @@ sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}
   - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}
   - {title: "Bot Procurement, chapter 14, 'What AI gets right'", url: "https://books.andrecomeau.xyz/bot-procurement/what-ai-gets-right/"}
+  - {title: "Deutsches Institut für Normung, DIN 476, 'Papierformate' (paper formats), Berlin, 1922"}
+  - {title: "International Organization for Standardization, ISO 216, 'Writing paper and certain classes of printed matter: Trimmed sizes: A and B series', Geneva, 1975"}
 book: [the-tender-and-the-flood-of-ai-bids.md, where-bids-already-travel-as-data.md, what-ai-gets-right.md]
 terms: [PDF zombie (the zombie garden)]
 ---
@@ -37,7 +39,7 @@ terms: [PDF zombie (the zombie garden)]
 
 ## In short
 
-- Standard paper sizes let printers, copiers and fax machines produce an analog final copy of a digital product; the PDF carried that paper sheet into the digital age.
+- Standard paper sizes let printers, copiers and fax machines produce an analog final copy of a digital product; the PDF carried that paper sheet into the digital age. The book's bibliography names the two standards behind those sizes: DIN 476 (1922), the German standard for paper formats, and ISO 216 (1975), the international standard for the A and B series of trimmed sizes.
 - The paper set carries the engineer's seal and the contract's signatures, so the file inherited the paper's place in law: stamped, issued, frozen, and read by a court when a dispute arrives.
 - A protocol owes its users safety (nothing bad happens) and liveness (something good eventually happens). The PDF has safety in abundance and no liveness: it cannot be modified. That is what makes it undead.
 - Construction procurement built a walled garden of practices to control the damage and refuses to kill the zombies. Only the people who live with them, buyers, consultants, bidders and courts, can decide to.

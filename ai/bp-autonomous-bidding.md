@@ -9,7 +9,7 @@ summary: >
   person signs every bid a bot drafts, and the book treats that signature as a step on the way. What
   stands between the two is a public test of the bot, a public reference price, insurance for the bot's
   errors, and tenders a bot can read without guessing.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - Can AI bid on construction tenders on its own, without a person reviewing and signing the bid?
@@ -34,6 +34,7 @@ related:
   - {id: bp-case-against-autonomy, relation: has-part}
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
+  - {id: bp-slack-and-capacity, relation: see-also}
 sources: []
 book: [the-proposal-in-brief.md, prologue.md, the-tender-and-the-flood-of-ai-bids.md, what-ai-gets-right.md, the-goal.md, insuring-the-bidders-margin.md, the-legal-department.md]
 terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot, Reference price]

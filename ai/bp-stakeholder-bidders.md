@@ -9,7 +9,7 @@ summary: >
   margin. Bidders would gain a check before the bid goes in, a way for managers to trust bids they did
   not build, and a fair hearing; they fear a record that proves what they knew and everyone leaning on
   the same bot.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [bidders, contractors, estimators, sureties]
 questions:
   - What does Bot Procurement offer construction bidders?
@@ -27,6 +27,8 @@ related:
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-future, relation: see-also}
+  - {id: bp-bid-flood-evidence, relation: see-also}
+  - {id: bp-slack-and-capacity, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}
   - {title: "Nadia Asparouhova, 'Dangerous Protocols', in The Protocol Reader (2025)"}

@@ -771,6 +771,14 @@ sources:
     year: 2018
     url: https://www.jusline.at/gesetz/bvergg_2018/paragraf/105.pdf
     kind: reserved
+  socket-arxiv-rate-limit:
+    title: "Sarah Gooding, 'arXiv Is Rate Limiting Authors Following a Flood of AI Slop Submissions', Socket blog, 9 October 2026"
+    short: "Socket"
+    also: ["Sarah Gooding"]
+    by: Socket
+    year: 2026
+    url: https://socket.dev/blog/arxiv-rate-limiting-slop
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1554,4 +1562,10 @@ cites:
     pin: "section 105, subsections (2) and (3)"
     quote: "inwieweit die Preise zweckentsprechend aufzugliedern sind (zB Lohn, Sonstiges, Lieferung, Montage)"
     says: "In English: how far the prices are to be suitably broken down (for example labour, other, supply, installation). Subsection (2) says this is to be settled for a bill of quantities. Subsection (3) says that where suitable guidelines exist for describing or breaking down particular work, such as ÖNORMs or standardized descriptions of work, they are to be taken into account. The translation is the project's own. The text read is the consolidated version published by JUSLINE, which gave the state of the law as of 13 December 2026."
+    read: 2026-12-13
+  flood-arxiv-record-month:
+    source: socket-arxiv-rate-limit
+    pin: "the paragraphs on the new limit and on September's count"
+    quote: "September brought a record 40,363 submissions"
+    says: "The article gives 20,569 submissions for September 2024. It reports a limit of two submissions for each submitter in a calendar month, across all subject categories, on top of an existing limit of three active submissions at a time. It also reports that arXiv tightened endorsement before the limit: an institutional email address alone no longer qualifies a new submitter."
     read: 2026-12-13

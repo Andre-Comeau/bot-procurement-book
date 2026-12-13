@@ -9,7 +9,7 @@ summary: >
   agreement and a protocol as an engineered argument; hard and soft protocols; safety as a dynamic
   non-event; the three purposes of standards; and managing a problem instead of solving it once and
   for all. The book uses the first two, in chapters 1 and 16; the other three are the project's reading.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [researchers, standards bodies, AI vendors, buyers, lawyers]
 questions:
   - What is the difference between an API and a protocol?
@@ -28,6 +28,7 @@ related:
   - {id: bp-ai-failure-modes, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
+  - {id: bp-flooded-door-answers, relation: see-also}
 sources:
   - {title: "Venkatesh Rao, ed., The Protocol Reader (Summer of Protocols, Ethereum Foundation, 2025)"}
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}
