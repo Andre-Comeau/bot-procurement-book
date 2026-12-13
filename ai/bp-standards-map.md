@@ -33,6 +33,7 @@ related:
   - {id: bp-future, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
   - {id: bp-tenders-as-data, relation: see-also}
+  - {id: bp-ai-failure-modes, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/who-to-talk-to-first/"}

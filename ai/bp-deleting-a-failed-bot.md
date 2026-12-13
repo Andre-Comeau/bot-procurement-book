@@ -13,7 +13,7 @@ summary: >
   bot, a brand can be rebuilt overnight as a twin, and deleting the weights would delete the rerun a
   court needs. It proposes a good death instead: notice, the record kept, and the retired version left
   runnable until the last claim on its readings is closed.
-updated: 2026-12-11
+updated: 2026-12-13
 audience: [lawyers, regulators, vendors, insurers, researchers]
 questions:
   - Should a bot that causes harm be deleted?
@@ -26,6 +26,7 @@ related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-future, relation: see-also}
+  - {id: bp-ai-failure-modes, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build', section 'Deleting a bot that fails'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
   - {title: "Federal Trade Commission, press release of 7 May 2021 on the Everalbum settlement", url: "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology"}
