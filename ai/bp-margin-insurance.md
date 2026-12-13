@@ -115,7 +115,7 @@ What is new here is the benchmark. Those policies measure the AI against somethi
 
 ## Aside: a loss has no single cause
 
-The trigger treats the gap between the bid and the reference price as the bot's error, as if each dollar of a loss had one cause. Cook, a physician who studied how complex systems fail, argued in his short treatise "How Complex Systems Fail" that this is the wrong picture of any failure.
+The trigger treats the gap between the bid and the reference price as the bot's error, as if each dollar of a loss had one cause. Richard Cook, a physician who studied how complex systems fail, argued in his short treatise "How Complex Systems Fail" that this is the wrong picture of any failure.
 
 {{cite: insurance-cook-root-cause}}
 
