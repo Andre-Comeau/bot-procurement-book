@@ -34,6 +34,9 @@ related:
   - {id: bp-one-bid-walkthrough, relation: see-also}
   - {id: bp-bot-evidence-in-court, relation: see-also}
   - {id: bp-pilot-term-sheet, relation: see-also}
+  - {id: bp-margin-insurance-premium-arithmetic, relation: has-part}
+  - {id: bp-margin-insurance-worth, relation: has-part}
+  - {id: bp-insuring-an-ai-estimator, relation: see-also}
 sources:
   - {title: "Kenneth J. Arrow, 'Uncertainty and the Welfare Economics of Medical Care', American Economic Review 53, no. 5 (1963): 941-973"}
   - {title: "Jan Mossin, 'Aspects of Rational Insurance Purchasing', Journal of Political Economy 76, no. 4 (1968): 553-568"}

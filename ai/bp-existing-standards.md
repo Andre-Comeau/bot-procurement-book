@@ -100,7 +100,7 @@ The Gemini Principles, the values Britain set out in 2018 for connecting its dig
 
 buildingSMART, which keeps IFC, the open format for building models, is writing the next version as small records in plain JSON, stacked in layers that each party writes for itself. It began as IFC 5 and is now called IFCX. Its core is planned to become an ISO standard at the end of 2029, and its project plan puts "contractual" guides out of scope. Nothing in it covers cost, quantities or the steps of a tender, and nobody is writing the tender layer. The book suggests the project could.
 
-In the book's design, the owner's tender layer would sit on the design model and hold the items, the counting rules and the quantities, written once. Each bidder would add a thin layer of its own, holding nothing but its prices, and an addendum would be a small change to one layer instead of a fresh pile of pages. In one 2026 test, a change travelled as about 400 bytes, against 7.9 megabytes to resend the whole file the old way.
+In the book's design, the owner's tender layer would sit on the design model and hold the items, the counting rules and the quantities, written once. Each bidder would add a thin layer of its own, holding nothing but its prices, and an addendum would be a small change to one layer instead of a fresh pile of pages. In one 2026 test, a change travelled as about 400 bytes (0.0004 megabytes), against 7.9 megabytes to resend the whole file the old way.
 
 ## When the bill itself becomes the zombie
 

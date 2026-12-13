@@ -27,6 +27,8 @@ related:
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
   - {id: bp-glossary-construction, relation: see-also}
+  - {id: bp-insurance-crop-details, relation: see-also}
+  - {id: bp-insurance-how-much-record, relation: see-also}
 sources:
   - {title: "Bot Procurement, companion 'AI insurance: a primer', glossary", url: "https://books.andrecomeau.xyz/bot-procurement/ai-insurance-primer/"}
 book: [glossary.md, ai-insurance-primer.md]
@@ -131,6 +133,18 @@ A promise by a vendor that its AI will reach a stated level, such as an agreed e
 ### Index {#index}
 A published number that decides whether a policy pays, and that no customer can move, such as a county's crop yield or a published reference price.
 
+### Futures price {#futures-price}
+A price agreed on an exchange today for goods to be delivered later. Crop policies use futures prices because no farmer can move them.
+
+### Margin {#margin}
+Revenue minus costs. For a contractor, the contract price minus the cost of doing the work.
+
+### Independent {#independent}
+Two losses are independent when one happening says nothing about whether the other will. Pooling relies on it.
+
+### Law of large numbers {#law-of-large-numbers}
+The more separate risks in a pool, the closer the pool's average loss comes to the expected loss.
+
 ### Basis risk {#basis-risk}
 The gap between what a policy that pays on published numbers pays and what the customer actually lost.
 
@@ -153,7 +167,7 @@ Whether the middle of a bot's prices sits above or below the price it is checked
 How widely a bot's prices scatter around their own middle. The typical miss is the book's number for it. The bid spread, the gap between the two lowest bids, is a different thing.
 
 ### Typical miss {#typical-miss}
-The book's one number for how widely a bot's prices scatter: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost.
+The book's one number for how widely a bot's prices scatter, which statisticians call the standard deviation: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost.
 
 The median miss that the estimator's line-by-line results report is a different measure: half the misses are smaller than it.
 

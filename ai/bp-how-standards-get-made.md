@@ -28,10 +28,10 @@ related:
   - {id: bp-reading-list, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
-  - {title: "ASTM International, 'The History of ASTM International' (page retired; archived copy)", url: "https://webarchive.library.unt.edu/web/20170125133247/https://www.astm.org/ABOUT/history_book.html"}
+  - {title: "ASTM International, 'The History of ASTM International'. The page at https://about.astm.org/ABOUT/history_book.html is retired; the link is the archived copy the book's bibliography gives", url: "https://webarchive.library.unt.edu/web/20170125133247/https://www.astm.org/ABOUT/history_book.html"}
   - {title: "ASTM Standardization News, January/February 2012, article on the Pennsylvania Railroad's test department at Altoona", url: "https://www.astm.org/news/altoona-world-jf12"}
   - {title: "ASTM International, '125 Years of ASTM International' (timeline)", url: "https://www.astm.org/get-involved/125th-anniversary/125-years-of-astm-international.html"}
-  - {title: "David Lang, 'Standards Make the World', Summer of Protocols, Ethereum Foundation, December 2023; also in The Protocol Reader (sections 'Scope and Scale', 'Disruptive Standards Making' and 'How Standardization Efforts Fail')", url: "https://summerofprotocols.com/standards-make-the-world-web"}
+  - {title: "David Lang, 'Standards Make the World', Summer of Protocols, Ethereum Foundation, December 2023; also in The Protocol Reader (sections 'Scope and Scale', 'Disruptive Standards Making' and 'How Standardization Efforts Fail'). Archived copy: https://web.archive.org/web/20251115202328/https://summerofprotocols.com/standards-make-the-world-web", url: "https://summerofprotocols.com/standards-make-the-world-web"}
   - {title: "David Lang, opening talk and roundtable on field building, with Timber Stinson-Schroff and Venkatesh Rao, Protocol Symposium 2026, 23 September 2026", url: "https://www.youtube.com/watch?v=nx-3L5Apbgw"}
   - {title: "Timber Stinson-Schroff, 'Introducing the Protocol Institute', Protocolized, 27 April 2026", url: "https://protocolized.summerofprotocols.com/p/introducing-the-protocol-institute"}
   - {title: "Debra Werner, 'Cubesat co-inventor Jordi Puig-Suari sails into the sunset', interview, SpaceNews, 2018", url: "https://spacenews.com/cubesat-co-inventor-jordi-puig-suari-sails-into-the-sunset/"}

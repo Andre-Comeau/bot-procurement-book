@@ -44,6 +44,9 @@ related:
   - {id: bp-bot-bids-alone-law, relation: see-also}
   - {id: bp-pilot-term-sheet, relation: has-part}
   - {id: bp-ai-failure-modes, relation: see-also}
+  - {id: bp-margin-insurance-premium-arithmetic, relation: see-also}
+  - {id: bp-margin-insurance-worth, relation: see-also}
+  - {id: bp-insuring-an-ai-estimator, relation: see-also}
 sources: []
 book: [insuring-the-bidders-margin.md, pilot-term-sheet.md, insuring-an-ai-estimator.md, the-legal-department.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]

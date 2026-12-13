@@ -24,6 +24,7 @@ related:
   - {id: bp-bid-flood-evidence, relation: see-also}
   - {id: bp-slack-and-capacity, relation: see-also}
   - {id: bp-deleting-a-failed-bot, relation: see-also}
+  - {id: bp-bibliography-a-c, relation: see-also}
 sources:
   - {title: "Bot Procurement, Appendix B, 'A reading list'", url: "https://books.andrecomeau.xyz/bot-procurement/reading-list/"}
   - {title: "Bot Procurement, Appendix D, 'Bibliography'", url: "https://books.andrecomeau.xyz/bot-procurement/bibliography/"}
@@ -58,7 +59,7 @@ book: [reading-list.md, bibliography.md]
 
 - **What it is:** Appendix B of the book, a shorter list than the bibliography in Appendix D. It names a few works for each part of the book, for a reader who wants to go further.
 - **How many:** nineteen works in five groups. The groups follow the parts of the book.
-- **Where the details are:** the book sends the reader to its bibliography for the full details of each work. They are repeated in the tables below.
+- **Where the details are:** the book sends the reader to its bibliography for the full details of each work. They are repeated in the tables below, and the whole bibliography is in this edition from [A to C](bp-bibliography-a-c.md) on.
 - **Where each work is used:** the last column of each table names the page of this edition that discusses the work.
 - **Two works stand alone:** Tibor Scitovsky's article on asymmetric markets and Noam Kolt's article on governing AI agents are on the list, but no chapter of the book discusses them.
 

@@ -122,7 +122,7 @@ The second stage is where this meets the rest of the proposal: counted quantitie
 
 A standard is what turns each stage from one firm's habit into something an owner can ask for. It gives "independent" and "checked" their written meanings. It gives the testers a method to be accredited against, the owner a clause to put in the terms of reference, and the designer a report in a common format with a rule for closing every flag. Without it, the book says, each check is a private opinion. With it, the check is a second reading anyone can repeat.
 
-The book sees a longer road past this one. A bot that cannot build the model from the documents could not build the building from them either, so one day the same check could tell a builder's machines whether a set is fit to build from ([what is next](bp-future.md)). For now it asks each group one question:
+The book sees a longer road past this one. A bot that cannot build the model from the documents could not build the building from them either, so one day the same check could tell a builder's machines whether a set is fit to build from ([what is next](bp-future.md)). The ask for now is smaller, the book says, and different for each group:
 
 - **Architects:** which questions on your last project would a coordination check before tender have caught?
 - **Engineers:** how large a difference between the bots' count and yours would make you look again?

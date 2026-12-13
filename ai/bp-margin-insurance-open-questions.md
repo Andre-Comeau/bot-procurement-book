@@ -26,6 +26,7 @@ related:
   - {id: bp-ai-strengths, relation: see-also}
   - {id: bp-ai-frameworks, relation: see-also}
   - {id: bp-insurance-shared-errors, relation: see-also}
+  - {id: bp-insuring-an-ai-estimator, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 2, 'Insuring the bidder's margin', section 'Four open questions'", url: "https://books.andrecomeau.xyz/bot-procurement/insuring-the-bidders-margin/#four-open-questions"}
   - {title: "Dakshina G. De Silva, Timothy Dunne, Anuruddha Kankanamge and Georgia Kosmopoulou, 'The Impact of Public Information on Bidding in Highway Procurement Auctions', European Economic Review 52, no. 1 (2008), pages 150-181; the book read the figures in the authors' working paper of November 2005"}

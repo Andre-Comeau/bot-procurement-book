@@ -79,7 +79,7 @@ A second opinion on a price is office work, and so is reading a tender, checking
 
 ## Where the trades could start
 
-The book says the trades do not need to wait for robots to have a say, and names one thing each group could start now:
+The book says the trades do not need to wait for robots to have a say, and names three things that could start now, for the three groups:
 
 - **A bid depository** could ask whether its clock and its kept copy would serve as the outside witness for a machine's reading of a trade bid, and what its rules would need to say if they did ([the reading record](bp-reading-record.md)).
 - **A trade contractor's estimator** could take a past sub-bid on a public job and mark where the tender's split between trades was unclear. That gives the project its first look at the scope gap from below, without asking anyone for a price.

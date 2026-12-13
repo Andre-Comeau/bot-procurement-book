@@ -42,6 +42,7 @@ related:
   - {id: bp-stakeholder-lawyers, relation: see-also}
   - {id: bp-how-standards-get-made, relation: see-also}
   - {id: bp-bot-in-the-witness-box, relation: see-also}
+  - {id: bp-insurance-how-much-record, relation: see-also}
 sources:
   - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
@@ -99,7 +100,7 @@ The book says the tolerance cannot stay fixed forever. Bidders will learn any ch
 
 For the tool test, the book says that could mean a tolerance with a review date written on it, a fixed way of renewing it on evidence, and every past version kept, so that a claim is judged by the version in force when the bid went in.
 
-The book treats what is replaced the same way. A test set or a version of a bot that is retired would get a date and a named successor, and stay on file where it can still be cited. The reason is the claim that arrives years later: a court or an insurer has to be able to find the test set a bot was measured on, and the version of the bot that made the reading, after both have gone out of use. For a bot, the book adds that the retired version should stay runnable until the last claim on its readings is closed ([deleting a bot that fails](bp-deleting-a-failed-bot.md)).
+The book treats what is replaced the same way. A test set or a version of a bot that is retired would get a date and a named successor, and stay on file where it can still be cited. The reason is the claim that arrives years later: a court or an insurer has to be able to find the test set a bot was measured on, and the version of the bot that made the reading, after both have gone out of use. For a bot, the book adds that the retired version should stay runnable until the last claim on its readings is closed ([deleting a bot that fails](bp-deleting-a-failed-bot.md)). The book also says that new versions will need funding, and that the pace of revisions will follow the value the market places on the standard.
 
 The book adds that the review could also come early, once enough hard cases are on record. It draws on Carol Rose's "Crystals and Mud in Property Law": a loss far out of proportion to the lapse behind it is what moves a court to soften a crisp rule, so a standard that counts those losses can change before a court changes it.
 

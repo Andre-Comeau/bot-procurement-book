@@ -11,7 +11,7 @@ summary: >
   be paid. Its Margin Protection plan, which pays on a county's yield and on futures prices, paid 62 cents
   in claims for each dollar of premium over its first ten years, and few farmers buy a policy that pays on
   county numbers alone.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [insurers, actuaries, AI vendors, researchers, bidders]
 questions:
   - How does United States crop insurance work?
@@ -24,6 +24,9 @@ related:
   - {id: bp-insurance-how-it-prices, relation: see-also}
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
+  - {id: bp-margin-insurance-premium-arithmetic, relation: see-also}
+  - {id: bp-insuring-an-ai-estimator, relation: see-also}
+  - {id: bp-insurance-crop-details, relation: has-part}
 sources:
   - {title: "USDA Risk Management Agency: the Margin Protection policy handbook (July 2024), fact sheet and questions and answers; the Margin Price Provisions for corn; the Coarse Grains Crop Provisions; the Standard Reinsurance Agreement for 2027; the Summary of Business reports; and the table 'Crop Year Government Cost of Federal Crop Insurance Program' of March 2024. The primer marks them read in full or in part by a research agent; the columns of the cost table were worked out by arithmetic and checked row by row"}
   - {title: "Congressional Research Service, 'Federal Crop Insurance: A Primer', report R46686, 2021. The primer marks it read in full"}
@@ -40,7 +43,7 @@ terms: [Basis risk, Index, Moral hazard, Adverse selection, Deductible, Reinsure
 
 # Crop insurance as the model for insuring a business result: Margin Protection and basis risk
 
-> The book's insurance primer, Part 2. The United States insures crops on more than 540 million acres, and the program fails the "not all at once" test of insurability and exists anyway.
+> The book's insurance primer, Part 2. The United States insures crops on more than 540 million acres, and the program fails the "not all at once" test of insurability and exists anyway. The reinsurance bands, the plan's calendar and its record year by year are on [a page of detail](bp-insurance-crop-details.md).
 
 ## In short
 
