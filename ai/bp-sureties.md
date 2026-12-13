@@ -9,7 +9,7 @@ summary: >
   low. The project's view is that a price check adds little to what sureties already do with the bid
   spread; its one standing use case, a proposal, is the US Small Business Administration's surety bond
   guarantee program, which could ask for a recorded check on the small contractors' bids it backs.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [sureties, insurers, buyers, bidders, researchers]
 questions:
   - What does a construction surety do with a bid price?
@@ -26,6 +26,7 @@ related:
   - {id: bp-estimate-accuracy, relation: see-also}
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-margin-insurance, relation: contrasts}
+  - {id: bp-who-to-talk-to-first, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 12, 'The insurers: a pilot, then a standard'", url: "https://books.andrecomeau.xyz/bot-procurement/the-insurers/"}
   - {title: "Surety & Fidelity Association of America, Surety Results 2023Y (preliminary)", url: "https://mbasurety.com/wp-content/uploads/2024/04/SFAA-Surety-Results_2023Y.pdf"}
@@ -44,12 +45,13 @@ terms: [Surety, Bid spread]
 
 ## In short
 
-- **What a surety is:** a bonding company, a company that guarantees a builder's promise to a buyer, through a bid bond and then performance and payment bonds. The contractor and usually its owners sign an indemnity agreement to repay any loss, so a surety is closer to a lender than to an insurer.
-- **How well that works:** in 2023 US sureties wrote about $9.5 billion of premium with a direct loss ratio of 22.2 percent (SFAA, all surety lines, preliminary). Underwriting profit has exceeded $2 billion a year from 2022 to 2024 (AM Best).
-- **What they do with a price:** after the bids open, one large surety asks its contractor for a letter when the next bid is more than 10 percent higher, with five questions (comfort with the bid, anything omitted, arithmetic errors, expected profit, the engineer's estimate). Over time, sureties track bids for patterns and ask for more frequent work-in-progress reports.
+- **What a surety is:** a bonding company, a company that guarantees a builder's promise to a buyer, through a bid bond and then performance and payment bonds. Surety is the industry's own word; the rest of the book says bonding company, and chapter 12 uses surety in the section it writes for them. On most public work in North America a bidder needs a surety's bond to bid and another to sign the contract, and if the builder fails, the surety pays to finish the job. The book says sureties have stood behind construction bids longer than anyone, though what they guarantee is the builder, not the price.
+- **Closer to a lender than to an insurer:** the contractor and usually its owners sign an indemnity agreement to repay any loss, so the surety pays only when the firm cannot. It underwrites the firm and not the price: its character, its capacity to do the work and its capital.
+- **How well that works:** in 2023 US sureties wrote about $9.5 billion of premium with a direct loss ratio of 22.2 percent (SFAA, all surety lines, preliminary), which the book puts as about 22 cents in losses for each dollar of premium earned. Underwriting profit has exceeded $2 billion a year from 2022 to 2024 (AM Best).
+- **What they do with a price:** after the bids open, one large surety asks its contractor for a letter when the next bid is more than 10 percent higher, with five questions (comfort with the bid, anything omitted, arithmetic errors, expected profit, the engineer's estimate). Over time, sureties track a contractor's bids for patterns, such as a firm that keeps underbidding, and when a pattern shows they ask for more frequent reports on the work in progress.
 - **How often the letter would go out:** on about one highway contract in three. The project's count found the second-lowest bid more than 10 percent above the low bid on 33 percent of Texas contracts (2017 to 2024) and 35 percent of California contracts (2000 to 2008).
-- **Where a check adds little:** the spread questions are already answered by estimating software, bid levelling and bid-history services, and the biggest surety losses come from growth, not estimating (the project's view).
-- **The use case that stands, a proposal:** the SBA Surety Bond Guarantee Program, which guarantees 80 to 90 percent of a surety's loss on small contractors' bonds (contracts up to $9 million, $14 million on some federal work) and backed $10.6 billion of contract value in fiscal 2025, could ask for a recorded check with each guaranteed bid or charge less for checked bids.
+- **Where a check adds little:** the spread questions are already answered. Estimating software does the arithmetic, bid-levelling tools look for gaps in scope, bid-history services give the comparison, and the spread itself is, in the book's words, the market's own free second opinion. The biggest surety losses come from growth, not estimating (the project's view).
+- **The use case that stands, a proposal:** the SBA Surety Bond Guarantee Program, which guarantees 80 to 90 percent of a surety's loss on small contractors' bonds (contracts up to $9 million, $14 million on some federal work) and backed $10.6 billion of contract value in fiscal 2025, could ask for a recorded check with each guaranteed bid or charge less for checked bids, and so back more small firms for the same risk.
 
 ## Why sureties lose money
 
@@ -90,7 +92,7 @@ Here the buyer of a check would be the agency, not the surety. How much risk it 
 
 ## The question the project asks sureties
 
-What would a bid file need to show for a reading like this to count in your review of a bid?
+The book calls its ask for sureties narrow: what would a bid file need to show for a reading like this to count in your review of a bid?
 
 ## Aside: how often prices run low
 

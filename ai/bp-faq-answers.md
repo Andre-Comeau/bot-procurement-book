@@ -7,7 +7,7 @@ summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -33,6 +33,7 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
+  - {id: bp-about-the-book, relation: see-also}
 sources:
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, 15 February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
   - {title: "NPR, 'A sci-fi magazine has cut off submissions after a flood of AI-generated stories', 24 February 2023", url: "https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories"}
@@ -166,4 +167,4 @@ The book commits to a test: if by 2035 no public owner anywhere runs a tender wh
 Past the standard lie documents written for machines, bots that keep track of the work rather than the people, and robots on site set up by the trades who use them. See [the future](bp-future.md).
 
 **Where do the book's facts come from?**
-Each module names its sources. Where the project has opened a source and checked the words, a note sits directly under the claim with the passage, a link, the place in the source and the day it was read. [SOURCES.md](SOURCES.md) lists every source once. Not every claim has its note yet. Claims that rest on the author's experience or on the project's own data are labelled that way in the text, and the book's own sources are in its bibliography (Appendix D).
+Each module names its sources. Where the project has opened a source and checked the words, a note sits directly under the claim with the passage, a link, the place in the source and the day it was read. [SOURCES.md](SOURCES.md) lists every source once. Not every claim has its note yet. Claims that rest on the author's experience or on the project's own data are labelled that way in the text, and the book's own sources are in its bibliography ([Appendix D](bp-bibliography-a-c.md)).

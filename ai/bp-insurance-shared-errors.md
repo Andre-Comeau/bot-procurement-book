@@ -10,7 +10,7 @@ summary: >
   model version, monitoring and a cap on the total they will pay, and what shared risk remains has to be backed
   with capital, which is the expensive part of a premium. In the project's insurance analysis the shared bad year
   accounts for about a third of the premium.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [insurers, AI vendors, actuaries, researchers, buyers of AI tools]
 questions:
   - Why is AI hard to insure?
@@ -27,12 +27,19 @@ related:
   - {id: bp-margin-insurance-pricing, relation: supports}
   - {id: bp-glossary-insurance, relation: see-also}
   - {id: bp-insurance-crop-model, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
+  - {id: bp-insurance-any-ai-product, relation: see-also}
+  - {id: bp-margin-insurance-premium-arithmetic, relation: see-also}
+  - {id: bp-margin-insurance-worth, relation: see-also}
+  - {id: bp-insuring-an-ai-estimator, relation: see-also}
+  - {id: bp-insurance-how-much-record, relation: see-also}
 sources:
   - {title: "Munich Re, published material on its aiSure policies, for the statement that an AI's error is systematic. The primer marks it read in part"}
   - {title: "Li, Sarna and Lin, 'Quantifying Correlations of Machine Learning Models', 2025, by Munich Re staff. The primer marks it read in part"}
   - {title: "Kim and others, 'Correlated Errors in Large Language Models', 2025. The primer marks it read in part"}
   - {title: "Chen, Zaharia and Zou, 'How is ChatGPT's behavior changing over time?', 2023. The primer marks it abstract only"}
   - {title: "This project's insurance analysis of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
+  - {title: "Kleinberg, Sinanaj and Tardos, 'Price of Anarchy of Algorithmic Monoculture'. The primer marks it read in part"}
 book: [ai-insurance-primer.md, insuring-an-ai-estimator.md]
 terms: [Correlated risk, Accumulation, Capital, Reinsurer, Aggregate limit, Drift, Underwriter]
 ---
@@ -66,7 +73,7 @@ Insurers also buy insurance. A **reinsurer** takes a slice of an insurer's risk 
 
 A thousand human experts make a thousand different mistakes, and across a pool those mistakes mostly cancel out. One AI serving a thousand customers makes the same mistake a thousand times. If the model has a blind spot, every customer has it on the same day. Munich Re makes the point in its own client material: an AI's error is systematic, because the model repeats it until someone finds it and fixes it.
 
-The primer's simulation compares two pools of 1,000 insured outputs. Both have a typical miss of 4.5 percent and a policy that pays on misses of more than 5 percent low. In the first pool, 1,000 separate AIs each make their own mistakes, and every year's claims land close to the average. In the second pool one AI serves all 1,000 customers and leans 6 percent low for all of them one year in 15. Most years land near or below the average, but in the years the model leaned low, claims were 3 to 7 times the average.
+The primer's simulation compares two pools of 1,000 insured outputs. Both have a typical miss of 4.5 percent and a policy that pays on misses of more than 5 percent low. In the first pool, 1,000 separate AIs each make their own mistakes, and every year's claims land close to the average. In the second pool one AI serves all 1,000 customers and leans 6 percent low for all of them one year in 15. Most years land near or below the average, but in the years the model leaned low, claims were 3 to 7 times the average. The first pool is the fire insurer's dream, where premiums pay the claims with a little to spare. The second has the same kind of customers and a very different worst case, and the primer calls it the hurricane coast built out of software.
 
 ## Different models share mistakes too
 
@@ -86,7 +93,7 @@ Three rules run through the underwriters' own publications.
 2. **Monitoring.** Measurement continues after the sale. Outputs are logged and checked against the truth as it arrives, so that a drift shows up in weeks and not in a pile of claims.
 3. **A cap on the total.** An **aggregate limit** fixes the most the insurer will pay in a year across every customer of one model, and a shared bad year then cuts every claim in proportion. Some policies go further: Munich Re's standard tier leaves out what it calls systemic risks altogether.
 
-Whatever shared risk is left after those rules has to be backed with capital.
+Whatever shared risk is left after those rules has to be backed with capital, and capital is the expensive part of a premium. The primer's advice for any AI product is to ask what its customers' losses have in common. If the honest answer is "the model", an insurer will want the version locked, the outputs logged and its total exposure capped.
 
 ## In the project's insurance analysis
 

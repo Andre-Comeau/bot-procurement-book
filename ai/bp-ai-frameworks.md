@@ -28,6 +28,7 @@ related:
   - {id: bp-reading-record, relation: see-also}
   - {id: bp-model-checks-elsewhere, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
 sources:
   - {title: "National Institute of Standards and Technology, Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1, January 2023", url: "https://doi.org/10.6028/NIST.AI.100-1"}
   - {title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 15", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"}

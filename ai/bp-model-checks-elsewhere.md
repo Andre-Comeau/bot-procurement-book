@@ -11,7 +11,7 @@ summary: >
   lenders for five quality controls and sets no number for how far a value may miss. RICS has required an
   accuracy estimate with every cost prediction since 2021. The book borrows from these for its tool test
   and its sign-off.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [standard writers, insurers, lawyers, buyers, researchers]
 questions:
   - Do other professions have rules for relying on an AI model or a model someone else built?
@@ -33,6 +33,7 @@ sources:
   - {title: "Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Methodology", url: "https://m.flsenate.gov/Statutes/627.0628"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies, 2013", url: "https://www.iaao.org/"}
   - {title: "Consumer Financial Protection Bureau and five other federal regulators, Quality Control Standards for Automated Valuation Models, final rule, Federal Register, 7 August 2024", url: "https://www.consumerfinance.gov/rules-policy/final-rules/quality-control-standards-for-automated-valuation-models/"}
+  - {title: "The same rule as published in the Federal Register, 7 August 2024, document 2024-16197", url: "https://www.federalregister.gov/documents/2024/08/07/2024-16197/quality-control-standards-for-automated-valuation-models"}
   - {title: "RICS, Cost Prediction, professional standard, 1st edition, effective 1 July 2021"}
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
 book: [three-standards.md]

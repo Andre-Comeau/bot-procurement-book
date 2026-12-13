@@ -10,7 +10,7 @@ summary: >
   winning bids, the target of 4.5 percent is against a bidder's own cost, and the premium of 0.037 percent of
   the contract is an output of the analysis for a bot that has reached the target. Every figure from the project's own
   estimator, Model and insurance analysis is the project's own, not checked by anyone outside.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [researchers, insurers, AI vendors, buyers, journalists, everyone]
 questions:
   - How accurate is the project's estimator?
@@ -27,6 +27,8 @@ related:
   - {id: bp-insurance-measuring-error, relation: see-also}
   - {id: bp-model, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
+  - {id: bp-margin-insurance-premium-arithmetic, relation: see-also}
+  - {id: bp-margin-insurance-worth, relation: see-also}
 sources:
   - {title: "This project's insurance analysis of 28 November 2026. A simulation under stated assumptions; its figures are not quotes from any insurer"}
   - {title: "This project's own test of its prototype estimator on 224 Texas highway contracts, a development self-test and not an independent audit"}

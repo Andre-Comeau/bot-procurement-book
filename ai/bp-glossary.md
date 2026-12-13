@@ -7,7 +7,7 @@ summary: >
   The terms used across the Bot Procurement modules for tenders, bids, the proposed standards and the project's tools, each with one meaning.
   Where a module uses one of these terms, it means what this glossary says. The insurance and risk terms are in a second glossary.
   Bot Procurement itself is a proposal; its test has not been run.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [everyone]
 questions:
   - What does a term used in Bot Procurement mean?
@@ -26,6 +26,8 @@ related:
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-two-names, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
+  - {id: bp-evaluator, relation: see-also}
+  - {id: bp-glossary-construction, relation: see-also}
 sources:
   - {title: "Bot Procurement, appendix C, 'Glossary'", url: "https://books.andrecomeau.xyz/bot-procurement/glossary/"}
 book: [glossary.md]
@@ -35,7 +37,7 @@ book: [glossary.md]
 
 > Every Bot Procurement module uses these terms in the meanings below. Bot Procurement itself is a proposal; its test has not been run and no standards body has adopted it.
 
-Each heading carries an anchor, so a term can be cited as `bp-glossary.md#<anchor>`. The insurance and risk terms (premium, deductible, basis risk, typical miss and the rest) are in the [insurance glossary](bp-glossary-insurance.md). Where a term names something the project proposes, the definition says "proposal" in the same sentence.
+Each heading carries an anchor, so a term can be cited as `bp-glossary.md#<anchor>`. The insurance and risk terms (premium, deductible, basis risk, typical miss and the rest) are in the [insurance glossary](bp-glossary-insurance.md), and the contracting terms and acronyms are in a [third glossary](bp-glossary-construction.md). Where a term names something the project proposes, the definition says "proposal" in the same sentence.
 
 ### Bot Procurement {#bot-procurement}
 A proposal, made in 2026 by a public project, for how a bot that prices or checks a construction bid could be relied on, through three standards: documents written for machines to read (the template), a public test of the bot (the tool test), and a sign-off by the person who relies on its reading. It is also the name of the book that argues for it.
@@ -78,7 +80,7 @@ The lowest of the Model's four prices: what the work would cost if every item ca
 What a pricing bot's number is until its error is small enough and well enough known to stand on its own: a check beside the engineer's estimate and the reviewer's judgment, not a replacement for them.
 
 ### Keyholder {#keyholder}
-The named person who reviews a bot's draft, adjusts the flagged lines, decides and signs, with a reason. A flag is sent to a keyholder; a bot does not sign. The signature is today's step; the goal is a bot that bids on its own, with the keyholder free to sign but not obliged to check every line.
+The named person who reviews a bot's draft, adjusts the flagged lines, decides and signs, with a reason. A flag is sent to a keyholder; a bot does not sign. The keyholder has nothing to do with the key that decides who may bid. The signature is today's step; the goal is a bot that bids on its own, with the keyholder free to sign but not obliged to check every line.
 
 ### Autonomous bidding {#autonomous-bidding}
 A bot that prices and sends a bid with nobody checking each line. It is the book's long-term goal, and the person who signs today is a step on the way ([autonomous bidding](bp-autonomous-bidding.md)).

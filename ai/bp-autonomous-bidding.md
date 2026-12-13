@@ -9,7 +9,7 @@ summary: >
   person signs every bid a bot drafts, and the book treats that signature as a step on the way. What
   stands between the two is a public test of the bot, a public reference price, insurance for the bot's
   errors, and tenders a bot can read without guessing.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [bidders, AI vendors, buyers, insurers, researchers]
 questions:
   - Can AI bid on construction tenders on its own, without a person reviewing and signing the bid?
@@ -34,6 +34,11 @@ related:
   - {id: bp-case-against-autonomy, relation: has-part}
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
+  - {id: bp-slack-and-capacity, relation: see-also}
+  - {id: bp-about-the-book, relation: see-also}
+  - {id: bp-one-bid-walkthrough, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
+  - {id: bp-ai-strengths, relation: see-also}
 sources: []
 book: [the-proposal-in-brief.md, prologue.md, the-tender-and-the-flood-of-ai-bids.md, what-ai-gets-right.md, the-goal.md, insuring-the-bidders-margin.md, the-legal-department.md]
 terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot, Reference price]
@@ -65,7 +70,7 @@ The book sets out four rungs between today's signer and a bot that bids on its o
 | Rung | Who signs | Who carries a miss | Reached when |
 |---|---|---|---|
 | First rung, momentum | A person signs every line | The bidder carries every miss | A public version of the estimator is out for one kind of work |
-| Second rung, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, and a first tender goes out with the template beside the PDF |
+| Second rung, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, a first tender goes out with the template beside the PDF, and the committee work goes to the standards bodies that already meet |
 | Third rung, the test | A person looks at what the test flags | Margin insurance covers checked bids | The tool test is built from the signed readings, and its range is published |
 | The goal, autonomous bidding | Signing is a choice, not a rule | The insurance is sold with the bot | The tender meets the documents standard, the bot has passed the test, a reference price is published for it, and the policy is in force |
 

@@ -10,7 +10,7 @@ summary: >
   The rule that would govern the promise is to be fixed before the bids open and is not written yet. The
   book argues that over enough tenders cheaper bids should outweigh the occasional payout, and says the
   saving is not proven.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [buyers, insurers, lawyers, bidders]
 questions:
   - Who should pay when a reference price is wrong?
@@ -27,6 +27,7 @@ related:
   - {id: bp-stakeholder-buyers, relation: see-also}
   - {id: bp-competition-risk, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 2, 'Insuring the bidder's margin'", url: "https://books.andrecomeau.xyz/bot-procurement/insuring-the-bidders-margin/"}
   - {title: "US Federal Acquisition Regulation 52.211-18, Variation in Estimated Quantity", url: "https://www.acquisition.gov/far/52.211-18"}
@@ -44,11 +45,11 @@ terms: [Buyer as its own insurer, Standard bot, Reference price, Model]
 - **The move:** the buyer has the standard bot read its tender and the Model price it, publishes that number as the reference price, and stands behind it. If the number was wrong, the buyer carries the loss, not the bidder. The buyer insures the reference price, not the bidder's performance.
 - **Why it could pay:** a reliable number draws the bids closer together, and for a buyer with many tenders the cheaper bids across a year should outweigh the occasional payout. The saving is not proven, and a pilot would have to show it.
 - **What is not written:** the rule. The book lists five questions a buyer's lawyer would want answered first, and outlines answers to four of them.
-- **Who else:** third-party insurance remains essential for small buyers and for marginal bidders the self-insurer will not sponsor.
+- **Who else:** third-party insurance remains essential for small buyers and for marginal bidders the self-insurer will not sponsor. The book's examples are a small town that awards two jobs a year, which cannot carry the promise alone, and the thinly financed firms a buyer would rather not back but cannot shut out of an open competition. The insurer sits beside the buyer for them, and above the buyer for the rare year when every bot misses together.
 
 ## Why the buyer
 
-The buyer already controls its cost through the reverse auction and already carries estimate risk on unit-price jobs: when a real quantity departs far from the tendered one, the price is reset (the US federal clause FAR 52.211-18 uses a 15 percent band; many highway agencies use about 25). That reset is negotiated from the costs of the overrun, which is where claims live, so it is a warning about how not to settle, not a model. The bidder has no matching control: it shifts risk down to subcontractors and keeps the upside when costs come in low.
+The buyer already controls its cost through the reverse auction and already carries estimate risk on unit-price jobs: when a real quantity departs far from the tendered one, the price is reset (the US federal clause FAR 52.211-18 uses a 15 percent band; many highway agencies use about 25). The book adds that clauses for unexpected ground conditions do the same for the ground. That reset is negotiated from the costs of the overrun, which is where claims live, so it is a warning about how not to settle, not a model. The bidder has no matching control: it shifts risk down to subcontractors and keeps the upside when costs come in low.
 
 {{cite: buyer-quantity-reset}}
 

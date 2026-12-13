@@ -31,6 +31,13 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
+  - {id: bp-flooded-door-answers, relation: see-also}
+  - {id: bp-new-nature, relation: see-also}
+  - {id: bp-set-aside-ideas, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
+  - {id: bp-bot-in-the-witness-box, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}
@@ -70,7 +77,7 @@ In Carol Rose's terms, the reasonable person is mud: a standard such as reasonab
 
 ## How a standard like this gets made
 
-The project once assumed a good enough model, published, would gather the field on its own. It now follows David Lang's account of standards-making: standards "are made and remade by (usually small) groups of people", along one of two paths. The formal path runs proposal, expert draft, public comment, revision, vote and publication. The Internet's path is "rough consensus and running code": build something that works, get it used, and bring it to a committee with something already running. Construction procurement has walked both: ISO 10845 grew from South Africa's national standards; the Open Contracting Data Standard was written by a small team and adopted one government at a time ([existing standards](bp-existing-standards.md)).
+The project once assumed a good enough model, published, would gather the field on its own ([how standards get made](bp-how-standards-get-made.md) has the history in full). It now follows David Lang's account of standards-making: standards "are made and remade by (usually small) groups of people", along one of two paths. The formal path runs proposal, expert draft, public comment, revision, vote and publication. The Internet's path is "rough consensus and running code": build something that works, get it used, and bring it to a committee with something already running. Construction procurement has walked both: ISO 10845 grew from South Africa's national standards; the Open Contracting Data Standard was written by a small team and adopted one government at a time ([existing standards](bp-existing-standards.md)).
 
 The book gives the formal path a famous failure. In 1977 the International Organization for Standardization set up a committee to design Open Systems Interconnection, OSI, a complete plan for how computers would talk to each other. When two camps of engineers disagreed, the committee kept both designs, so the plan grew larger and slower, and its standards had to be bought on paper, one copy at a time. The Internet's own protocols, TCP/IP, were free and already running. Andrew Russell's history of OSI in IEEE Spectrum, the book's source, adds two dates. On 1 January 1983 the American defence research agency stopped supporting its network's old protocol, so its contractors had to adopt TCP/IP. In 1988 the US Department of Commerce required OSI in computers bought by government agencies after August 1990. By the early 1990s OSI had all but stalled. Russell quotes Einar Stefferud, an Internet advocate: "OSI is a beautiful dream, and TCP/IP is living it!"
 

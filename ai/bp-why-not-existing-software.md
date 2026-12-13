@@ -9,7 +9,7 @@ summary: >
   has already paid. The tools also need structured data that owners' records rarely provide, and no
   vendor publishes how far its prices miss. Bot Procurement is a proposal to fill that gap, not to
   replace the tools.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [buyers, estimators, AI vendors, everyone]
 questions:
   - Why not use existing construction estimating software to check prices?
@@ -26,6 +26,7 @@ related:
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
   - {id: bp-vs-vendor-playbooks, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Bot Procurement, chapter 10, 'The software vendors: why a shared test suits them'", url: "https://books.andrecomeau.xyz/bot-procurement/the-vendors/"}

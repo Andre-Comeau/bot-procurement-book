@@ -36,6 +36,13 @@ related:
   - {id: bp-protocol-ideas, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-vs-vendor-playbooks, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
+  - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
+  - {id: bp-bot-in-the-witness-box, relation: see-also}
+  - {id: bp-insurance-how-much-record, relation: see-also}
 sources:
   - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
@@ -53,9 +60,9 @@ terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid sp
 
 ## In short
 
-- **What it is:** the second of the book's three proposed standards. A public set of tenders the bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a published miss rate with a tolerance around it. A bot that lands inside the tolerance on that set passes.
+- **What it is:** the second of the book's three proposed standards, and in the book's words Dudley's half of the problem: measure what is being sold, in a way the seller cannot argue with ([how standards get made](bp-how-standards-get-made.md)). A public set of tenders the bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a published miss rate with a tolerance around it. A bot that lands inside the tolerance on that set passes.
 - **Why it is needed:** software vendors publish no comparable accuracy figures, so a contractor, a buyer or an insurer has nothing to compare one pricing tool with another.
-- **Who sits it:** any vendor's bot. The project's own estimator would be only the first.
+- **Who sits it:** any vendor's bot. The book says the test is written backwards from what it has to catch, so the project's own estimator would be only the first tool to sit it, and a second vendor's bot can pass it too.
 - **What it does not have yet:** a tolerance. The book says that a tolerance written today would be a guess with a version number, so the standard is drafted now and its number is fixed when there is evidence.
 - **What sitting it would cost a vendor:** not known, because the test has not been run yet.
 - **Who uses the result:** the person who signs for a bot's reading ([the sign-off](bp-sign-off.md)), and an insurer pricing insurance for the bot's misses ([margin insurance](bp-margin-insurance.md)).
@@ -93,7 +100,7 @@ The book says the tolerance cannot stay fixed forever. Bidders will learn any ch
 
 For the tool test, the book says that could mean a tolerance with a review date written on it, a fixed way of renewing it on evidence, and every past version kept, so that a claim is judged by the version in force when the bid went in.
 
-The book treats what is replaced the same way. A test set or a version of a bot that is retired would get a date and a named successor, and stay on file where it can still be cited. The reason is the claim that arrives years later: a court or an insurer has to be able to find the test set a bot was measured on, and the version of the bot that made the reading, after both have gone out of use. For a bot, the book adds that the retired version should stay runnable until the last claim on its readings is closed ([deleting a bot that fails](bp-deleting-a-failed-bot.md)).
+The book treats what is replaced the same way. A test set or a version of a bot that is retired would get a date and a named successor, and stay on file where it can still be cited. The reason is the claim that arrives years later: a court or an insurer has to be able to find the test set a bot was measured on, and the version of the bot that made the reading, after both have gone out of use. For a bot, the book adds that the retired version should stay runnable until the last claim on its readings is closed ([deleting a bot that fails](bp-deleting-a-failed-bot.md)). The book also says that new versions will need funding, and that the pace of revisions will follow the value the market places on the standard.
 
 The book adds that the review could also come early, once enough hard cases are on record. It draws on Carol Rose's "Crystals and Mud in Property Law": a loss far out of proportion to the lapse behind it is what moves a court to soften a crisp rule, so a standard that counts those losses can change before a court changes it.
 

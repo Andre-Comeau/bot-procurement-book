@@ -32,11 +32,20 @@ related:
   - {id: bp-reading-record, relation: see-also}
   - {id: bp-future, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
+  - {id: bp-ai-failure-modes, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
+  - {id: bp-who-to-talk-to-first, relation: has-part}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "Bot Procurement, appendix F, 'Who to talk to first'", url: "https://books.andrecomeau.xyz/bot-procurement/who-to-talk-to-first/"}
   - {title: "David Lang, 'Standards Make the World', essay for the Summer of Protocols"}
   - {title: "Venkatesh Rao, 'Afterword', The Protocol Reader (2025)"}
+  - {title: "David Lang, opening talk and roundtable on field building, with Timber Stinson-Schroff and Venkatesh Rao, Protocol Symposium 2026, 23 September 2026", url: "https://www.youtube.com/watch?v=nx-3L5Apbgw"}
+  - {title: "Nadia Eghbal (now Nadia Asparouhova), Working in Public: The Making and Maintenance of Open Source Software, Stripe Press, San Francisco, 2020"}
+  - {title: "Institute of Electrical and Electronics Engineers, IEEE 3119-2025, IEEE Standard for the Procurement of Artificial Intelligence and Automated Decision Systems, New York, 2025"}
+  - {title: "Daubert v. Merrell Dow Pharmaceuticals, Inc., 509 U.S. 579 (1993), Supreme Court of the United States"}
+  - {title: "R. v. Mohan, [1994] 2 S.C.R. 9, Supreme Court of Canada"}
 book: [three-standards.md, who-to-talk-to-first.md]
 terms: [Three standards, Documents standard, Template, Tool test, Sign-off, Listener]
 ---
@@ -50,7 +59,7 @@ terms: [Three standards, Documents standard, Template, Tool test, Sign-off, List
 - **Nothing new to start with.** Each of the three standards (the documents a bot reads, the tool test, the sign-off) can ride on an existing standard kept by people who already meet.
 - **A first list, and a narrower focus for now.** The book says the three are not a closed list: the insurance will need requirements of its own, and a tender run by bots will probably need more. The project's own work for now is on the estimator, the Model behind it and the insurance; it plans to come back to the other standards, and to the route on this page, once AI procurement has seen some adoption.
 - **The order is the plan.** An extension to the Open Contracting Data Standard, a crosswalk to a pay-item list and a profession's practice note need nobody's permission. Guide notes and profiles need a membership and a committee. The last step, a new part of ISO 10845 that holds a public test set and tolerance, needs a national standards body and years. Each step gives the next one something already running.
-- **Why attach at all.** A standard written first, by committee, for everyone, can be complete and still never run, so the project builds working parts first and goes looking for a home second.
+- **Why attach at all.** A standard written first, by committee, for everyone, can be complete and still never run, so the project builds working parts first and goes looking for a home second ([how standards get made](bp-how-standards-get-made.md)).
 
 ## The map
 
@@ -89,7 +98,7 @@ Professions already sign. Engineers seal drawings, and a highway engineer signs 
 
 ## Whom the project would ask first
 
-Appendix F of the book names the kinds of bodies, not people, and says none has been approached. For the standards themselves it lists six asks.
+Appendix F of the book names the kinds of bodies, not people, and says none has been approached. For the standards themselves it lists six asks. The appendix puts two groups ahead of these, the people who hold the data and the people who would price the risk ([who the project would talk to first](bp-who-to-talk-to-first.md)).
 
 | Who | Which standard | The ask |
 |---|---|---|
@@ -104,11 +113,13 @@ Appendix F of the book names the kinds of bodies, not people, and says none has 
 
 The book quotes David Lang, who borrows a line from the standards veteran Carl Cargill: most efforts fail before the committee, when nobody launches them, or after it, when the finished standard finds no one who wants it. Lang's words are that "the danger zone for standards is sometimes in the starting but always in the sticking."
 
+{{cite: standards-lang-danger-zone}}
+
 Sticking means waiting. The courts will not lean on a standard that does not exist yet, a standards body will not write one without a pilot, and a buyer will not fund a pilot without a return it can count. The book's way out is a benefit one of them can capture now, the evaluator's savings, which arrive before any standard does. That is also why the first two standards are small: a template and a signature cost a buyer little, and they pile up the evidence the test will need.
 
-The book takes five points from Lang's checklist. Name the thing enthusiastically and define it hesitantly, so that "the reasonable bot" can grow into its test set (Bot Construction is the enthusiastic name and Bot Procurement the hesitant one). Make artifacts: the estimator, the template and the book. Recruit keystone people: someone who has sat on a standards committee, a construction lawyer who has argued over a reading, and owner's staff who defend change-order prices in disputes. Beware capture by a platform vendor whose own format becomes the standard by default, which is the book's strongest reason to keep the template and the test free. Find the economic flywheel, here the evaluator's savings, the claims never started and the reviews never paid for.
+The book takes the rest of the checklist from Lang's talk at the Protocol Symposium on 23 September 2026, an opening talk and roundtable on field building with Timber Stinson-Schroff and Venkatesh Rao. It takes five points. Name the thing enthusiastically and define it hesitantly, so that "the reasonable bot" can grow into its test set (Bot Construction is the enthusiastic name and Bot Procurement the hesitant one). Make artifacts: the estimator, the template and the book. Recruit keystone people: someone who has sat on a standards committee, a construction lawyer who has argued over a reading, and owner's staff who defend change-order prices in disputes. Beware capture by a platform vendor whose own format becomes the standard by default, which is the book's strongest reason to keep the template and the test free. Find the economic flywheel, here the evaluator's savings, the claims never started and the reviews never paid for.
 
-Upkeep is the other risk. A project with many users and few maintainers is what the writer Nadia Eghbal (now Nadia Asparouhova) calls a stadium, and its lasting cost is attention, not the first build. The estimator has one maintainer. A liability standard is most fragile at that stage, because a court needs it to be there, unchanged, when a claim arrives years later. It also has to change as bidders learn the check, so the book asks for a stable process of change: a review date on the tolerance, a fixed way of renewing it, and every past version kept ([keeping the tolerance current](bp-tool-test.md#keeping-the-tolerance-current)). The way out is a consortium or standards body where those who rely on the standard share its upkeep. IFC, the open format for building models, shows how long the road can be: it began in 1994 as a club of twelve companies invited by one software vendor, became a neutral alliance in 1996, was not required on UK central government projects until 2016, and its version for roads and bridges became an ISO standard in 2024.
+Upkeep is the other risk. A project with many users and few maintainers is what the writer Nadia Eghbal (now Nadia Asparouhova) calls a stadium in the book Working in Public (2020), and its lasting cost is attention, not the first build. The estimator has one maintainer. A liability standard is most fragile at that stage, because a court needs it to be there, unchanged, when a claim arrives years later. It also has to change as bidders learn the check, so the book asks for a stable process of change: a review date on the tolerance, a fixed way of renewing it, and every past version kept ([keeping the tolerance current](bp-tool-test.md#keeping-the-tolerance-current)). The way out is a consortium or standards body where those who rely on the standard share its upkeep. IFC, the open format for building models, shows how long the road can be: it began in 1994 as a club of twelve companies invited by one software vendor, became a neutral alliance in 1996, was not required on UK central government projects until 2016, and its version for roads and bridges became an ISO standard in 2024.
 
 The book takes that long road as a reason not to build alone: the neighbouring bodies on the map already meet, and joining them may be faster than founding a new one. Owners can help before any of that. Kelly Roegies's "A Government Guide to Open Protocols" (Protocolized, March 2026) says that a procurement framework which treats a supplier's contributions to the open protocols it builds on as a sign of resilience does more than pick better suppliers: it changes what suppliers have reason to do. On the project's reading, a public owner could reward the suppliers who contribute to the template and the test in the same way.
 

@@ -9,7 +9,7 @@ summary: >
   more where quantities are uncertain; cost plus pays every cost; open books help only if someone can
   read them. The author's view that the lump sum can act as a forcing function is still to be written.
   Bot Procurement is a proposal; this module is an outline.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [buyers, lawyers, estimators, researchers]
 questions:
   - Why not use lump-sum contracts instead of unit prices?
@@ -23,10 +23,14 @@ related:
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
+  - {id: bp-delivery-methods, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}
   - {title: "Bolotnyy and Vasserman, Econometrica, 2023 (model of 440 Massachusetts bridge projects, 1998 to 2015)"}
   - {title: "Ellis et al., University of Florida, study of lump-sum and unit-price contracts for the Florida Department of Transportation, 2007"}
+  - {title: "Constructing Excellence, 'Bid Cost Survey Blog 1: Bid Cost as % of Project Value', blog post by Philip Collard, 28 January 2016, on a MarketingWorks survey of bids made in 2014", url: "https://constructingexcellence.org.uk/4015-2/"}
+  - {title: "National Bureau of Standards (United States), A Cost Analysis/Cost Synthesis System, NBS Report 9691, prepared for the Veterans Administration, about 1969", url: "https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport9691.pdf"}
 book: [why-does-the-hard-bid-survive.md, where-bids-already-travel-as-data.md]
 terms: [Change (change order), Engineer's estimate]
 ---
@@ -41,6 +45,8 @@ terms: [Change (change order), Engineer's estimate]
 - **Cost plus:** the builder works for the buyer and is paid its costs plus a fee. The scope and price float, and the buyer pays every cost. With a percentage fee, each extra dollar spent earns the builder a little more.
 - **Progressive design-build:** the team is chosen for its qualifications, and the price is agreed with open books one package at a time. As of 2024 only sixteen US jurisdictions had a law allowing it for public roads. Open books help only if someone on the buyer's side can read them.
 - **The common thread:** each type still needs someone to judge a price, at the bid or after it, which is the gap Bot Procurement addresses ([the change-pricing problem](bp-change-pricing-problem.md)).
+
+The book's full tour of the ways to build, with its chart of who works for whom, is on [the map of delivery methods](bp-delivery-methods.md).
 
 ## What the evidence says about lump sums
 
@@ -58,4 +64,4 @@ A bill is not free either. Someone has to measure the design before the tender, 
 
 ## To write
 
-The author's position that a lump sum can serve as a forcing function for speed ("Lump-Sum as forcing function for velocity", from the author's plan of November 2026) is not yet explained in any draft. This section waits for it.
+The author's position that a lump sum can serve as a forcing function for speed ("Lump-Sum as forcing function for velocity", from the author's plan of November 2026) is not yet written out under that name. Chapter 3 of the book now closes with a related argument, that return is margin times velocity and that velocity lives in the hard-bid corner ([the map of delivery methods](bp-delivery-methods.md)). Whether that is the whole of the author's position has not been confirmed, so this page stays an outline.

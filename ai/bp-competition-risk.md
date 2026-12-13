@@ -9,7 +9,7 @@ summary: >
   the project's design the check flags and never sets a price, each firm runs it privately on its own
   bid, and nobody else sees the result before the bids are in. The question is open and belongs with
   competition lawyers.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [lawyers, bidders, buyers, standard writers, researchers]
 questions:
   - Could a shared AI reference price help bidders collude?
@@ -23,9 +23,14 @@ related:
   - {id: bp-stakeholder-bidders, relation: see-also}
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-tender-as-interface, relation: see-also}
+  - {id: bp-flooded-door-answers, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: see-also}
+  - {id: bp-stakeholder-buyers, relation: see-also}
 sources:
   - {title: "De Silva, Dunne, Kankanamge and Kosmopoulou (2008), 'The impact of public information on bidding in highway procurement auctions', European Economic Review 52(1): 150-181", url: "https://eprints.lancs.ac.uk/id/eprint/52461"}
   - {title: "Bot Procurement, chapter 7, 'The bidders: what a check and insurance change'", url: "https://books.andrecomeau.xyz/bot-procurement/the-bidders/"}
+  - {title: "Competition Bureau Canada, Algorithmic Pricing and Competition: Discussion Paper, June 2025", url: "https://competition-bureau.canada.ca/en/node/963"}
+  - {title: "United States Department of Justice, press release on the proposed RealPage settlement, 'Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information', 24 November 2025", url: "https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and"}
 book: [the-buyers.md, the-bidders.md, insuring-the-bidders-margin.md, the-legal-department.md]
 terms: [Standard bot, Reference price]
 allow_words: [tested]
@@ -49,6 +54,8 @@ The book's answer to one reference pulling the whole market one way is many refe
 ## Where the line is in competition law
 
 Bidders may not discuss prices with each other. Pooling non-public competitor data through a shared tool is where recent cases have drawn the line. A public reference built on public bid results, used by each firm privately to check its own bid, is different from a shared engine setting prices, but the boundary has not been tested in a tender case. The project leaves the question to competition counsel and asks for a competition authority's view before any part of the standard goes beyond trial use.
+
+The book's bibliography lists two sources on pricing software that competitors share. One is the Competition Bureau of Canada's discussion paper *Algorithmic Pricing and Competition* (June 2025). The other is the United States Department of Justice's press release of 24 November 2025 on its proposed settlement with RealPage, titled "Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information". The book's own sentence on the point is that a shared reference that moves prices together can look like coordination when nobody agreed to anything, which is one more reason the check flags and never prices.
 
 ## How the draft standard handles it
 

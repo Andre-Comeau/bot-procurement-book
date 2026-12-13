@@ -12,7 +12,7 @@ summary: >
   ways and cannot be set side by side. Nobody outside the project has rerun these figures, the check on
   newer contracts has not been run, and the estimator should not be bid from yet. It is not public
   yet, and a public version is expected in spring 2027.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [researchers, estimators, buyers, AI vendors, insurers]
 questions:
   - How accurate is an AI estimator on highway bids?
@@ -20,6 +20,7 @@ questions:
   - Why did the project build an estimator before an evaluator?
   - Why use an offline open-weight model?
   - Can a bidder bid from the project's estimator today?
+  - What steps lie between today's estimator and the 4.5 percent target?
 related:
   - {id: bp-evaluator, relation: supports}
   - {id: bp-model, relation: depends-on}
@@ -31,9 +32,15 @@ related:
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-insurance-measuring-error, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
+  - {id: bp-stakeholder-insurers, relation: see-also}
+  - {id: bp-tenders-as-data, relation: see-also}
+  - {id: bp-one-bid-walkthrough, relation: see-also}
+  - {id: bp-bot-evidence-in-court, relation: see-also}
+  - {id: bp-ai-failure-modes, relation: see-also}
+  - {id: bp-reading-record, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
-  - {title: "Texas Department of Transportation, public bid tabulations"}
+  - {title: "Texas Department of Transportation, 'Bid Tabulations', open dataset de7b-7dna, Texas Open Data Portal; full export downloaded 3 October 2026 (lettings September 2024 to October 2026)", url: "https://data.texas.gov/"}
 book: [the-estimator-and-the-evaluator.md, insuring-the-bidders-margin.md]
 terms: [Estimator (the project's), Engineer's estimate, Second opinion]
 ---
@@ -73,15 +80,26 @@ The October version started from a floor: the bottom of the market, not its midd
 
 The rebuilt estimator leans high, about 8 percent above the winning bid at the median. That is the safer side for a check, because a reference that sits low makes a dangerously low bid look normal, but it is the wrong place to bid from. Trimming the lean does not fix it: the misses are wide (two contracts in three land within about 18 percent of the middle one), and one bid in five already lands more than 10 percent below the winner, so moving the middle down pushes those further into a loss. Later versions will have to narrow the spread and say plainly where they sit.
 
+## Four steps from today's tools to the target
+
+The book says closing the gap between today's estimator and the target takes four steps, and that each can prove the analysis wrong.
+
+1. A fixed version of the bot prices tenders it has never seen, before the bids open, and the prices are stored where nobody can change them.
+2. The reference price is built, published with its method, version and date, and measured the same way, including how far it sits from a given firm's own costs.
+3. A firm's books from finished jobs, set beside the costs it declared on bid day, show whether the bot's prices really sit within 4.5 percent of its cost.
+4. Those books are private, so the last step is a pilot: a small policy on a few bidders that reports its claims and its near misses and feeds the results into the open standard ([the draft term sheet](bp-margin-insurance.md), [insurers](bp-stakeholder-insurers.md), [margin insurance pricing](bp-margin-insurance-pricing.md)).
+
 ## Why the estimator came before the evaluator
 
-On paper the [evaluator](bp-evaluator.md) should have come first: it only needs to analyse, where an estimator must design a price. Texas's open bid data, deep enough to go straight to the estimator, changed the order. The evaluator was folded into the estimator's plan in early October 2026 as a second use of the same engine: the estimator's price for a line is the evaluator's reference, and the estimator's error is the evaluator's tolerance.
+On paper the [evaluator](bp-evaluator.md) should have come first. The whole process is new and the best practices for this kind of system are still being written, so a simpler owner-side bot would have been a training ground for building bots and the systems around them. In the book's analogy from engineering, the evaluator only needs to analyse, where an estimator must design a price. Texas's open bid data, deep enough to go straight to the estimator, changed the order. Since the estimator is the more complex of the two, the reviewer could be based on its work. The evaluator was folded into the estimator's plan in early October 2026 as a second use of the same engine: the estimator's price for a line is the evaluator's reference, and the estimator's error is the evaluator's tolerance.
 
 ## Why offline, pinned models
 
 A reading has to be rerunnable next year for a dispute to be settled, and hosted models change without notice. The estimator's pricing step is an ordinary statistical model, which gives the same answer every time on the same code, data and settings. A step that reads with a language model can vary slightly between runs even with pinned weights, so the record of the run that was used is the evidence, and a rerun is a check against a published range ([the standard bot](bp-reference-bot.md)). The first version is a proof of concept that starts the flywheel, and scales to other AI only if demand justifies it.
 
 ## The flywheel
+
+The book tells how the plan changed. The standards were always going to be the hardest fight, the end-boss in the book's game image. Early on it was too soon to know whether that fight would be worth it, so the plan treated it as a side quest. If the doors opened easily, early work with the standards organizations could give the project a lot of energy. If it was hard, or the project fizzled, there would still be something to show: the estimator, as a souvenir. The book says the souvenir has become the flywheel, and that the evaluator is what gives it its first push. Each turn feeds the next: a working tool on public data tries out the method, a published and versioned test lets others check it, and owners who adopt it produce standard records.
 
 The project is still working toward the estimator's first public version, expected in spring 2027. That version is meant to build momentum by being usable, and to be the working tool from which a first standard can be reverse-engineered. The evaluator's job is to show benefits a buyer can count (claims never started, reviews not paid for). Owners who adopt it produce standard records, which make the next tool cheaper and more accurate. Earlier drafts of the book numbered three stages, versions 1.0 to 3.0; the book no longer does.
 

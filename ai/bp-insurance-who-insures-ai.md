@@ -11,7 +11,7 @@ summary: >
   pays a user's own loss from a wrong number with the AI's measured error as the trigger, and none that
   sells insurance on a construction bid or estimate. Barker, which warrants asset valuations, is a working case
   of a vendor insured for its own AI's errors.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [insurers, AI vendors, buyers of AI tools, lawyers, researchers]
 questions:
   - Who sells insurance for AI errors?
@@ -29,6 +29,11 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-ai-frameworks, relation: see-also}
   - {id: bp-model-checks-elsewhere, relation: see-also}
+  - {id: bp-stakeholder-vendors, relation: see-also}
+  - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-pilot-term-sheet, relation: see-also}
+  - {id: bp-insurance-any-ai-product, relation: see-also}
+  - {id: bp-insuring-an-ai-estimator, relation: see-also}
 sources:
   - {title: "Testudo, Relm, HSB, Cowbell and Beazley: their own pages and news reports, read in part by a research agent for the primer; six of the primer's sources were opened a second time to check the numbers used"}
   - {title: "Trades Coverage data on exclusions, as reported by PHCP Pros, and Gallagher's note on the exclusion form for contractors. The primer marks them read in part"}
@@ -37,6 +42,7 @@ sources:
   - {title: "Duane Morris, 'AI bidding errors: who bears the risk?', 30 September 2025. The primer could read only the opening of the article"}
   - {title: "Travelers, published material on its project loss insurance, as recorded in this project's note of 28 November 2026"}
   - {title: "Insurance Business UK, 'How to structure insurance solutions for AI risks', an interview with Munich Re's head of Insure AI", url: "https://www.insurancebusinessmag.com/uk/news/technology/how-to-structure-insurance-solutions-for-ai-risks-479932.aspx"}
+  - {title: "Munich Re, Insure AI case studies on Barkr (documents 2026-019 and 2025-074, revised June 2026), as the book's bibliography lists them; Munich Re spells the company Barkr. This link is document 2026-019; the best-practices case study is quoted below from its own record", url: "https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/2026-019-AI-Case-Study-Barkr.pdf"}
 book: [ai-insurance-primer.md, the-insurers.md, pilot-term-sheet.md, the-legal-department.md, three-standards.md]
 terms: [Performance guarantee, Liability, Own loss, Aggregate limit, Accumulation, Underwriter]
 ---
@@ -74,7 +80,7 @@ Munich Re, one of the world's largest reinsurers, says it issued its first AI po
 
 The book's primer lists published examples: a battery-analytics firm, a satellite service that checks land for deforestation, and a mortgage-screening model whose lenders are insured against what the arranger's chief executive called "excess errors" in the AI, a phrase the primer takes from a Financial Times report of 22 December 2025. It reports limits from 5 million to 50 million per model, in dollars in the primer and in euros in a trade-press interview with Munich Re's head of Insure AI, and a check that takes three to four weeks, after which about nine applicants in ten are offered a policy. The trade-press interview does not repeat the last two figures.
 
-Armilla, a Toronto company, sells both a guarantee and a liability policy. Its own page says it expanded its standalone AI liability policy to limits of up to $25 million per organization, underwritten by certain underwriters at Lloyd's, and that it also provides AI software performance warranties.
+Armilla, a Toronto company, is the second seller, and the primer names it as the arranger of the mortgage policy above. The primer says it spent its first years checking AI systems and was approved in 2024 to write policies on behalf of Lloyd's insurers. It sells both a guarantee and a liability policy. Its own page says it expanded its standalone AI liability policy to limits of up to $25 million per organization, underwritten by certain underwriters at Lloyd's, and that it also provides AI software performance warranties.
 
 {{cite: insurers-armilla}}
 
@@ -108,7 +114,7 @@ Barker values hard assets such as watches, jets and GPU servers, and warrants it
 
 {{cite: insurers-barker-docs}}
 
-Barker's press release of 18 November 2025 says the company raised $3.5 million, that it has conducted $2 billion in valuations, and that its valuations are warrantied through Munich Re's aiSure performance guarantee insurance. These are the company's own claims.
+Barker's press release of 18 November 2025 says the company raised $3.5 million, that it has conducted $2 billion in valuations, and that its valuations are warrantied through Munich Re's aiSure performance guarantee insurance. These are the company's own claims. Chapter 12 of the book adds that Barker counts those valuations from early 2025, when its partnership with Munich Re began, and calls it a small company.
 
 {{cite: insurers-barker-release}}
 
@@ -130,6 +136,8 @@ Munich Re publishes a process and not a pass mark. The primer finds four conditi
 2. **A threshold set in advance.** The error that counts as a failure is fixed before the policy starts.
 3. **A test on representative data.** The insurer wants a record of the AI's misses on cases like the ones it will meet ([how an AI's error is measured](bp-insurance-measuring-error.md)).
 4. **Monitoring.** The measuring continues after the sale, and a change to the model means a new test.
+
+For anyone who makes or buys an AI product, the primer lists three things worth checking now: whether the ordinary policies have begun to exclude AI, what the vendor's contract promises about wrong outputs, and whether the product could pass the four conditions.
 
 ## What nobody sells
 
@@ -160,3 +168,5 @@ The only published forecast the primer found is Deloitte's from 2024: around $4.
 - July 2026: a review counts 4,078 adoptions of the exclusion forms in state filings.
 - September 2026: Beazley pays for earnings lost when a business switches off its own AI.
 - January 2027: Cowbell's announced policy for a small business's own AI losses is due.
+
+The primer's own timeline has ten of these events, and eight of the ten fall after the start of 2025. It adds that clauses added to ordinary cyber policies since 2024 are not shown and that sellers may be missing. The Barker and RICS entries are not on the primer's timeline. They come from elsewhere in the book.

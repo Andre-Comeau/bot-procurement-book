@@ -9,7 +9,7 @@ summary: >
   first 5 percent of the contract price, and the policy pays 80 percent of the gap beyond that, never
   more than the job really lost. It is a proposal; no insurer offers it, the reference price is not
   built, and a draft term sheet exists for an underwriter to mark up.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [insurers, AI vendors, bidders, sureties]
 questions:
   - Can you insure an AI construction estimating tool?
@@ -39,6 +39,14 @@ related:
   - {id: bp-protocol-ideas, relation: see-also}
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
+  - {id: bp-margin-insurance-open-questions, relation: has-part}
+  - {id: bp-one-bid-walkthrough, relation: see-also}
+  - {id: bp-bot-bids-alone-law, relation: see-also}
+  - {id: bp-pilot-term-sheet, relation: has-part}
+  - {id: bp-ai-failure-modes, relation: see-also}
+  - {id: bp-margin-insurance-premium-arithmetic, relation: see-also}
+  - {id: bp-margin-insurance-worth, relation: see-also}
+  - {id: bp-insuring-an-ai-estimator, relation: see-also}
 sources: []
 book: [insuring-the-bidders-margin.md, pilot-term-sheet.md, insuring-an-ai-estimator.md, the-legal-department.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
@@ -81,22 +89,13 @@ The policy in this module borrows all three habits, and the basis risk comes wit
 
 [The companion primer](https://books.andrecomeau.xyz/bot-procurement/ai-insurance-primer/) works this bid through in full, and [Appendix H](https://books.andrecomeau.xyz/bot-procurement/insuring-an-ai-estimator/) sums it up.
 
-## "Right nine times in ten is good enough"
+The book adds a made-up claim to show what the policy leaves with the bidder. On an $8 million contract the job cost $1.3 million more than the bid. The policy looks only at the $800,000 that the bot caused, and the $500,000 of price rises after the bid stays with the bidder.
 
-A common view in the software market is that nobody needs this insurance: a tool that is right nine times in ten is good enough, as long as a person checks the tenth. The book calls that a fair description of the market today and names two costs it leaves in place. The person's check is the estimating cost the bot was meant to cut, so the hours saved are spent again on checking. And checkers miss things too, more so when every firm runs similar bots and the misses line up across bids. Those two costs are what insurance prices. Paying for them is what lets the person stop checking every line.
+Lost margin is where an estimating bot's failure would hurt a bidder most, the book says, so it is the risk a bidder would want insured before relying on an outside AI: anyone can bid low to get the job, and the trick is still making money afterwards. The bot itself would be instructed to design a bid that meets a target margin while understanding the bidder's internal costs. The bidder declares those costs, such as owned equipment, crew rates or a nearby yard, in the estimate file on bid day. The file stays the bidder's own: an insurer, or a vendor settling claims for it, would read the declared costs only to audit them or to settle a claim, and would never show them to another bidder. The book adds that character can still play a role, as it does with bid bonds, in how much the insurer is willing to insure.
 
 ## The draft term sheet (Appendix E, placeholders in brackets)
 
-| Term | Draft |
-|---|---|
-| Insured | The software vendor whose bot prepares the bids; each bidder an additional insured, with recovery from a bidder who breaks a condition. Precedent for the vendor as the insured: Barker, which warrants asset valuations, is insured by Munich Re for what it owes its customers under that warranty ([who insures AI today](bp-insurance-who-insures-ai.md)). Alternative: each bidder holds its own policy, bought through the vendor as the insurer's licensed agent |
-| Insured event | A shortfall in margin on a contract won with a bid the bot prepared, as far as the bot's price caused it |
-| Trigger | The bid sits more than [x] percent of the contract price below the reference price on award day, and the contract goes on to lose money. Alternative: the average margin across the vendor's covered contracts falls more than [x] points below target |
-| Measurement | The gap is fixed on award day; contracts are followed to completion, up to [number] months after the policy period |
-| Payment | [y] percent of the gap beyond the first [x] percent of the contract price, never more than the contract finally lost; the bidder carries the rest |
-| Premium | [p] percent of the contract price on each contract won, paid at award |
-| Limits | [$] per contract; total no more than [number] times the premiums paid in the policy period |
-| Key conditions | Bid and estimate file fixed and time-stamped before close; the bot's price within the range set by the reference standard, the range in force on bid day governing; a bid the bidder could see was outside the range on bid day is not covered |
+The book's Appendix E drafts the terms of a first, small policy for a pilot, as a starting point for an underwriter to mark up and not an offer. The insured is the software vendor whose bot prepares the bids, with each bidder an additional insured and recovery from a bidder who breaks a condition. The alternative is a policy each bidder holds and buys through the vendor as the insurer's licensed agent. The policy pays when the bid sits more than [x] percent of the contract price below the reference price on award day and the contract goes on to lose money. It pays [y] percent of the gap beyond the first [x] percent, never more than the contract finally lost, for a premium of [p] percent of the contract price on each contract won, paid at award. The bid and the estimate file are fixed and time-stamped before the tender closes, and a bid the bidder could see was outside the range on bid day is not covered. Every term, the alternative trigger that pays on an average across jobs, and the conditions on books, audit, confidentiality and exclusions are on the page about [the draft term sheet](bp-pilot-term-sheet.md).
 
 Suggested starting values, from the project's insurance analysis: trigger 5 percent of the contract price; payment 80 percent of the gap beyond that; range edge a bid 15 percent below the reference price; limit per contract about 10 percent of the contract price ($810,000 on an $8 million contract); a yearly cap for each version of the bot of about twice the payouts expected in a year; premium about 0.037 percent sold by the vendor, 0.025 percent with the yearly cap and 0.050 percent through a broker.
 
@@ -104,10 +103,7 @@ The project does not sell insurance and has no stake in the terms an insurer cho
 
 ## Four open questions for underwriters
 
-1. Where does a probabilistic product's normal error end and a defect begin? Bringing error to zero would destroy the averaging that makes the tool useful.
-2. Could insurance speed up adoption by replacing long trial periods? (Munich Re's public material makes this argument for AI insurance generally.)
-3. How should the tails be covered: capped, leaving vendor and client exposed, or priced in, making deals harder to close?
-4. Would a shared reference standard lower premiums, by giving every product the same baseline to be measured against?
+The book ends chapter 2 with four questions it cannot answer alone, and with its answer to the view that a tool right nine times in ten needs no insurance. The questions are: where a probabilistic product's normal error ends and a defect begins, whether insurance could speed up adoption by replacing long trial periods (Munich Re's public material makes this argument for AI insurance generally), how the tails should be covered, and whether a shared standard would lower premiums. Each question in full, with the effect on bid prices the book expects and the four games it foresees, is on the page about [the open questions](bp-margin-insurance-open-questions.md).
 
 ## Aside: the trigger has precedents
 
@@ -119,7 +115,7 @@ What is new here is the benchmark. Those policies measure the AI against somethi
 
 ## Aside: a loss has no single cause
 
-The trigger treats the gap between the bid and the reference price as the bot's error, as if each dollar of a loss had one cause. Cook, a physician who studied how complex systems fail, argued in his short treatise "How Complex Systems Fail" that this is the wrong picture of any failure.
+The trigger treats the gap between the bid and the reference price as the bot's error, as if each dollar of a loss had one cause. Richard Cook, a physician who studied how complex systems fail, argued in his short treatise "How Complex Systems Fail" that this is the wrong picture of any failure.
 
 {{cite: insurance-cook-root-cause}}
 

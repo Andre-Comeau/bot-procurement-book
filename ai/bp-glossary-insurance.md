@@ -7,7 +7,7 @@ summary: >
   The insurance and risk terms used across the Bot Procurement modules on margin insurance and on insuring
   AI products, each with one meaning: the premium and its parts, the dials that split a loss, shared risk and
   capital, and the measures of an AI's error. Margin insurance is a proposal; no insurer offers it.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [insurers, AI vendors, actuaries, researchers, everyone]
 questions:
   - What do deductible, basis risk and aggregate limit mean for AI insurance?
@@ -26,6 +26,9 @@ related:
   - {id: bp-insurance-measuring-error, relation: see-also}
   - {id: bp-insurance-shared-errors, relation: see-also}
   - {id: bp-key-numbers, relation: see-also}
+  - {id: bp-glossary-construction, relation: see-also}
+  - {id: bp-insurance-crop-details, relation: see-also}
+  - {id: bp-insurance-how-much-record, relation: see-also}
 sources:
   - {title: "Bot Procurement, companion 'AI insurance: a primer', glossary", url: "https://books.andrecomeau.xyz/bot-procurement/ai-insurance-primer/"}
 book: [glossary.md, ai-insurance-primer.md]
@@ -86,7 +89,7 @@ How a loss above the deductible is split between the insurer and the customer. I
 The most a policy will pay, on one claim or in total.
 
 ### Aggregate limit {#aggregate-limit}
-The most an insurer will pay in a year across every customer of one bot. With it, a shared bad year cuts every claim in proportion.
+The most an insurer will pay in a year across every customer of one bot, which the book calls a yearly cap. With it, a shared bad year cuts every claim in proportion.
 
 ### Moral hazard {#moral-hazard}
 Being insured can make a customer less careful. A deductible, and a share of the rest kept by the customer, are the usual repair.
@@ -130,6 +133,18 @@ A promise by a vendor that its AI will reach a stated level, such as an agreed e
 ### Index {#index}
 A published number that decides whether a policy pays, and that no customer can move, such as a county's crop yield or a published reference price.
 
+### Futures price {#futures-price}
+A price agreed on an exchange today for goods to be delivered later. Crop policies use futures prices because no farmer can move them.
+
+### Margin {#margin}
+Revenue minus costs. For a contractor, the contract price minus the cost of doing the work.
+
+### Independent {#independent}
+Two losses are independent when one happening says nothing about whether the other will. Pooling relies on it.
+
+### Law of large numbers {#law-of-large-numbers}
+The more separate risks in a pool, the closer the pool's average loss comes to the expected loss.
+
 ### Basis risk {#basis-risk}
 The gap between what a policy that pays on published numbers pays and what the customer actually lost.
 
@@ -152,7 +167,7 @@ Whether the middle of a bot's prices sits above or below the price it is checked
 How widely a bot's prices scatter around their own middle. The typical miss is the book's number for it. The bid spread, the gap between the two lowest bids, is a different thing.
 
 ### Typical miss {#typical-miss}
-The book's one number for how widely a bot's prices scatter: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost.
+The book's one number for how widely a bot's prices scatter, which statisticians call the standard deviation: about two prices in three land within it, counted from the middle of the bot's prices. The realistic target is 4.5%, against the bidder's own cost.
 
 The median miss that the estimator's line-by-line results report is a different measure: half the misses are smaller than it.
 
