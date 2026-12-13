@@ -35,6 +35,7 @@ related:
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-tenders-as-data, relation: see-also}
   - {id: bp-stakeholder-vendors, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
 sources:
   - {title: "ISO 10845-1:2020, Construction procurement, Part 1: Processes, methods and procedures (first published 2010)", url: "https://www.iso.org/standard/72467.html"}
   - {title: "Open Contracting Data Standard", url: "https://standard.open-contracting.org/"}
@@ -45,6 +46,7 @@ sources:
   - {title: "buildingSMART International, Information Delivery Specification (IDS), version 1.0, 4 June 2024", url: "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/"}
   - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
+  - {title: "R. B. Watermeyer, 'A Generic and Systemic Approach to Procurement: The Case for an International Standard', Public Procurement Law Review, no. 1 (2005): 39 to 61"}
 book: [three-standards.md, where-bids-already-travel-as-data.md]
 terms: [Template, Three standards, Bill of quantities]
 allow_words: [certified, certifies]
@@ -73,7 +75,7 @@ OCDS follows a public contract from start to finish. It gives each contracting p
 
 What OCDS does not carry is the tender itself. A tender in OCDS points to its documents, and those documents are still the drawings and specifications that bidders price, usually as PDFs. There is room for items, quantities and unit prices, but few publishers fill it in, and those are the numbers a price check needs.
 
-Stopping there was probably wise. The tender documents are where each country keeps its own law, trade customs and units of measure, and a standard written for every government at once had good reason to leave them alone. The project goes deeper because its question lives in those documents: a bot that judges a price has to read what was priced. The project's [tender template](bp-tender-template.md) is designed to hang off the OCDS frame rather than build a second one.
+Stopping there was probably wise. The tender documents are where each country keeps its own law, trade customs and units of measure, and a standard written for every government at once had good reason to leave them alone. The project goes deeper because its question lives in those documents: a bot that judges a price has to read what was priced. The book says that makes OCDS an ally and not a rival: its three standards can hang off the frame OCDS built instead of building a second one beside it, and the project's [tender template](bp-tender-template.md) is designed that way.
 
 ## GAEB: certified programs, no published error
 

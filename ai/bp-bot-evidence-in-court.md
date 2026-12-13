@@ -27,6 +27,7 @@ related:
   - {id: bp-trax-case, relation: see-also}
   - {id: bp-estimator, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
+  - {id: bp-bot-in-the-witness-box, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/"}
   - {title: "State v. Arteaga, 476 N.J. Super. 36, 296 A.3d 542 (App. Div. 2023), Superior Court of New Jersey, Appellate Division, 7 June 2023 (the words quoted are on page 33 of the court's slip opinion)"}

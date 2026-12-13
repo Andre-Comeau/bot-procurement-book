@@ -39,6 +39,7 @@ related:
   - {id: bp-bot-evidence-in-court, relation: see-also}
   - {id: bp-bot-bids-alone-law, relation: see-also}
   - {id: bp-estimator, relation: see-also}
+  - {id: bp-bot-in-the-witness-box, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
@@ -57,7 +58,7 @@ terms: [Record, Keyholder, Witness and Oracle]
 - **Chained:** each entry carries the fingerprint of the one before, so a later edit would show.
 - **Two copies:** bidders will keep a record only if it is theirs, so the buyer and each bidder keep their own.
 - **Forgery:** a fingerprint preserves a fake as faithfully as a real file, so every input is fingerprinted when it arrives, with its source and the time, checked against a second source, and checked for the impossible.
-- **Where it sits:** the record is a clause in two of the book's three standards, the tool test and the [sign-off](bp-sign-off.md), not a standard of its own. Without it the test cannot be rerun and the sign-off has nothing to point at.
+- **Where it sits:** the record is a clause in two of the book's three standards, the tool test and the [sign-off](bp-sign-off.md), not a standard of its own. The book's reason is that logging is cheap for a machine. Without it the test cannot be rerun and the sign-off has nothing to point at.
 - **Purpose:** after a loss, each side tells the story differently; only the record settles whether the bot's price was wrong or the bidder built badly.
 
 ## Why it matters more than accuracy
@@ -66,7 +67,7 @@ An accurate bot without a record cannot defend a single number after the fact. A
 
 ## What a court would ask for
 
-Chapter 16 of the book imagines a case that has not happened yet: a tender with an excavation line twice what the ground needs, three bidders' bots reading it, one bidder pricing the line cheap and saying nothing, and a losing bidder who sues. To answer, the book says, a court needs four things: a reasonable reader, a published version of the standard bot that anyone can rerun ([the standard bot](bp-reference-bot.md)); how often that reader is wrong, measured on contracts it never saw ([the tool test](bp-tool-test.md)); a trail showing who read which version of the tender, and when, which is this record; and a person who chose to rely on the reading and signed ([the sign-off](bp-sign-off.md)). A hosted AI that changes underneath its users cannot be rerun, and a bot with pinned weights can, which is why the project's first version runs on an offline model whose weights do not change.
+Chapter 16 of the book imagines a case that has not happened yet: a tender with an excavation line twice what the ground needs, three bidders' bots reading it, one bidder pricing the line cheap and saying nothing, and a losing bidder who sues. To answer, the book says, a court needs four things: a reasonable reader, a published version of the standard bot that anyone can rerun ([the standard bot](bp-reference-bot.md)); how often that reader is wrong, measured on contracts it never saw ([the tool test](bp-tool-test.md)); a trail showing who read which version of the tender, and when, which is this record; and a person who chose to rely on the reading and signed ([the sign-off](bp-sign-off.md)). The case in full is on its own page ([the bot in the witness box](bp-bot-in-the-witness-box.md)). A hosted AI that changes underneath its users cannot be rerun, and a bot with pinned weights can, which is why the project's first version runs on an offline model whose weights do not change.
 
 ## Where the record could be kept
 

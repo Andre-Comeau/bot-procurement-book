@@ -34,6 +34,7 @@ related:
   - {id: bp-tender-template, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-insurance-who-insures-ai, relation: see-also}
+  - {id: bp-bot-in-the-witness-box, relation: see-also}
 sources:
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
   - {title: "American Institute of Architects, AIA Document A701-2018, Instructions to Bidders, section 3.2.1"}

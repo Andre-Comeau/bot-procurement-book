@@ -8,7 +8,7 @@ summary: >
   tender, a named person confirms that the bot passed the test for that kind of work, that it read the
   version of the documents that governs, and that someone able to overrule it looked at what it found,
   then puts their name to the reading. It is a proposal; no profession or buyer has adopted it.
-updated: 2026-12-11
+updated: 2026-12-13
 audience: [buyers, bidders, designers, lawyers, insurers, standard writers]
 questions:
   - Who is responsible when someone relies on an AI's reading of a tender?
@@ -30,6 +30,8 @@ related:
   - {id: bp-model-checks-elsewhere, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-trax-case, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
+  - {id: bp-bot-in-the-witness-box, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
   - {title: "Bot Procurement, chapter 11, 'What a legal department needs before relying on a bot'", url: "https://books.andrecomeau.xyz/bot-procurement/the-legal-department/"}
@@ -53,11 +55,11 @@ terms: [Sign-off, Tool test, Template, Record, Keyholder, Standard bot]
 
 ## Why a test alone is not enough
 
-A testing body measures the product; it does not tell the person using it what to check before relying on it. That takes the kind of standard a profession writes for its own members. The book's example is the railroad: a testing society measures the rail, and the engineer who lays it signs for using it.
+A testing body measures the product; it does not tell the person using it what to check before relying on it. That takes the kind of standard a profession writes for its own members. The book says Bot Procurement needs both, and a third beneath them, because neither a test nor a signature means much if the documents can be read two ways. All three are addressed to the buyers, designers, bidders and lawyers who already run tenders, because they are the ones who would adopt them. The book's example is the railroad: a testing society measures the rail, and the engineer who lays it signs for using it.
 
 ## Someone to answer in court
 
-The book's witness-box case in chapter 16 ends with the keyholder, the person who chose to rely on the reading and signed. In the Army case the court could not tell what the tool had done, or who had relied on it ([the Trax case](bp-trax-case.md)). The book adds that buyers of free software have met the same gap. Trent Van Epps, writing in The Protocol Reader about the companies built around Linux, notes that enterprise buyers want contractually obligated long-term support, or an entity to serve suits to. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
+The book's witness-box case in chapter 16 ([the bot in the witness box](bp-bot-in-the-witness-box.md)) ends with the keyholder, the person who chose to rely on the reading and signed. In the Army case the court could not tell what the tool had done, or who had relied on it ([the Trax case](bp-trax-case.md)). The book adds that buyers of free software have met the same gap. Trent Van Epps, writing in The Protocol Reader about the companies built around Linux, notes that enterprise buyers want contractually obligated long-term support, or an entity to serve suits to. A standard cannot make the bot a defendant. It can make sure there is always someone in the box who can explain why they trusted it.
 
 {{cite: reader-entity-to-sue}}
 

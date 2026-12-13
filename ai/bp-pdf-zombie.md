@@ -30,6 +30,7 @@ related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-bid-flood-evidence, relation: see-also}
   - {id: bp-evaluator, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}
   - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}

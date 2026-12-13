@@ -70,7 +70,7 @@ The book sets out four rungs between today's signer and a bot that bids on its o
 | Rung | Who signs | Who carries a miss | Reached when |
 |---|---|---|---|
 | First rung, momentum | A person signs every line | The bidder carries every miss | A public version of the estimator is out for one kind of work |
-| Second rung, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, and a first tender goes out with the template beside the PDF |
+| Second rung, proof of work | A named person signs each reading | A pilot policy covers a few bidders | An owner uses the evaluator, a first tender goes out with the template beside the PDF, and the committee work goes to the standards bodies that already meet |
 | Third rung, the test | A person looks at what the test flags | Margin insurance covers checked bids | The tool test is built from the signed readings, and its range is published |
 | The goal, autonomous bidding | Signing is a choice, not a rule | The insurance is sold with the bot | The tender meets the documents standard, the bot has passed the test, a reference price is published for it, and the policy is in force |
 

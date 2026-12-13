@@ -803,6 +803,30 @@ sources:
     year: 2026
     url: https://contraptions.venkateshrao.com/p/cognitive-mercantilism
     kind: reserved
+  astm-altoona-2012:
+    title: "ASTM Standardization News, January/February 2012, article on the Pennsylvania Railroad's test department at Altoona"
+    short: "ASTM"
+    also: ["ASTM's magazine"]
+    by: ASTM International
+    year: 2012
+    url: https://www.astm.org/news/altoona-world-jf12
+    kind: reserved
+  astm-125-timeline:
+    title: "125 Years of ASTM International (timeline)"
+    short: "ASTM's anniversary timeline"
+    also: ["ASTM"]
+    by: ASTM International
+    year: 2023
+    url: https://www.astm.org/get-involved/125th-anniversary/125-years-of-astm-international.html
+    kind: reserved
+  werner-puig-suari-2018:
+    title: "Cubesat co-inventor Jordi Puig-Suari sails into the sunset (interview)"
+    short: "SpaceNews"
+    also: ["Debra Werner", "Puig-Suari"]
+    by: Debra Werner, SpaceNews
+    year: 2018
+    url: https://spacenews.com/cubesat-co-inventor-jordi-puig-suari-sails-into-the-sunset/
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1610,4 +1634,40 @@ cites:
     pin: "the essay as a whole"
     quote: "cognitive serfs"
     says: "Rao argues that the panic about AI resembles the anxiety that came with early capitalism. He calls the outlook cognitive mercantilism: it treats intelligence as a fixed and scarce resource. He compares cheap intelligence with the farm revolution that freed most people from having to farm. The essay speaks of cognitive serfs; cognitive serfdom is the book's phrase. Read in a copy last modified on 26 October 2026."
+    read: 2026-12-13
+  standards-astm-altoona:
+    source: astm-altoona-2012
+    pin: "the account of the Altoona test department"
+    quote: "a neutral party to arbitrate the divergent views of producer and consumer"
+    says: "The article, based on a report by Samuel Etris, says the Altoona test department was in operation from 1874 to 1968 and that a chemical laboratory was added under Charles B. Dudley the following year. It says Dudley and cooperating steel companies formed an American branch of the International Association for Testing Materials in 1898, and gives 1902 for the American society. Read in a copy served by the fetch tool, which did not show when the copy was stored."
+    read: 2026-12-13
+  standards-astm-seventy:
+    source: astm-125-timeline
+    pin: "the timeline's entry for 1898"
+    quote: "Seventy people meet in Philadelphia"
+    says: "The entry names Charles B. Dudley as the founder. The timeline gives no other detail of the meeting, and the page shows no date of its own. Read in a copy served by the fetch tool, which did not show when the copy was stored."
+    read: 2026-12-13
+  standards-lang-anyone:
+    source: reader-lang-standards
+    pin: "section 'Scope and Scale' (text of the Reader)"
+    quote: "Standards are not divine rights. They are made and remade by (usually small) groups of people and projected into the world through various means and with varying effectiveness. And that process is dynamic. Standards-making is something that anyone can engage in, even though almost no one thinks to do it."
+    says: "Lang opens the essay with OpenROV, the open-source underwater robot he helped build, and with Bristlemouth, the connector standard his team went on to help write."
+    read: 2026-12-13
+  standards-lang-are-you-coming:
+    source: reader-lang-standards
+    pin: "section 'Disruptive Standards Making' (text of the Reader)"
+    quote: "It’s an attitude of “we’re doing this—are you coming?”"
+    says: "Lang sets the IEEE's six steps for creating a standard beside three steps of his own: get something working, gain traction and adoption in the market, and backfill the committee and administration work needed to make it official in a standards body such as the IEEE or ASTM, or roll your own governance as the Internet did. The essay credits the line 'rough consensus and running code' to David Clark's 1992 address to the IETF. Its lesson from USB, MIDI, the Internet and the CubeSat is to start with a small group and work outwards."
+    read: 2026-12-13
+  standards-lang-danger-zone:
+    source: reader-lang-standards
+    pin: "section 'How Standardization Efforts Fail' (text of the Reader)"
+    quote: "The danger zone for standards is sometimes in the starting but always in the sticking."
+    says: "The section draws on Carl F. Cargill, a standards strategist at Silicon Valley companies, and his paper on why standardization efforts fail. Lang's next sentence gives the third question in standards making: how it will meet the market and win adoption."
+    read: 2026-12-13
+  standards-cubesat-ten-years:
+    source: werner-puig-suari-2018
+    pin: "Puig-Suari's answer on how long adoption took"
+    quote: "It took about ten years for things to really take off."
+    says: "Puig-Suari says there were a few launches earlier, and that people needed to gain some comfort that the standards would be around for a while. David Lang's essay 'Standards Make the World' quotes the same passage. Read in a copy served by the fetch tool, which did not show when the copy was stored; the page showed no year."
     read: 2026-12-13

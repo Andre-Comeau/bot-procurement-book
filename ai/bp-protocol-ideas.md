@@ -29,6 +29,7 @@ related:
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
   - {id: bp-flooded-door-answers, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
 sources:
   - {title: "Venkatesh Rao, ed., The Protocol Reader (Summer of Protocols, Ethereum Foundation, 2025)"}
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/"}

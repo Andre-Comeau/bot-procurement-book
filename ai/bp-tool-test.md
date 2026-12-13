@@ -40,6 +40,8 @@ related:
   - {id: bp-bot-evidence-in-court, relation: see-also}
   - {id: bp-bot-bids-alone-law, relation: see-also}
   - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-how-standards-get-made, relation: see-also}
+  - {id: bp-bot-in-the-witness-box, relation: see-also}
 sources:
   - {title: "AACE International, Recommended Practice 17R-97, Cost Estimate Classification System", url: "https://web.aacei.org/"}
   - {title: "International Association of Assessing Officers, Standard on Ratio Studies", url: "https://www.iaao.org/"}
@@ -57,9 +59,9 @@ terms: [Tool test, Standard bot, Model, Range, Estimator (the project's), Bid sp
 
 ## In short
 
-- **What it is:** the second of the book's three proposed standards. A public set of tenders the bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a published miss rate with a tolerance around it. A bot that lands inside the tolerance on that set passes.
+- **What it is:** the second of the book's three proposed standards, and in the book's words Dudley's half of the problem: measure what is being sold, in a way the seller cannot argue with ([how standards get made](bp-how-standards-get-made.md)). A public set of tenders the bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a published miss rate with a tolerance around it. A bot that lands inside the tolerance on that set passes.
 - **Why it is needed:** software vendors publish no comparable accuracy figures, so a contractor, a buyer or an insurer has nothing to compare one pricing tool with another.
-- **Who sits it:** any vendor's bot. The project's own estimator would be only the first.
+- **Who sits it:** any vendor's bot. The book says the test is written backwards from what it has to catch, so the project's own estimator would be only the first tool to sit it, and a second vendor's bot can pass it too.
 - **What it does not have yet:** a tolerance. The book says that a tolerance written today would be a guess with a version number, so the standard is drafted now and its number is fixed when there is evidence.
 - **What sitting it would cost a vendor:** not known, because the test has not been run yet.
 - **Who uses the result:** the person who signs for a bot's reading ([the sign-off](bp-sign-off.md)), and an insurer pricing insurance for the bot's misses ([margin insurance](bp-margin-insurance.md)).
