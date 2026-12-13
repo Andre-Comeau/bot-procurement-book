@@ -33,6 +33,7 @@ related:
   - {id: bp-deleting-a-failed-bot, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
   - {id: bp-new-nature, relation: see-also}
+  - {id: bp-stakeholder-designers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
   - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/the-trades/"}
