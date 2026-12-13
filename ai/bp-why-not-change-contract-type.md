@@ -25,12 +25,14 @@ related:
   - {id: bp-procurement-loop, relation: see-also}
   - {id: bp-delivery-methods, relation: see-also}
   - {id: bp-tenders-as-data, relation: see-also}
+  - {id: bp-tenders-as-data-sources, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 3, 'Why does the hard bid survive?'", url: "https://books.andrecomeau.xyz/bot-procurement/why-does-the-hard-bid-survive/"}
   - {title: "Bolotnyy and Vasserman, Econometrica, 2023 (model of 440 Massachusetts bridge projects, 1998 to 2015)"}
   - {title: "Ellis et al., University of Florida, study of lump-sum and unit-price contracts for the Florida Department of Transportation, 2007"}
   - {title: "Constructing Excellence, 'Bid Cost Survey Blog 1: Bid Cost as % of Project Value', blog post by Philip Collard, 28 January 2016, on a MarketingWorks survey of bids made in 2014", url: "https://constructingexcellence.org.uk/4015-2/"}
   - {title: "National Bureau of Standards (United States), A Cost Analysis/Cost Synthesis System, NBS Report 9691, prepared for the Veterans Administration, about 1969", url: "https://nvlpubs.nist.gov/nistpubs/Legacy/RPT/nbsreport9691.pdf"}
+  - {title: "Anglo-American Council on Productivity, Building: Report of a Visit to the U.S.A. in 1949 of a Productivity Team Representing the Building Industry, London, 1950. Not read"}
 book: [why-does-the-hard-bid-survive.md, where-bids-already-travel-as-data.md]
 terms: [Change (change order), Engineer's estimate]
 ---
@@ -57,6 +59,14 @@ The book's full tour of the ways to build, with its chart of who works for whom,
 ## Who measures: the owner or each bidder
 
 In Germany and other countries that bid from a bill of quantities, the owner measures the design once, before the tender, and every bidder prices the same list. A North American building is bid as one lump sum, and every bidder measures the same drawings for itself, a job the trade calls the takeoff. The book dates this to the 1870s, when general contracting took hold in the United States. A British productivity team that toured the United States in 1949 found no quantity surveyors, and at a meeting of British surveyors the following year one speaker put the difference in a sentence: in America, "the contractor took the responsibility for the accuracy of the tender information".
+
+The source for the 1870s is a paper by Sara Wermiel on two early general contractors, Norcross and Fuller. The source for the British team is the account of a meeting of the Royal Institution of Chartered Surveyors on 15 June 1950, which discussed the team's report. There M. H. Thackray said the professional quantity surveyor, as British practice knew the role, did not exist in the United States, and P. F. Barrington made the remark about the tender information. The team's own report, published by the Anglo-American Council on Productivity in 1950, was not read.
+
+{{cite: contract-wermiel-1870s}}
+
+{{cite: contract-rics-1950-no-surveyor}}
+
+{{cite: contract-rics-1950-tender-information}}
 
 Around 1969 the US National Bureau of Standards tried to put a price on the duplication. For one $5 million government office building it reckoned that the takeoffs of every general contractor, subcontractor and supplier bidding on it cost about $540,000 in all, roughly 11 percent of the building's value. It proposed giving every bidder the same quantities, and nothing seems to have come of it. The book calls the duplication the cost of the North American way and the misreadings its risk, and a bidder's bot inherits both ([the PDF zombie](bp-pdf-zombie.md)).
 

@@ -881,6 +881,464 @@ sources:
     year: 2016
     url: https://www.everycrsreport.com/files/20160119_R40228_7b9c129b0e529a21eec99e6a510e94d579e2f848.html
     kind: reserved
+  gaeb-da-xml-3-3:
+    title: "Organisation des Austauschs von Informationen über die Durchführung von Baumaßnahmen: Fachdokumentation, GAEB DA XML Version 3.3, edition 2023-01"
+    short: "Fachdokumentation"
+    also: ["GAEB's documentation", "GAEB's own documentation"]
+    by: "Gemeinsamer Ausschuss Elektronik im Bauwesen (GAEB); copyright DIN"
+    year: 2023
+    url: https://www.gaeb.de/wp-content/uploads/2023/09/Fachdokumentation_GAEB-DA-XML_3.3_2023-01.pdf
+    kind: reserved
+  vob-a-2019-s4:
+    title: "Vergabe- und Vertragsordnung für Bauleistungen (VOB), part A, 2019 edition, section 4"
+    short: "VOB"
+    by: "Germany"
+    year: 2019
+    url: https://lxgesetze.de/vob-a-2019/4
+    kind: reserved
+  vob-a-2019-s7:
+    title: "Vergabe- und Vertragsordnung für Bauleistungen (VOB), part A, 2019 edition, section 7"
+    short: "VOB"
+    by: "Germany"
+    year: 2019
+    url: https://lxgesetze.de/vob-a-2019/7
+    kind: reserved
+  infotech-state-agencies:
+    title: "State Agencies (web page)"
+    short: "Infotech"
+    by: "Infotech"
+    year: 2026
+    url: https://www.infotechinc.com/state-agencies/
+    kind: reserved
+  aashtoware-project-bids:
+    title: "AASHTOWare Project Bids (web page)"
+    short: "AASHTOWare"
+    also: ["AASHTO"]
+    by: "American Association of State Highway and Transportation Officials"
+    year: 2026
+    url: https://www.aashtowareproject.org/bids
+    kind: reserved
+  ncdot-streamline-bidding-2026:
+    title: "Bidx.com - Streamline Bidding Starts July 1, 2026 (memorandum, 19 May 2026)"
+    short: "North Carolina Department of Transportation"
+    by: "North Carolina Department of Transportation, Contract Standards and Development"
+    year: 2026
+    url: https://connect.ncdot.gov/letting/Division%205%20Letting/6-10-2026/Enhanced%20Bidding%20Comm%201.pdf
+    kind: reserved
+  dinmedia-onorm-a-2063-1:
+    title: "ÖNORM A 2063-1:2021-03-15, listing with its price (DIN Media)"
+    short: "ÖNORM A 2063"
+    by: "DIN Media"
+    year: 2026
+    url: https://dinmedia.de/en/standard/oenorm-a-2063-1/339043125
+    kind: reserved
+  austrian-standards-onorm-a-2063-2:
+    title: "ÖNORM A 2063-2:2021-03-15, listing with its price (Austrian Standards shop)"
+    short: "ÖNORM A 2063"
+    by: "Austrian Standards"
+    year: 2026
+    url: https://www.austrian-standards.at/en/shop/onorm-a-2063-2-2021-03-15~p2571134
+    kind: reserved
+  austrian-standards-nutzungsrechte:
+    title: "Nutzungsrechte (web page on rights of use)"
+    short: "Austrian Standards"
+    by: "Austrian Standards"
+    year: 2026
+    url: https://www.austrian-standards.at/de/rechtliches/agb-nutzungsbedingungen/nutzungsrechte
+    kind: reserved
+  bmwet-standard-texts:
+    title: "Standardisierte Leistungsbeschreibungen (web page listing the ministry's standard texts)"
+    short: "the ministry"
+    also: ["BMWET"]
+    by: "Bundesministerium für Wirtschaft, Energie und Tourismus (Austria)"
+    year: 2026
+    url: https://www.bmwet.gv.at/Services/Bauservice/StandardisierteLeistungsbeschreibungen.html
+    kind: reserved
+  bmwet-lb-hochbau:
+    title: "LB Hochbau: Standardisierte Leistungsbeschreibung Hochbau, version 023 (web page with the conditions of use)"
+    short: "the ministry"
+    also: ["BMWET"]
+    by: "Bundesministerium für Wirtschaft, Energie und Tourismus (Austria)"
+    year: 2025
+    url: https://www.bmwet.gv.at/Services/Bauservice/Hochbau.html
+    kind: reserved
+  bmwet-lb-hb-group-00:
+    title: "Leistungsbeschreibung Hochbau (LB-HB), version 023, 31 December 2025, group 00, 'Allgemeine Bestimmungen'"
+    short: "group 00"
+    also: ["the ministry", "BMWET"]
+    by: "Bundesministerium für Wirtschaft, Energie und Tourismus (Austria)"
+    year: 2025
+    url: https://www.bmwet.gv.at/dam/jcr:50ceddf2-e584-4303-bfe3-41989bca6021/HB-023-LG00%20-%20Allgemeine%20Bestimmungen.pdf
+    kind: reserved
+  standards-norway-ns-3459:
+    title: "Digital Price Inquiry: NS 3459 (web page)"
+    short: "Standards Norway"
+    by: "Standards Norway"
+    year: 2026
+    url: https://standard.no/en/sectors/digital-price-inquiry--ns-3459/digital-price-inquiry--ns-3459/
+    kind: reserved
+  crb-factsheet:
+    title: "CRB: Standards für das Bauwesen (factsheet)"
+    short: "CRB"
+    by: "CRB (Schweizerische Zentralstelle für Baurationalisierung)"
+    url: https://www.crb.ch/dam/jcr:417299f4-d925-46b0-9ddf-dbd1c60ec3a8/CRB_Factsheet_DE.pdf
+    kind: reserved
+  de-valence-modern-system:
+    title: "The Modern System (blog post, 18 August 2016)"
+    short: "de Valence"
+    by: "Gerard de Valence"
+    year: 2016
+    url: https://gerard-de-valence.blogspot.com/2016/08/the-modern-system_17.html
+    kind: reserved
+  makowski-dpgf:
+    title: "DPGF marché public - Définition, exemple et règles (marche-public.fr)"
+    short: "marche-public.fr"
+    also: ["Makowski"]
+    by: "Frederic Makowski"
+    url: https://www.marche-public.fr/Marches-publics/Definitions/Entrees/DPGF.htm
+    kind: reserved
+  aecv-bench:
+    title: "AECV-Bench: Benchmarking Multimodal Models on Architectural and Engineering Drawings Understanding, arXiv:2601.04819, 8 January 2026"
+    short: "AECV-Bench"
+    by: "Aleksei Kondratenko, Mussie Birhane, Houssame E. Hsain and Guido Maciocci"
+    year: 2026
+    url: https://arxiv.org/abs/2601.04819
+    kind: reserved
+  wermiel-general-contractor:
+    title: "Norcross, Fuller, and the Rise of the General Contractor in the United States in the Nineteenth Century, in Proceedings of the Second International Congress on Construction History, vol. 3, pages 3297 to 3314"
+    short: "Wermiel"
+    by: "Sara E. Wermiel"
+    year: 2006
+    url: https://www.arct.cam.ac.uk/system/files/documents/vol-3-3297-3314-wermiel.pdf
+    kind: reserved
+  rics-meeting-1950:
+    title: "Account of the discussion of the Building Productivity Team's report at the meeting of the Royal Institution of Chartered Surveyors on 15 June 1950, reprinted under the heading 'Building Industry Investigation Team' (transcription)"
+    short: "Royal Institution of Chartered Surveyors"
+    also: ["meeting of British surveyors", "surveyors' meeting"]
+    by: "Journal of the Royal Institution of Chartered Surveyors"
+    year: 1950
+    url: https://hkintexts.histsyn.com/page/1159608
+    kind: reserved
+  hoai-s34:
+    title: "Verordnung über die Honorare für Architekten- und Ingenieurleistungen (HOAI) of 10 July 2013, as last amended in 2023, section 34"
+    short: "HOAI"
+    also: ["fee scale"]
+    by: "Germany"
+    year: 2013
+    url: https://lxgesetze.de/hoai/34
+    kind: reserved
+  bauprofessor-mengenabweichung:
+    title: "Mengenabweichung (lexicon entry on VOB part B, section 2(3))"
+    short: "Bauprofessor"
+    by: "Bauprofessor (f:data GmbH)"
+    year: 2026
+    url: https://www.bauprofessor.de/mengenabweichung/
+    kind: reserved
+  bgh-2019-vii-zr-34-18:
+    title: "Bundesgerichtshof, judgment of 8 August 2019, VII ZR 34/18"
+    short: "VII ZR 34/18"
+    also: ["Federal Court of Justice"]
+    by: "Bundesgerichtshof (Federal Court of Justice, Germany)"
+    year: 2019
+    url: https://gesetze.co/urteile/VII_ZR_34-18
+    kind: reserved
+  bgh-2004-x-zb-7-04:
+    title: "Bundesgerichtshof, decision of 18 May 2004, X ZB 7/04"
+    short: "X ZB 7/04"
+    also: ["Federal Court of Justice"]
+    by: "Bundesgerichtshof (Federal Court of Justice, Germany)"
+    year: 2004
+    url: https://rewis.io/urteile/urteil/xrq-17-05-2004-x-zb-704/
+    kind: reserved
+  geitel-bgh-2018:
+    title: "Note on the Bundesgerichtshof's judgment of 19 June 2018, X ZR 100/16 (Vergabeblog, 29 October 2018)"
+    short: "Geitel"
+    also: ["X ZR 100/16"]
+    by: "Oskar Maria Geitel"
+    year: 2018
+    url: https://vergabeblog.de/2018-10-29/bgh-spekulationsangebote-sind-auszuschliessen-bgh-urt-v-19-06-2018-x-zr-100-16-uferstuetzmauer/
+    kind: reserved
+  din-18331-2019:
+    title: "DIN 18331:2019-09, VOB Vergabe- und Vertragsordnung für Bauleistungen, Teil C: Allgemeine Technische Vertragsbedingungen für Bauleistungen (ATV): Betonarbeiten"
+    short: "DIN 18331"
+    by: "Deutsches Institut für Normung"
+    year: 2019
+    kind: paid-standard
+  ice-cesmm-page:
+    title: "Civil Engineering Standard Measurement (web page on CESMM)"
+    short: "Institution of Civil Engineers"
+    by: "Institution of Civil Engineers"
+    year: 2026
+    url: https://www.ice.org.uk/areas-of-interest/infrastructure-delivery/civil-engineering-standard-measurement
+    kind: reserved
+  gcu-cesmm-teaching:
+    title: "Week 12: Civil Engineering (teaching page on CESMM and method-related charges)"
+    short: "Glasgow Caledonian University"
+    by: "Glasgow Caledonian University"
+    url: https://edshare.gcu.ac.uk/4447/2/index.html
+    kind: reserved
+  bauprofessor-efb-223:
+    title: "Aufgliederung der Einheitspreise (EFB 223) (lexicon entry on form 223 of the federal building handbook, the VHB)"
+    short: "Bauprofessor"
+    also: ["form 223"]
+    by: "Bauprofessor (f:data GmbH)"
+    year: 2026
+    url: https://www.bauprofessor.de/aufgliederung-einheitspreise-efb-223/
+    kind: reserved
+  usc-17-102:
+    title: "United States Code, title 17 (Copyright Act), section 102"
+    short: "section 102(b)"
+    also: ["Copyright Act", "17 U.S.C."]
+    by: "United States"
+    url: https://www.law.cornell.edu/uscode/text/17/102
+    kind: us-law
+  sas-v-wpl-ewhc-2013:
+    title: "SAS Institute Inc v World Programming Ltd [2013] EWHC 69 (Ch), quoting the judgment of the Court of Justice of the European Union in Case C-406/10"
+    short: "SAS Institute"
+    also: ["World Programming", "C-406/10"]
+    by: "High Court of England and Wales, Chancery Division"
+    year: 2013
+    url: https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/69
+    kind: reserved
+  ifcx-project-plan:
+    title: "IFCX: Core & Modularisation, project plan TD-2025-1059-PP, 18 March 2026 (copy on the OSArch community forum)"
+    short: "project plan"
+    also: ["IFCX"]
+    by: "buildingSMART International"
+    year: 2026
+    url: https://community.osarch.org/uploads/editor/ld/vxr1j7936mvy.pdf
+    kind: reserved
+  van-berlo-ifcx-2026:
+    title: "Proposal for a Modern Foundation for a Data-Driven Built Environment (paper for the 2026 European Conference on Computing in Construction, Corfu, 12 to 15 July 2026)"
+    short: "van Berlo"
+    by: "Léon van Berlo, Thomas Krijnen, Tom van Diggelen, Artur Tomczak, Evandro Alfieri, David de Koning, Greg Schleusner, Helga Tauscher and Dennis Shelden"
+    year: 2026
+    url: https://ec-3.org/wp-content/uploads/2026/08/EC32026_340.pdf
+    kind: reserved
+  nusantara-bim-5d:
+    title: "BIM 5D Quantity Take-Off: Deviation and Error Source Analysis in Reinforced Concrete, Jurnal Teknik Sipil 18, no. 4 (April 2026), pages 283 to 294"
+    short: "Nusantara"
+    by: "Johan Lautan Wijaya Nusantara and six co-authors"
+    year: 2026
+    url: https://ojs.uajy.ac.id/index.php/jts/article/view/14574
+    kind: reserved
+  txdot-mds-guidance-2025:
+    title: "Model Development Standards (MDS) Guidance, draft, August 2025"
+    short: "Model Development Standards"
+    also: ["draft standard", "Texas Department of Transportation"]
+    by: "Texas Department of Transportation, Digital Delivery Program"
+    year: 2025
+    url: https://www.txdot.gov/content/dam/docs/division/des/digital-delivery/digital-delivery-model-development-standards-20250805.pdf
+    kind: reserved
+  solibri-mald:
+    title: "MALD: How the Model as a Legal Document Is Changing the Future Landscape of Transportation Digital Delivery Projects (article, undated)"
+    short: "Solibri"
+    by: "Solibri"
+    url: https://www.solibri.com/articles/mald-how-the-model-as-a-legal-document-is-changing-the-future-landscape-of-transportation-digital-delivery-projects
+    kind: reserved
+  tpf-5-565:
+    title: "Study TPF-5(565), Accelerating IFC Adoption by Advancing IFC Validation Service and Software Certification Program"
+    short: "TPF-5(565)"
+    also: ["pooled fund"]
+    by: "Transportation Pooled Fund Program; lead agency Iowa Department of Transportation"
+    url: https://pooledfund.org/Details/Study/1798
+    kind: reserved
+  iso-licence-agreement:
+    title: "Terms and Conditions: Licence Agreement, part B, the end customer licence agreement (updated 29 May 2026)"
+    short: "ISO's usual licence"
+    also: ["ISO's licence"]
+    by: "International Organization for Standardization"
+    year: 2026
+    url: https://www.iso.org/iso/licence_agreement
+    kind: reserved
+  ifc-4-3-docs:
+    title: "IFC 4.3.2.0 Documentation"
+    short: "buildingSMART"
+    also: ["IFC 4.3"]
+    by: "buildingSMART International"
+    url: https://ifc43-docs.standards.buildingsmart.org/
+    kind: open-licence
+    licence: "CC BY-ND 4.0"
+  iso-16739-1-2024-page:
+    title: "ISO 16739-1:2024, Industry Foundation Classes (IFC) for data sharing in the construction and facility management industries, Part 1: Data schema (catalogue page)"
+    short: "ISO"
+    also: ["ISO 16739-1"]
+    by: "International Organization for Standardization"
+    year: 2024
+    url: https://www.iso.org/standard/84123.html
+    kind: reserved
+  stabroek-bid-security-2021:
+    title: "Bid security removed for state projects under $7M (18 July 2021)"
+    short: "Stabroek News"
+    by: "Stabroek News"
+    year: 2021
+    url: https://www.stabroeknews.com/2021/07/18/news/guyana/bid-security-removed-for-state-projects-under-7m/print/
+    kind: reserved
+  tanzania-ppra-faq:
+    title: "What are the criteria for deciding whether to use tender security or bid securing declaration? (frequently asked questions, undated)"
+    short: "Public Procurement Regulatory Authority"
+    by: "Public Procurement Regulatory Authority (Tanzania)"
+    url: https://www.ppra.go.tz/faqs/what-are-the-criteria-for-deciding-whether-to-use-tender-security-or-bid-securing-declaration
+    kind: reserved
+  s3-swarms-2026:
+    title: "s3: Simple Scaling of Swarms via Cooperative Multi-agent RL, arXiv:2611.08615, 9 November 2026"
+    short: "Jha and others"
+    also: ["s3"]
+    by: "Kunal Jha, Gonçalo Faria, Shuyue Stella Li, Scott Geng, Faeze Brahman, Noah A. Smith, Yulia Tsvetkov, Max Kleiman-Weiner and Natasha Jaques"
+    year: 2026
+    url: https://arxiv.org/abs/2611.08615
+    kind: reserved
+  rose-wicks-law-1992:
+    title: "Politics and the Wicks Law (City Journal, Summer 1992)"
+    short: "Joseph Rose"
+    also: ["City Journal"]
+    by: "Joseph B. Rose"
+    year: 1992
+    url: https://www.city-journal.org/article/politics-and-the-wicks-law
+    kind: reserved
+  ashenfelter-wicks-1997:
+    title: "Contract Form and Procurement Costs: The Impact of Compulsory Multiple Contractor Laws in Construction, NBER Working Paper 5916, February 1997; RAND Journal of Economics 28 (1997): S5 to S16"
+    short: "Ashenfelter"
+    by: "Orley Ashenfelter, David Ashmore and Randall Filer"
+    year: 1997
+    url: https://www.nber.org/papers/w5916
+    kind: reserved
+  rojas-prime-contracting-2008:
+    title: "Single versus Multiple Prime Contracting, Journal of Construction Engineering and Management 134, no. 10 (2008): 758 to 765"
+    short: "Rojas"
+    by: "Eddy M. Rojas"
+    year: 2008
+    url: https://ascelibrary.com/doi/abs/10.1061/%28ASCE%290733-9364%282008%29134%3A10%28758%29
+    kind: reserved
+  alexander-caviola-personhood:
+    title: "It's Too Early to Ban AI Personhood (AI Frontiers, 1 September 2026)"
+    short: "AI Frontiers"
+    also: ["Alexander and Caviola"]
+    by: "Heather Alexander and Lucius Caviola"
+    year: 2026
+    url: https://ai-frontiers.org/articles/its-too-early-to-ban-ai-personhood
+    kind: reserved
+  robotics-open-letter-2018:
+    title: "Open Letter to the European Commission: Artificial Intelligence and Robotics (April 2018)"
+    short: "open letter"
+    url: http://www.robotics-openletter.eu/
+    kind: reserved
+  sarcuni-v-bzx-2023:
+    title: "Sarcuni v. bZx DAO, No. 3:22-cv-00618-LAB-DEB, order of 27 March 2023"
+    short: "Sarcuni"
+    also: ["bZx"]
+    by: "US District Court, Southern District of California"
+    year: 2023
+    url: https://law.justia.com/cases/federal/district-courts/california/casdce/3:2022cv00618/732409/49
+    kind: us-law
+  yukon-bid-depository-rules:
+    title: "Rules of Procedure for Yukon Bid Depository, effective 1 March 2023"
+    short: "Yukon"
+    by: "Yukon Contractors Association"
+    year: 2023
+    url: https://yukoncontractors.ca/wp-content/uploads/2025/03/rules-of-procedures-2023-fnl-march-1-2023.pdf
+    kind: reserved
+  de-valence-employment-2025:
+    title: "Long-run Employment in Australian Construction 1986 - 2025 (blog post, 13 December 2025)"
+    short: "de Valence"
+    by: "Gerard de Valence"
+    year: 2025
+    url: https://gerard-de-valence.blogspot.com/2025/12/long-run-employment-in-australian.html
+    kind: reserved
+  siniavskaia-workforce-2026:
+    title: "Construction Workforce Shifts: Fewer Tradesmen, More White-Collar Jobs (Eye on Housing, 20 April 2026)"
+    short: "Siniavskaia"
+    also: ["National Association of Home Builders"]
+    by: "Natalia Siniavskaia, National Association of Home Builders"
+    year: 2026
+    url: https://eyeonhousing.org/2026/04/construction-workforce-shifts-fewer-tradesmen-more-white-collar-jobs/
+    kind: reserved
+  fallows-parable-automation:
+    title: "A Parable of Automation (review of David F. Noble, Forces of Production; New York Review of Books, 27 September 1984)"
+    short: "Fallows"
+    by: "James Fallows"
+    year: 1984
+    url: https://www.nybooks.com/articles/1984/09/27/a-parable-of-automation/
+    kind: reserved
+  molitch-hou-cnc-2019:
+    title: "Unmet Fate: What if CNC Hadn't Been Invented? (3DPrint.com, 28 December 2019)"
+    short: "Molitch-Hou"
+    by: "Michael Molitch-Hou"
+    year: 2019
+    url: https://3dprint.com/261589/unmet-fate-what-if-cnc-hadnt-been-invented/
+    kind: reserved
+  goolsbee-syverson-2023:
+    title: "The Strange and Awful Path of Productivity in the U.S. Construction Sector, NBER Working Paper 30845"
+    short: "Goolsbee and Syverson"
+    also: ["Austan Goolsbee and Chad Syverson"]
+    by: "Austan Goolsbee and Chad Syverson"
+    year: 2023
+    url: https://www.nber.org/papers/w30845
+    kind: reserved
+  raic-fee-guide-2019:
+    title: "A Guide to Determining Appropriate Fees for the Services of an Architect, 2nd edition"
+    short: "Royal Architectural Institute of Canada"
+    also: ["RAIC"]
+    by: "Royal Architectural Institute of Canada"
+    year: 2019
+    url: https://raic.org/sites/raic.org/files/nov2020_2019_fee_guide_en_web_4.pdf
+    kind: reserved
+  aia-budgeting-construction-phase:
+    title: "Budgeting for the Construction Phase (AIA Best Practices, undated)"
+    short: "American Institute of Architects"
+    also: ["AIA"]
+    by: "Charles Schreckenberger and Bill Schmalz, for the American Institute of Architects"
+    url: https://www.aia.org/sites/default/files/2025-12/AIA_BestPractices_Budgetingfortheconstructionphase.pdf
+    kind: reserved
+  navigant-rfis-2013:
+    title: "Impact & Control of RFIs on Construction Projects (research perspective, April 2013)"
+    short: "Navigant"
+    by: "Navigant Construction Forum"
+    year: 2013
+    url: https://www.cmaanet.org/sites/default/files/resource/Impact%20%26%20Control%20of%20RFIs%20on%20Construction%20Projects.pdf
+    kind: reserved
+  dmrb-cg-300:
+    title: "CG 300: Technical Approval of Highway Structures, Design Manual for Roads and Bridges, version 0.2.1, 7 February 2025"
+    short: "CG 300"
+    by: "National Highways"
+    year: 2025
+    url: https://www.standardsforhighways.co.uk/tses/attachments/7665f3a3-3463-4d72-a514-a283aba07676
+    kind: reserved
+  rfc-6410:
+    title: "Reducing the Standards Track to Two Maturity Levels, RFC 6410, BCP 9"
+    short: "RFC 6410"
+    by: "R. Housley, D. Crocker and E. Burger, for the Internet Engineering Task Force"
+    year: 2011
+    url: https://www.rfc-editor.org/rfc/rfc6410
+    kind: reserved
+  ilac-p9-2024:
+    title: "ILAC-P9:01/2024, ILAC Policy for Proficiency Testing and/or Interlaboratory Comparisons other than Proficiency Testing (copy on the site of an accreditation body)"
+    short: "ILAC"
+    by: "International Laboratory Accreditation Cooperation"
+    year: 2024
+    url: https://cdn-v2.iasonline.org/wp-content/uploads/2025/01/ILAC_P9_01_2024.pdf
+    kind: reserved
+  hennecke-vier-augen-2021:
+    title: "Vier-Augen-Prinzip erhöht die Sicherheit am Bau (Bayerische Staatszeitung, 17 December 2021; copy on the site of the Bayerische Ingenieurekammer-Bau)"
+    short: "Hennecke"
+    by: "Markus Hennecke"
+    year: 2021
+    url: https://bayika.de/bayika-wAssets/docs/presse/standpunkte/2021-12-17.Vier-Augen-Prinzip_erhoeht_die_Sicherheit_am_Bau_-_17-12-2021_Dr_Markus_Hennecke.pdf
+    kind: reserved
+  peo-software-tools-2011:
+    title: "Professional Engineers Using Software-Based Engineering Tools (guideline, April 2011)"
+    short: "Professional Engineers Ontario"
+    by: "Professional Engineers Ontario"
+    year: 2011
+    url: https://peo.on.ca/sites/default/files/2019-07/Professional%20Engineers%20Using%20Software-Based%20Engineering%20Tools.pdf
+    kind: reserved
+  scc-isa-rail-2021:
+    title: "SCC Requirements and Guidance: Independent Safety Assessor for Railway Systems Accreditation Program, 19 March 2021"
+    short: "Standards Council of Canada"
+    by: "Standards Council of Canada"
+    year: 2021
+    url: https://scc-ccn.ca/system/files/2024-03/asb_rg_ibap-rail_v2_2021-03-19_1.pdf
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1766,4 +2224,411 @@ cites:
     pin: "the report's background on GAO's authority, and its footnote 10"
     quote: "GAO first began hearing bid protests in the early 20th century"
     says: "The report says GAO began hearing protests on the theory that its statutory authority to settle claims covered them, and that Congress later granted the jurisdiction expressly in the Competition in Contracting Act of 1984. Footnote 10 cites the Budget and Accounting Act of 1921, Public Law 67-13, section 305, 42 Stat. 20, 24, of 10 June 1921, for the claims authority. The report gives no year for the first protest decision and does not mention the book. It was read on a site that republishes the service's reports, where the authors' names are removed, and the last few thousand characters of the page were not read."
+    read: 2026-12-13
+  asdata-gaeb-phases:
+    source: gaeb-da-xml-3-3
+    pin: "the list of exchange phases"
+    says: "The exchange phases include X31 for the quantities, X81 for the description of the work, X83 for the invitation to tender, X84 for the bid, X85 for an alternative bid, X86 for the award and X89 for the invoice, with others between them. The first 100,000 of the document's roughly 120,000 characters were read."
+    read: 2026-12-13
+  asdata-gaeb-texts:
+    source: gaeb-da-xml-3-3
+    pin: "the passages on the short text (Kurztext) and the long text (Langtext)"
+    quote: "ein optionaler nicht rechtsverbindlicher Text"
+    says: "The short text is an optional text that is not legally binding. The document also says that the bill with the long texts alone governs how the building work is carried out."
+    read: 2026-12-13
+  asdata-gaeb-blanks:
+    source: gaeb-da-xml-3-3
+    pin: "section 4.6.16"
+    quote: "Alle Textergänzungen sind mit einer eindeutigen Nummer zu kennzeichnen"
+    says: "Every text addition, which is a blank left in an item's text to be filled in, must be marked with a unique number."
+    read: 2026-12-13
+  asdata-gaeb-schema-rule:
+    source: gaeb-da-xml-3-3
+    pin: "section 3.1, with the copyright notice at the front of the document"
+    quote: "Diese Schemadateien dürfen nicht verändert werden."
+    says: "These schema files may not be changed. The document carries a copyright notice of DIN, the German standards body, dated 2023, and the part read holds no licence statement. It describes itself as a basis and uniform specification for developing specialist software."
+    read: 2026-12-13
+  asdata-vob-unit-prices:
+    source: vob-a-2019-s4
+    pin: "section 4"
+    quote: "in der Regel zu Einheitspreisen für technisch und wirtschaftlich einheitliche Teilleistungen"
+    says: "Building work is to be awarded as a rule at unit prices for parts of the work that are technically and economically uniform. A lump sum is for suitable cases. The fetch tool served a copy of the page stored on 10 December 2026."
+    read: 2026-12-13
+  asdata-vob-clear-description:
+    source: vob-a-2019-s7
+    pin: "section 7"
+    quote: "Die Leistung ist eindeutig und so erschöpfend zu beschreiben"
+    says: "The work is to be described clearly and so exhaustively that all firms must understand the description in the same sense and can work out their prices without extensive preliminary work. The fetch tool served a copy of the page stored on 12 December 2026."
+    read: 2026-12-13
+  asdata-infotech-44-states:
+    source: infotech-state-agencies
+    pin: "the page's account of its bidding service"
+    quote: "Used by 44 states to manage their DOT bidding process"
+    says: "DOT stands for department of transportation. The page also says Infotech worked with three such departments to build the software that became AASHTOWare Project, and that its services include hosting."
+    read: 2026-12-13
+  asdata-aashtoware-retirement:
+    source: aashtoware-project-bids
+    pin: "the notice on the page"
+    quote: "The legacy AASHTOWare Project™ Bids Bid Component will be discontinued on June 30, 2027."
+    says: "The notice tells users to move to a connector that runs in the web browser through Bid Express. The page describes bidders opening a bid file from the agency that holds the letting and entering their prices, and it carries AASHTO's copyright."
+    read: 2026-12-13
+  asdata-ncdot-web-bidding:
+    source: ncdot-streamline-bidding-2026
+    pin: "the memorandum's opening and its list of changes"
+    quote: "Starting with the July 1, 2026 letting"
+    says: "From that letting, bidders can bid directly in a web browser with nothing to download, and they no longer need the AASHTOWare Project Bids program."
+    read: 2026-12-13
+  asdata-onorm-price-part-1:
+    source: dinmedia-onorm-a-2063-1
+    pin: "the price on the listing"
+    says: "Part 1 of the standard, edition 2021-03-15, is listed at 244.78 euros before tax. The standard itself was not read."
+    read: 2026-12-13
+  asdata-onorm-price-part-2:
+    source: austrian-standards-onorm-a-2063-2
+    pin: "the price on the listing"
+    says: "Part 2, edition 2021-03-15, is listed at 185.09 euros before tax and is marked as current. With part 1 at 244.78 euros the two parts come to 429.87 euros. The fetch tool served a copy of the page stored on 12 December 2026."
+    read: 2026-12-13
+  asdata-austrian-standards-rights:
+    source: austrian-standards-nutzungsrechte
+    pin: "the questions and answers on copying"
+    quote: "einer Genehmigung in Form einer Nutzungslizenz"
+    says: "Buying a standard gives no right to reproduce it. Copies need permission in the form of a licence of use, and the page says a standard may not be published on the internet."
+    read: 2026-12-13
+  asdata-bmwet-free-texts:
+    source: bmwet-standard-texts
+    pin: "the page's introduction and its list of versions"
+    quote: "stehen der Allgemeinheit in den nachstehenden Versionen zum Download kostenfrei zur Verfügung"
+    says: "The standard texts are available to the public to download free of charge. The page lists the texts for building (Hochbau) at version 023 and those for building services (Haustechnik) at version 014, both dated 31 December 2025."
+    read: 2026-12-13
+  asdata-bmwet-conditions:
+    source: bmwet-lb-hochbau
+    pin: "the conditions of use on the page"
+    quote: "ist urheberrechtlich geschützt. Alle Rechte liegen beim BMWET."
+    says: "The text is protected by copyright and all rights lie with the ministry. It is offered to the public on the internet free of charge. Any change to the content of the text is forbidden, and so is selling the text as if it were one's own."
+    read: 2026-12-13
+  asdata-bmwet-two-parts:
+    source: bmwet-lb-hb-group-00
+    pin: "the item on variable prices (Veränderliche Preise gemäß ÖNORM B2111)"
+    quote: "Basis für den Preisanteil 1 (Lohn)"
+    says: "The item sets one basis for price part 1, labour, and a separate basis for price part 2, everything else (Sonstiges), so each part of a unit price is adjusted on its own. The fetch tool served a copy of the file stored on 11 December 2026."
+    read: 2026-12-13
+  asdata-bmwet-ranking:
+    source: bmwet-lb-hb-group-00
+    pin: "preliminary remark 2"
+    quote: "Gültigkeit bei Widersprüchen"
+    says: "The heading means validity where texts contradict each other. The remark ranks the texts of a bill: the text of the item itself comes first and the standing preliminary remarks of the standard description come last."
+    read: 2026-12-13
+  asdata-ns-3459:
+    source: standards-norway-ns-3459
+    pin: "the page's description of the standard"
+    quote: "a consensus and supplier-independent standard for the transfer of data between various programs"
+    says: "NS 3459:2023 was established on 5 May 2023. Its Norwegian title names descriptions, price information and settlement in building and civil works. The data travels as XML, and the page ties the standard to NS 3420. The standard itself was not read."
+    read: 2026-12-13
+  asdata-crb-npk:
+    source: crb-factsheet
+    pin: "the factsheet's figures"
+    quote: "rund 200 NPK-Kapitel mit über 1,3 Millionen Normpositionen in 3 Sprachen"
+    says: "About 200 chapters of the catalogue of standard items (NPK), with more than 1.3 million standard items in three languages. The factsheet says the catalogue is the basis for standardized descriptions of work, gives 1959 as the year CRB was founded, and counts more than 7,000 licence holders. The fetch tool served a stored copy."
+    read: 2026-12-13
+  asdata-de-valence-1828:
+    source: de-valence-modern-system
+    pin: "the post's account of the 1820s and 1830s"
+    quote: "well-established"
+    says: "A committee of Parliament on the Office of Works and Public Buildings found in 1828 that the practice of the bill of quantities was well established. The post is the third part of a short history of building procurement and names Westminster in the 1830s among the first projects with detailed drawings and a bill of quantities. It does not say outright who prepared the bills. The fetch tool served a copy stored on 13 December 2026."
+    read: 2026-12-13
+  asdata-makowski-dpgf:
+    source: makowski-dpgf
+    pin: "the definition and the section on the frame"
+    quote: "dépourvue de valeur contractuelle sauf stipulation contraire"
+    says: "The DPGF, the breakdown of a lump-sum price, has in principle no contractual value unless the contract says otherwise. Its frame is generally supplied by the buyer in the tender documents and filled in by the bidder, though the rules of a tender may ask the bidder to make its own. The fetch tool served a copy stored on 13 December 2026."
+    read: 2026-12-13
+  asdata-aecv-text:
+    source: aecv-bench
+    pin: "the abstract"
+    quote: "OCR and text-centric document QA are strongest (up to 0.95 accuracy)"
+    says: "Reading the text on a sheet and answering questions about documents are where the systems do best. The fetch tool served a copy of the abstract stored on 8 December 2026."
+    read: 2026-12-13
+  asdata-aecv-counting:
+    source: aecv-bench
+    pin: "the abstract and Table 1"
+    quote: "remains unsolved (often 0.40-0.55 accuracy)"
+    says: "The words are about counting the symbols on a drawing. In Table 1, Gemini 3 Pro scores 0.39 on doors and 0.34 on windows, against 0.89 on bedrooms and 0.82 on toilets, and the paper notes that rooms are often labelled in words. The table was read in a stored copy of the paper's web version."
+    read: 2026-12-13
+  contract-wermiel-1870s:
+    source: wermiel-general-contractor
+    pin: "the paper's opening pages"
+    quote: "begins in the United States in the 1870s"
+    says: "The words are about general contracting for buildings. The paper calls the firms of that decade the pioneer general contractors, and one of its two subjects, Norcross, worked as an estimator. The fetch tool served a stored copy."
+    read: 2026-12-13
+  contract-rics-1950-tender-information:
+    source: rics-meeting-1950
+    pin: "the remarks of Mr P. F. Barrington"
+    quote: "the contractor took the responsibility for the accuracy of the tender information"
+    says: "Barrington was setting American practice beside British. The copy read is a transcription of a reprint of the Institution's own account, and it does not name the periodical that reprinted it. The fetch tool served a stored copy."
+    read: 2026-12-13
+  contract-rics-1950-no-surveyor:
+    source: rics-meeting-1950
+    pin: "the remarks of Mr M. H. Thackray"
+    quote: "as we know him does not exist in the United States"
+    says: "Thackray was speaking of the professional quantity surveyor. The account opens by saying that the Productivity Team representing the building industry visited the United States the year before and had now published its report. The report itself was not read."
+    read: 2026-12-13
+  asdata-hoai-tender-share:
+    source: hoai-s34
+    pin: "section 34(3)"
+    quote: "für die Leistungsphase 6 (Vorbereitung der Vergabe) mit 10 Prozent für Gebäude"
+    says: "Work phase 6, preparing the award, is valued at 10 percent of the fee for buildings and 7 percent for interiors."
+    read: 2026-12-13
+  asdata-vob-b-ten-percent:
+    source: bauprofessor-mengenabweichung
+    pin: "the entry's account of VOB part B, section 2(3)"
+    quote: "so ist eine Preisanpassung nur auf Verlangen zulässig"
+    says: "The unit price stays as agreed while the quantity carried out is between 90 and 110 percent of the quantity in the contract. Where the quantity differs by more than 10 percent, the price is adjusted only when a party asks for it. This is the lexicon's account; the text of part B itself was not read."
+    read: 2026-12-13
+  asdata-bgh-2019-actual-cost:
+    source: bgh-2019-vii-zr-34-18
+    pin: "the headnote"
+    quote: "die tatsächlich erforderlichen Kosten zuzüglich angemessener Zuschläge maßgeblich sind"
+    says: "Where the parties have agreed nothing else, the new unit price for the quantity beyond 110 percent follows the costs actually needed plus reasonable markups."
+    read: 2026-12-13
+  asdata-bgh-2004-shifted-prices:
+    source: bgh-2004-x-zb-7-04
+    pin: "the court's reasoning on mixed pricing"
+    quote: "grundsätzlich von der Wertung auszuschließen"
+    says: "A bidder that spreads the unit prices it really asks for some items over other items has not stated the prices required, and such bids are as a rule to be excluded from the evaluation. The fetch tool served a stored copy in which some words are blacked out."
+    read: 2026-12-13
+  asdata-bgh-2018-speculation:
+    source: geitel-bgh-2018
+    pin: "the note's summary of the judgment"
+    quote: "ist nicht zuschlagsfähig"
+    says: "A bid built so that the buyer faces a serious overpayment cannot be awarded the contract, and a bidder may not use the bill for dishonest speculation. This is Geitel's account of the judgment; the judgment itself was not read. The note does not mention the decision of 2004. The fetch tool served a copy stored on 11 December 2026."
+    read: 2026-12-13
+  asdata-din-18331-formwork:
+    source: din-18331-2019
+    pin: "sections 0.5.2 and 3.3"
+    says: "Section 0.5.2 lists formwork among the work to be measured by area, in square metres. Section 3.3 leaves the choice of formwork, in its kind and its execution, to the contractor. The standard was read in full in a copy used for teaching."
+    read: 2026-12-13
+  asdata-cesmm-1976:
+    source: ice-cesmm-page
+    pin: "the page's introduction"
+    quote: "was first introduced in 1976"
+    says: "The page adds that the fourth and latest edition was published in April 2012, and that the method sets out how a bill of quantities should be prepared and priced. It says nothing about method-related charges. The fetch tool served a copy stored on 13 December 2026."
+    read: 2026-12-13
+  asdata-cesmm-method-charges:
+    source: gcu-cesmm-teaching
+    pin: "the section on method-related charges"
+    says: "Method-related charges were introduced in 1976 with the first edition of the method. A tenderer can add items of its own for the costs of its methods, as fixed charges or as charges related to time."
+    read: 2026-12-13
+  asdata-efb-223:
+    source: bauprofessor-efb-223
+    pin: "the entry's account of who must hand in the form and how it is used"
+    quote: "Die Formblätter Preise und somit auch das Formblatt 223 ist kein Vertragsbestandteil."
+    says: "The price forms, form 223 among them, are not part of the contract. The form is asked only of bidders whose bids are on the shortlist. Its details are to be treated as confidential, and it helps the buyer to check claims for extra payment. This is the lexicon's account; in the copy of the handbook that was opened, only the list of forms was reached."
+    read: 2026-12-13
+  asdata-usc-102b:
+    source: usc-17-102
+    pin: "section 102(b)"
+    quote: "In no case does copyright protection for an original work of authorship extend to any idea, procedure, process, system"
+    says: "The list goes on to name a method of operation. The fetch tool served a copy of the page stored on 12 December 2026."
+    read: 2026-12-13
+  asdata-sas-file-formats:
+    source: sas-v-wpl-ewhc-2013
+    pin: "paragraph 10, which quotes paragraph 46 of the Court of Justice's judgment of 2 May 2012"
+    quote: "nor the programming language and the format of data files"
+    says: "The Court of Justice held that neither the functionality of a computer program, nor the programming language, nor the format of the data files it uses is a form of expression of the program, so none of them is protected by the copyright in computer programs under the European directive on software. The judgment could not be opened on the European Union's own site, so this is the High Court's quotation of it. The fetch tool served a copy stored on 12 December 2026."
+    read: 2026-12-13
+  standards-ifcx-iso-2029:
+    source: ifcx-project-plan
+    pin: "the plan's timeline and its list of what is out of scope"
+    quote: "standard published by ISO at the end of Q4 of 2029"
+    says: "The plan says the work may, without unforeseen delays, lead to that result. Its list of what is out of scope includes regulatory, contractual and national implementation guides. It calls IFC 5 an initial umbrella term."
+    read: 2026-12-13
+  standards-van-berlo-change-size:
+    source: van-berlo-ifcx-2026
+    pin: "Table 2"
+    says: "The table compares what has to be sent when a model changes. With IFC 4.3.2 the whole file of 7.91 megabytes is sent again each time. In the proposed format the change itself is 0.0004 megabytes."
+    read: 2026-12-13
+  standards-nusantara-deviation:
+    source: nusantara-bim-5d
+    pin: "the abstract"
+    quote: "a maximum deviation of 0.75%"
+    says: "Quantities taken from a model of a three-storey reinforced concrete dormitory were checked against calculations made by hand. Only the abstract was read."
+    read: 2026-12-13
+  standards-txdot-mald:
+    source: txdot-mds-guidance-2025
+    pin: "the draft's list of steps toward digital delivery"
+    quote: "Models as the legal document (MALD) on select projects."
+    says: "This is the fourth of the steps the draft sets out. The draft describes the aim as delivering the model as the legal document for contractors to use at letting and in construction."
+    read: 2026-12-13
+  standards-solibri-pennsylvania:
+    source: solibri-mald
+    pin: "the article's account of Pennsylvania"
+    quote: "The Pennsylvania Department of Transportation (PennDOT) started piloting MALD projects in 2023."
+    says: "The article is by a software vendor, carries no author or date, and quotes a member of staff at an engineering firm. Pennsylvania's own documents were not read."
+    read: 2026-12-13
+  standards-tpf-5-565:
+    source: tpf-5-565
+    pin: "the study's page: partners, commitments and objectives"
+    says: "Sixteen state agencies take part, counting the lead: California, Connecticut, Florida, Georgia, Iowa, Kentucky, Michigan, Mississippi, Montana, North Carolina, Nebraska, New York, Pennsylvania, Texas, Utah and Washington. Their commitments run from 2026 to 2028. One objective is to let state transportation departments ask for software that has passed a certification for IFC and for the exchange requirements used in the United States."
+    read: 2026-12-13
+  standards-iso-licence:
+    source: iso-licence-agreement
+    pin: "part B, clauses 6(b) and 7(b)"
+    says: "Under clause 6(b) a further licence is needed before a publication is embedded in, or turned into, software, databases, data models or tools that use AI. Under clause 7(b) a publication may not be used for machine learning or AI, which the clause says includes training, fine-tuning and evaluating language models."
+    read: 2026-12-13
+  standards-ifc-free:
+    source: ifc-4-3-docs
+    pin: "the documentation's front page"
+    quote: "published under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)"
+    says: "The documentation is free to read, and its front page says the content is exactly the same as the ISO edition of IFC 4.3."
+    read: 2026-12-13
+  standards-iso-16739-price:
+    source: iso-16739-1-2024-page
+    pin: "the catalogue page"
+    says: "ISO lists the second edition of the standard, published in March 2024, at 227 Swiss francs. The standard itself was not read. The fetch tool served a copy of the page stored on 12 December 2026."
+    read: 2026-12-13
+  door-guyana-declaration:
+    source: stabroek-bid-security-2021
+    pin: "the article"
+    says: "Bidders for state contracts of $7 million and under sign a self-declaration form in place of a bid security. The article does not name the currency. It says the National Procurement and Tender Administration Board put the change in place, and that the aim was for at least 20 percent of state contracts to go to small contractors. The fetch tool served a stored copy."
+    read: 2026-12-13
+  door-tanzania-declaration:
+    source: tanzania-ppra-faq
+    pin: "the answer"
+    says: "A bid securing declaration is used where the value of the tender does not exceed the thresholds for exclusive preference to local firms: works up to 10 billion Tanzanian shillings, and goods and services other than consultancy up to 2 billion. Above those thresholds a tender security is required. The answer carries no date and cites no regulation."
+    read: 2026-12-13
+  setaside-s3-design:
+    source: s3-swarms-2026
+    pin: "the abstract, and the description of the method in version 2 of the paper"
+    quote: "no agent has a role, and there is no turn order"
+    says: "A team is several copies of one model. The reward is shared by the whole team, is paid only when the task is solved, and is reduced by a charge on all the tokens the team generates. The abstract reports that complementary roles emerge, and that swarms with twice as many agents as in training solve over 25 times more problems than the strongest baseline. arXiv gives 9 November 2026 as the date of submission, and the paper gives the University of Washington and the Allen Institute for Artificial Intelligence as the authors' homes. The fetch tool served copies stored on 8 December 2026, and the first 100,000 characters of the paper were read."
+    read: 2026-12-13
+  setaside-wicks-rose:
+    source: rose-wicks-law-1992
+    pin: "the article's history of the law and its account of the 1987 study"
+    quote: "at least 20 percent to project expenses"
+    says: "New York passed its first law requiring multiple contracts in 1921, and the name comes from a bill of 1946. At the time of the article the law applied to public building work over $50,000 and required separate contracts for general construction, plumbing, electrical work, and heating and ventilation. The quoted words are the article's report of a 1987 finding by the state's Division of the Budget. The article notes that the law's supporters say multiple contracts save money, and it names no study on their side."
+    read: 2026-12-13
+  setaside-wicks-ashenfelter:
+    source: ashenfelter-wicks-1997
+    pin: "the abstract"
+    quote: "increases public construction costs by 8%"
+    says: "The paper measures the effect of New York State's law on public construction in New York City, comparing buildings whose cost estimates were made blind. It also finds that the law delays construction by more than a year. Only the abstract was read, in a stored copy."
+    read: 2026-12-13
+  setaside-wicks-rojas:
+    source: rojas-prime-contracting-2008
+    pin: "the abstract"
+    quote: "tend to have 5% less direct costs than projects using a single prime contractor"
+    says: "The words are about projects let as several prime contracts. The study uses a national sample of state construction projects. Only the abstract was read, in a stored copy."
+    read: 2026-12-13
+  setaside-personhood-states:
+    source: alexander-caviola-personhood
+    pin: "the article's account of state laws"
+    says: "Four states have passed laws that rule out legal personhood for AI: Idaho in late 2022, by House Bill 720, North Dakota in 2023, Utah in 2024, and Tennessee. The authors argue that such bans come too early."
+    read: 2026-12-13
+  setaside-open-letter:
+    source: robotics-open-letter-2018
+    pin: "the text of the letter"
+    quote: "creating a legal personality for a robot is inappropriate whatever the legal status model"
+    says: "The letter is addressed to the President of the European Commission and to commissioners. It says the legal status of an electronic person is justified by the incorrect claim that liability for damage would be impossible to prove. The site gives no date for the letter; the Irish Times reported it on 26 April 2018. The fetch tool served a copy stored on 13 December 2026."
+    read: 2026-12-13
+  setaside-sarcuni-partnership:
+    source: sarcuni-v-bzx-2023
+    pin: "the court's ruling on whether a general partnership was alleged"
+    quote: "Plaintiffs have stated facts sufficient to allege that a general partnership existed among the BZRX tokenholders."
+    says: "BZRX is the organization's governance token. The plaintiffs were users of the bZx protocol who lost about 1.7 million dollars when it was hacked. The court was ruling on motions to dismiss, so it decided that the claim could go forward, not that the token holders were liable. The order notes that all partners of a general partnership are jointly and severally liable for its obligations. The fetch tool served a stored copy from Justia."
+    read: 2026-12-13
+  trades-yukon-clock:
+    source: yukon-bid-depository-rules
+    pin: "Rule III, 3(A)"
+    quote: "the YCA time stamp clock at the closing location shall be the official time"
+    says: "YCA is the Yukon Contractors Association, which runs the depository. The rules also say the depository closes at least two working days before the general contractors' own bids close."
+    read: 2026-12-13
+  trades-yukon-copy:
+    source: yukon-bid-depository-rules
+    pin: "Rule III, 3(C)(vi)"
+    quote: "for a period of at least one (1) year"
+    says: "The rule is about the grey envelope, which holds an exact copy of the trade bid. The depository keeps it for at least a year from the closing date of the bid."
+    read: 2026-12-13
+  trades-de-valence-managers:
+    source: de-valence-employment-2025
+    pin: "the post's figures for 2006 and 2025"
+    quote: "For every extra trades worker there was another manager."
+    says: "From the trend figures of Jobs and Skills Australia: construction managers went from 61,200 in 2006 to 131,400 in 2025, and trades workers from 344,500 to 414,000. The post puts the number of trades workers for each manager at 3.2 by the end."
+    read: 2026-12-13
+  trades-nahb-share:
+    source: siniavskaia-workforce-2026
+    pin: "the post's figures from the American Community Survey"
+    quote: "has declined from 71% in 2005 to less than 59% in 2024"
+    says: "The words are about the trades' share of the construction workforce, which the post puts at 58.8 percent in 2024. Over the same years management occupations rose from 10 to 17 percent. The fetch tool served a copy stored on 13 December 2026."
+    read: 2026-12-13
+  trades-fallows-record-playback:
+    source: fallows-parable-automation
+    pin: "the review's account of record-playback"
+    quote: "is not able to prove"
+    says: "In record-playback, a skilled machinist made a part and the machine recorded the movements and played them back. Noble's book argues that managers dropped the method because they wanted control of the shop floor, which is the point the review says Noble cannot prove. The review also says the military and the Massachusetts Institute of Technology backed the rival method, numerical control. The review does not date the method."
+    read: 2026-12-13
+  trades-molitch-hou-ge:
+    source: molitch-hou-cnc-2019
+    pin: "the article's account of General Electric"
+    quote: "relied too heavily upon the skills of machinists"
+    says: "The article dates the invention of record-playback to the end of the Second World War and says engineers at General Electric built a system in 1946 and 1947. The quoted words are the reason General Electric dropped it for numerical control, by Noble's account as the article gives it. The fetch tool served a copy stored on 12 December 2026."
+    read: 2026-12-13
+  trades-goolsbee-syverson:
+    source: goolsbee-syverson-2023
+    pin: "the abstract"
+    quote: "a large and decades-long decline in construction sector productivity"
+    says: "The abstract describes productivity in the sector as falling or, at best, stagnant over several decades. Only the abstract was read, in a stored copy."
+    read: 2026-12-13
+  designers-raic-fee-split:
+    source: raic-fee-guide-2019
+    pin: "table 1, page 13"
+    quote: "the following breakdown is typical"
+    says: "The table gives schematic design 12.5 percent, design development 12.5 percent, construction documents 50 percent, bidding and negotiation 2.5 percent, and the construction phase, which is contract administration, 22.5 percent. The guide says the split is typical for simple and average projects. The fetch tool served a stored copy, and the first 100,000 characters were read."
+    read: 2026-12-13
+  designers-aia-20-percent:
+    source: aia-budgeting-construction-phase
+    pin: "the note's opening and its worked example"
+    quote: "will almost always lead you to lose money during CCA"
+    says: "CCA is construction contract administration. The words are about the rule of thumb that gives the construction phase 20 percent of the fee. In the note's example the budget allows 9.7 hours a week, which it calls a quarter of a person."
+    read: 2026-12-13
+  designers-navigant-rfis:
+    source: navigant-rfis-2013
+    pin: "the study's figures, and its passage on unjustified requests"
+    quote: "some 13.2% of the total RFIs submitted fell into the 'not justifiable' category"
+    says: "The study covers 1,362 projects run on the Aconex platform from 2001 to 2012, about 79 percent of them in Australia and New Zealand. It counts 796 requests for information on a project on average, 9.9 for each million dollars of construction, about 8 hours to review and answer each one, and a median reply time of 9.7 days. The quoted share is from a 2012 study of highway projects by Hanna, Tadt and Whited, which the report cites. The fetch tool served a copy stored on 13 December 2026."
+    read: 2026-12-13
+  designers-cg-300-independent-check:
+    source: dmrb-cg-300
+    pin: "clauses 2.67 and 2.74"
+    quote: "without exchange of calculation sheets"
+    says: "Under clause 2.74 the checker's analytical work must be independent of the designer's. Under clause 2.67 the highest category of check is made by a team from a separate organisation. The copy read is marked as superseded by a later version, and the first 100,000 characters were read. The rule is not new: the document's predecessor of 2002 already had it."
+    read: 2026-12-13
+  designers-rfc-6410:
+    source: rfc-6410
+    pin: "section 2.2"
+    quote: "at least two independent interoperating implementations with widespread deployment and successful operational experience"
+    says: "This is one of the conditions for raising a specification from Proposed Standard to Internet Standard, the higher of the two levels the document sets."
+    read: 2026-12-13
+  designers-ilac-p9:
+    source: ilac-p9-2024
+    pin: "the policy's statements on taking part and on results that are not satisfactory"
+    quote: "mandatory when available, appropriate and deemed necessary"
+    says: "The words are about a lab taking part in proficiency tests and in comparisons between labs. The policy names ISO/IEC 17025:2017 for testing and calibration labs and ISO/IEC 17020:2012 for inspection bodies. Where a result is not satisfactory, the accreditation body must look at the evidence that the lab took prompt and fitting corrective action. The fetch tool served a copy stored on 12 December 2026."
+    read: 2026-12-13
+  designers-hennecke-four-eyes:
+    source: hennecke-vier-augen-2021
+    pin: "the article"
+    quote: "das unabhängige Vier-Augen-Prinzip"
+    says: "The words mean the independent four-eyes principle. Hennecke writes as a board member of the Bavarian chamber of engineers in construction and as vice-president of the federal association of checking engineers. Hennecke says checking engineers confirm that the structural calculations for a building are correct and complete."
+    read: 2026-12-13
+  designers-peo-random-sample:
+    source: peo-software-tools-2011
+    pin: "section 5.7"
+    quote: "may involve manual calculation of a random selection of the output data"
+    says: "The section says output data should be checked thoroughly enough that the engineer is reasonably assured the data is correct. The regulator's council approved the guideline on 8 April 2011. The fetch tool served a copy stored on 13 December 2026."
+    read: 2026-12-13
+  designers-scc-isa:
+    source: scc-isa-rail-2021
+    pin: "the document's scope and its use of ISO/IEC 17020"
+    says: "The document is a companion to ISO/IEC 17020, the standard for inspection bodies. It says that where the standard speaks of an inspection body, the reader can read independent safety assessor. It names the European railway standards EN 50126 and EN 50128 among its references."
     read: 2026-12-13

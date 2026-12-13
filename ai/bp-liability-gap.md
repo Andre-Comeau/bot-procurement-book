@@ -42,6 +42,7 @@ related:
   - {id: bp-bot-bids-alone-law, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-bot-in-the-witness-box, relation: see-also}
+  - {id: bp-set-aside-ideas-sources, relation: see-also}
 sources:
   - {title: "Insurance Business, 'ISO's generative AI exclusion is already on thousands of CGL policies', 16 September 2026", url: "https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx"}
   - {title: "Maarten Herbosch, 'Liability for AI Agents', North Carolina Journal of Law & Technology 26, no. 3 (2025): 391"}
@@ -149,7 +150,7 @@ A small firm held to a loss far larger than its bot's lapse is the kind of case 
 
 If a bot could be sued as itself, nobody else would have to answer for it. The book sets the idea aside, for now, for one reason: the empty wallet. A judgment against a person who owns nothing is a piece of paper, and a bot would need assets, an insurer and an address where a claim can be served. That is a company with a bot inside it.
 
-The idea has been tried in argument. In 2017 the European Parliament invited the European Commission to consider a status of "electronic persons" for the most autonomous robots; experts answered with an open letter against it, and the idea went no further.
+The idea has been tried in argument. In 2017 the European Parliament invited the European Commission to consider a status of "electronic persons" for the most autonomous robots; experts answered with an open letter against it, and the idea went no further. The letter, and the laws four American states have since passed against legal personhood for AI, are on [the sources for the ideas set aside](bp-set-aside-ideas-sources.md).
 
 {{cite: liability-electronic-persons}}
 

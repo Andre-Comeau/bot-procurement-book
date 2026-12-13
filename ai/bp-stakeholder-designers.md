@@ -34,6 +34,7 @@ sources:
   - {title: "Achintya S. Bhat, Erik A. Poirier and Sheryl Staub-French, 'Investigating the Potential of BIM to Address Project Delivery Issues', Canadian Society for Civil Engineering conference, Vancouver, 2017", url: "https://legacy.csce.ca/elf/apps/CONFERENCEVIEWER/conferences/2017/pdfs/CONSPEC/FinalPaper_190.pdf"}
   - {title: "Nithyanantham, Kujat, Sesterhenn and others, 'BIM-Edit: Benchmarking Large Language Models for IFC-Based Building Information Modeling', arXiv:2606.20146, June 2026", url: "https://arxiv.org/abs/2606.20146"}
   - {title: "Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd., [1993] 3 S.C.R. 206, Supreme Court of Canada"}
+  - {title: "ISO and IEC, ISO/IEC 17020:2012, Conformity assessment: Requirements for the operation of various types of bodies performing inspection; and ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories. Paid standards, named and not read"}
 book: [the-designers.md]
 terms: [Tender, Bill of quantities]
 ---
@@ -62,7 +63,13 @@ The book says a design firm makes its fee on the documents and loses it after th
 
 Design is often billed by the hour, so a firm that designs faster earns less. Administration usually sits inside a fixed or capped fee, so a firm that administers less keeps the difference.
 
-The book gives the scale from published sources. The fee guide of the Royal Architectural Institute of Canada gives a typical split of 2.5 percent of the architect's fee for bidding and 22.5 percent for contract administration. A practice note from the American Institute of Architects warns that the American rule of thumb of 20 percent will almost always lose money in that phase. In its example, the budget allows under ten hours a week for site visits, submittals, questions, payment requests and changes, all together. A 2013 study of 1,362 projects, most of them in Australia and New Zealand, found an average of 796 requests for information on each project, about ten for every million dollars of construction, and each took about a working day to review and answer. The median reply took almost ten days, and a study cited there classed about one request in eight as unnecessary, such as a question the documents already answered.
+The book gives the scale from published sources. The fee guide of the Royal Architectural Institute of Canada gives a typical split of 2.5 percent of the architect's fee for bidding and 22.5 percent for contract administration. A practice note from the American Institute of Architects warns that the American rule of thumb of 20 percent will almost always lose money in that phase. In its example, the budget allows under ten hours a week for site visits, submittals, questions, payment requests and changes, all together. A 2013 study by the Navigant Construction Forum of 1,362 projects, most of them in Australia and New Zealand, found an average of 796 requests for information on each project, about ten for every million dollars of construction, and each took about a working day to review and answer. The median reply took almost ten days, and a 2012 study cited there (Hanna, Tadt and Whited) classed about one request in eight as unnecessary, such as a question the documents already answered.
+
+{{cite: designers-raic-fee-split}}
+
+{{cite: designers-aia-20-percent}}
+
+{{cite: designers-navigant-rfis}}
 
 The book also says what is not known: no study shows what share of that administration a check before tender would remove. The large study lists causes such as coordination and incomplete documents but gives no shares, and two small studies give shares for a handful of projects, which is too little to promise a percentage. The offer is a direction, not a number.
 
@@ -72,10 +79,18 @@ An estimator already rebuilds the project from the drawings and the specificatio
 
 Designers already trust this logic, and the book gives four examples:
 
-- On British highway structures, the checker's analysis must be independent of the designer's, done without exchanging calculation sheets.
-- The internet's engineers raise a specification to their top grade only when two independent teams have built products from it that work together, which tests the text and not the products.
-- Accredited labs compare their results on the same sample with other labs' results, and when they disagree, either a lab or the method gets fixed.
-- German engineers call checking of this kind the four-eyes principle.
+- On British highway structures, the checker's analysis must be independent of the designer's, done without exchanging calculation sheets (National Highways, CG 300, clause 2.74).
+- The internet's engineers raise a specification to their top grade only when two independent teams have built products from it that work together, which tests the text and not the products (RFC 6410).
+- Accredited labs compare their results on the same sample with other labs' results, and when they disagree, either a lab or the method gets fixed (policy P9 of ILAC, the international group of bodies that accredit labs).
+- German engineers call checking of this kind the four-eyes principle (Markus Hennecke, of the federal association of checking engineers, in 2021).
+
+{{cite: designers-cg-300-independent-check}}
+
+{{cite: designers-rfc-6410}}
+
+{{cite: designers-ilac-p9}}
+
+{{cite: designers-hennecke-four-eyes}}
 
 The check starts with what a bid prices: counts and quantities, such as how many doors, how much concrete, how many metres of pipe. Positions and shapes come next, and a full model last. The bots cannot do the full version yet. The 2026 benchmark the book cites is BIM-Edit (Nithyanantham, Kujat, Sesterhenn and others, arXiv:2606.20146), which gave seven leading AI systems 324 small changes to make in existing building models. Those tasks start from a finished model and a plain instruction, and building a model from drawings and a specification is harder.
 
@@ -95,9 +110,13 @@ For architects and engineers the draw is less administration. For testers it is 
 
 **More on the architects.** The check would also catch the door schedule that does not match the plans, and the missing dimension is one that each bot fills in differently. The architect keeps the design, the seal and the last word on what the documents mean.
 
-**More on the engineers.** Bots that agree with each other and not with the engineer's list point to an error in the list. Bots that disagree with each other point to an unclear drawing. After award, the same counting can support measurement for payment. The book says the method is familiar: Ontario's engineering regulator has accepted checking software output by hand-calculating a random sample of it since 2011. Highway owners are also moving toward the model as the contract document, and once the model governs, the bid item list can be counted from it ([when the bill itself becomes the zombie](bp-existing-standards.md#when-the-bill-itself-becomes-the-zombie)).
+**More on the engineers.** Bots that agree with each other and not with the engineer's list point to an error in the list. Bots that disagree with each other point to an unclear drawing. After award, the same counting can support measurement for payment. The book says the method is familiar: Ontario's engineering regulator, Professional Engineers Ontario, has accepted checking software output by hand-calculating a random sample of it since 2011. Highway owners are also moving toward the model as the contract document, and once the model governs, the bid item list can be counted from it ([when the bill itself becomes the zombie](bp-existing-standards.md#when-the-bill-itself-becomes-the-zombie)).
 
-**More on the testers.** Independence is what they sell already, so nobody has to persuade them that a second party should check. Labs work under one international standard and inspection bodies under another, and labs already compare results with each other as a condition of accreditation. The book names a Canadian precedent for judging software this way: the Standards Council of Canada accredits independent safety assessors for railway systems as inspection bodies.
+{{cite: designers-peo-random-sample}}
+
+**More on the testers.** Independence is what they sell already, so nobody has to persuade them that a second party should check. Labs work under one international standard (ISO/IEC 17025) and inspection bodies under another (ISO/IEC 17020), and labs already compare results with each other as a condition of accreditation. The book names a Canadian precedent for judging software this way: the Standards Council of Canada accredits independent safety assessors for railway systems as inspection bodies.
+
+{{cite: designers-scc-isa}}
 
 ## What they fear
 

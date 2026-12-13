@@ -4,10 +4,10 @@ title: "The book's bibliography, D to H: every source with what the book cites i
 type: reference
 status: draft
 summary: >
-  One of five pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
+  One of six pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
   entry and in the book's own words: the author or body, the title, the place and date, the link where the
   book gives one, and the book's note on what it cites the source for and in which chapter. This page holds
-  the 39 entries from Dark Reading to The Holy Bible. Under each entry are the pages of this edition that use the source.
+  the 52 entries from Dark Reading to Housley. Under each entry are the pages of this edition that use the source.
 updated: 2026-12-13
 audience: [researchers, reviewers, librarians, AI assistants]
 questions:
@@ -17,8 +17,9 @@ questions:
   - Where in the AI edition is a source of the book used?
 related:
   - {id: bp-about-the-book, relation: part-of}
-  - {id: bp-bibliography-i-r, relation: next}
+  - {id: bp-bibliography-i-m, relation: next}
   - {id: bp-bibliography-a-c, relation: see-also}
+  - {id: bp-bibliography-n-r, relation: see-also}
   - {id: bp-bibliography-s-z, relation: see-also}
   - {id: bp-bibliography-cases, relation: see-also}
 sources:
@@ -28,7 +29,7 @@ book: [bibliography.md]
 
 # The book's bibliography, D to H: every source with what the book cites it for
 
-> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 39 entries from Dark Reading to The Holy Bible. The other parts: [A to C](bp-bibliography-a-c.md), [I to R](bp-bibliography-i-r.md), [S to Z](bp-bibliography-s-z.md), [cases and orders](bp-bibliography-cases.md).
+> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 52 entries from Dark Reading to Housley. The other parts: [A to C](bp-bibliography-a-c.md), [I to M](bp-bibliography-i-m.md), [N to R](bp-bibliography-n-r.md), [S to Z](bp-bibliography-s-z.md), [cases and orders](bp-bibliography-cases.md).
 
 ## How to read an entry
 
@@ -44,6 +45,12 @@ The line under each entry names the pages of this edition that use the source. A
 - De Silva, Dakshina G., Timothy Dunne, Anuruddha Kankanamge and Georgia Kosmopoulou. "The Impact of Public Information on Bidding in Highway Procurement Auctions." *European Economic Review* 52, no. 1 (2008): 150–181. (Oklahoma's release of its engineer's estimate before bidding; chapter 2. The figures were read in the authors' working paper of November 2005, not in the journal.)
   In this edition: [bp-competition-risk](bp-competition-risk.md), [bp-margin-insurance-open-questions](bp-margin-insurance-open-questions.md).
 
+- de Valence, Gerard. "Long-run Employment in Australian Construction 1986 - 2025." Blog post, 13 December 2025. https://gerard-de-valence.blogspot.com/2025/12/long-run-employment-in-australian.html. (Construction managers and trades workers in Australia in 2006 and 2025, from the trend figures of Jobs and Skills Australia; chapter 8.)
+  In this edition: [bp-stakeholder-trades](bp-stakeholder-trades.md).
+
+- de Valence, Gerard. "The Modern System." Blog post, 18 August 2016. https://gerard-de-valence.blogspot.com/2016/08/the-modern-system_17.html. (A parliamentary committee of 1828 found the bill of quantities well established in British building; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
 - Del Valle. "Bid Express Turns 20: A History." Infotech blog, 20 November 2019. https://www.infotechinc.com/blog/bid-express-turns-20-a-history/. (Open bid data from 1982; chapter 17.)
   In this edition: [bp-procurement-loop](bp-procurement-loop.md).
 
@@ -52,6 +59,9 @@ The line under each entry names the pages of this edition that use the source. A
 
 - Deutsches Institut für Normung. DIN 476, *Papierformate* (paper formats). Berlin, 1922. (Chapter 1.)
   In this edition: [bp-pdf-zombie](bp-pdf-zombie.md).
+
+- Deutsches Institut für Normung. DIN 18331:2019-09, *VOB Vergabe- und Vertragsordnung für Bauleistungen, Teil C: Allgemeine Technische Vertragsbedingungen für Bauleistungen (ATV): Betonarbeiten*. Sections 0.5.2 and 3.3. (Formwork is measured by the square metre, and the choice of formwork is left to the contractor; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 - Dionysius of Halicarnassus. *Roman Antiquities*, book 6, 17.2 and 94. Translated by Earnest Cary, Loeb Classical Library, 1940. https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Dionysius_of_Halicarnassus/6A*.html. (The temple contracts of about 495 BCE; chapter 17 and Appendix A.)
   In this edition: [bp-procurement-loop](bp-procurement-loop.md).
@@ -92,7 +102,7 @@ The line under each entry names the pages of this edition that use the source. A
   In this edition: [bp-bid-flood-evidence](bp-bid-flood-evidence.md).
 
 - European Parliament. Resolution of 16 February 2017 with recommendations to the Commission on Civil Law Rules on Robotics (2015/2103(INL)), paragraph 59(f). https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html. (A status of "electronic persons" for the most autonomous robots; chapter 5.)
-  In this edition: [bp-liability-gap](bp-liability-gap.md), [bp-set-aside-ideas](bp-set-aside-ideas.md).
+  In this edition: [bp-liability-gap](bp-liability-gap.md), [bp-set-aside-ideas](bp-set-aside-ideas.md), [bp-set-aside-ideas-sources](bp-set-aside-ideas-sources.md).
 
 - European Union. Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014 on public procurement and repealing Directive 2004/18/EC, Articles 22, 58 and 69. (Electronic tools that are generally available; the cap on the turnover a buyer may demand; a bid that appears abnormally low; chapters 4 and 6.)
   In this edition: [bp-stakeholder-buyers](bp-stakeholder-buyers.md), [bp-tenders-as-data](bp-tenders-as-data.md).
@@ -134,8 +144,32 @@ The line under each entry names the pages of this edition that use the source. A
 - Galdin, Anaïs, and Jesse Silbert. "Making Talk Cheap: Generative AI and Labor Market Signaling." arXiv:2511.08785, November 2025. https://arxiv.org/abs/2511.08785. (Chapter 1.)
   In this edition: [bp-bid-flood-evidence](bp-bid-flood-evidence.md), [bp-reading-list](bp-reading-list.md).
 
+- Gemeinsamer Ausschuss Elektronik im Bauwesen (GAEB). *Organisation des Austauschs von Informationen über die Durchführung von Baumaßnahmen: Fachdokumentation, GAEB DA XML Version 3.3.* Edition 2023-01; copyright DIN Deutsches Institut für Normung, 2023. https://www.gaeb.de/wp-content/uploads/2023/09/Fachdokumentation_GAEB-DA-XML_3.3_2023-01.pdf. (Germany's format for tender data: a file for each step, the long text that binds, the numbered blanks, and the rule that the schema files may not be changed; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Gemeinsamer Ausschuss Elektronik im Bauwesen (GAEB). "Zertifizierung." Web page. https://www.gaeb.de/de/produkte/gaeb-datenaustausch/zertifizierung/. (A software association, the BVBS, certifies the programs that read and write the format; chapter 4.)
+  In this edition: [bp-existing-standards](bp-existing-standards.md), [bp-tender-template](bp-tender-template.md), [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Germany. *Vergabe- und Vertragshandbuch für die Baumaßnahmen des Bundes* (VHB), 2017 edition, form 223, "Aufgliederung der Einheitspreise". (The breakdown of each unit price that federal buyers ask of the leading bidders, kept confidential and outside the contract, and used to check prices and to review claims for changes; chapter 4. Read through the Bauprofessor lexicon, "Aufgliederung der Einheitspreise (EFB 223)", https://www.bauprofessor.de/aufgliederung-einheitspreise-efb-223/.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Germany. *Vergabe- und Vertragsordnung für Bauleistungen* (VOB), part A, 2019 edition, sections 4 and 7. https://lxgesetze.de/vob-a-2019/4 and https://lxgesetze.de/vob-a-2019/7. (Unit prices as the normal contract, and the buyer's duty to describe the work so that every bidder reads it the same way; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Germany. *Vergabe- und Vertragsordnung für Bauleistungen* (VOB), part B, section 2(3). (A unit price can be reset when its quantity moves by more than 10%; chapter 4. Read through "Mengenabweichung", Bauprofessor lexicon, https://www.bauprofessor.de/mengenabweichung/.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Germany. *Verordnung über die Honorare für Architekten- und Ingenieurleistungen* (HOAI) of 10 July 2013, as last amended in 2023, section 34(3). https://lxgesetze.de/hoai/34. (Preparing the tender is 10% of the designer's fee for a building; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
 - Germond, Nancy. "Verisk to Roll Out New General Liability Exclusions for Generative AI Exposures." Big "I" Virtual University, IndependentAgent.com, 21 October 2025. https://www.independentagent.com/vu_resource/verisk-to-roll-out-new-general-liability-exclusions-for-generative-ai-exposures/. (The optional exclusions for generative AI, effective January 2026; chapter 12.)
   In this edition: [bp-stakeholder-insurers](bp-stakeholder-insurers.md).
+
+- Gooding, Sarah. "arXiv Is Rate Limiting Authors Following a Flood of AI Slop Submissions." Socket blog, 9 October 2026. https://socket.dev/blog/arxiv-rate-limiting-slop. (arXiv's record month of more than forty thousand submissions, and its limit of two papers a month for each submitter; chapter 1.)
+  In this edition: [bp-bid-flood-evidence](bp-bid-flood-evidence.md).
+
+- Goolsbee, Austan, and Chad Syverson. "The Strange and Awful Path of Productivity in the U.S. Construction Sector." Working Paper 30845, National Bureau of Economic Research, 2023. https://www.nber.org/papers/w30845. (Productivity in American construction falling or flat for decades; chapter 8. Abstract read.)
+  In this edition: [bp-stakeholder-trades](bp-stakeholder-trades.md).
 
 - Graham, Paul. "A Plan for Spam." August 2002. https://www.paulgraham.com/spam.html. (Chapter 1.)
   In this edition: [bp-flooded-door-answers](bp-flooded-door-answers.md).
@@ -151,6 +185,9 @@ The line under each entry names the pages of this edition that use the source. A
 - Hammurabi. *The Code of Hammurabi*, c. 1750 BCE. Translated by L. W. King, 1910. (Prologue and chapter 17.)
   In this edition: [bp-new-nature](bp-new-nature.md), [bp-procurement-loop](bp-procurement-loop.md), [bp-reading-list](bp-reading-list.md).
 
+- Hennecke, Markus. "Vier-Augen-Prinzip erhöht die Sicherheit am Bau." *Bayerische Staatszeitung*, 17 December 2021. Copy on the site of the Bayerische Ingenieurekammer-Bau: https://bayika.de/bayika-wAssets/docs/presse/standpunkte/2021-12-17.Vier-Augen-Prinzip_erhoeht_die_Sicherheit_am_Bau_-_17-12-2021_Dr_Markus_Hennecke.pdf. (German checking engineers call the independent check of a design the four-eyes principle; chapter 9.)
+  In this edition: [bp-stakeholder-designers](bp-stakeholder-designers.md).
+
 - Herbosch, Maarten. "Liability for AI Agents." *North Carolina Journal of Law & Technology* 26, no. 3 (2025): 391. (Developer liability and insurance; pure economic loss; the informed user; harm measured against what AI can reasonably achieve; chapter 11. Alert fatigue; chapter 18.)
   In this edition: [bp-bot-bids-alone-law](bp-bot-bids-alone-law.md), [bp-case-against-autonomy](bp-case-against-autonomy.md), [bp-stakeholder-lawyers](bp-stakeholder-lawyers.md), [bp-liability-gap](bp-liability-gap.md).
 
@@ -162,3 +199,6 @@ The line under each entry names the pages of this edition that use the source. A
 
 - *The Holy Bible*, King James Version, 1611: Genesis 2 to 3, 6 to 9 and 11; Leviticus 13 to 14 and 19:27; Ecclesiastes 1:9; Revelation 12:7 to 9. (Chapter 13.)
   In this edition: [bp-ai-failure-modes](bp-ai-failure-modes.md).
+
+- Housley, R., D. Crocker and E. Burger. *Reducing the Standards Track to Two Maturity Levels.* RFC 6410, BCP 9. Internet Engineering Task Force, October 2011. https://www.rfc-editor.org/rfc/rfc6410. (A specification becomes an Internet Standard only when at least two independent implementations of it work together; chapter 9.)
+  In this edition: [bp-stakeholder-designers](bp-stakeholder-designers.md).
