@@ -9,7 +9,7 @@ summary: >
   tenders written for machines, a public test of the bot, and a sign-off by the named person who relies
   on a reading, with a published standard bot beside them whose reading anyone can rerun. It is a
   proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [everyone]
 questions:
   - What is Bot Procurement?
@@ -34,6 +34,8 @@ related:
   - {id: bp-margin-insurance, relation: has-part}
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-procurement-loop, relation: see-also}
+  - {id: bp-about-the-book, relation: has-part}
+  - {id: bp-new-nature, relation: has-part}
 sources:
   - {title: "Bot Procurement, prologue", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}
 book: [the-proposal-in-brief.md, prologue.md, three-standards.md]
@@ -88,4 +90,5 @@ The project has no product and no financial interest. In the author's words: "I 
 - The argument by party: [buyers](bp-stakeholder-buyers.md), [bidders](bp-stakeholder-bidders.md), [vendors](bp-stakeholder-vendors.md), [insurers](bp-stakeholder-insurers.md), [lawyers](bp-stakeholder-lawyers.md).
 - The objections: [what AI gets wrong](bp-ai-failure-modes.md), [the competition risk](bp-competition-risk.md), [why not existing software](bp-why-not-existing-software.md), [why not change the contract type](bp-why-not-change-contract-type.md).
 - The road ahead: [autonomous bidding](bp-autonomous-bidding.md), [the bigger ideas the project set aside](bp-set-aside-ideas.md), [where this leads](bp-future.md).
+- The book itself: [how it is organised, how it was written and where to start](bp-about-the-book.md), and [the frame of its prologue](bp-new-nature.md).
 - Every term: [glossary](bp-glossary.md). Every source: [SOURCES.md](SOURCES.md).

@@ -10,7 +10,7 @@ summary: >
   autonomy for the people who build, in the doing and in the imagining, and the end state is the jigbot,
   a robot a tradesperson sets up and teaches for the task at hand. It leaves open who stands behind each
   piece of work once machines can read the documents, and who holds the authority to teach the machine.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [everyone, researchers, field builders, trades]
 questions:
   - Where does Bot Procurement lead?
@@ -32,6 +32,7 @@ related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-deleting-a-failed-bot, relation: see-also}
   - {id: bp-case-against-autonomy, relation: see-also}
+  - {id: bp-new-nature, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
   - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/the-trades/"}

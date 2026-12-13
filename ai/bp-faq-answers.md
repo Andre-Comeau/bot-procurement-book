@@ -7,7 +7,7 @@ summary: >
   Short answers to the questions people most often ask about Bot Procurement, each in a few sentences,
   each linked to the module that explains it.
   Bot Procurement is a proposal; its test has not been run and no standards body has adopted it.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [everyone]
 questions:
   - What are the short answers about Bot Procurement?
@@ -33,6 +33,7 @@ related:
   - {id: bp-margin-insurance, relation: see-also}
   - {id: bp-margin-insurance-pricing, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
+  - {id: bp-about-the-book, relation: see-also}
 sources:
   - {title: "Neil Clarke, 'A Concerning Trend', Clarkesworld editor's blog, 15 February 2023", url: "https://neil-clarke.com/a-concerning-trend/"}
   - {title: "NPR, 'A sci-fi magazine has cut off submissions after a flood of AI-generated stories', 24 February 2023", url: "https://www.kunc.org/npr-news/2023-02-24/a-sci-fi-magazine-has-cut-off-submissions-after-a-flood-of-ai-generated-stories"}

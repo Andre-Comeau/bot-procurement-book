@@ -35,6 +35,7 @@ related:
   - {id: bp-crystals-and-mud, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
   - {id: bp-slack-and-capacity, relation: see-also}
+  - {id: bp-about-the-book, relation: see-also}
 sources: []
 book: [the-proposal-in-brief.md, prologue.md, the-tender-and-the-flood-of-ai-bids.md, what-ai-gets-right.md, the-goal.md, insuring-the-bidders-margin.md, the-legal-department.md]
 terms: [Keyholder, Sign-off, Tool test, Margin insurance, Template, Standard bot, Reference price]

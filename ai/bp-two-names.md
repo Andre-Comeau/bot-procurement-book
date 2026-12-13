@@ -7,7 +7,7 @@ summary: >
   Bot Construction is the wider field: construction arranged, priced, administered and eventually built
   with bots. Bot Procurement is the first part of it, kept small enough to test: the price on a tender
   and who is liable when a bot gets it wrong. Bot Procurement is a proposal; its test has not been run.
-updated: 2026-12-05
+updated: 2026-12-13
 audience: [everyone, researchers, field builders]
 questions:
   - What is Bot Construction?
@@ -19,6 +19,8 @@ related:
   - {id: bp-glossary, relation: see-also}
   - {id: bp-stakeholder-trades, relation: see-also}
   - {id: bp-autonomous-bidding, relation: see-also}
+  - {id: bp-about-the-book, relation: see-also}
+  - {id: bp-new-nature, relation: see-also}
 sources:
   - {title: "Bot Procurement, prologue, closing paragraph", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}
   - {title: "Jan de Vries, 'The Industrial Revolution and the Industrious Revolution', Journal of Economic History 54(2), 1994, pp. 252-254 (the 'Revolt of the Medievalists')"}

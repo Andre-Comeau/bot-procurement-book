@@ -9,7 +9,7 @@ summary: >
   year's price book and the owner's next estimate. The book traces the loop back to Hammurabi's builder,
   names six joints where it is fraying, and says two newer machines grew in the gaps, open bid data and
   alternative delivery. The machine that does not exist yet is the bot-first tender.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [researchers, buyers, standard writers, lawyers, everyone]
 questions:
   - How has construction procurement worked for the last two centuries?
@@ -24,6 +24,7 @@ related:
   - {id: bp-why-not-change-contract-type, relation: see-also}
   - {id: bp-trax-case, relation: see-also}
   - {id: bp-pdf-zombie, relation: see-also}
+  - {id: bp-new-nature, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 17, 'Two centuries of tendering'", url: "https://books.andrecomeau.xyz/bot-procurement/two-centuries-of-tendering/"}
   - {title: "Bot Procurement, appendix A, 'Procurement Machines: the cards'", url: "https://books.andrecomeau.xyz/bot-procurement/procurement-machines/"}
