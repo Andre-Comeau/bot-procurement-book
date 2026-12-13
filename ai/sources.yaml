@@ -1130,6 +1130,14 @@ sources:
     year: 2025
     url: https://www.txdot.gov/content/dam/docs/division/des/digital-delivery/digital-delivery-model-development-standards-20250805.pdf
     kind: reserved
+  txdot-monthly-estimate-reports:
+    title: "Monthly Estimate Reports, one report for each contract, titled 'Contractor's Estimate Package'"
+    short: "Monthly Estimate Reports"
+    also: ["Contractor's Estimate Package"]
+    by: Texas Department of Transportation
+    year: 2026
+    url: https://www.dot.state.tx.us/business/cisreports.htm
+    kind: reserved
   solibri-mald:
     title: "MALD: How the Model as a Legal Document Is Changing the Future Landscape of Transportation Digital Delivery Projects (article, undated)"
     short: "Solibri"
@@ -2435,6 +2443,12 @@ cites:
     pin: "paragraph 10, which quotes paragraph 46 of the Court of Justice's judgment of 2 May 2012"
     quote: "nor the programming language and the format of data files"
     says: "The Court of Justice held that neither the functionality of a computer program, nor the programming language, nor the format of the data files it uses is a form of expression of the program, so none of them is protected by the copyright in computer programs under the European directive on software. The judgment could not be opened on the European Union's own site, so this is the High Court's quotation of it. The fetch tool served a copy stored on 12 December 2026."
+    read: 2026-12-13
+  asdata-txdot-estimate-reports:
+    source: txdot-monthly-estimate-reports
+    pin: "the department's page of reports, its page for the Abilene District, and one report"
+    quote: "Each Monthly Estimate Report includes the following construction reports"
+    says: "The department's page lists the reports by district and by contractor. Its page for the Abilene District lists them by contract number, links each number to a file on the department's file server, and is marked as last updated on 9 December 2026. The fetch tool did not say whether its copies of these two pages were live. It could not open the file server, so one report was read in the copy the project downloaded on 16 October 2026. That report is headed Contractor's Estimate Package, and its table of contract line items gives each line's unit price, bid quantity, net change-order quantity, quantity paid to date and amount. Neither the pages nor the report mention the book."
     read: 2026-12-13
   standards-ifcx-iso-2029:
     source: ifcx-project-plan
