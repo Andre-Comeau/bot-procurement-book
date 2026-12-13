@@ -42,6 +42,7 @@ related:
   - {id: bp-margin-insurance-open-questions, relation: has-part}
   - {id: bp-one-bid-walkthrough, relation: see-also}
   - {id: bp-bot-bids-alone-law, relation: see-also}
+  - {id: bp-pilot-term-sheet, relation: has-part}
 sources: []
 book: [insuring-the-bidders-margin.md, pilot-term-sheet.md, insuring-an-ai-estimator.md, the-legal-department.md]
 terms: [Margin insurance, Reference price, Trigger, Range, Estimate file, Deductible, Typical miss]
@@ -90,16 +91,7 @@ Lost margin is where an estimating bot's failure would hurt a bidder most, the b
 
 ## The draft term sheet (Appendix E, placeholders in brackets)
 
-| Term | Draft |
-|---|---|
-| Insured | The software vendor whose bot prepares the bids; each bidder an additional insured, with recovery from a bidder who breaks a condition. Precedent for the vendor as the insured: Barker, which warrants asset valuations, is insured by Munich Re for what it owes its customers under that warranty ([who insures AI today](bp-insurance-who-insures-ai.md)). Alternative: each bidder holds its own policy, bought through the vendor as the insurer's licensed agent |
-| Insured event | A shortfall in margin on a contract won with a bid the bot prepared, as far as the bot's price caused it |
-| Trigger | The bid sits more than [x] percent of the contract price below the reference price on award day, and the contract goes on to lose money. Alternative: the average margin across the vendor's covered contracts falls more than [x] points below target |
-| Measurement | The gap is fixed on award day; contracts are followed to completion, up to [number] months after the policy period |
-| Payment | [y] percent of the gap beyond the first [x] percent of the contract price, never more than the contract finally lost; the bidder carries the rest |
-| Premium | [p] percent of the contract price on each contract won, paid at award |
-| Limits | [$] per contract; total no more than [number] times the premiums paid in the policy period |
-| Key conditions | Bid and estimate file fixed and time-stamped before close; the bot's price within the range set by the reference standard, the range in force on bid day governing; a bid the bidder could see was outside the range on bid day is not covered |
+The book's Appendix E drafts the terms of a first, small policy for a pilot, as a starting point for an underwriter to mark up and not an offer. The insured is the software vendor whose bot prepares the bids, with each bidder an additional insured and recovery from a bidder who breaks a condition. The alternative is a policy each bidder holds and buys through the vendor as the insurer's licensed agent. The policy pays when the bid sits more than [x] percent of the contract price below the reference price on award day and the contract goes on to lose money. It pays [y] percent of the gap beyond the first [x] percent, never more than the contract finally lost, for a premium of [p] percent of the contract price on each contract won, paid at award. The bid and the estimate file are fixed and time-stamped before the tender closes, and a bid the bidder could see was outside the range on bid day is not covered. Every term, the alternative trigger that pays on an average across jobs, and the conditions on books, audit, confidentiality and exclusions are on the page about [the draft term sheet](bp-pilot-term-sheet.md).
 
 Suggested starting values, from the project's insurance analysis: trigger 5 percent of the contract price; payment 80 percent of the gap beyond that; range edge a bid 15 percent below the reference price; limit per contract about 10 percent of the contract price ($810,000 on an $8 million contract); a yearly cap for each version of the bot of about twice the payouts expected in a year; premium about 0.037 percent sold by the vendor, 0.025 percent with the yearly cap and 0.050 percent through a broker.
 

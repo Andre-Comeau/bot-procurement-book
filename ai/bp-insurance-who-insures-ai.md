@@ -31,6 +31,7 @@ related:
   - {id: bp-model-checks-elsewhere, relation: see-also}
   - {id: bp-stakeholder-vendors, relation: see-also}
   - {id: bp-stakeholder-lawyers, relation: see-also}
+  - {id: bp-pilot-term-sheet, relation: see-also}
 sources:
   - {title: "Testudo, Relm, HSB, Cowbell and Beazley: their own pages and news reports, read in part by a research agent for the primer; six of the primer's sources were opened a second time to check the numbers used"}
   - {title: "Trades Coverage data on exclusions, as reported by PHCP Pros, and Gallagher's note on the exclusion form for contractors. The primer marks them read in part"}
@@ -110,7 +111,7 @@ Barker values hard assets such as watches, jets and GPU servers, and warrants it
 
 {{cite: insurers-barker-docs}}
 
-Barker's press release of 18 November 2025 says the company raised $3.5 million, that it has conducted $2 billion in valuations, and that its valuations are warrantied through Munich Re's aiSure performance guarantee insurance. These are the company's own claims.
+Barker's press release of 18 November 2025 says the company raised $3.5 million, that it has conducted $2 billion in valuations, and that its valuations are warrantied through Munich Re's aiSure performance guarantee insurance. These are the company's own claims. Chapter 12 of the book adds that Barker counts those valuations from early 2025, when its partnership with Munich Re began, and calls it a small company.
 
 {{cite: insurers-barker-release}}
 
