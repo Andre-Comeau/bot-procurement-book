@@ -150,7 +150,7 @@ The line under each entry names the pages of this edition that use the source. A
   In this edition: [bp-bid-flood-evidence](bp-bid-flood-evidence.md).
 
 - Open Contracting Partnership. *Open Contracting Data Standard*, version 1.0, 2015; and, with CoST – the Infrastructure Transparency Initiative, *Open Contracting for Infrastructure Data Standard* (OC4IDS), 2019. https://standard.open-contracting.org/. (Chapter 16.)
-  In this edition: [bp-existing-standards](bp-existing-standards.md), [bp-tender-template](bp-tender-template.md), [bp-faq-answers](bp-faq-answers.md), [bp-reading-list](bp-reading-list.md), [bp-glossary-construction](bp-glossary-construction.md), [bp-how-standards-get-made](bp-how-standards-get-made.md), and 4 more pages.
+  In this edition: [bp-existing-standards](bp-existing-standards.md), [bp-procurement-loop](bp-procurement-loop.md), [bp-tender-template](bp-tender-template.md), [bp-faq-answers](bp-faq-answers.md), [bp-reading-list](bp-reading-list.md), [bp-glossary-construction](bp-glossary-construction.md), and 5 more pages.
 
 ## P
 
