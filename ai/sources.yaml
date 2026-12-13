@@ -795,6 +795,14 @@ sources:
     year: 2026
     url: https://www.calmtech.institute/post/calm-technology-workshop-report-axis-gallery-tokyo
     kind: reserved
+  rao-cognitive-mercantilism:
+    title: "Cognitive Mercantilism: AI Panic Weirdly Resembles the Anxiety That Accompanied Early Capitalism"
+    short: "Cognitive Mercantilism"
+    also: ["Venkatesh Rao"]
+    by: Venkatesh Rao
+    year: 2026
+    url: https://contraptions.venkateshrao.com/p/cognitive-mercantilism
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1596,4 +1604,10 @@ cites:
     pin: "the account of Amber Case's talk"
     quote: "A clear example she gave was a banana peel."
     says: "The report describes a workshop held at the AXIS Gallery in Tokyo on 4 March 2026. It goes on to say that when the fruit ripens the peel changes colour, so anyone can tell what is inside without peeling it. Read in a copy served by the fetch tool, which did not show when the copy was stored."
+    read: 2026-12-13
+  zombie-rao-cognitive-serfs:
+    source: rao-cognitive-mercantilism
+    pin: "the essay as a whole"
+    quote: "cognitive serfs"
+    says: "Rao argues that the panic about AI resembles the anxiety that came with early capitalism. He calls the outlook cognitive mercantilism: it treats intelligence as a fixed and scarce resource. He compares cheap intelligence with the farm revolution that freed most people from having to farm. The essay speaks of cognitive serfs; cognitive serfdom is the book's phrase. Read in a copy last modified on 26 October 2026."
     read: 2026-12-13

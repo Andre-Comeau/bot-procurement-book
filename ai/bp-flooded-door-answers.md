@@ -28,6 +28,7 @@ related:
   - {id: bp-protocol-ideas, relation: see-also}
   - {id: bp-set-aside-ideas, relation: see-also}
   - {id: bp-stakeholder-buyers, relation: see-also}
+  - {id: bp-ai-strengths, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 1, 'The tender and the flood of AI bids', section 'Four ways to answer a flooded door'", url: "https://books.andrecomeau.xyz/bot-procurement/the-tender-and-the-flood-of-ai-bids/#four-ways-to-answer-a-flooded-door"}
   - {title: "World Trade Organization, Agreement on Government Procurement, as revised in 2012 (in force 2014), Articles IV, VIII and IX"}
