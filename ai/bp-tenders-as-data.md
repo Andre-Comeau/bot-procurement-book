@@ -33,6 +33,7 @@ related:
   - {id: bp-estimator, relation: see-also}
   - {id: bp-tool-test, relation: see-also}
   - {id: bp-ai-failure-modes, relation: see-also}
+  - {id: bp-tenders-as-data-sources, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 4, 'Where bids already travel as data'", url: "https://books.andrecomeau.xyz/bot-procurement/where-bids-already-travel-as-data/"}
   - {title: "Bundesgerichtshof (Federal Court of Justice, Germany), judgment of 16 May 2023, XIII ZR 14/21. The book knows it through Hermann Summa, 'Der BGH: schlecht in Form', Vergabeblog, 4 December 2023", url: "https://vergabeblog.de/2023-12-04/der-bgh-schlecht-in-form-bgh-urt-v-16-05-2023-xiii-zr-14-21/"}
@@ -50,7 +51,7 @@ allow_words: [certified]
 
 # Where bids already travel as data: Germany, United States highways and Austria
 
-> Draft. Chapter 4 of the book, restated. Where the book gives no source for a figure, this page says "the book says" and does not add one.
+> Draft. Chapter 4 of the book, restated. The source behind each fact, with the words that were checked, is on [a page of its own](bp-tenders-as-data-sources.md).
 
 ## In short
 

@@ -4,10 +4,10 @@ title: "The book's bibliography, A to C: every source with what the book cites i
 type: reference
 status: draft
 summary: >
-  One of five pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
+  One of six pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
   entry and in the book's own words: the author or body, the title, the place and date, the link where the
   book gives one, and the book's note on what it cites the source for and in which chapter. This page holds
-  the 39 entries from AACE International to Corrigan. Under each entry are the pages of this edition that use the source.
+  the 50 entries from AACE International to CRB (Schweizerische Zentralstelle für Baurationalisierung). Under each entry are the pages of this edition that use the source.
 updated: 2026-12-13
 audience: [researchers, reviewers, librarians, AI assistants]
 questions:
@@ -18,7 +18,8 @@ questions:
 related:
   - {id: bp-about-the-book, relation: part-of}
   - {id: bp-bibliography-d-h, relation: next}
-  - {id: bp-bibliography-i-r, relation: see-also}
+  - {id: bp-bibliography-i-m, relation: see-also}
+  - {id: bp-bibliography-n-r, relation: see-also}
   - {id: bp-bibliography-s-z, relation: see-also}
   - {id: bp-bibliography-cases, relation: see-also}
   - {id: bp-reading-list, relation: see-also}
@@ -29,7 +30,7 @@ book: [bibliography.md]
 
 # The book's bibliography, A to C: every source with what the book cites it for
 
-> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 39 entries from AACE International to Corrigan. The other parts: [D to H](bp-bibliography-d-h.md), [I to R](bp-bibliography-i-r.md), [S to Z](bp-bibliography-s-z.md), [cases and orders](bp-bibliography-cases.md).
+> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 50 entries from AACE International to CRB (Schweizerische Zentralstelle für Baurationalisierung). The other parts: [D to H](bp-bibliography-d-h.md), [I to M](bp-bibliography-i-m.md), [N to R](bp-bibliography-n-r.md), [S to Z](bp-bibliography-s-z.md), [cases and orders](bp-bibliography-cases.md).
 
 ## How to read an entry
 
@@ -51,11 +52,20 @@ The line under each entry names the pages of this edition that use the source. A
 - Ahlfeldt, Gabriel M., and Jason Barr. "The Economics of Skyscrapers: A Synthesis." Discussion Paper 1704, Centre for Economic Performance, London School of Economics, 2020. https://cep.lse.ac.uk/pubs/download/dp1704.pdf. (The elevator as the cost of height; the opening of Part IV.)
   In this edition: [bp-future](bp-future.md).
 
+- Alexander, Heather, and Lucius Caviola. "It's Too Early to Ban AI Personhood." *AI Frontiers*, 1 September 2026. https://ai-frontiers.org/articles/its-too-early-to-ban-ai-personhood. (Idaho, North Dakota, Utah and Tennessee have passed laws that rule out legal personhood for AI; chapters 5 and 10.)
+  In this edition: [bp-set-aside-ideas-sources](bp-set-aside-ideas-sources.md).
+
 - AM Best. *Best's Special Report: Infrastructure Projects Spur Growth and Help Fuel Profits for U.S. Surety Insurers.* 19 January 2026. Summary: https://www.businesswire.com/news/home/20260119512086/en/. (Chapter 12.)
   In this edition: [bp-sureties](bp-sureties.md).
 
+- American Association of State Highway and Transportation Officials. "AASHTOWare Project Bids." Web page. https://www.aashtowareproject.org/bids. (The bidding program the states own through their association, and the retirement of its desktop component on 30 June 2027; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
 - American Institute of Architects. AIA Document A701-2018, *Instructions to Bidders*, section 3.2.1. (A bidder notifies the architect of the errors, inconsistencies or ambiguities it discovers; chapter 11.)
   In this edition: [bp-stakeholder-lawyers](bp-stakeholder-lawyers.md).
+
+- Anglo-American Council on Productivity. *Building: Report of a Visit to the U.S.A. in 1949 of a Productivity Team Representing the Building Industry.* London, 1950. (The British team that toured the United States in 1949; chapter 4. Not read; known through the account of the surveyors' meeting of 15 June 1950, listed under the Royal Institution of Chartered Surveyors.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md), [bp-why-not-change-contract-type](bp-why-not-change-contract-type.md).
 
 - Armilla AI. "Armilla Launches Affirmative AI Liability Insurance with Lloyd's Underwriter Chaucer." https://www.armilla.ai/resources/armilla-launches-affirmative-ai-liability-insurance-with-lloyds-underwriter-chaucer. (Chapter 12.)
   In this edition: [bp-stakeholder-insurers](bp-stakeholder-insurers.md).
@@ -66,11 +76,23 @@ The line under each entry names the pages of this edition that use the source. A
 - Artificial Intelligence Underwriting Company. *AIUC-1*, a standard for AI agents; requirements E004 ("Assign accountability") and E015 ("Log AI system activity") in its evidence index, read 19 November 2026. https://standard.aiuc-1.com/. Terms of use, 15 July 2025, https://standard.aiuc-1.com/legal/terms.md. (Chapter 12.)
   In this edition: [bp-ai-frameworks](bp-ai-frameworks.md), [bp-stakeholder-insurers](bp-stakeholder-insurers.md).
 
+- Ashenfelter, Orley, David Ashmore and Randall Filer. "Contract Form and Procurement Costs: The Impact of Compulsory Multiple Contractor Laws in Construction." Working Paper 5916, National Bureau of Economic Research, February 1997; published in *RAND Journal of Economics* 28 (1997): S5–S16. https://www.nber.org/papers/w5916. (New York's law requiring separate contracts raised the cost of public building in New York City by 8%; one of the studies that disagree, chapter 5. Abstract read.)
+  In this edition: [bp-set-aside-ideas-sources](bp-set-aside-ideas-sources.md).
+
 - ASTM International. "The History of ASTM International." https://about.astm.org/ABOUT/history_book.html (page retired; archived copy: https://webarchive.library.unt.edu/web/20170125133247/https://www.astm.org/ABOUT/history_book.html). (Chapter 16.)
   In this edition: [bp-how-standards-get-made](bp-how-standards-get-made.md).
 
 - Auditor General of Ontario. *Annual Report 2024*, chapter "Procurement and Delivery of Selected Infrastructure Projects". Toronto: Office of the Auditor General of Ontario, 2024. https://www.auditor.on.ca/en/content/annualreports/arreports/en24/pa_infrastructureON_en24.pdf. (Chapter 1.)
   In this edition: [bp-bid-flood-evidence](bp-bid-flood-evidence.md), [bp-faq-answers](bp-faq-answers.md).
+
+- Austria. Bundesministerium für Wirtschaft, Energie und Tourismus (the federal ministry for the economy, energy and tourism). *Standardisierte Leistungsbeschreibung Hochbau* (LB-HB), version 023, 31 December 2025, with its conditions of use and its group 00, "Allgemeine Bestimmungen". https://www.bmwet.gv.at/Services/Bauservice/Hochbau.html. The ministry's standard texts for building and for building services are listed at https://www.bmwet.gv.at/Services/Bauservice/StandardisierteLeistungsbeschreibungen.html. (The ministry's free item texts, which may be used but not changed or sold as one's own; a unit price in two parts, labour and other costs, each adjusted on its own; the order in which the texts of a bill rank; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Austrian Standards. "Nutzungsrechte." Web page. https://www.austrian-standards.at/de/rechtliches/agb-nutzungsbedingungen/nutzungsrechte. (Buying a standard gives no right to copy it; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Austrian Standards. ÖNORM A 2063-1:2021-03-15 and ÖNORM A 2063-2:2021-03-15, *Austausch von Daten in elektronischer Form für die Phasen Ausschreibung, Vergabe und Abrechnung (AVA)*, parts 1 and 2. Vienna, 2021. (Austria's format for tender data; chapter 4. The standard was not read. In December 2026 its two parts were listed at €244.78 and €185.09 before tax, about €430 together, by DIN Media, https://dinmedia.de/en/standard/oenorm-a-2063-1/339043125, and by Austrian Standards, https://www.austrian-standards.at/en/shop/onorm-a-2063-2-2021-03-15~p2571134.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 ## B
 
@@ -94,6 +116,12 @@ The line under each entry names the pages of this edition that use the source. A
 
 - Brooks, Frederick P., Jr. *The Mythical Man-Month: Essays on Software Engineering.* Reading, MA: Addison-Wesley, 1975. Chapter 3, "The Surgical Team". (Chapter 7.)
   In this edition: [bp-future](bp-future.md), [bp-reading-list](bp-reading-list.md), [bp-stakeholder-bidders](bp-stakeholder-bidders.md).
+
+- buildingSMART International. *IFC 4.3.2.0 Documentation.* Published under the Creative Commons Attribution-NoDerivatives 4.0 International licence. https://ifc43-docs.standards.buildingsmart.org/. (IFC, the open format for building models, free to read, with the same content as the ISO edition; chapter 4.)
+  In this edition: [bp-existing-standards](bp-existing-standards.md).
+
+- buildingSMART International. "IFCX – Core & Modularisation." Project plan TD-2025-1059-PP, 18 March 2026. Copy on the OSArch community forum: https://community.osarch.org/uploads/editor/ld/vxr1j7936mvy.pdf. (The next version of IFC: its core planned as an ISO standard at the end of 2029, with contractual guides out of scope; chapter 4.)
+  In this edition: [bp-existing-standards](bp-existing-standards.md).
 
 - buildingSMART International. *Information Delivery Specification (IDS)*, version 1.0. Final standard, 4 June 2024. https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/. (Chapter 16.)
   In this edition: [bp-existing-standards](bp-existing-standards.md), [bp-faq-answers](bp-faq-answers.md), [bp-standards-map](bp-standards-map.md).
@@ -142,6 +170,9 @@ The line under each entry names the pages of this edition that use the source. A
 - Competition Bureau Canada. *Algorithmic Pricing and Competition: Discussion Paper.* June 2025. https://competition-bureau.canada.ca/en/node/963. (Pricing software that competitors share; chapter 7.)
   In this edition: [bp-competition-risk](bp-competition-risk.md).
 
+- Congressional Research Service. *GAO Bid Protests: An Overview of Time Frames and Procedures.* Report R40228, 19 January 2016. https://www.everycrsreport.com/files/20160119_R40228_7b9c129b0e529a21eec99e6a510e94d579e2f848.html. (The Government Accountability Office began hearing bid protests in the early twentieth century, under authority the report traces to the Budget and Accounting Act of 10 June 1921; chapter 17.)
+  In this edition: [bp-procurement-loop](bp-procurement-loop.md).
+
 - Congressional Research Service. *SBA Surety Bond Guarantee Program.* Report R42037, updated 18 July 2025. https://www.everycrsreport.com/reports/R42037.html. (Chapter 12.)
   In this edition: [bp-sureties](bp-sureties.md).
 
@@ -159,3 +190,6 @@ The line under each entry names the pages of this edition that use the source. A
 
 - Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they are evaluated. *Silicon Republic*, 26 May 2026. https://www.siliconrepublic.com/business/opinion-ai-transforming-how-tenders-are-written-but-not-how-theyre-evaluated. (Chapters 1 and 7.)
   In this edition: [bp-bid-flood-evidence](bp-bid-flood-evidence.md), [bp-stakeholder-bidders](bp-stakeholder-bidders.md).
+
+- CRB (Schweizerische Zentralstelle für Baurationalisierung). "CRB – Standards für das Bauwesen." Factsheet. https://www.crb.ch/dam/jcr:417299f4-d925-46b0-9ddf-dbd1c60ec3a8/CRB_Factsheet_DE.pdf. (Switzerland's catalogue of standard items for bills, about 1.3 million of them in three languages; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).

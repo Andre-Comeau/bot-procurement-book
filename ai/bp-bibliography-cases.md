@@ -4,10 +4,10 @@ title: "The book's bibliography, cases and orders: every court decision and orde
 type: reference
 status: draft
 summary: >
-  One of five pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
+  One of six pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
   entry and in the book's own words: the author or body, the title, the place and date, the link where the
   book gives one, and the book's note on what it cites the source for and in which chapter. This page holds
-  the 27 court decisions, tribunal decisions and orders, from Arteaga to Triax Pacific. Under each entry are the pages of this edition that use the source.
+  the 32 court decisions, tribunal decisions and orders, from Arteaga to Triax Pacific. Under each entry are the pages of this edition that use the source.
 updated: 2026-12-13
 audience: [researchers, reviewers, librarians, AI assistants]
 questions:
@@ -19,7 +19,8 @@ related:
   - {id: bp-about-the-book, relation: part-of}
   - {id: bp-bibliography-a-c, relation: see-also}
   - {id: bp-bibliography-d-h, relation: see-also}
-  - {id: bp-bibliography-i-r, relation: see-also}
+  - {id: bp-bibliography-i-m, relation: see-also}
+  - {id: bp-bibliography-n-r, relation: see-also}
   - {id: bp-bibliography-s-z, relation: see-also}
 sources:
   - {title: "Bot Procurement, Appendix D, 'Bibliography', version 0.9, December 2026", url: "https://books.andrecomeau.xyz/bot-procurement/bibliography/"}
@@ -28,7 +29,7 @@ book: [bibliography.md]
 
 # The book's bibliography, cases and orders: every court decision and order the book cites, with what it cites each for
 
-> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 27 court decisions, tribunal decisions and orders, from Arteaga to Triax Pacific. The other parts: [A to C](bp-bibliography-a-c.md), [D to H](bp-bibliography-d-h.md), [I to R](bp-bibliography-i-r.md), [S to Z](bp-bibliography-s-z.md).
+> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 32 court decisions, tribunal decisions and orders, from Arteaga to Triax Pacific. The other parts: [A to C](bp-bibliography-a-c.md), [D to H](bp-bibliography-d-h.md), [I to M](bp-bibliography-i-m.md), [N to R](bp-bibliography-n-r.md), [S to Z](bp-bibliography-s-z.md).
 
 ## How to read an entry
 
@@ -46,6 +47,15 @@ The line under each entry names the pages of this edition that use the source. A
 
 - *Blue & Gold Fleet, L.P. v. United States*, 492 F.3d 1308 (Fed. Cir. 2007). US Court of Appeals for the Federal Circuit. (A patent error in a solicitation has to be raised before the bids close, or the objection is lost in a later protest; chapter 16.)
   In this edition: [bp-bot-in-the-witness-box](bp-bot-in-the-witness-box.md).
+
+- Bundesgerichtshof (Federal Court of Justice, Germany). Decision of 18 May 2004, X ZB 7/04. https://rewis.io/urteile/urteil/xrq-17-05-2004-x-zb-704/. (A bid that moves part of the price of some items onto others does not state the prices asked for and is excluded; the start of the line of rulings in chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Bundesgerichtshof (Federal Court of Justice, Germany). Judgment of 19 June 2018, X ZR 100/16. (A bid priced to exploit the buyer cannot be awarded the contract; chapter 4. Known through Oskar Maria Geitel's note on the judgment, Vergabeblog, 29 October 2018, https://vergabeblog.de/2018-10-29/bgh-spekulationsangebote-sind-auszuschliessen-bgh-urt-v-19-06-2018-x-zr-100-16-uferstuetzmauer/.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
+
+- Bundesgerichtshof (Federal Court of Justice, Germany). Judgment of 8 August 2019, VII ZR 34/18. https://gesetze.co/urteile/VII_ZR_34-18. (Unless the contract says otherwise, the new unit price for a quantity that overruns follows the actual cost plus reasonable markups; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 - Bundesgerichtshof (Federal Court of Justice, Germany). Judgment of 16 May 2023, XIII ZR 14/21. (A bid not sent by the electronic means the buyer required is not in the required form; chapter 4. Known through Hermann Summa, "Der BGH – schlecht in Form", Vergabeblog, 4 December 2023, https://vergabeblog.de/2023-12-04/der-bgh-schlecht-in-form-bgh-urt-v-16-05-2023-xiii-zr-14-21/.)
   In this edition: [bp-tenders-as-data](bp-tenders-as-data.md).
@@ -106,6 +116,12 @@ The line under each entry names the pages of this edition that use the source. A
 
 - *Safarian v. Canada (Citizenship and Immigration)*, 2023 FC 775. Federal Court of Canada, 2 June 2023. (A refusal set aside because the officer's main finding was unreasonable; its notes appeared to come from the Chinook tool; chapter 11.)
   In this edition: [bp-stakeholder-lawyers](bp-stakeholder-lawyers.md).
+
+- *Sarcuni v. bZx DAO*, No. 3:22-cv-00618-LAB-DEB. US District Court, Southern District of California, order of 27 March 2023. https://law.justia.com/cases/federal/district-courts/california/casdce/3:2022cv00618/732409/49. (Users who lost money in a hack could plead that the holders of a blockchain organization's governance tokens were partners, each liable for the whole; chapter 5.)
+  In this edition: [bp-set-aside-ideas](bp-set-aside-ideas.md), [bp-set-aside-ideas-sources](bp-set-aside-ideas-sources.md).
+
+- *SAS Institute Inc. v World Programming Ltd*, Case C-406/10, EU:C:2012:259. Court of Justice of the European Union, Grand Chamber, judgment of 2 May 2012. https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:62010CJ0406. (Neither the functions of a computer program nor the format of its data files are protected by the copyright in the program; chapter 4. Read as quoted in *SAS Institute Inc v World Programming Ltd* [2013] EWHC 69 (Ch), paragraph 10, https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/69.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 - *Spearin, United States v.*, 248 U.S. 132 (1918). Supreme Court of the United States. (A contractor does not answer for defects in the plans and specifications the owner supplies; chapter 11.)
   In this edition: [bp-liability-gap](bp-liability-gap.md).

@@ -35,6 +35,7 @@ related:
   - {id: bp-new-nature, relation: see-also}
   - {id: bp-stakeholder-designers, relation: see-also}
   - {id: bp-insurance-any-ai-product, relation: see-also}
+  - {id: bp-set-aside-ideas-sources, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 18, 'The goal: more autonomy for the people who build'", url: "https://books.andrecomeau.xyz/bot-procurement/the-goal/"}
   - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/the-trades/"}
@@ -93,7 +94,7 @@ Part IV of the book takes the six parties one at a time: buyers in chapter 6 ([b
 
 ## The open question: one door or many
 
-The project takes one interface, the tender, as given ([the tender as the interface](bp-tender-as-interface.md)). A general contractor already prices the work from trades' quotes. Once machines can read the documents, could a buyer reach the trades directly, and who would stand behind each piece and behind how the pieces fit? The book asks this as a question about the field, not as a plan to split anyone's margin. The evidence is mixed: New York has required separate trade contracts on many public buildings for more than a century (the Wicks Law), and studies of its cost disagree. It is one of five bigger ideas the book sets aside for now ([the ideas the project set aside](bp-set-aside-ideas.md)).
+The project takes one interface, the tender, as given ([the tender as the interface](bp-tender-as-interface.md)). A general contractor already prices the work from trades' quotes. Once machines can read the documents, could a buyer reach the trades directly, and who would stand behind each piece and behind how the pieces fit? The book asks this as a question about the field, not as a plan to split anyone's margin. The evidence is mixed: New York has required separate trade contracts on many public buildings for more than a century (the Wicks Law), and studies of its cost disagree ([the studies](bp-set-aside-ideas-sources.md)). It is one of five bigger ideas the book sets aside for now ([the ideas the project set aside](bp-set-aside-ideas.md)).
 
 ## The end state: the jigbot
 

@@ -44,7 +44,7 @@
   }
  },
  "ai-insurance-primer.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "003eadedee": "Only some of the costs can move. Fuel, fertilizer and interest are priced again in the spr",
    "01c9a7f54d": "The edges belong to this analysis, and they move a little from run to run. The shading in ",
@@ -386,7 +386,7 @@
   }
  },
  "bibliography.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "02018140b5": "ASTM International. \"The History of ASTM International.\" https://about.astm.org/ABOUT/hist",
    "02be66cb0e": "Kolt, Noam. \"Governing AI Agents.\" *Notre Dame Law Review* 101 (2026): 335. Preprint, arXi",
@@ -398,55 +398,77 @@
    "09415f7b65": "Public Services and Procurement Canada. \"Procura Chatbot (Beta).\" CanadaBuys. https://cana",
    "099f614e34": "United States. Federal Acquisition Regulation, 48 CFR 15.404-1, \"Proposal Analysis Techniq",
    "0abe433c6a": "Ehrlich, Isaac, and Gary S. Becker. \"Market Insurance, Self-Insurance, and Self-Protection",
+   "0adbfe3959": "Public Procurement Regulatory Authority (Tanzania). \"What are the criteria for deciding wh",
    "0e739d5657": "Mayers, David, and Clifford W. Smith, Jr. \"On the Corporate Demand for Insurance.\" *Journa",
+   "0eee4d5fe3": "Germany. *Vergabe- und Vertragsordnung für Bauleistungen* (VOB), part B, section 2(3). (A ",
    "1228f206bb": "Barker. \"Barker Secures $3.5 Million to Scale Warrantied AI Valuations for Asset-Backed Le",
    "122cc7d09b": "Barker. *Barker Price Warranty*, the company's documentation: its products, watch appraisa",
    "12d9bc3b91": "Federal Highway Administration. *Performance-Based Contractor Prequalification as an Alter",
    "13b94f19e6": "Rao, Venkatesh, Tim Beiko, Danny Ryan, Josh Stark, Trent Van Epps and Bastian Aue. \"The Un",
    "16099f0553": "Gransberg, Douglas D., and Marko Pala. *Open-Book Pricing Practices for Construction Manag",
+   "17a61a9b4e": "Alexander, Heather, and Lucius Caviola. \"It's Too Early to Ban AI Personhood.\" *AI Frontie",
    "17dad220de": "*Kurbo, Inc. and WW International, Inc., United States v.* US District Court, Northern Dis",
+   "18544c4c17": "Deutsches Institut für Normung. DIN 18331:2019-09, *VOB Vergabe- und Vertragsordnung für B",
    "19ea516c03": "*Arteaga, State v.*, 476 N.J. Super. 36, 296 A.3d 542 (App. Div. 2023). Superior Court of ",
    "1c4cb1419a": "International Association of Assessing Officers. *Standard on Ratio Studies.* Kansas City:",
+   "1db745b91e": "Standards Council of Canada. *SCC Requirements and Guidance: Independent Safety Assessor f",
    "1ea6d1a6b2": "NPR. \"A sci-fi magazine has cut off submissions after a flood of AI-generated stories.\" 24",
+   "2029f4ff7d": "Austrian Standards. \"Nutzungsrechte.\" Web page. https://www.austrian-standards.at/de/recht",
+   "22d3c32867": "Makowski, Frederic. \"DPGF marché public - Définition, exemple et règles.\" marche-public.fr",
+   "253109ea2f": "Wermiel, Sara E. \"Norcross, Fuller, and the Rise of the General Contractor in the United S",
    "269e4745d6": "Canadian Construction Documents Committee. *CCDC 23 – 2018: A Guide to Calling Bids and Aw",
    "26db8498a7": "Canadian Free Trade Agreement. Chapter Five, \"Government Procurement\", Article 509, \"Techn",
    "2748f556b1": "Friend, Sarah. \"Good Death.\" In *The Protocol Reader*, edited by Venkatesh Rao. Summer of ",
+   "27f2f09c61": "Austrian Standards. ÖNORM A 2063-1:2021-03-15 and ÖNORM A 2063-2:2021-03-15, *Austausch vo",
    "28e88e412e": "*Spearin, United States v.*, 248 U.S. 132 (1918). Supreme Court of the United States. (A c",
    "2ae6de0399": "Surety Information Office. Article on why contractors fail. *Modern Contractor Solutions*,",
    "2b514c94cb": "Insurance Services Office. *Commercial General Liability Coverage Form*, CG 00 01 12 07. I",
    "2ba94bc70b": "Oberlandesgericht Köln (Higher Regional Court of Cologne). Judgment of 7 February 2024, 11",
+   "2d0327aa2d": "Jha, Kunal, Gonçalo Faria, Shuyue Stella Li, Scott Geng, Faeze Brahman, Noah A. Smith, Yul",
    "2dfa1f37b9": "Corrigan, Tony. Opinion piece on AI transforming how tenders are written but not how they ",
    "2ec50b6e49": "Lang, David. \"Standards Make the World.\" Summer of Protocols, Ethereum Foundation, Decembe",
+   "34e696d595": "North Carolina Department of Transportation, Contract Standards and Development. \"Bidx.com",
+   "34f19cfc78": "CRB (Schweizerische Zentralstelle für Baurationalisierung). \"CRB – Standards für das Bauwe",
    "363b3a8127": "Galbraith, J. R. *Achieving Integration through Information Systems.* Working paper 364-68",
    "38a035bc53": "European Court of Auditors. *Public Procurement in the EU: Less Competition for Contracts ",
+   "3a431671bb": "Hennecke, Markus. \"Vier-Augen-Prinzip erhöht die Sicherheit am Bau.\" *Bayerische Staatszei",
    "3b81396959": "Clarke, Neil. \"A Concerning Trend.\" Blog post, 15 February 2023; Clarkesworld closed submi",
    "3cbc5247c5": "Calm Tech Institute. \"Calm Technology Workshop Report: AXIS Gallery Tokyo.\" 2026. https://",
+   "3dfa32c712": "American Association of State Highway and Transportation Officials. \"AASHTOWare Project Bi",
    "3e80602b6f": "*Haghshenas v. Canada (Citizenship and Immigration)*, 2023 FC 464. Federal Court of Canada",
    "3e8ebeaf14": "European Parliament. Resolution of 16 February 2017 with recommendations to the Commission",
    "3eaab63b4e": "United States. Act of 3 March 1809, chapter 28, section 5. *Statutes at Large*, vol. 2, 10",
    "3f84ae423a": "European Commission, Directorate-General for Research and Innovation. Maija Breque, Lars D",
    "3fb0c2c611": "Scholz, Lauren Henry. \"Algorithmic Contracts.\" *Stanford Technology Law Review* 20 (2017):",
+   "401840b8e0": "Professional Engineers Ontario. *Professional Engineers Using Software-Based Engineering T",
    "406894afa7": "CNA. *Contractors Professional Liability Policy*, form G-115692, edition 02-11. Sample cop",
    "416617918e": "Mossin, Jan. \"Aspects of Rational Insurance Purchasing.\" *Journal of Political Economy* 76",
    "424d08195e": "Rose, Carol M. \"Crystals and Mud in Property Law.\" *Stanford Law Review* 40 (1988): 577. h",
+   "428a570a10": "Bundesgerichtshof (Federal Court of Justice, Germany). Decision of 18 May 2004, X ZB 7/04.",
+   "42d8c58dab": "Goolsbee, Austan, and Chad Syverson. \"The Strange and Awful Path of Productivity in the U.",
    "435187ab54": "*R. v. Ron Engineering & Construction (Eastern) Ltd.*, [1981] 1 S.C.R. 111. Supreme Court ",
    "4461b01cd5": "International Organization for Standardization and International Electrotechnical Commissi",
    "4474f43d88": "Old Republic Surety. \"Can You Explain Your Bid Spread?\" Blog post, undated. https://orsure",
    "45800a8e37": "*Trax v. United States*, No. 26-796. US Court of Federal Claims, Judge Carolyn N. Lerner; ",
    "4631827a3b": "United States Department of Agriculture, Risk Management Agency. \"Margin Protection: Frequ",
+   "4690b2838d": "Gooding, Sarah. \"arXiv Is Rate Limiting Authors Following a Flood of AI Slop Submissions.\"",
    "47bb04884d": "*Blue & Gold Fleet, L.P. v. United States*, 492 F.3d 1308 (Fed. Cir. 2007). US Court of Ap",
    "483d6461a3": "European Union. Regulation (EU) 2024/1689 laying down harmonised rules on artificial intel",
    "48aaddcc4c": "Construction Financial Management Association and Industry Insights. \"CFMA's 2024 Construc",
    "4964d40fe8": "Rao, Venkatesh, ed. *The Protocol Reader.* Summer of Protocols, Ethereum Foundation, 2025.",
    "49cccc8458": "Canada. *Canada Evidence Act*, R.S.C. 1985, c. C-5, section 31.2(1)(a). https://laws-lois.",
+   "4a8fdbe89d": "Bundesgerichtshof (Federal Court of Justice, Germany). Judgment of 19 June 2018, X ZR 100/",
    "4ef071143c": "Galdin, Anaïs, and Jesse Silbert. \"Making Talk Cheap: Generative AI and Labor Market Signa",
    "4f15140cd9": "Clarkesworld Magazine. \"Submission Guidelines.\" Web page, 2025. https://clarkesworldmagazi",
    "4f93c03ec5": "Freedberg, Sydney J., Jr. \"The Myth of the $600 Hammer.\" *Government Executive*, 7 Decembe",
+   "4fcf5a21f0": "Bundesgerichtshof (Federal Court of Justice, Germany). Judgment of 8 August 2019, VII ZR 3",
    "4fd6172d60": "Kahneman, Daniel, Olivier Sibony, and Cass R. Sunstein. *Noise: A Flaw in Human Judgment.*",
    "4ff5ce8b2f": "Vermont Statutes Annotated, title 12, section 1913, \"Blockchain enabling\", subsection (b)(",
    "508d0aa6ae": "Artificial Intelligence Underwriting Company. *AIUC-1*, a standard for AI agents; requirem",
    "516d2cd65a": "Galbraith, Jay R. \"Organization Design: An Information Processing View.\" *Interfaces* 4, n",
+   "517aeb9033": "Gemeinsamer Ausschuss Elektronik im Bauwesen (GAEB). \"Zertifizierung.\" Web page. https://w",
    "5286b9c661": "Eghbal, Nadia (now Nadia Asparouhova). *Working in Public: The Making and Maintenance of O",
+   "52e30b3854": "Kondratenko, Aleksei, Mussie Birhane, Houssame E. Hsain and Guido Maciocci. \"AECV-Bench: B",
    "53425ae4b0": "Procore Technologies. \"Procore Launches Construction Insurance Brokerage to Empower Builde",
    "54595ec9ab": "*Calgary (City) v. Northern Construction Co.*, [1987] 2 S.C.R. 757, affirming [1986] 2 W.W",
    "559cac6ee3": "*Office Design Group v. United States*, 951 F.3d 1366 (Fed. Cir. 2020). US Court of Appeal",
@@ -455,12 +477,17 @@
    "57dc0c9367": "Armilla AI. \"Armilla Launches Affirmative AI Liability Insurance with Lloyd's Underwriter ",
    "5bdfa72165": "International Organization for Standardization. ISO 216, *Writing paper and certain classe",
    "5c57395261": "Bundesgerichtshof (Federal Court of Justice, Germany). Judgment of 16 May 2023, XIII ZR 14",
+   "5d102e2908": "Royal Institution of Chartered Surveyors. Account of the discussion of the Building Produc",
    "5da017e520": "Oliver, Matthew. \"Contracting by Artificial Intelligence: Open Offers, Unilateral Mistakes",
+   "5daf932ecf": "van Berlo, Léon, Thomas Krijnen, Tom van Diggelen, Artur Tomczak, Evandro Alfieri, David d",
    "5f14935b1b": "Open Contracting Partnership. *Open Contracting Data Standard*, version 1.0, 2015; and, wi",
    "621ee9d988": "## Cases and orders",
+   "62dd50baea": "International Organization for Standardization and International Electrotechnical Commissi",
    "64b26afa13": "Germond, Nancy. \"Verisk to Roll Out New General Liability Exclusions for Generative AI Exp",
    "66ba95c459": "Solicitors Regulation Authority. \"SRA approves first AI-driven law firm.\" Press release, 6",
+   "66eb12172f": "Navigant Construction Forum. *Impact & Control of RFIs on Construction Projects.* Research",
    "6703710842": "California Department of Transportation (Caltrans). Bid summaries for state highway constr",
+   "67e60764c8": "Germany. *Verordnung über die Honorare für Architekten- und Ingenieurleistungen* (HOAI) of",
    "6822d71eff": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management F",
    "684f437ede": "Red Green (Steve Smith). *How to Do Everything: From the Man Who Should Know.* Toronto: An",
    "6863f8b32a": "*M.J.B. Enterprises Ltd. v. Defence Construction (1951) Ltd.*, [1999] 1 S.C.R. 619. Suprem",
@@ -468,6 +495,7 @@
    "6d38287f98": "Consumer Financial Protection Bureau. \"Quality Control Standards for Automated Valuation M",
    "6ff841f3de": "Watermeyer, R. B. \"A Generic and Systemic Approach to Procurement: The Case for an Interna",
    "7116a8c167": "Graham, Paul. \"A Plan for Spam.\" August 2002. https://www.paulgraham.com/spam.html. (Chapt",
+   "71b05cefe0": "Schreckenberger, Charles, and Bill Schmalz. \"Budgeting for the Construction Phase.\" AIA Be",
    "7274bfc9ab": "Russell, Andrew L. \"OSI: The Internet That Wasn't.\" *IEEE Spectrum*, 29 July 2013. https:/",
    "72af767cec": "World Machines. Project of SIGPSY, the Special Interest Group in Psychohistory, Protocol I",
    "72bf80c0a0": "AACE International. Recommended Practice 17R-97, *Cost Estimate Classification System*. (E",
@@ -482,8 +510,11 @@
    "7aee4f4b1f": "European Union. Directive 2014/24/EU of the European Parliament and of the Council of 26 F",
    "7b8d44fdb3": "Lang, David. Opening talk and roundtable on field building, with Timber Stinson-Schroff an",
    "7bee7f9260": "Thomson, Martin, and David Schinazi. *Maintaining Robust Protocols.* RFC 9413. Internet Ar",
+   "7d958f0e8c": "Gemeinsamer Ausschuss Elektronik im Bauwesen (GAEB). *Organisation des Austauschs von Info",
    "7da77a43d8": "*Safarian v. Canada (Citizenship and Immigration)*, 2023 FC 775. Federal Court of Canada, ",
+   "7df555557e": "buildingSMART International. \"IFCX – Core & Modularisation.\" Project plan TD-2025-1059-PP,",
    "7e5b6fd93c": "Herbosch, Maarten. \"Contracting with Artificial Intelligence: A Comparative Analysis of th",
+   "8099fa946a": "Texas Department of Transportation. Bid tabulations and payment reports for state highway ",
    "81178f3643": "Dyer, Douglas, John H. Kagel and Dan Levin. \"A Comparison of Naive and Experienced Bidders",
    "81d4486ea6": "Rao, Venkatesh. Note on margin and product velocity (\"I think a basic thing people don't g",
    "8279bcc1a1": "Capen, E. C., R. V. Clapp and W. M. Campbell. \"Competitive Bidding in High-Risk Situations",
@@ -494,6 +525,7 @@
    "877aa9fac5": "Stevenson, Sean. \"De-Dramatizing the Digital: How AI Descends Into New Nature.\" Talk, Prot",
    "885b80abca": "Bolotnyy, Valentin, and Shoshana Vasserman. \"Scaling Auctions as Insurance: A Case Study i",
    "88c64d03fe": "Sathe, Aneesh. \"The Birth of Thickets: An Interregnum in Space.\" Blog post, 19 July 2026. ",
+   "88ce8516a5": "Rose, Joseph B. \"Politics and the Wicks Law.\" *City Journal*, Summer 1992. https://www.cit",
    "88f85ace8a": "Congressional Research Service. *SBA Surety Bond Guarantee Program.* Report R42037, update",
    "8a025332ea": "UNCITRAL. *Guide to Enactment of the UNCITRAL Model Law on Public Procurement.* New York: ",
    "8a3a8521bf": "Tay, Janna. \"A Phenomenology of Protocols.\" In *The Protocol Reader*, edited by Venkatesh ",
@@ -501,6 +533,7 @@
    "8e858f3d16": "Institute of Electrical and Electronics Engineers. IEEE 3119-2025, *IEEE Standard for the ",
    "92ac2ab12e": "Vals AI. *VLAIR – Legal Research*, October 2025, as reported by LawNext, 23 October 2025. ",
    "92e6ac023d": "*Ryan v. Victoria (City)*, [1999] 1 S.C.R. 201. Supreme Court of Canada. (Following a stan",
+   "92fb3cab88": "Nusantara, Johan Lautan Wijaya, Guntur Tri Cahyono, Urwatul Wusqo, Irkhas Bayu Faveryan, M",
    "938f6e06c4": "*Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993). Supreme Court of the ",
    "972ca20950": "Bowman, Tom. \"Changing Course to Get It Right: The Advisory Committee Reviews Its AI Evide",
    "98e2d2550c": "*Triax Pacific, Inc. v. West*, 130 F.3d 1469 (Fed. Cir. 1997). US Court of Appeals for the",
@@ -510,78 +543,110 @@
    "9ca955c15c": "Noujaim, Alice. \"The Death and the Death of Orkut.\" In *The Protocol Reader*, edited by Ve",
    "9d07857089": "Kaplow, Louis. \"Rules versus Standards: An Economic Analysis.\" *Duke Law Journal* 42, no. ",
    "9e1faa0ce8": "*The Holy Bible*, King James Version, 1611: Genesis 2 to 3, 6 to 9 and 11; Leviticus 13 to",
+   "a160a5c808": "National Highways. *CG 300: Technical Approval of Highway Structures* (formerly BD 2/12). ",
    "a2956f7e8d": "Dark Reading. \"Google's DMARC Push Pays Off, but Email Security Challenges Remain.\" Februa",
    "a2f4378986": "Scalera (RA Scale AG). Guides on AI for tenders and quotes, including \"ChatGPT for Bills o",
    "a3a9d1b399": "Werner, Debra. \"Cubesat co-inventor Jordi Puig-Suari sails into the sunset.\" Interview. *S",
    "a3fa8f64a7": "World Trade Organization. *Agreement on Government Procurement*, as revised in 2012 (in fo",
+   "a423a461e1": "Royal Architectural Institute of Canada. *A Guide to Determining Appropriate Fees for the ",
+   "a4de8e258e": "Housley, R., D. Crocker and E. Burger. *Reducing the Standards Track to Two Maturity Level",
    "a8b96c8ae8": "Munich Re. \"Insure AI\" and its FAQ. https://www.munichre.com/en/solutions/for-industry-cli",
    "a964351bef": "Federal Highway Administration. *National Review of State Cost Estimation Practice.* Washi",
    "a96c7ded09": "*Tercon Contractors Ltd. v. British Columbia (Transportation and Highways)*, 2010 SCC 4, [",
    "a9aac8dc3e": "Ontario. *Crown Liability and Proceedings Act, 2019*, S.O. 2019, c. 7, Sched. 17, section ",
+   "a9dc15620c": "International Organization for Standardization. ISO 16739-1:2024, *Industry Foundation Cla",
    "aae346bf12": "Herbosch, Maarten. *Intelligent contracteren: Het precontractueel gebruik van systemen op ",
+   "acb526ad09": "Ashenfelter, Orley, David Ashmore and Randall Filer. \"Contract Form and Procurement Costs:",
+   "ad09e493fd": "Anglo-American Council on Productivity. *Building: Report of a Visit to the U.S.A. in 1949",
    "aebcedef40": "United States Department of Justice. Press release on the proposed RealPage settlement (\"J",
    "af00d57be6": "Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013",
+   "af715cc455": "International Laboratory Accreditation Cooperation. ILAC-P9:01/2024, *ILAC Policy for Prof",
    "b18e3034cc": "Van Epps, Trent. \"Capital and Enclosure in Software Commons: Linux and Ethereum.\" In *The ",
    "b1ab9f4da1": "Stinson-Schroff, Timber. \"Introducing the Protocol Institute.\" *Protocolized*, 27 April 20",
    "b213cd242b": "Rao, Venkatesh. \"On Learning to Ride Your Brain.\" *Contraptions* (newsletter), 24 October ",
    "b2b87055a7": "*Quoine Pte Ltd v. B2C2 Ltd*, [2020] SGCA(I) 2. Court of Appeal of Singapore. (Trades made",
+   "b2c33c8b91": "Infotech. \"State Agencies.\" Web page. https://www.infotechinc.com/state-agencies/. (The bi",
    "b3a56b11f4": "*Edgeworth Construction Ltd. v. N. D. Lea & Associates Ltd.*, [1993] 3 S.C.R. 206. Supreme",
    "b5dd52e9f4": "Rao, Venkatesh. \"New Nature: Contours of Can't-Be-Evil Futures.\" *Contraptions* (newslette",
+   "b88400a64e": "Yukon Contractors Association. *Rules of Procedure for Yukon Bid Depository.* Effective 1 ",
    "b977caebda": "Federal Highway Administration. *Alternative Contracting Method Performance in U.S. Highwa",
    "b9a0e148f7": "Auditor General of Ontario. *Annual Report 2024*, chapter \"Procurement and Delivery of Sel",
    "b9f5963683": "Constructing Excellence. \"Bid Cost Survey Blog 1 – Bid Cost as % of Project Value.\" Blog p",
    "ba0cf055ed": "# Appendix D. Bibliography",
+   "be12f88c9e": "Rojas, Eddy M. \"Single versus Multiple Prime Contracting.\" *Journal of Construction Engine",
+   "bfd235862a": "Standards Norway. NS 3459:2023, *Overføring av data for beskrivelser, prisinformasjon og a",
    "c2a5911609": "Brooks, Frederick P., Jr. *The Mythical Man-Month: Essays on Software Engineering.* Readin",
    "c532834cd8": "AM Best. *Best's Special Report: Infrastructure Projects Spur Growth and Help Fuel Profits",
+   "c7044ce62f": "International Organization for Standardization. \"Terms and Conditions: Licence Agreement\",",
    "c80578c38e": "International Organization for Standardization. ISO 10845-3, *Construction procurement: Pa",
    "c8b5ec2ff8": "*R. v. Mohan*, [1994] 2 S.C.R. 9. Supreme Court of Canada. (Admissibility of expert eviden",
    "c8db858a0b": "Wilbur, Tim. \"Ontario to Formalize Civil Procedure Rules on AI-Generated Evidence.\" *Law T",
    "c916b0e6cb": "Black, Jared. \"Investigating the Cause of Requests for Information (RFIs) in Civil Constru",
    "c9f9bbd8c1": "Stevenson, Sean. Post on the Stevenson Test (\"What an honor to have my own test!\"). *blyg*",
+   "ca0630e700": "Veenhuis, Wilhelm. *Das Freie GAEB Buch: Informationen zum Thema GAEB, Datenaustausch im B",
+   "ca120ff2df": "*Sarcuni v. bZx DAO*, No. 3:22-cv-00618-LAB-DEB. US District Court, Southern District of C",
+   "ca43751619": "\"Open Letter to the European Commission: Artificial Intelligence and Robotics.\" April 2018",
    "cac7cb2884": "Ahlfeldt, Gabriel M., and Jason Barr. \"The Economics of Skyscrapers: A Synthesis.\" Discuss",
    "cb6b34fcd0": "*MT Højgaard A/S v E.ON Climate & Renewables UK Robin Rigg East Ltd*, [2017] UKSC 59. Supr",
    "cc7e34695f": "*Moffatt v. Air Canada*, 2024 BCCRT 149. British Columbia Civil Resolution Tribunal, parag",
    "d0e434da35": "Rao, Venkatesh. \"The Gramsci Gap: System Emergence in Monstrously Morbid Interregnums betw",
    "d46f1eac51": "USD.AI Team. \"USD.AI and Barkr Add Residual Value Protection to GPU Loans.\" Blog post, 6 F",
    "d668ebe2c3": "buildingSMART International. *Information Delivery Specification (IDS)*, version 1.0. Fina",
+   "d6d49467d4": "Texas Department of Transportation, Digital Delivery Program. *Model Development Standards",
    "d8185f9f24": "Santoleri, Pietro, Francesco Rentocchini and Francesco Lelli. \"LLM-Assisted Proposal Writi",
+   "d979290ac3": "Open Contracting Partnership. \"Changelog.\" In the documentation of the *Open Contracting D",
    "db48cdf67c": "Surety & Fidelity Association of America. *Surety Results 2023Y* (preliminary). Washington",
    "db5a50fe78": "Herbosch, Maarten. \"Liability for AI Agents.\" *North Carolina Journal of Law & Technology*",
    "dbdd9ba4fb": "Rao, Justin M., and David H. Reiley. \"The Economics of Spam.\" *Journal of Economic Perspec",
+   "dee117ed05": "Austria. Bundesministerium für Wirtschaft, Energie und Tourismus (the federal ministry for",
    "dfa311eeb3": "\"Drunken Sailor\" (\"What Shall We Do with the Drunken Sailor?\"). Traditional sea shanty, fi",
    "e0377acd4e": "Arrow, Kenneth J. \"Uncertainty and the Welfare Economics of Medical Care.\" *American Econo",
+   "e118b9f691": "Germany. *Vergabe- und Vertragshandbuch für die Baumaßnahmen des Bundes* (VHB), 2017 editi",
    "e18e315ddc": "Abbott, Bud, and Lou Costello. \"Who's on First?\" Comedy routine, performed from 1937; film",
    "e29090e1ef": "Morris, David Z. \"Blockchain-based Venture Capital Fund Hacked for $60 Million.\" *Fortune*",
    "e31241a7f6": "Nithyanantham, Bharathi Kannan, Clemens Kujat, Tobias Sesterhenn, et al. \"BIM-Edit: Benchm",
    "e3ccb9c962": "American Institute of Architects. AIA Document A701-2018, *Instructions to Bidders*, secti",
+   "e43775c16b": "Transportation Pooled Fund Program. Study TPF-5(565), \"Accelerating IFC Adoption by Advanc",
+   "e4ad739c04": "Congressional Research Service. *GAO Bid Protests: An Overview of Time Frames and Procedur",
    "e54d4fe8e3": "Dyer, Douglas, and John H. Kagel. \"Bidding in Common Value Auctions: How the Commercial Co",
    "e54edbaf1a": "Cook, Richard I. \"How Complex Systems Fail.\" Cognitive Technologies Laboratory, University",
+   "e7e809ce8a": "Institution of Civil Engineers. *Civil Engineering Standard Method of Measurement* (CESMM)",
    "e89a7d0408": "Charan, Ram. *What the CEO Wants You to Know: How Your Company Really Works.* New York: Cr",
    "e913fb7549": "Munich Re. Insure AI case studies on Barkr (documents 2026-019 and 2025-074, revised June ",
    "e9bd52125d": "U.S. Small Business Administration. \"Growth, Demand in Manufacturing Drives Record Surety ",
+   "ec56194cd2": "de Valence, Gerard. \"Long-run Employment in Australian Construction 1986 - 2025.\" Blog pos",
    "ecba5d25e8": "Competition Bureau Canada. *Algorithmic Pricing and Competition: Discussion Paper.* June 2",
+   "eeb8ff7b66": "United States. *Copyright Act*, 17 U.S.C. section 102(b). https://www.law.cornell.edu/usco",
    "f0c1f97690": "Dionysius of Halicarnassus. *Roman Antiquities*, book 6, 17.2 and 94. Translated by Earnes",
    "f0e05bae7e": "Del Valle. \"Bid Express Turns 20: A History.\" Infotech blog, 20 November 2019. https://www",
    "f1399345c4": "Deutsches Institut für Normung. DIN 476, *Papierformate* (paper formats). Berlin, 1922. (C",
    "f1a7cd6243": "Florida Statutes, section 627.0628, Florida Commission on Hurricane Loss Projection Method",
+   "f1c1c7a966": "buildingSMART International. *IFC 4.3.2.0 Documentation.* Published under the Creative Com",
+   "f2b91692bc": "Solibri. \"MALD: How the Model as a Legal Document Is Changing the Future Landscape of Tran",
+   "f4b00fe457": "Siniavskaia, Natalia. \"Construction Workforce Shifts: Fewer Tradesmen, More White-Collar J",
    "f4d5641cb9": "*Everalbum, Inc., In the Matter of*. US Federal Trade Commission, File No. 192-3172, decis",
    "f4e9b8b661": "Lamport, Leslie. \"Proving the Correctness of Multiprocess Programs.\" *IEEE Transactions on",
    "f4ed7ed383": "Ontario. *Construction Act*, R.S.O. 1990, c. C.30, Part II.1, sections 13.5, 13.13 and 13.",
    "f4f7ed2d27": "United States. Code of Federal Regulations, title 23, part 636, *Design-Build Contracting*",
+   "f5520fd62e": "Germany. *Vergabe- und Vertragsordnung für Bauleistungen* (VOB), part A, 2019 edition, sec",
    "f561a5ae6c": "National Bureau of Standards (United States). *A Cost Analysis/Cost Synthesis System.* NBS",
+   "f66946fd87": "Stabroek News. \"Bid security removed for state projects under $7M.\" 18 July 2021. https://",
+   "f79c65ac0b": "de Valence, Gerard. \"The Modern System.\" Blog post, 18 August 2016. https://gerard-de-vale",
    "f97d71ffe9": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. https://",
    "fbd572b399": "Texas Department of Transportation. \"Bid Tabulations.\" Open dataset de7b-7dna, Texas Open ",
    "fc03b37b03": "*May v. Ferndale Institution*, 2005 SCC 82. Supreme Court of Canada, paragraphs 117 and 12",
    "fc1862c079": "Jergler, Don. \"Insurer Interest in AI Coverage Exclusions Growing as Risk Becomes Omnipres",
    "fcdbe6a15b": "*Spon's Architects' and Builders' Price Book.* First edition 1873; 150th edition, Boca Rat",
    "fd7a9ee925": "Federal Office for Information Security (Bundesamt für Sicherheit in der Informationstechn",
+   "fd925d3985": "Noble, David F. *Forces of Production: A Social History of Industrial Automation.* New Yor",
    "feaf9112fd": "Xu, Jiannan, Gujie Li and Jane Yi Jiang. \"AI Self-preferencing in Algorithmic Hiring: Empi",
    "ff6a6cac84": "Ontario General Contractors Association. \"Progressive Procurement P3 – Q&As\" (on Infrastru",
-   "ffa3a8fdc4": "De Silva, Dakshina G., Timothy Dunne, Anuruddha Kankanamge and Georgia Kosmopoulou. \"The I"
+   "ffa3a8fdc4": "De Silva, Dakshina G., Timothy Dunne, Anuruddha Kankanamge and Georgia Kosmopoulou. \"The I",
+   "ffc75c450f": "*SAS Institute Inc. v World Programming Ltd*, Case C-406/10, EU:C:2012:259. Court of Justi"
   }
  },
  "bigger-ideas-set-aside.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "0ad87acf38": "The standard asks for documents written for machines first, which is what the parliament o",
    "0ae0d448e9": "The last creature is the one that could eat this book, and it would be dishonest to leave ",
@@ -629,7 +694,7 @@
   }
  },
  "front-matter.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "0a7efe3841": "To answer any of the asks in this book, or to report an error, open an issue in the book's",
    "1de510e8d1": "The appendices hold what a reader can skip: the history of procurement as a deck of cards,",
@@ -645,7 +710,7 @@
   }
  },
  "glossary.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "0410dd5131": "**Spread.** How widely a bot's prices scatter around their own middle. The typical miss is",
    "0616d97bc1": "**Reference price.** A published price for a job, worked out by a published method from da",
@@ -736,7 +801,7 @@
   }
  },
  "how-ai-fails.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "08361c298a": "| The failure | What it looks like in a tender | What answers it | |---|---|---| | Miscomm",
    "118ac541a1": "The honest design admits the uncertainty and lets it change the price. The estimator is be",
@@ -777,7 +842,7 @@
   }
  },
  "how-high-the-bots-can-climb.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "8407530375": "![Schematic figure, not data, titled \"The economic height of automated procurement\". A tow",
    "9bf116e5e0": "Every skyscraper has a height where it stops paying. Economists call it the economic heigh",
@@ -788,7 +853,7 @@
   }
  },
  "insuring-an-ai-estimator.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "02cfd56a88": "## The price, and what it assumes",
    "210811b409": "The companion primer lists the sources for every figure here, says how much of each was re",
@@ -815,7 +880,7 @@
   }
  },
  "insuring-the-bidders-margin.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "024b884744": "Any rule that pays money will be gamed, and four games are easy to foresee.",
    "02773dbc4b": "The bidder declares those costs, such as owned equipment, crew rates or a nearby yard, in ",
@@ -892,7 +957,7 @@
   }
  },
  "one-page-for-each-stakeholder.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "033109b148": "**What the standard gives you.** One public test and reference standard that every product",
    "0341032dc8": "## For insurers, bonding companies and brokers",
@@ -941,7 +1006,7 @@
   }
  },
  "pilot-term-sheet.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "16d0a8e79e": "This is a starting point for an underwriter to mark up, not an offer. Every number in brac",
    "19e899e689": "**Audit right:** The insurer may check the bidder's books and the estimate file, as bondin",
@@ -968,7 +1033,7 @@
   }
  },
  "procurement-machines.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "173e830543": "The history in chapter 17 is told in full as a deck of cards. Each card is a procurement m",
    "490f821b5a": "Three of these are gone: the publicani concession, the building lodges and purveyance (cha",
@@ -987,7 +1052,7 @@
   }
  },
  "prologue.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "1a09885cf6": "# Prologue",
    "1abf7cdf77": "The current tech stack allows AI bots to design buildings, write specifications, read spec",
@@ -1004,7 +1069,7 @@
   }
  },
  "reading-list.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "21fc704257": "## For the stakeholders",
    "44cc66565e": "- The Federal Highway Administration's *National Review of State Cost Estimation Practice*",
@@ -1021,7 +1086,7 @@
   }
  },
  "the-bidders.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "0dc76d1b60": "Everyone leaning on the same bot. The winner's curse works because each bidder's estimate ",
    "1ee79f2662": "Chapter 1 pictured the cost of preparing a bid as the heaviest limb of an old oak. AI has ",
@@ -1062,7 +1127,7 @@
   }
  },
  "the-buyers.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "1fa7e600d4": "A few high bids are a question for the buyer. When a tender draws only two or three bidder",
    "204fcedace": "This is a proposal, and the rule that would govern it is not written. A buyer's lawyer wou",
@@ -1113,7 +1178,7 @@
   }
  },
  "the-designers.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "0452204371": "The check starts with what a bid prices: counts and quantities, such as how many doors, ho",
    "07702115da": "This copies what a bidder already does. An estimator rebuilds the project from the drawing",
@@ -1156,7 +1221,7 @@
   }
  },
  "the-estimator-and-the-evaluator.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "031b4e2d56": "These are rehearsal marks. Each version of the estimator was built knowing how the last on",
    "0aff320841": "## Built for bidders",
@@ -1195,7 +1260,7 @@
   }
  },
  "the-goal.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "1276ac72bf": "The Stevenson Test said New Nature is wherever there is nobody to appeal to. Bots will mak",
    "15ba33d2de": "Chapter 14 described the robot that programs itself from the same documents the bidders pr",
@@ -1236,7 +1301,7 @@
   }
  },
  "the-insurers.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "092e52f496": "A surety is closer to a lender than to an insurer. The contractor, and usually its owners,",
    "0db6a3fa16": "Which of these would an underwriter change first? And which of chapter 2's three ways of m",
@@ -1273,7 +1338,7 @@
   }
  },
  "the-legal-department.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "0ed364b1ab": "The road to the legal department's blessing runs through the three standards of chapter 16",
    "19d8486d69": "The courts have been teaching that lesson with machines for a few years now. In 2023 a Fed",
@@ -1353,7 +1418,7 @@
   }
  },
  "the-proposal-in-brief.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "07dc36d9a8": "*For a reader who wants the whole proposal before the argument. Each part names the chapte",
    "0ef629ec67": "These three are a first list, and more will probably be needed, among them the requirement",
@@ -1384,7 +1449,7 @@
   }
  },
  "the-tender-and-the-flood-of-ai-bids.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "03453adcb1": "## What cuts the number of bids",
    "041d80c8b9": "The organization theorist Jay Galbraith wrote, in the late 1960s and the 1970s, that an or",
@@ -1448,7 +1513,7 @@
   }
  },
  "the-trades.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "02236f8935": "## The jig",
    "03ca92b9d5": "In Australia, between 2006 and 2025, the number of construction managers went from about 6",
@@ -1497,7 +1562,7 @@
   }
  },
  "the-vendors.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "1a0c6ad7b2": "The big platforms hold the building model and the project record. Their bots read PDF draw",
    "220c60df12": "Their moat, kept. The vendors' real moat is data, service, habit and compatibility, and a ",
@@ -1525,7 +1590,7 @@
   }
  },
  "three-standards.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "00b828ca10": "David Lang came to standards the way Dudley did, by needing one. His open-source underwate",
    "0167c9d302": "The case separates two things this book has sometimes run together. Accuracy is the estima",
@@ -1597,7 +1662,7 @@
   }
  },
  "two-centuries-of-tendering.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "1b748aaa43": "The plan room is being hollowed out into owner portals. The bid depositories survive mostl",
    "20f4089d11": "## Where the loop is fraying",
@@ -1627,7 +1692,7 @@
   }
  },
  "what-ai-gets-right.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "094c77a189": "The strengths come with tails, the few prices a bot misses badly, and chapter 2 explained ",
    "0fc0fd7a9b": "## What the strengths do not cover",
@@ -1667,7 +1732,7 @@
   }
  },
  "where-bids-already-travel-as-data.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "047fe9982d": "Norway and Switzerland run the same idea under standards of their own, and Britain has pri",
    "1274b2e8fb": "## The next document to turn into data",
@@ -1712,7 +1777,7 @@
   }
  },
  "who-to-talk-to-first.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "0ed66e922c": "The order matters. The first conversations are the ones that can prove the project wrong c",
    "306dcfe1c9": "## Third: the bodies that would carry the standards",
@@ -1729,7 +1794,7 @@
   }
  },
  "why-does-the-hard-bid-survive.md": {
-  "marked": "2026-12-12",
+  "marked": "2026-12-13",
   "paragraphs": {
    "082d6e01db": "The most common fix is to add a small dose of agentic responsibility to the one performing",
    "098d1cea3b": "Good news. There is a way. Partnerships entangle the Principals, giving them mutual benefi",

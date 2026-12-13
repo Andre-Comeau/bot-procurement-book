@@ -31,6 +31,7 @@ related:
   - {id: bp-stakeholder-one-pagers, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 8, 'The trades: who sets up the machines'", url: "https://books.andrecomeau.xyz/bot-procurement/the-trades/"}
+  - {title: "David F. Noble, Forces of Production: A Social History of Industrial Automation (New York: Alfred A. Knopf, 1984). Not read; known through the two accounts cited on this page"}
 book: [the-trades.md]
 ---
 # Stakeholders: the trades, and who sets up the machines
@@ -49,6 +50,12 @@ book: [the-trades.md]
 
 The chapter opens with a scene the book says is invented around a clock that is not. On jobs that use a bid depository, the clock on the wall prints the time on whatever is pushed into it, and on bid day the estimators of a dozen mechanical and electrical firms take turns pushing envelopes into it as late as they dare. An estimator who finishes early does not hand in early. A price that leaves the office early can find its way to a rival, or be shopped by a general contractor to a rival, and the rival only has to beat it by a little. Trades dislike being shopped, so they hold their prices until the last useful moment.
 
+The book's example of a depository is Yukon's. Under the Rules of Procedure for Yukon Bid Depository, which the Yukon Contractors Association put in force on 1 March 2023, the association's time stamp clock at the closing location is the official time. The depository also keeps an exact copy of every trade bid, in a grey envelope, for at least a year after the bids close.
+
+{{cite: trades-yukon-clock}}
+
+{{cite: trades-yukon-copy}}
+
 From the outside it looks like bad planning. The book calls it a protocol the trades helped build, out of an envelope and a clock, to keep a price where it was put, and says a tradesperson would call that a jig. The depository is a jig for prices. The machines that may one day arrive on site could be jigs too, or something else, and the book says the difference matters more to the trades than to anyone else in it.
 
 ## The jigbot
@@ -56,6 +63,12 @@ From the outside it looks like bad planning. The book calls it a protocol the tr
 The book's word for a robot the trades control: "a jigbot is what a tradesperson builds when they set up and teach a robot for the task at hand, the way they'd build a jig." It is a common noun, not a third name for the field ([the two names](bp-two-names.md)). The open questions it raises are the trades': who has authority to program the machine, how apprenticeship changes, and making sure the bill for harm does not fall automatically on the tradesperson.
 
 Most of today's site robots are set up away from the people who work beside them, by programmers at head office or at the maker. A jig is the opposite: the person doing the work makes it, sets it and owns it. The book gives the idea a history. Just after the Second World War, some machine tools could be taught by a machinist's own hands: the tool recorded the movements and played them back. They lost out to machines programmed in an office, away from the shop floor. The book calls the jig that road not taken, offered again.
+
+The book's source for that history is David F. Noble's *Forces of Production: A Social History of Industrial Automation* (Knopf, 1984), which was not read for this edition. Two accounts of it were. James Fallows, reviewing the book in 1984, describes the method, called record-playback: a skilled machinist made a part, and the machine recorded the movements and played them back. Fallows adds that Noble blames its end on managers who wanted to keep control of the shop floor, and that Noble is not able to prove it. Michael Molitch-Hou, writing in 2019, dates the method to the end of the war and says engineers at General Electric built a system in 1946 and 1947, before the company dropped it for numerical control.
+
+{{cite: trades-fallows-record-playback}}
+
+{{cite: trades-molitch-hou-ge}}
 
 Setting up a jig makes a person its author, and the book says it should not make them its insurer. If the teaching was sound and the machine still went wrong, the bill should not land on the person who set it up simply because they were the last one to touch it. The trades already live with this arrangement for their tools: training, a ticket to show for it, and rules on who answers for what. A machine that learns needs the same three things, and the book says the trades' own training bodies are the people best placed to write the ticket.
 
@@ -67,7 +80,17 @@ What a trade gets from the project is mostly indirect, and the book says so. A c
 
 The workforce figures can be put as ratios. In Australia, managers more than doubled between 2006 and 2025 while trades grew by about a fifth: about five and a half trades workers for every manager in 2006, and about three by 2025.
 
+The Australian figures are from a 2025 post by Gerard de Valence, who takes them from the trend series of Jobs and Skills Australia: 61,200 construction managers in 2006 and 131,400 in 2025, and 344,500 trades workers in 2006 and 414,000 in 2025. The United States figures are from Natalia Siniavskaia of the National Association of Home Builders, who works from the American Community Survey: the trades were 71 percent of the construction workforce in 2005 and 58.8 percent in 2024, and management occupations rose from 10 to 17 percent.
+
+{{cite: trades-de-valence-managers}}
+
+{{cite: trades-nahb-share}}
+
 The book reads the same figures one more way. By most measures, output per construction worker has been flat for decades, or worse, and the trades' share of those workers has fallen. If output per worker has only held flat, each tradesperson is carrying more of the office, and the front line has been getting more done per head than the records show: on the United States figures, something like a fifth over nineteen years. The book calls that not a dramatic number, and says nobody can yet say whether it came from better tools, parts made in factories or the managers' own planning. But it turns the usual story around. In the book's words, the trades "are the part that quietly got better".
+
+For the flat output per worker, the book's bibliography names a 2023 working paper by Austan Goolsbee and Chad Syverson. Its abstract describes a large decline in the productivity of American construction that has lasted for decades. Only the abstract was read.
+
+{{cite: trades-goolsbee-syverson}}
 
 A second opinion on a price is office work, and so is reading a tender, checking a quantity and answering the last week's questions. If machines can take some of that weight, the place it comes off is the office layer that has been growing on the trades' shoulders. The bidders' line in the book is that they would like to spend more time building and less on the paperwork of a proposal, and the book says it is the trades' line before it is anyone else's. The project aims at that office layer, not at the front line, and it adds a caution: time saved in an office tends to be filled by new tasks, a check that adds forms is not a gift to anyone, and the book does not promise the trades fewer managers.
 

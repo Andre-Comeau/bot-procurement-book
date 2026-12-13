@@ -73,9 +73,9 @@ The book's bibliography gives a source for most of these dates. Dionysius of Hal
 
 {{cite: loop-dionysius-temples}}
 
-For 1809 the source is the Act of 3 March 1809, chapter 28, section 5, in volume 2 of the United States Statutes at Large. For 1873 it is Spon's Architects' and Builders' Price Book, first published that year and in its 150th edition in 2025. Hammurabi's rule is cited from L. W. King's 1910 translation of the Code. These three were not read again for this edition, and the book names no source for the bid protest of 1921.
+For 1809 the source is the Act of 3 March 1809, chapter 28, section 5, in volume 2 of the United States Statutes at Large. For 1873 it is Spon's Architects' and Builders' Price Book, first published that year and in its 150th edition in 2025. Hammurabi's rule is cited from L. W. King's 1910 translation of the Code. These three were not read again for this edition. For the bid protest of 1921 the book's bibliography names a report of the Congressional Research Service on the protest procedure.
 
-A report of the Congressional Research Service on the protest procedure helps with that date. It says the Government Accountability Office, which hears federal bid protests, first began hearing them in the early twentieth century, on the theory that its authority to settle claims reached them. For that authority the report cites the Budget and Accounting Act of 10 June 1921. The report gives no year for the first protest. On this edition's reading, the book's 1921 is the year of that Act.
+That report of the Congressional Research Service says the Government Accountability Office, which hears federal bid protests, first began hearing them in the early twentieth century, on the theory that its authority to settle claims reached them. For that authority the report cites the Budget and Accounting Act of 10 June 1921. The report gives no year for the first protest. On this edition's reading, the book's 1921 is the year of that Act.
 
 {{cite: loop-crs-protest-origin}}
 
@@ -100,7 +100,7 @@ Infotech, the vendor of the 1982 bid analysis system, dates it in a history of i
 
 {{cite: loop-infotech-1982}}
 
-The book does not say which open data standard it means, and it names no source for the date. The Open Contracting Data Standard fits. The changelog on the standard's own site dates its 1.0 release candidate 18 November 2014 and its version 1.0.0 29 July 2015, and 2015 is the year the book's bibliography and reading list give for that standard.
+The chapter does not say which open data standard it means. The book's bibliography ties the date to the Open Contracting Data Standard, through the changelog on the standard's own site. The changelog dates the standard's 1.0 release candidate 18 November 2014 and its version 1.0.0 29 July 2015, and 2015 is the year the bibliography's main entry and the reading list give for the standard.
 
 {{cite: loop-ocds-changelog-dates}}
 

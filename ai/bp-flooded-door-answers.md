@@ -73,6 +73,12 @@ A fee makes the sender pay. The book calls it the oldest idea in the fight again
 
 Construction's fee is the bid bond, a guarantee that the winner will sign at the price it bid. The book grants that it screens out desperate bids. It also reports that the United Nations' guide to its model procurement law, the UNCITRAL Guide to Enactment (2012, paragraphs 101 to 102), notes that participation falls wherever a charge is levied, and that several countries swap the bond for a signed declaration below a threshold so that small contractors can bid at all. Its verdict: the fee falls hardest on the newcomers a public buyer is supposed to welcome.
 
+The book's bibliography names two of those countries. In Guyana, Stabroek News reported in July 2021 that bidders for the smaller state contracts sign a declaration in place of a bid security, with the aim of sending more state work to small contractors. In Tanzania, the Public Procurement Regulatory Authority says a signed declaration replaces the tender security wherever a tender falls below the thresholds reserved for local firms.
+
+{{cite: door-guyana-declaration}}
+
+{{cite: door-tanzania-declaration}}
+
 ## Published checks: what email did
 
 A published check takes every call and checks it against rules that anyone can read. The book says it shuts out the fewest callers, and gives email as the proof. From 2024, two of the largest mail providers required every bulk sender to authenticate, which is to prove who it is, under public standards. Unauthenticated mail reaching the larger provider's users fell by about 65 percent, some 265 billion messages in a year, and legitimate senders were spared the fee that would have blocked some of them. The book's source is a Dark Reading article of February 2025, "Google's DMARC Push Pays Off, but Email Security Challenges Remain". Construction's twin would check every bid the same way, against rules published with the tender: the price read against the market's record, and claims pointed at evidence.

@@ -4,10 +4,10 @@ title: "The book's bibliography, S to Z: every source with what the book cites i
 type: reference
 status: draft
 summary: >
-  One of five pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
+  One of six pages that carry the bibliography of Bot Procurement (Appendix D) into this edition, entry for
   entry and in the book's own words: the author or body, the title, the place and date, the link where the
   book gives one, and the book's note on what it cites the source for and in which chapter. This page holds
-  the 35 entries from Santoleri to Yegge. Under each entry are the pages of this edition that use the source.
+  the 49 entries from Santoleri to Yukon Contractors Association. Under each entry are the pages of this edition that use the source.
 updated: 2026-12-13
 audience: [researchers, reviewers, librarians, AI assistants]
 questions:
@@ -20,7 +20,8 @@ related:
   - {id: bp-bibliography-cases, relation: next}
   - {id: bp-bibliography-a-c, relation: see-also}
   - {id: bp-bibliography-d-h, relation: see-also}
-  - {id: bp-bibliography-i-r, relation: see-also}
+  - {id: bp-bibliography-i-m, relation: see-also}
+  - {id: bp-bibliography-n-r, relation: see-also}
 sources:
   - {title: "Bot Procurement, Appendix D, 'Bibliography', version 0.9, December 2026", url: "https://books.andrecomeau.xyz/bot-procurement/bibliography/"}
 book: [bibliography.md]
@@ -28,7 +29,7 @@ book: [bibliography.md]
 
 # The book's bibliography, S to Z: every source with what the book cites it for
 
-> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 35 entries from Santoleri to Yegge. The other parts: [A to C](bp-bibliography-a-c.md), [D to H](bp-bibliography-d-h.md), [I to R](bp-bibliography-i-r.md), [cases and orders](bp-bibliography-cases.md).
+> The bibliography of the book, Appendix D, carried into this edition entry for entry. The entries are the book's own words. This page holds the 49 entries from Santoleri to Yukon Contractors Association. The other parts: [A to C](bp-bibliography-a-c.md), [D to H](bp-bibliography-d-h.md), [I to M](bp-bibliography-i-m.md), [N to R](bp-bibliography-n-r.md), [cases and orders](bp-bibliography-cases.md).
 
 ## How to read an entry
 
@@ -53,14 +54,32 @@ The line under each entry names the pages of this edition that use the source. A
 - Scholz, Lauren Henry. "Algorithmic Contracts." *Stanford Technology Law Review* 20 (2017): 128. https://law.stanford.edu/wp-content/uploads/2018/03/3_SCHOLZ-FINAL_Formatted_Mar18.pdf. (Insurance beside a human approval as a way to show intent to be bound, p. 167; chapter 11.)
   In this edition: [bp-bot-bids-alone-law](bp-bot-bids-alone-law.md).
 
+- Schreckenberger, Charles, and Bill Schmalz. "Budgeting for the Construction Phase." AIA Best Practices. American Institute of Architects, undated. https://www.aia.org/sites/default/files/2025-12/AIA_BestPractices_Budgetingfortheconstructionphase.pdf. (The rule of thumb of 20% of the fee for the construction phase will almost always lose money; in the note's example the budget allows 9.7 hours a week; chapter 9.)
+  In this edition: [bp-stakeholder-designers](bp-stakeholder-designers.md).
+
 - Scitovsky, Tibor. "The Benefits of Asymmetric Markets." *Journal of Economic Perspectives* 4, no. 1 (1990): 135–148. (Appendix B.)
   In this edition: [bp-reading-list](bp-reading-list.md).
+
+- Siniavskaia, Natalia. "Construction Workforce Shifts: Fewer Tradesmen, More White-Collar Jobs." *Eye on Housing*, National Association of Home Builders, 20 April 2026. https://eyeonhousing.org/2026/04/construction-workforce-shifts-fewer-tradesmen-more-white-collar-jobs/. (The trades fell from 71% of the American construction workforce in 2005 to under 59% in 2024, and managers rose from 10 to 17%; chapter 8.)
+  In this edition: [bp-stakeholder-trades](bp-stakeholder-trades.md).
+
+- Solibri. "MALD: How the Model as a Legal Document Is Changing the Future Landscape of Transportation Digital Delivery Projects." Article, undated. https://www.solibri.com/articles/mald-how-the-model-as-a-legal-document-is-changing-the-future-landscape-of-transportation-digital-delivery-projects. (Pennsylvania's transportation department began piloting the model as the legal document in 2023; chapter 4. A software vendor's article.)
+  In this edition: [bp-existing-standards](bp-existing-standards.md).
 
 - Solicitors Regulation Authority. "SRA approves first AI-driven law firm." Press release, 6 May 2025. https://www.sra.org.uk/sra/news/press/garfield-ai-authorised/. (Chapter 10.)
   In this edition: [bp-stakeholder-vendors](bp-stakeholder-vendors.md).
 
 - *Spon's Architects' and Builders' Price Book.* First edition 1873; 150th edition, Boca Raton: CRC Press, 2025. (The price book; chapter 17 and Appendix A.)
   In this edition: [bp-procurement-loop](bp-procurement-loop.md).
+
+- Stabroek News. "Bid security removed for state projects under $7M." 18 July 2021. https://www.stabroeknews.com/2021/07/18/news/guyana/bid-security-removed-for-state-projects-under-7m/print/. (Guyana replaced the bid security with a signed declaration on its smaller state contracts, so that small contractors could bid; chapter 1.)
+  In this edition: [bp-flooded-door-answers](bp-flooded-door-answers.md).
+
+- Standards Council of Canada. *SCC Requirements and Guidance: Independent Safety Assessor for Railway Systems Accreditation Program.* 19 March 2021. https://scc-ccn.ca/system/files/2024-03/asb_rg_ibap-rail_v2_2021-03-19_1.pdf. (Independent safety assessors for railway systems are accredited as inspection bodies; chapter 9.)
+  In this edition: [bp-stakeholder-designers](bp-stakeholder-designers.md).
+
+- Standards Norway. NS 3459:2023, *Overføring av data for beskrivelser, prisinformasjon og avregning i bygg og anlegg.* Described on the page "Digital Price Inquiry – NS 3459", https://standard.no/en/sectors/digital-price-inquiry--ns-3459/digital-price-inquiry--ns-3459/. (Norway's standard for sending bills, prices and settlement data between programs; chapter 4. The page was read, not the standard.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 - Stevenson, Sean. Post on the Stevenson Test ("What an honor to have my own test!"). *blyg* (blog), 1 October 2026. https://blyg.seanstevenson.org/t/4smjqsxxaxqr8xbvh7m98wg9z7/. (Prologue and chapter 18.)
   In this edition: [bp-new-nature](bp-new-nature.md).
@@ -85,11 +104,20 @@ The line under each entry names the pages of this edition that use the source. A
 - Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapter 15.)
   In this edition: [bp-estimator](bp-estimator.md).
 
+- Texas Department of Transportation. Bid tabulations and payment reports for state highway contracts, as collected by the project. (The quantity tendered on each line and the quantity later paid; the comparison of the two with the bids is the project's own; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md), [bp-tenders-as-data](bp-tenders-as-data.md).
+
 - Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013 to 2024. ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/bidtab/. (Chapter 2.)
   In this edition: [bp-estimate-accuracy](bp-estimate-accuracy.md).
 
+- Texas Department of Transportation, Digital Delivery Program. *Model Development Standards (MDS) Guidance.* Draft, August 2025. https://www.txdot.gov/content/dam/docs/division/des/digital-delivery/digital-delivery-model-development-standards-20250805.pdf. (A draft standard that looks ahead to the model as the legal document on select projects; chapter 4.)
+  In this edition: [bp-existing-standards](bp-existing-standards.md).
+
 - Thomson, Martin, and David Schinazi. *Maintaining Robust Protocols.* RFC 9413. Internet Architecture Board, June 2023. https://www.rfc-editor.org/rfc/rfc9413.html. (Chapter 10.)
   In this edition: [bp-stakeholder-vendors](bp-stakeholder-vendors.md).
+
+- Transportation Pooled Fund Program. Study TPF-5(565), "Accelerating IFC Adoption by Advancing IFC Validation Service and Software Certification Program." Lead agency: Iowa Department of Transportation. https://pooledfund.org/Details/Study/1798. (Sixteen state transportation agencies are paying to certify the programs that read and write design models; chapter 4.)
+  In this edition: [bp-existing-standards](bp-existing-standards.md).
 
 ## U
 
@@ -104,6 +132,9 @@ The line under each entry names the pages of this edition that use the source. A
 
 - United States. Code of Federal Regulations, title 23, part 636, *Design-Build Contracting*, sections 636.112 and 636.113 (stipends). (Chapter 1.)
   In this edition: [bp-bid-flood-evidence](bp-bid-flood-evidence.md).
+
+- United States. *Copyright Act*, 17 U.S.C. section 102(b). https://www.law.cornell.edu/uscode/text/17/102. (Copyright does not extend to any system or method of operation; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 - United States. Federal Acquisition Regulation, 48 CFR 15.404-1, "Proposal Analysis Techniques". https://www.acquisition.gov/far/15.404-1. (Chapters 6 and 15.)
   In this edition: [bp-change-pricing-problem](bp-change-pricing-problem.md), [bp-stakeholder-buyers](bp-stakeholder-buyers.md).
@@ -122,8 +153,14 @@ The line under each entry names the pages of this edition that use the source. A
 - Vals AI. *VLAIR – Legal Research*, October 2025, as reported by LawNext, 23 October 2025. https://www.lawnext.com/2025/10/vals-ais-latest-benchmark-finds-legal-and-general-ai-now-outperform-lawyers-in-legal-research-accuracy.html. (Chapter 10.)
   In this edition: [bp-stakeholder-vendors](bp-stakeholder-vendors.md).
 
+- van Berlo, Léon, Thomas Krijnen, Tom van Diggelen, Artur Tomczak, Evandro Alfieri, David de Koning, Greg Schleusner, Helga Tauscher and Dennis Shelden. "Proposal for a Modern Foundation for a Data-Driven Built Environment." Paper for the 2026 European Conference on Computing in Construction, Corfu, Greece, 12 to 15 July 2026. https://ec-3.org/wp-content/uploads/2026/08/EC32026_340.pdf. (A change to a model sent as about 0.0004 megabytes, against 7.9 megabytes to send the whole file again; chapter 4.)
+  In this edition: [bp-existing-standards](bp-existing-standards.md).
+
 - Van Epps, Trent. "Capital and Enclosure in Software Commons: Linux and Ethereum." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Enterprise buyers want "an entity to serve suits to"; chapter 16.)
   In this edition: [bp-bot-in-the-witness-box](bp-bot-in-the-witness-box.md), [bp-sign-off](bp-sign-off.md).
+
+- Veenhuis, Wilhelm. *Das Freie GAEB Buch: Informationen zum Thema GAEB, Datenaustausch im Bauwesen.* Version 4.0. MWM Software & Beratung, 2022, page 61. https://www.mwm.de/download/ftp/docs/Das_freie_GAEB_Buch.pdf. (The German committee has had its task since 1966; chapter 4. Not read, because the file could not be opened; known through the German Wikipedia article "Gemeinsamer Ausschuss Elektronik im Bauwesen", which cites it. The committee's own site gives no founding year.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 - Vermont Statutes Annotated, title 12, section 1913, "Blockchain enabling", subsection (b)(4). https://legislature.vermont.gov/statutes/section/12/081/01913. (A record verified on a blockchain is presumed authentic, not true; chapter 11.)
   In this edition: [bp-stakeholder-lawyers](bp-stakeholder-lawyers.md).
@@ -132,6 +169,9 @@ The line under each entry names the pages of this edition that use the source. A
 
 - Watermeyer, R. B. "A Generic and Systemic Approach to Procurement: The Case for an International Standard." *Public Procurement Law Review*, no. 1 (2005): 39–61. (Chapter 16.)
   In this edition: [bp-existing-standards](bp-existing-standards.md), [bp-how-standards-get-made](bp-how-standards-get-made.md).
+
+- Wermiel, Sara E. "Norcross, Fuller, and the Rise of the General Contractor in the United States in the Nineteenth Century." In *Proceedings of the Second International Congress on Construction History*, vol. 3, 3297–3314. Exeter: Short Run Press, 2006. https://www.arct.cam.ac.uk/system/files/documents/vol-3-3297-3314-wermiel.pdf. (General contracting for buildings began in the United States in the 1870s; chapter 4.)
+  In this edition: [bp-why-not-change-contract-type](bp-why-not-change-contract-type.md).
 
 - Werner, Debra. "Cubesat co-inventor Jordi Puig-Suari sails into the sunset." Interview. *SpaceNews*, 2018. https://spacenews.com/cubesat-co-inventor-jordi-puig-suari-sails-into-the-sunset/. (The source of Puig-Suari's words on the CubeSat standard; chapter 16.)
   In this edition: [bp-how-standards-get-made](bp-how-standards-get-made.md).
@@ -154,3 +194,6 @@ The line under each entry names the pages of this edition that use the source. A
 
 - Yegge, Steve. "Stevey's Google Platforms Rant." Google+ post, October 2011, widely mirrored. (Chapter 1.)
   In this edition: [bp-tender-as-interface](bp-tender-as-interface.md).
+
+- Yukon Contractors Association. *Rules of Procedure for Yukon Bid Depository.* Effective 1 March 2023. https://yukoncontractors.ca/wp-content/uploads/2025/03/rules-of-procedures-2023-fnl-march-1-2023.pdf. (The depository's clock is the official time, and a copy of every trade bid is kept for at least a year; chapter 8.)
+  In this edition: [bp-stakeholder-trades](bp-stakeholder-trades.md).

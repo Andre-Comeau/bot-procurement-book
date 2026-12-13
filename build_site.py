@@ -239,6 +239,13 @@ MOVED = {
     "app-i-ai-insurance-full-primer": "ai-insurance-primer",
 }
 
+# AI edition modules that were split or renamed: the old id, and the module that took its place.
+# The build redirects the old page and its Markdown twin. An id is never reused.
+AI_MOVED = {
+    # December 2026: the bibliography grew, and its page for I to R became two pages.
+    "bp-bibliography-i-r": "bp-bibliography-i-m",
+}
+
 HOME = """# Bot Procurement Book
 
 *A book written in public during the Protocol Institute's PiBoWriMo, November 2026.*
@@ -590,6 +597,9 @@ def redirects():
         target = f"/{SLUG}/" + ("" if stem + ".md" in PUBLISHED else "working/") + f"{stem}/" + (f"#{anchor}" if anchor else "")
         for source in (f"/{SLUG}/{old}", f"/{SLUG}/working/{old}"):
             lines += [f"{source}/ {target} 301", f"{source} {target} 301"]
+    for old, new in AI_MOVED.items():
+        lines += [f"/{SLUG}/ai/{old}/ /{SLUG}/ai/{new}/ 301", f"/{SLUG}/ai/{old} /{SLUG}/ai/{new}/ 301",
+                  f"/{SLUG}/ai/{old}.md /{SLUG}/ai/{new}.md 301"]
     return "\n".join(lines) + "\n"
 
 

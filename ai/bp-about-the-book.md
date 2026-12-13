@@ -31,7 +31,8 @@ related:
   - {id: bp-insuring-an-ai-estimator, relation: see-also}
   - {id: bp-bibliography-a-c, relation: has-part}
   - {id: bp-bibliography-d-h, relation: has-part}
-  - {id: bp-bibliography-i-r, relation: has-part}
+  - {id: bp-bibliography-i-m, relation: has-part}
+  - {id: bp-bibliography-n-r, relation: has-part}
   - {id: bp-bibliography-s-z, relation: has-part}
   - {id: bp-bibliography-cases, relation: has-part}
 sources:
@@ -84,7 +85,7 @@ The front matter says each part answers one question. The proposal in brief come
 | Appendices | A. Procurement Machines | [procurement-machines](https://books.andrecomeau.xyz/bot-procurement/procurement-machines/) |
 |  | B. Reading list | [reading-list](https://books.andrecomeau.xyz/bot-procurement/reading-list/) |
 |  | C. Glossary | [glossary](https://books.andrecomeau.xyz/bot-procurement/glossary/) |
-|  | D. Bibliography | [bibliography](https://books.andrecomeau.xyz/bot-procurement/bibliography/); in this edition, [A to C](bp-bibliography-a-c.md), [D to H](bp-bibliography-d-h.md), [I to R](bp-bibliography-i-r.md), [S to Z](bp-bibliography-s-z.md) and [cases and orders](bp-bibliography-cases.md) |
+|  | D. Bibliography | [bibliography](https://books.andrecomeau.xyz/bot-procurement/bibliography/); in this edition, [A to C](bp-bibliography-a-c.md), [D to H](bp-bibliography-d-h.md), [I to M](bp-bibliography-i-m.md), [N to R](bp-bibliography-n-r.md), [S to Z](bp-bibliography-s-z.md) and [cases and orders](bp-bibliography-cases.md) |
 |  | E. A draft term sheet for a pilot policy | [pilot-term-sheet](https://books.andrecomeau.xyz/bot-procurement/pilot-term-sheet/) |
 |  | F. Who to talk to first | [who-to-talk-to-first](https://books.andrecomeau.xyz/bot-procurement/who-to-talk-to-first/) |
 |  | G. One page for each stakeholder | [one-page-for-each-stakeholder](https://books.andrecomeau.xyz/bot-procurement/one-page-for-each-stakeholder/) |
