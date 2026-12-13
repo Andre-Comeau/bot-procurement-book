@@ -10,7 +10,7 @@ summary: >
   part of ISO 10845 to hold a public test set and tolerance. No body named here has agreed to carry any of
   it, and none has been approached. The first steps need nobody's permission; the last needs a national
   standards body and years.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [standard writers, buyers, designers, lawyers, insurers, researchers]
 questions:
   - Which existing standards could carry the book's proposals?
@@ -71,7 +71,13 @@ The book draws the route as a map of nine levels and a castle. Eight of the leve
 
 ## Where the documents go
 
-The pay-item names need a shared list, and the lists already exist: a civil engineering method of measurement like CESMM4, or a state transportation department's catalogue of pay items. The template needs a published crosswalk to them, not a new method ([the tender template](bp-tender-template.md)). On the cost side, RICS publishes a free data standard, in JSON and XML, that already carries the international cost classification, so the template can borrow its names. On the design side, IFC 4.3 already covers roads, rail and bridges, and IDS lets a designer state requirements a program can check, which would tie the template's requirement identifiers to the model. In Canada, CCDC 23 could carry a note on issuing the template beside the PDF and naming which one governs. ISO 10845-3 could add the rule the book gives the buyer's Listener, the bot that collects bidders' questions: a question raised by any bidder's bot is answered to every bidder, by a new version of the template. The standards these would sit beside are described in [existing standards](bp-existing-standards.md).
+The pay-item names need a shared list, and the lists already exist: a civil engineering method of measurement like CESMM4, or a state transportation department's catalogue of pay items. The template needs a published crosswalk to them, not a new method ([the tender template](bp-tender-template.md)).
+
+On the cost side, the template can borrow names that are already free to use. The RICS Data Standard, at version 3.3.3 when the project read it, publishes its schema and example files in XML and JSON under the MIT licence. It replaces RICS's earlier data standards for IPMS and ICMS, the international standards for measuring property and for classifying construction costs, with one schema.
+
+{{cite: standards-rics-data-standard}}
+
+On the design side, IFC 4.3 already covers roads, rail and bridges, and IDS lets a designer state requirements a program can check, which would tie the template's requirement identifiers to the model. In Canada, CCDC 23 could carry a note on issuing the template beside the PDF and naming which one governs. ISO 10845-3 could add the rule the book gives the buyer's Listener, the bot that collects bidders' questions: a question raised by any bidder's bot is answered to every bidder, by a new version of the template. The standards these would sit beside are described in [existing standards](bp-existing-standards.md).
 
 ## Where the test goes
 
@@ -103,6 +109,10 @@ Sticking means waiting. The courts will not lean on a standard that does not exi
 The book takes five points from Lang's checklist. Name the thing enthusiastically and define it hesitantly, so that "the reasonable bot" can grow into its test set (Bot Construction is the enthusiastic name and Bot Procurement the hesitant one). Make artifacts: the estimator, the template and the book. Recruit keystone people: someone who has sat on a standards committee, a construction lawyer who has argued over a reading, and owner's staff who defend change-order prices in disputes. Beware capture by a platform vendor whose own format becomes the standard by default, which is the book's strongest reason to keep the template and the test free. Find the economic flywheel, here the evaluator's savings, the claims never started and the reviews never paid for.
 
 Upkeep is the other risk. A project with many users and few maintainers is what the writer Nadia Eghbal (now Nadia Asparouhova) calls a stadium, and its lasting cost is attention, not the first build. The estimator has one maintainer. A liability standard is most fragile at that stage, because a court needs it to be there, unchanged, when a claim arrives years later. It also has to change as bidders learn the check, so the book asks for a stable process of change: a review date on the tolerance, a fixed way of renewing it, and every past version kept ([keeping the tolerance current](bp-tool-test.md#keeping-the-tolerance-current)). The way out is a consortium or standards body where those who rely on the standard share its upkeep. IFC, the open format for building models, shows how long the road can be: it began in 1994 as a club of twelve companies invited by one software vendor, became a neutral alliance in 1996, was not required on UK central government projects until 2016, and its version for roads and bridges became an ISO standard in 2024.
+
+The book takes that long road as a reason not to build alone: the neighbouring bodies on the map already meet, and joining them may be faster than founding a new one. Owners can help before any of that. Kelly Roegies's "A Government Guide to Open Protocols" (Protocolized, March 2026) says that a procurement framework which treats a supplier's contributions to the open protocols it builds on as a sign of resilience does more than pick better suppliers: it changes what suppliers have reason to do. On the project's reading, a public owner could reward the suppliers who contribute to the template and the test in the same way.
+
+{{cite: standards-roegies-upstream}}
 
 ## Aside: why nobody has written it yet
 
