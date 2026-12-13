@@ -11,7 +11,7 @@ summary: >
   pays a user's own loss from a wrong number with the AI's measured error as the trigger, and none that
   sells insurance on a construction bid or estimate. Barker, which warrants asset valuations, is a working case
   of a vendor insured for its own AI's errors.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [insurers, AI vendors, buyers of AI tools, lawyers, researchers]
 questions:
   - Who sells insurance for AI errors?
@@ -29,6 +29,7 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-ai-frameworks, relation: see-also}
   - {id: bp-model-checks-elsewhere, relation: see-also}
+  - {id: bp-stakeholder-vendors, relation: see-also}
 sources:
   - {title: "Testudo, Relm, HSB, Cowbell and Beazley: their own pages and news reports, read in part by a research agent for the primer; six of the primer's sources were opened a second time to check the numbers used"}
   - {title: "Trades Coverage data on exclusions, as reported by PHCP Pros, and Gallagher's note on the exclusion form for contractors. The primer marks them read in part"}
