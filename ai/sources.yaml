@@ -865,6 +865,22 @@ sources:
     year: 2025
     url: https://arxiv.org/abs/2501.07913
     kind: reserved
+  ocds-changelog:
+    title: "Open Contracting Data Standard, changelog"
+    short: "Open Contracting Data Standard"
+    also: ["changelog on the standard's own site"]
+    by: Open Contracting Partnership
+    year: 2020
+    url: https://standard.open-contracting.org/latest/en/schema/changelog
+    kind: reserved
+  crs-gao-protests-2016:
+    title: "GAO Bid Protests: An Overview of Time Frames and Procedures, CRS Report R40228, 19 January 2016"
+    short: "Congressional Research Service"
+    also: ["CRS"]
+    by: Congressional Research Service
+    year: 2016
+    url: https://www.everycrsreport.com/files/20160119_R40228_7b9c129b0e529a21eec99e6a510e94d579e2f848.html
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1738,4 +1754,16 @@ cites:
     pin: "the abstract of the preprint, version 2 of 11 February 2025"
     quote: "inclusivity, visibility, and liability"
     says: "Only the abstract was read, not the article. The preprint was first submitted on 14 January 2025. The abstract says conventional methods of governing agents, which it names as incentive design, monitoring and enforcement, might not be effective for AI agents that make uninterpretable decisions and operate at unprecedented speed and scale, and it argues for new technical and legal infrastructure on the three principles quoted. The fetch tool served a copy of the page stored on 7 October 2026. The journal citation is the book's and was not shown on the page."
+    read: 2026-12-13
+  loop-ocds-changelog-dates:
+    source: ocds-changelog
+    pin: "the headings for 1.0.RC and 1.0.0"
+    quote: "[1.0.0] - 2015-07-29"
+    says: "The changelog heads its entry for the 1.0 release candidate 2014-11-18 and its entry for version 1.0.0 2015-07-29. Its newest entry, 1.1.5, is dated 2020-08-20. The page does not mention the book, so the match with the book's date is this edition's reading and not the book's statement."
+    read: 2026-12-13
+  loop-crs-protest-origin:
+    source: crs-gao-protests-2016
+    pin: "the report's background on GAO's authority, and its footnote 10"
+    quote: "GAO first began hearing bid protests in the early 20th century"
+    says: "The report says GAO began hearing protests on the theory that its statutory authority to settle claims covered them, and that Congress later granted the jurisdiction expressly in the Competition in Contracting Act of 1984. Footnote 10 cites the Budget and Accounting Act of 1921, Public Law 67-13, section 305, 42 Stat. 20, 24, of 10 June 1921, for the claims authority. The report gives no year for the first protest decision and does not mention the book. It was read on a site that republishes the service's reports, where the authors' names are removed, and the last few thousand characters of the page were not read."
     read: 2026-12-13

@@ -38,6 +38,8 @@ sources:
   - {title: "Hector Del Valle, 'Bid Express Turns 20: A History', Infotech blog, 20 November 2019", url: "https://www.infotechinc.com/blog/bid-express-turns-20-a-history/"}
   - {title: "Design-Build Institute of America, 'New FMI Report 2024', blog post, 7 January 2025", url: "https://dbia.org/blog/new-fmi-report-2024/"}
   - {title: "Trax v. United States, No. 26-796, US Court of Federal Claims, opinion public 22 September 2026"}
+  - {title: "Open Contracting Data Standard, changelog on the standard's own site (the 1.0 release candidate of 18 November 2014 and version 1.0.0 of 29 July 2015)", url: "https://standard.open-contracting.org/latest/en/schema/changelog"}
+  - {title: "Congressional Research Service, GAO Bid Protests: An Overview of Time Frames and Procedures, Report R40228, 19 January 2016 (read on a site that republishes the service's reports)", url: "https://www.everycrsreport.com/files/20160119_R40228_7b9c129b0e529a21eec99e6a510e94d579e2f848.html"}
 book: [two-centuries-of-tendering.md, procurement-machines.md]
 terms: [Bill of quantities, Hard bid, Bid depository]
 ---
@@ -73,6 +75,10 @@ The book's bibliography gives a source for most of these dates. Dionysius of Hal
 
 For 1809 the source is the Act of 3 March 1809, chapter 28, section 5, in volume 2 of the United States Statutes at Large. For 1873 it is Spon's Architects' and Builders' Price Book, first published that year and in its 150th edition in 2025. Hammurabi's rule is cited from L. W. King's 1910 translation of the Code. These three were not read again for this edition, and the book names no source for the bid protest of 1921.
 
+A report of the Congressional Research Service on the protest procedure helps with that date. It says the Government Accountability Office, which hears federal bid protests, first began hearing them in the early twentieth century, on the theory that its authority to settle claims reached them. For that authority the report cites the Budget and Accounting Act of 10 June 1921. The report gives no year for the first protest. On this edition's reading, the book's 1921 is the year of that Act.
+
+{{cite: loop-crs-protest-origin}}
+
 ## Where the loop is fraying
 
 - **Measuring.** It needs a complete design before the tender, and design-build and construction management remove that. By one industry forecast the book cites, design-build alone will soon be close to half of spending in the parts of the US market it studies. Building models and AI takeoff are removing the person who measures.
@@ -90,9 +96,13 @@ The design-build forecast is the one the Design-Build Institute of America repor
 
 **Open bid data** is the tabulation as a dataset. It began in 1982 with a vendor's bid analysis system for one state highway agency, grown out of bid-rigging cases, and gained an open data standard in 2014. Since 2025 Texas publishes every bidder's price for every line. That record is what the project's estimator learns from ([the estimator](bp-estimator.md)).
 
-Infotech, the vendor of the 1982 bid analysis system, dates it in a history of its own bidding service. The book names no source for the open data standard of 2014.
+Infotech, the vendor of the 1982 bid analysis system, dates it in a history of its own bidding service.
 
 {{cite: loop-infotech-1982}}
+
+The book does not say which open data standard it means, and it names no source for the date. The Open Contracting Data Standard fits. The changelog on the standard's own site dates its 1.0 release candidate 18 November 2014 and its version 1.0.0 29 July 2015, and 2015 is the year the book's bibliography and reading list give for that standard.
+
+{{cite: loop-ocds-changelog-dates}}
 
 **Alternative delivery** is the family of ways around the sealed bid. It is plural, negotiated and shaped by data, as the loop's own machines were not. It has not replaced the loop: the market-rate check built into a competitive tender keeps a value that integrated approaches find hard to copy, which is the book's reason the hard bid survives ([why not change the contract type](bp-why-not-change-contract-type.md)).
 
