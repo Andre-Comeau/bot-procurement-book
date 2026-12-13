@@ -8,7 +8,7 @@ summary: >
   the parts people read, JSON for the parts machines count, an identifier on every requirement, a shared
   name for every pay item, and a new version of the file for every addendum, while the engineer still
   certifies the canonical copy. It is a proposal; no buyer issues tenders this way yet.
-updated: 2026-12-11
+updated: 2026-12-13
 audience: [buyers, designers, standard writers, AI vendors, bidders]
 questions:
   - What would a machine-readable construction tender look like?
@@ -73,12 +73,14 @@ Nothing in it is new technology. A bidder's bot can read it without guessing, a 
 - **Open Contracting Data Standard (OCDS).** OCDS records a public contract from plan to payment and is published by governments today. It links the tender documents as files; there is room for items, quantities and unit prices, but few publishers fill it in. The template is designed to hang off the OCDS frame rather than build a second one ([existing standards](bp-existing-standards.md)).
 - **Germany's GAEB.** German public tenders have travelled as data files for decades, under a format kept by a public committee founded in 1966; buyers can require it, and the programs that read and write it are certified, one version at a time, for five years. GAEB shows a tender-as-data standard can work at national scale. It does not publish a price error for any bot that reads it.
 - **United States highways.** State transportation agencies measure their own designs and issue pay items with quantities; on the lettings of 44 state agencies that list arrives as a data file, bidders return unit prices in a free program the states own together through their national association, and an addendum is a new version of the same file. Only the drawings and specifications are still read as pages. North Carolina has taken highway bids through a web page since July 2026, and the desktop program is due to retire in June 2027. North American building work, by contrast, still tenders mostly as PDFs that every bidder measures for itself.
-- **Austria.** Its format, ÖNORM A 2063, is a national standard that costs about €430 for its two parts, while the words that go in it are free: the federal ministry publishes standard item texts for building and building services, and a bill built on them prices each item twice, once for labour and once for everything else.
+- **Austria.** Its format, ÖNORM A 2063, is a national standard that costs about €430 for its two parts, while the words that go in it are free: the federal ministry publishes standard item texts for building and building services, and a bill built on them prices each item twice, once for labour and once for everything else. The law stands behind the habit: Austria's federal procurement act, the Bundesvergabegesetz 2018, has the buyer settle how far each price is to be broken down, for example into labour and other costs, and take standard texts of this kind into account where they exist.
 - **ISO 19650.** The international standard for managing building information puts the client's information requirements into the tender documents and asks that they be readable by people and by technology. The book reads a bot-readable tender as an information requirement for the bid itself ([existing standards](bp-existing-standards.md)).
 
 {{cite: standards-ocds-scope}}
 
 {{cite: standards-gaeb-cert}}
+
+{{cite: template-austria-price-split}}
 
 ## Where the template would attach
 

@@ -8,13 +8,15 @@ summary: >
   (by fingerprint), the bot and its version, its settings, what it found, when, and who chose to rely
   on it. After a loss, only the record can settle whether the bot's price was wrong or the work went
   badly. It is a proposal.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [lawyers, insurers, buyers, bidders, auditors, standard writers]
 questions:
   - What should be recorded when an AI prices or checks a construction bid?
   - How do you prove which version of a bot read which document?
   - Why does a record matter after a loss?
   - Who keeps the record, the buyer or the bidder?
+  - How would a forged bid record or forged price data be caught?
+  - Does the project train its estimator on synthetic prices?
 related:
   - {id: bp-overview, relation: part-of}
   - {id: bp-reference-bot, relation: supports}
@@ -31,10 +33,11 @@ related:
   - {id: bp-existing-standards, relation: see-also}
   - {id: bp-standards-map, relation: see-also}
   - {id: bp-why-not-smart-contracts, relation: see-also}
+  - {id: bp-ai-failure-modes, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
   - {title: "Bot Procurement, chapter 16, 'Three standards, and how they could stick'", url: "https://books.andrecomeau.xyz/bot-procurement/three-standards/"}
-book: [the-estimator-and-the-evaluator.md, three-standards.md]
+book: [the-estimator-and-the-evaluator.md, three-standards.md, the-legal-department.md]
 terms: [Record, Keyholder, Witness and Oracle]
 ---
 
@@ -47,6 +50,7 @@ terms: [Record, Keyholder, Witness and Oracle]
 - **Fields:** the documents read, by fingerprint; the bot, its version, its prompt and settings; what it found and flagged; when; who asked; who chose to rely on it and with what reason.
 - **Chained:** each entry carries the fingerprint of the one before, so a later edit would show.
 - **Two copies:** bidders will keep a record only if it is theirs, so the buyer and each bidder keep their own.
+- **Forgery:** a fingerprint preserves a fake as faithfully as a real file, so every input is fingerprinted when it arrives, with its source and the time, checked against a second source, and checked for the impossible.
 - **Where it sits:** the record is a clause in two of the book's three standards, the tool test and the [sign-off](bp-sign-off.md), not a standard of its own. Without it the test cannot be rerun and the sign-off has nothing to point at.
 - **Purpose:** after a loss, each side tells the story differently; only the record settles whether the bot's price was wrong or the bidder built badly.
 
@@ -70,6 +74,24 @@ The project's planned [Fair and Reasonable Evaluator](bp-evaluator.md) logs each
 
 A record that proves a clerical slip also proves that the firm's bot saw an error in the drawings and the firm said nothing. That is why bidders will want their own sealed copy, and why the book treats disclosure of errors as the bidder's decision, not the bot's ([stakeholder: bidders](bp-stakeholder-bidders.md)).
 
+## Proving the record is the one made at the time
+
+The book's legal chapter calls this an old problem with cheap answers: a fingerprint of every file, which is a short code that changes completely if a single character changes, and a dated copy held by someone who is not the buyer. The project's design adds three habits. Chain the entries, so that each one carries the fingerprint of the one before it and a deleted or reordered entry breaks the chain. Once a day, publish the latest fingerprint somewhere nobody controls alone, or have a timestamp service vouch for when it existed. And keep at least two copies, one of them with someone who is not the buyer.
+
+A fingerprint proves when something was written down. It cannot prove that what was written down was true. The law makes the same split between a record that is authentic and a record that is right, so the record answers for admissibility and the tool test answers for reliability ([what legal departments need](bp-stakeholder-lawyers.md)).
+
+## Forged readings and forged inputs
+
+A public standard is one that anyone may build to. On the project's reading, a second vendor, a university or a contractor's own team should be able to build a bot from scratch, run it against the public test, and produce readings in the same format as the standard bot's ([the standard bot](bp-reference-bot.md)). The book names the problem that comes with that: if anyone can produce a reading in the standard's format, anyone can produce a fake one, such as a forged list of bid results, a doctored set of past prices fed in as history, or a record of a run that never happened. In the book's words, the deep fake of construction will not be a video. It will be a spreadsheet.
+
+A fingerprint does not stop this, because it faithfully preserves whatever it is given, fakes included. The book puts the defences earlier, where data comes in.
+
+- **Fingerprint every input when it arrives,** with its source and the time, so that a later dispute can fetch the source again and compare. In the project's design that means the bids at the moment of opening and the public bid tabulations at the moment of download, with the address they came from, before any bot touches them.
+- **Check each input against a second source,** since award minutes, published low bids and contract totals should all agree with the line items.
+- **Check each input for the impossible:** quantities no job could have, prices outside anything ever bid, the same bid appearing twice.
+
+The book adds that the defences can be tried in turn: by a second, independently built bot that prices the same lines, by a red team that hunts for the inputs that make the bot say something absurd, and by doctored bids planted in test runs on purpose, with a published count of how many the checks caught. The project's design adds one more trial: change something that should not matter, such as the order of the lines or the wording of a description, and confirm that the price does not move. The book's conclusion is that a standard that ignores forgery invites it ([what AI gets wrong](bp-ai-failure-modes.md)).
+
 ## Aside: Witness and Oracle
 
 When outsiders see a bot's results, the project's design splits the bot in two: a Witness that reads the records and an Oracle that checks what leaves and never touches the files. A buyer running a plain program on its own records needs a simpler safeguard: the AI writes and tests the program on public data, and only the code moves onto the buyer's computer.
@@ -77,3 +99,7 @@ When outsiders see a bot's results, the project's design splits the bot in two: 
 ## Aside: a public log without a currency
 
 A fingerprint of each issued document, written to a public, append-only, timestamped log that nobody in the tender controls, proves which version existed when. A transparency log of the kind used for web certificates does this without any blockchain or currency.
+
+## Aside: where planted fakes come from
+
+A generative adversarial network, or GAN, is a pair of programs trained against each other: one makes fakes, the other tries to catch them, and each gets better because of the other. It is one of the main ways deepfakes are made. On the project's reading the estimator does not need a GAN, and training it on synthetic prices would weaken the one claim it can make, that it learned from real ones. What the project borrows is the habit of mind: plant fakes on purpose, count how many the checks catch, and publish the count.

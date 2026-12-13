@@ -8,7 +8,7 @@ summary: >
   and did anyone mean it? That gives four failure modes, miscommunication, misadventure, manipulation and
   malice, each with its own remedy. A standard bot helps most against miscommunication, helps against
   misadventure, needs bonds and escrow against manipulation, and has nothing to offer against malice.
-updated: 2026-12-11
+updated: 2026-12-13
 audience: [everyone, lawyers, researchers, AI vendors, buyers]
 questions:
   - What are the risks of using AI in construction procurement?
@@ -21,6 +21,7 @@ related:
   - {id: bp-competition-risk, relation: see-also}
   - {id: bp-cases, relation: see-also}
   - {id: bp-protocol-ideas, relation: see-also}
+  - {id: bp-reading-record, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 13, 'How AI fails, and a remedy for each'", url: "https://books.andrecomeau.xyz/bot-procurement/how-ai-fails/"}
 book: [how-ai-fails.md]
@@ -52,7 +53,7 @@ The drunken sailor means no harm; he will do something foolish and the crew will
 
 The Serpent works with words, promising more than the fruit delivers. AI agents are a new tool for old goals. Law is the old remedy, and a rerunnable standard bot leaves a mark a judge can measure: a bidder that bent the tender left a reading that differs from the standard bot's. The risk grows when a standard bot is trusted to evaluate sealed alternates: a manipulator who knows its strengths and weaknesses could design an alternate that passes the review and does nothing for the buyer. Publishing the bot also shows the manipulator where to aim. So the strength has to come from consequences posted in advance: a bond held against the alternate, or money held in escrow and released only when the promised benefit appears. On a plain lump-sum bid, a manipulator has little room: a bid that is too low still leaves the buyer with the building at that price.
 
-One kind of manipulation is aimed at the bot itself. Text can be planted in a bid, or in a document sent to bidders, to steer the bot that reads it, a trick known as prompt injection. The pricing step is out of its reach, because a weighted median of past prices takes no instructions from a document. The reading steps are not. The defences are the ones the book sets against forged inputs: a red team that hunts for the inputs that make the bot say something absurd, and planted fakes slipped into test runs on purpose, with a published count of how many the checks caught. A planted instruction is one more fake to plant.
+One kind of manipulation is aimed at the bot itself. Text can be planted in a bid, or in a document sent to bidders, to steer the bot that reads it, a trick known as prompt injection. The pricing step is out of its reach, because a weighted median of past prices takes no instructions from a document. The reading steps are not. The defences are the ones the book sets against forged inputs ([the reading record](bp-reading-record.md#forged-readings-and-forged-inputs)): a red team that hunts for the inputs that make the bot say something absurd, and planted fakes slipped into test runs on purpose, with a published count of how many the checks caught. A planted instruction is one more fake to plant.
 
 ## Malice
 

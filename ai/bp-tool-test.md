@@ -8,7 +8,7 @@ summary: >
   pricing bot has not seen, one fixed way of scoring its prices against what bidders actually bid, and a
   published miss rate with a tolerance around it. It has not been run. Its tolerance waits for evidence
   from the project's own estimator, which would be only the first tool to sit it.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [AI vendors, bidders, buyers, insurers, standard writers]
 questions:
   - Is there a standard test for how accurate AI construction estimating software is?
@@ -75,7 +75,7 @@ So the proposed test measures something a bot can be held to. The project's [Mod
 
 A winning bid should sit above the band for a firm its size by about that firm's profit, which is a few percent. The test reports the share of contracts where it does.
 
-A winning bid below the floor gets a close look, but it counts against the Model first. Unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong, and the contract becomes a lesson for the next version. The book calls the bands a rough stand-in, since the gap between a band and a bid mixes margin with bidders reading the job differently. A true cost check waits for records from finished jobs.
+A winning bid below the floor gets a close look, but it counts against the Model first. Unless the bid proves unsound or a deliberate loss, the Model is taken to be wrong, and the contract becomes a lesson for the next version. The book calls the bands a rough stand-in, since the gap between a band and a bid mixes margin with bidders reading the job differently. A true cost check waits for records from finished jobs. On the project's reading, an estimator built on the Model may also need wider bands until it can read enough of each job's drawings and specifications to see what sets that job apart.
 
 ## Why a range and not one answer
 

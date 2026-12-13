@@ -10,7 +10,7 @@ summary: >
   organization that runs the AI), MITRE ATLAS (a catalogue of attacks on AI, poisoned data among them),
   AIUC-1 (controls for AI agents) and the RICS standard on AI for surveyors. None says how to check whether
   a price is right. Bot Procurement's plan is to follow their lead and add only that.
-updated: 2026-12-06
+updated: 2026-12-13
 audience: [insurers, lawyers, standard writers, AI vendors, buyers]
 questions:
   - How does Bot Procurement relate to AI standards like AIUC-1 or the NIST AI RMF?
@@ -94,6 +94,14 @@ ElevenLabs's explainer on AIUC-1 describes 51 requirements and 130 controls, a c
 {{cite: frameworks-aiuc-cycle}}
 
 Two accountability requirements come close to the estimate file: a named lead who approves each material change to the system, and a log of the system's inputs and outputs ([the reading record](bp-reading-record.md)), which the standard suggests, and does not require, making tamper-evident. The standard sets no price-accuracy test. The book weighs joining it and decides against, because joining would mean writing under terms that rule out an open text, which is the main thing the project offers. The plan is a crosswalk that cites AIUC-1's requirement numbers, so a vendor could hold both certificates without doing the work twice. For what AIUC does as an insurer, see [who insures AI today](bp-insurance-who-insures-ai.md).
+
+The terms in question are those of the standard's website. One company owns AIUC-1's text, its tests and its certificate, and the website's terms of use, last updated on 15 July 2025, do not let a user copy, change, distribute or adapt what the company publishes there. The project wants a text that anyone may copy and adapt.
+
+{{cite: frameworks-aiuc-terms}}
+
+AIUC-1 was written for chatbots and agents, and not all of it fits a price check. Its security area names jailbreaks and prompt injection among the keywords of three of its ten requirements. On the project's reading a jailbreak has little to act on in a weighted median of past prices, while prompt injection, text planted in a document to steer the bot that reads it, applies wherever a language model reads a tender or a bid ([what AI gets wrong](bp-ai-failure-modes.md)).
+
+{{cite: frameworks-aiuc-security}}
 
 **RICS standard on AI.** The Royal Institution of Chartered Surveyors made its standard on the responsible use of AI mandatory for members on 9 March 2026. It asks the same thing the book's sign-off asks: that a named person decide whether an AI output is reliable enough to use ([the sign-off](bp-sign-off.md)). It also has members keep a register of the AI they use. Before a regulated firm buys an AI system, it must ask the supplier in writing, among other things, what type and extent of liability the supplier accepts. A firm's terms of engagement must state how far its professional indemnity insurance extends to its use of AI, where that insurance is available.
 

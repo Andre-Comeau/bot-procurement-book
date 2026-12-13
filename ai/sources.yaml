@@ -705,6 +705,72 @@ sources:
     year: 2000
     url: https://how.complexsystems.fail/
     kind: reserved
+  roegies-open-protocols:
+    title: "Kelly Roegies, 'A Government Guide to Open Protocols', Protocolized, 19 March 2026"
+    short: "Roegies"
+    by: Protocolized
+    year: 2026
+    url: https://protocolized.io/p/a-government-guide-to-open-protocols
+    kind: reserved
+  rics-data-standard:
+    title: "RICS Data Standard (RDS), version 3.3.3, on the page 'RICS data standards and schema'"
+    short: "RICS Data Standard"
+    by: Royal Institution of Chartered Surveyors
+    url: https://www.isurv.com/homepage/945/rics_data_standards_and_schema
+    kind: reserved
+  citt-procurement-regulations:
+    title: "Canadian International Trade Tribunal Procurement Inquiry Regulations, SOR/93-602"
+    short: "Procurement Inquiry Regulations"
+    by: Government of Canada
+    url: https://laws-lois.justice.gc.ca/eng/regulations/sor-93-602/page-2.html
+    kind: ca-federal
+  ontario-crown-liability-act:
+    title: "Crown Liability and Proceedings Act, 2019, S.O. 2019, c. 7, Sched. 17 (Ontario)"
+    short: "Crown Liability and Proceedings Act"
+    by: Government of Ontario
+    year: 2019
+    url: https://www.ontario.ca/laws/statute/19c07c
+    kind: reserved
+  texas-contract-claim-procedure:
+    title: "Texas Administrative Code, title 43, section 9.2, 'Contract Claim Procedure'"
+    short: "Texas Administrative Code"
+    by: State of Texas, as published by the Legal Information Institute
+    url: https://www.law.cornell.edu/regulations/texas/43-Tex-Admin-Code-SS-9-2
+    kind: us-law
+  russell-osi:
+    title: "Andrew L. Russell, 'OSI: The Internet That Wasn't', IEEE Spectrum, 29 July 2013"
+    short: "Russell"
+    by: IEEE Spectrum
+    year: 2013
+    url: https://spectrum.ieee.org/osi-the-internet-that-wasnt
+    kind: reserved
+  aiuc-1-terms:
+    title: "AIUC-1 website, Terms of Use"
+    short: "AIUC-1"
+    by: Artificial Intelligence Underwriting Company
+    year: 2025
+    url: https://standard.aiuc-1.com/legal/terms.md
+    kind: restricted
+  aiuc-1-security:
+    title: "AIUC-1, the standard for AI agents: 'B. Security'"
+    short: "AIUC-1"
+    by: Artificial Intelligence Underwriting Company
+    url: https://standard.aiuc-1.com/security
+    kind: restricted
+  ontario-good-samaritan-act:
+    title: "Good Samaritan Act, 2001, S.O. 2001, c. 2 (Ontario)"
+    short: "Good Samaritan Act"
+    by: Government of Ontario
+    year: 2001
+    url: https://www.ontario.ca/laws/statute/01g02
+    kind: reserved
+  austria-bvergg-2018:
+    title: "Bundesvergabegesetz 2018 (BVergG 2018), Austria's federal procurement act, section 105, 'Erstellung eines Leistungsverzeichnisses'"
+    short: "Bundesvergabegesetz"
+    by: Republic of Austria, as published by JUSLINE
+    year: 2018
+    url: https://www.jusline.at/gesetz/bvergg_2018/paragraf/105.pdf
+    kind: reserved
 
 cites:
   lawyers-officer-decided:
@@ -1422,3 +1488,70 @@ cites:
     quote: "Post-accident attribution to a 'root cause' is fundamentally wrong."
     says: "That is the heading of Cook's point 7. Its text says that because an overt failure needs several faults, no single cause of an accident can be isolated: each contributor is insufficient alone, and only together are they enough. Point 3 says that a catastrophe requires multiple failures, and that the system's defences block most of the small ones."
     read: 2026-12-12
+  standards-roegies-upstream:
+    source: roegies-open-protocols
+    pin: "the section 'Building Institutional Capacity for Protocol Governance'"
+    quote: "Procurement frameworks that treat upstream contribution as a resilience signal"
+    says: "The guide says that vendors who contribute to a protocol's specifications, its security coordination and its implementations are better placed to keep what they deploy in line with the protocol as it changes, so that rewarding them shifts incentives. It is written for governments that adopt open protocols, not for construction."
+    reading: true
+    read: 2026-12-13
+  standards-rics-data-standard:
+    source: rics-data-standard
+    pin: "the page's description of the standard"
+    quote: "The RDS is available under the MIT License"
+    says: "The page gives the version as v3.3.3, says the schema and example data files are available in both XML and JSON formats, and says the standard supersedes the earlier RICS data standards for IPMS and ICMS, which it now holds in one schema."
+    read: 2026-12-13
+  lawyers-citt-ten-days:
+    source: citt-procurement-regulations
+    pin: "subsection 6(1)"
+    quote: "not later than 10 working days after the day on which the basis of the complaint became known or reasonably should have become known to the potential supplier"
+    says: "The copy of the page that was read had been stored on 30 November 2026, and it gave the Regulations as current to 12 November 2026."
+    read: 2026-12-13
+  lawyers-citt-screening:
+    source: citt-procurement-regulations
+    pin: "subsection 7(1)"
+    quote: "The Tribunal shall, within five working days after the day on which a complaint is filed, determine whether the information provided by the complainant, and any other information examined by the Tribunal in respect of the complaint, discloses a reasonable indication that the following conditions are met:"
+    says: "The conditions that follow are that the complainant is a potential supplier, that the complaint is in respect of a designated contract, and that the procurement process has not been conducted in accordance with the trade agreement that applies. The copy of the page that was read had been stored on 30 November 2026."
+    read: 2026-12-13
+  lawyers-ontario-crown-notice:
+    source: ontario-crown-liability-act
+    pin: "subsections 18(1) and 18(6)"
+    quote: "at least 60 days before the commencement of the proceeding"
+    says: "Subsection 18(1) bars a proceeding that includes a claim for damages against the Crown unless the claimant has served notice of the claim on the Crown, with sufficient particulars, by that time. Subsection 18(6) makes a proceeding brought without the notice a nullity in respect of the claim, from the time the proceeding is brought. The e-Laws page was read in a stored copy, and the reading tool did not show the copy's date."
+    read: 2026-12-13
+  lawyers-texas-contract-claim:
+    source: texas-contract-claim-procedure
+    pin: "subsections (e) and (g)"
+    quote: "A prime contractor shall file a claim under the procedure in this subsection."
+    says: "The sentence quoted is in subsection (g)(1). The department's Contract Claim Committee gathers information, meets informally with the contractor if asked, tries to resolve the claim and gives written notice of its decision ((e) and (g)(3)). A claim must be filed no later than one year after the earliest of a notice of default, a notice of termination or final acceptance ((g)(2)(A)). A contractor that disagrees with the committee's decision petitions the executive director for an administrative hearing no later than 20 days after receiving it ((g)(3)(D)(ii)), and the administrative law judge's proposal for decision goes to the executive director ((g)(4)). The copy of the page that was read had been stored on 26 November 2026."
+    read: 2026-12-13
+  standard-bot-osi:
+    source: russell-osi
+    pin: "Einar Stefferud's words, as Russell quotes them"
+    quote: "OSI is a beautiful dream, and TCP/IP is living it!"
+    says: "Russell's article says that ISO approved the committee in 1977; that on 1 January 1983 the American defence research agency ARPA stopped supporting its network's old host protocol, which made its contractors adopt TCP/IP; that in 1988 the US Department of Commerce required OSI in all computers bought by US government agencies after August 1990; that OSI's standards were bought from ISO on paper, one copy at a time, while the Internet's protocols were free; and that by the early 1990s OSI had all but stalled. The copy of the page that was read had been stored on 12 December 2026."
+    read: 2026-12-13
+  frameworks-aiuc-terms:
+    source: aiuc-1-terms
+    pin: "the terms as last updated on 15 July 2025, on the use of the company's content"
+    says: "The terms do not let a user sell, license, copy, change, distribute or adapt the company's content, or make derivative works from it. They name the site's owner as Caliber Labs, PBC, doing business as Artificial Intelligence Underwriting Company, and grant no open licence."
+    read: 2026-12-13
+  frameworks-aiuc-security:
+    source: aiuc-1-security
+    pin: "requirements B001 to B010 and their keywords"
+    says: "The security area lists ten requirements, B001 to B010. Jailbreaks and prompt injection appear among the keywords of B001 (third-party testing for security risk), B002 (detecting adversarial input) and B005 (real-time input filtering), and the text of B002 names prompt injection attempts."
+    reading: true
+    read: 2026-12-13
+  liability-good-samaritan:
+    source: ontario-good-samaritan-act
+    pin: "section 2"
+    quote: "at the immediate scene of the accident or emergency"
+    says: "Subsection 2(1) protects a person who voluntarily, and without reasonable expectation of compensation or reward, provides the services described in subsection 2(2) from liability for negligence, unless the damages were caused by the person's gross negligence. Subsection 2(2) covers a health care professional who provides emergency health care services or first aid assistance, and any other individual who provides emergency first aid assistance at the scene. The Act does not mention advice or information. The e-Laws page was read in a stored copy, and the reading tool did not show the copy's date; the page says the Act has not been amended."
+    reading: true
+    read: 2026-12-13
+  template-austria-price-split:
+    source: austria-bvergg-2018
+    pin: "section 105, subsections (2) and (3)"
+    quote: "inwieweit die Preise zweckentsprechend aufzugliedern sind (zB Lohn, Sonstiges, Lieferung, Montage)"
+    says: "In English: how far the prices are to be suitably broken down (for example labour, other, supply, installation). Subsection (2) says this is to be settled for a bill of quantities. Subsection (3) says that where suitable guidelines exist for describing or breaking down particular work, such as ÖNORMs or standardized descriptions of work, they are to be taken into account. The translation is the project's own. The text read is the consolidated version published by JUSLINE, which gave the state of the law as of 13 December 2026."
+    read: 2026-12-13

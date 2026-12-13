@@ -9,7 +9,7 @@ summary: >
   before a tribunal: a person must decide and be seen to decide, the reasons must stand without the
   tool, and what the tool contributed must be disclosed. Bot Procurement, a proposal, is built around
   that.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [lawyers, buyers, public owners]
 questions:
   - What does a legal department need before approving AI in procurement?
@@ -17,6 +17,7 @@ questions:
   - Is an authentic AI record enough to show a decision was reasonable?
   - Can a bidder recover its loss when its own AI prices a bid too low?
   - What should the harm from an AI's error be measured against?
+  - How long does a supplier have to complain about a Canadian federal tender?
 related:
   - {id: bp-liability-gap, relation: see-also}
   - {id: bp-reading-record, relation: see-also}
@@ -43,6 +44,7 @@ allow_words: [conforming]
 - A deck builder can price a job with a chatbot and eat the difference if it is wrong; nobody calls a lawyer. Buyers who let contracts worth millions cannot.
 - A legal department is not there to stop things. It is there to make sure that, when a decision is challenged, the organisation can show it was made properly, by someone entitled to make it, for reasons recorded at the time.
 - **Its checklist:** a person must decide and be seen to decide; the reasons must be the person's own and make sense without the tool; whatever the tool contributed must be disclosed, because a court can order it into the record anyway.
+- **Procedure comes first.** A complaint about a Canadian federal tender has ten working days, and a damages claim against the Ontario government needs 60 days' notice. So the record has to be ready on the first day, and readable by a claim committee or an adjudicator, not only by a judge.
 - So three things have to hold up together, under today's law: the documents the bot reads, the test that says what a conforming bot must do, and the sign-off of the person who relies on it.
 
 ## What the courts have taught so far (Canada and the US)
@@ -56,6 +58,28 @@ allow_words: [conforming]
 {{cite: lawyers-hidden-method}}
 
 **AI output goes on the record.** In 2026 a US court ordered an agency's AI evaluations into the record of an army contract protest because officials had looked at them ([the Trax case](bp-trax-case.md)).
+
+## Getting a dispute heard: short deadlines, and a first reader who is not a judge
+
+Before anyone argues about whether a bot read a tender correctly, someone has to get a dispute heard, and the book's legal chapter points out that this part of the law is mostly procedure with short deadlines. The book gives two Canadian examples, and the project's research adds one from Texas.
+
+A supplier who thinks a federal tender in Canada was run unfairly complains to the Canadian International Trade Tribunal. Its Procurement Inquiry Regulations give the supplier ten working days from the day the basis of the complaint became known, or reasonably should have.
+
+{{cite: lawyers-citt-ten-days}}
+
+The Tribunal then has five working days to decide whether the complaint goes ahead. Under the Procurement Inquiry Regulations it asks whether the information discloses a reasonable indication of three things: that the complainant is a potential supplier, that the complaint concerns a designated contract, and that the procurement was not conducted in accordance with the trade agreements.
+
+{{cite: lawyers-citt-screening}}
+
+Someone suing the Ontario government for damages has to give notice first. Ontario's Crown Liability and Proceedings Act, 2019 asks for the notice at least 60 days before the proceeding starts, and a proceeding brought without it is a nullity.
+
+{{cite: lawyers-ontario-crown-notice}}
+
+In Texas, where the project's price data comes from, a dispute on a state highway contract starts inside the transportation department. Under the contract claim procedure in the Texas Administrative Code, the prime contractor files a claim, the department's Contract Claim Committee tries to resolve it and gives a written decision, and a contractor that disagrees has 20 days to ask for an administrative hearing.
+
+{{cite: lawyers-texas-contract-claim}}
+
+None of those doors asks for the bot. They ask whether the claimant is the right person, in the right place, on time. The book draws two consequences for the design. The record has to be ready on the first day of a dispute, because ten working days is not long enough to reconstruct anything. And its first reader will probably not be a judge: most construction disputes end inside the contract's own claim process, in adjudication or in arbitration, in front of a few experienced people with a deadline, reading a file. On the project's reading the Texas claim committee is a better picture of that audience than a courtroom. A record that only a computer scientist can read fails it ([the reading record](bp-reading-record.md)).
 
 ## Admissible is not the same as reliable
 

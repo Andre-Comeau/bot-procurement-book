@@ -8,7 +8,7 @@ summary: >
   terms cap their liability and make checking the user's job, insurers are adding exclusions for
   generative AI, and the bot holds no assets. Without a measure of what a reasonable bot would have read,
   courts and insurers have nothing to compare a bot's reading with.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [lawyers, buyers, bidders, insurers, vendors]
 questions:
   - Who is liable when an AI estimate for a construction bid is wrong?
@@ -147,6 +147,10 @@ In *Moffatt v Air Canada* (2024), a British Columbia tribunal dealt with an airl
 {{cite: liability-chatbot-not-separate}}
 
 Personhood would change who gets sued. It would not change what has to be proved, and the measure of a wrong price would still be the standard.
+
+That leaves the builder of the bot. On the project's reading, offering a bot free of charge, as a public service, does not shelter whoever builds it. Good Samaritan laws protect people who help in an emergency. Ontario's Good Samaritan Act, 2001, for example, protects someone who gives emergency health care or first aid without expecting to be paid, and it says nothing about advice on a tender.
+
+{{cite: liability-good-samaritan}}
 
 ## Aside: the court record has already started
 
