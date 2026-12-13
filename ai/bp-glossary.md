@@ -7,7 +7,7 @@ summary: >
   The terms used across the Bot Procurement modules for tenders, bids, the proposed standards and the project's tools, each with one meaning.
   Where a module uses one of these terms, it means what this glossary says. The insurance and risk terms are in a second glossary.
   Bot Procurement itself is a proposal; its test has not been run.
-updated: 2026-12-12
+updated: 2026-12-13
 audience: [everyone]
 questions:
   - What does a term used in Bot Procurement mean?
@@ -26,6 +26,7 @@ related:
   - {id: bp-pdf-zombie, relation: see-also}
   - {id: bp-two-names, relation: see-also}
   - {id: bp-glossary-insurance, relation: see-also}
+  - {id: bp-evaluator, relation: see-also}
 sources:
   - {title: "Bot Procurement, appendix C, 'Glossary'", url: "https://books.andrecomeau.xyz/bot-procurement/glossary/"}
 book: [glossary.md]

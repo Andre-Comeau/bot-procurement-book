@@ -40,7 +40,7 @@ related:
   - {id: bp-reading-record, relation: see-also}
 sources:
   - {title: "Bot Procurement, chapter 15, 'The estimator and the evaluator: a second opinion on every price'", url: "https://books.andrecomeau.xyz/bot-procurement/the-estimator-and-the-evaluator/"}
-  - {title: "Texas Department of Transportation, public bid tabulations"}
+  - {title: "Texas Department of Transportation, 'Bid Tabulations', open dataset de7b-7dna, Texas Open Data Portal; full export downloaded 3 October 2026 (lettings September 2024 to October 2026)", url: "https://data.texas.gov/"}
 book: [the-estimator-and-the-evaluator.md, insuring-the-bidders-margin.md]
 terms: [Estimator (the project's), Engineer's estimate, Second opinion]
 ---
@@ -91,13 +91,15 @@ The book says closing the gap between today's estimator and the target takes fou
 
 ## Why the estimator came before the evaluator
 
-On paper the [evaluator](bp-evaluator.md) should have come first: it only needs to analyse, where an estimator must design a price. Texas's open bid data, deep enough to go straight to the estimator, changed the order. The evaluator was folded into the estimator's plan in early October 2026 as a second use of the same engine: the estimator's price for a line is the evaluator's reference, and the estimator's error is the evaluator's tolerance.
+On paper the [evaluator](bp-evaluator.md) should have come first. The whole process is new and the best practices for this kind of system are still being written, so a simpler owner-side bot would have been a training ground for building bots and the systems around them. In the book's analogy from engineering, the evaluator only needs to analyse, where an estimator must design a price. Texas's open bid data, deep enough to go straight to the estimator, changed the order. Since the estimator is the more complex of the two, the reviewer could be based on its work. The evaluator was folded into the estimator's plan in early October 2026 as a second use of the same engine: the estimator's price for a line is the evaluator's reference, and the estimator's error is the evaluator's tolerance.
 
 ## Why offline, pinned models
 
 A reading has to be rerunnable next year for a dispute to be settled, and hosted models change without notice. The estimator's pricing step is an ordinary statistical model, which gives the same answer every time on the same code, data and settings. A step that reads with a language model can vary slightly between runs even with pinned weights, so the record of the run that was used is the evidence, and a rerun is a check against a published range ([the standard bot](bp-reference-bot.md)). The first version is a proof of concept that starts the flywheel, and scales to other AI only if demand justifies it.
 
 ## The flywheel
+
+The book tells how the plan changed. The standards were always going to be the hardest fight, the end-boss in the book's game image. Early on it was too soon to know whether that fight would be worth it, so the plan treated it as a side quest. If the doors opened easily, early work with the standards organizations could give the project a lot of energy. If it was hard, or the project fizzled, there would still be something to show: the estimator, as a souvenir. The book says the souvenir has become the flywheel, and that the evaluator is what gives it its first push. Each turn feeds the next: a working tool on public data tries out the method, a published and versioned test lets others check it, and owners who adopt it produce standard records.
 
 The project is still working toward the estimator's first public version, expected in spring 2027. That version is meant to build momentum by being usable, and to be the working tool from which a first standard can be reverse-engineered. The evaluator's job is to show benefits a buyer can count (claims never started, reviews not paid for). Owners who adopt it produce standard records, which make the next tool cheaper and more accurate. Earlier drafts of the book numbered three stages, versions 1.0 to 3.0; the book no longer does.
 

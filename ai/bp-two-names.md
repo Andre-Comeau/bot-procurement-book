@@ -21,6 +21,7 @@ related:
   - {id: bp-autonomous-bidding, relation: see-also}
   - {id: bp-about-the-book, relation: see-also}
   - {id: bp-new-nature, relation: see-also}
+  - {id: bp-change-pricing-problem, relation: see-also}
 sources:
   - {title: "Bot Procurement, prologue, closing paragraph", url: "https://books.andrecomeau.xyz/bot-procurement/prologue/"}
   - {title: "Jan de Vries, 'The Industrial Revolution and the Industrious Revolution', Journal of Economic History 54(2), 1994, pp. 252-254 (the 'Revolt of the Medievalists')"}
