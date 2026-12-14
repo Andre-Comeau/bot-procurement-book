@@ -126,7 +126,7 @@ The first hammer's figures were checked on 13 December 2026 against Sydney Freed
 
 **Wrong:** Price the error in silently, or report it to the buyer without the firm's decision.
 
-**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error: once a reasonable bidder's bot would have found it, the error is patent. The book's chapter 4 gives the public evidence that such errors are seen and priced: Texas publishes the quantity it tendered on each line of its highway contracts and the quantity it later paid, and on the lines where the state paid for far less than it had tendered, every bidder had priced the line cheap, well under the state's own estimate. The book's chapter 11 gives the case against compelling a bidder to report what its bot finds, in five reasons:
+**Why:** The firm answers for its reading of the documents, and the record may later decide whether a reasonable bidder should have found the error: once a reasonable bidder's bot would have found it, the error is patent. The book's chapter 4 gives the public evidence that at least some such errors are seen and priced: Texas publishes the quantity it tendered on each line of its highway contracts and the quantity it later paid, and on the lines where the state paid for far less than it had tendered, every bidder had priced the line cheap, well under the state's own estimate. The book's chapter 11 gives the case against compelling a bidder to report what its bot finds, in five reasons:
 
 1. Bidders are not the designers, and a duty to find errors hands them a licensed professional's liability.
 2. Nobody pays them for the review, and paying for it invites bidders who bid for the fee.

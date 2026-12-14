@@ -44,7 +44,7 @@
   }
  },
  "ai-insurance-primer.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "003eadedee": "Only some of the costs can move. Fuel, fertilizer and interest are priced again in the spr",
    "01c9a7f54d": "The edges belong to this analysis, and they move a little from run to run. The shading in ",
@@ -386,7 +386,7 @@
   }
  },
  "bibliography.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "02018140b5": "ASTM International. \"The History of ASTM International.\" https://about.astm.org/ABOUT/hist",
    "02be66cb0e": "Kolt, Noam. \"Governing AI Agents.\" *Notre Dame Law Review* 101 (2026): 335. Preprint, arXi",
@@ -646,7 +646,7 @@
   }
  },
  "bigger-ideas-set-aside.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "0ad87acf38": "The standard asks for documents written for machines first, which is what the parliament o",
    "0ae0d448e9": "The last creature is the one that could eat this book, and it would be dishonest to leave ",
@@ -694,7 +694,7 @@
   }
  },
  "front-matter.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "0a7efe3841": "To answer any of the asks in this book, or to report an error, open an issue in the book's",
    "1de510e8d1": "The appendices hold what a reader can skip: the history of procurement as a deck of cards,",
@@ -710,7 +710,7 @@
   }
  },
  "glossary.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "0410dd5131": "**Spread.** How widely a bot's prices scatter around their own middle. The typical miss is",
    "0616d97bc1": "**Reference price.** A published price for a job, worked out by a published method from da",
@@ -801,7 +801,7 @@
   }
  },
  "how-ai-fails.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "08361c298a": "| The failure | What it looks like in a tender | What answers it | |---|---|---| | Miscomm",
    "118ac541a1": "The honest design admits the uncertainty and lets it change the price. The estimator is be",
@@ -842,7 +842,7 @@
   }
  },
  "how-high-the-bots-can-climb.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "8407530375": "![Schematic figure, not data, titled \"The economic height of automated procurement\". A tow",
    "9bf116e5e0": "Every skyscraper has a height where it stops paying. Economists call it the economic heigh",
@@ -853,7 +853,7 @@
   }
  },
  "insuring-an-ai-estimator.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "02cfd56a88": "## The price, and what it assumes",
    "210811b409": "The companion primer lists the sources for every figure here, says how much of each was re",
@@ -880,7 +880,7 @@
   }
  },
  "insuring-the-bidders-margin.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "024b884744": "Any rule that pays money will be gamed, and four games are easy to foresee.",
    "02773dbc4b": "The bidder declares those costs, such as owned equipment, crew rates or a nearby yard, in ",
@@ -957,7 +957,7 @@
   }
  },
  "one-page-for-each-stakeholder.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "033109b148": "**What the standard gives you.** One public test and reference standard that every product",
    "0341032dc8": "## For insurers, bonding companies and brokers",
@@ -1006,7 +1006,7 @@
   }
  },
  "pilot-term-sheet.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "16d0a8e79e": "This is a starting point for an underwriter to mark up, not an offer. Every number in brac",
    "19e899e689": "**Audit right:** The insurer may check the bidder's books and the estimate file, as bondin",
@@ -1033,7 +1033,7 @@
   }
  },
  "procurement-machines.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "173e830543": "The history in chapter 17 is told in full as a deck of cards. Each card is a procurement m",
    "490f821b5a": "Three of these are gone: the publicani concession, the building lodges and purveyance (cha",
@@ -1052,7 +1052,7 @@
   }
  },
  "prologue.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "1a09885cf6": "# Prologue",
    "1abf7cdf77": "The current tech stack allows AI bots to design buildings, write specifications, read spec",
@@ -1069,7 +1069,7 @@
   }
  },
  "reading-list.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "21fc704257": "## For the stakeholders",
    "44cc66565e": "- The Federal Highway Administration's *National Review of State Cost Estimation Practice*",
@@ -1086,7 +1086,7 @@
   }
  },
  "the-bidders.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "0dc76d1b60": "Everyone leaning on the same bot. The winner's curse works because each bidder's estimate ",
    "1ee79f2662": "Chapter 1 pictured the cost of preparing a bid as the heaviest limb of an old oak. AI has ",
@@ -1127,7 +1127,7 @@
   }
  },
  "the-buyers.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "1fa7e600d4": "A few high bids are a question for the buyer. When a tender draws only two or three bidder",
    "204fcedace": "This is a proposal, and the rule that would govern it is not written. A buyer's lawyer wou",
@@ -1178,7 +1178,7 @@
   }
  },
  "the-designers.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "0452204371": "The check starts with what a bid prices: counts and quantities, such as how many doors, ho",
    "07702115da": "This copies what a bidder already does. An estimator rebuilds the project from the drawing",
@@ -1221,7 +1221,7 @@
   }
  },
  "the-estimator-and-the-evaluator.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "031b4e2d56": "These are rehearsal marks. Each version of the estimator was built knowing how the last on",
    "0aff320841": "## Built for bidders",
@@ -1260,7 +1260,7 @@
   }
  },
  "the-goal.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "1276ac72bf": "The Stevenson Test said New Nature is wherever there is nobody to appeal to. Bots will mak",
    "15ba33d2de": "Chapter 14 described the robot that programs itself from the same documents the bidders pr",
@@ -1301,7 +1301,7 @@
   }
  },
  "the-insurers.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "092e52f496": "A surety is closer to a lender than to an insurer. The contractor, and usually its owners,",
    "0db6a3fa16": "Which of these would an underwriter change first? And which of chapter 2's three ways of m",
@@ -1338,7 +1338,7 @@
   }
  },
  "the-legal-department.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "0ed364b1ab": "The road to the legal department's blessing runs through the three standards of chapter 16",
    "19d8486d69": "The courts have been teaching that lesson with machines for a few years now. In 2023 a Fed",
@@ -1418,7 +1418,7 @@
   }
  },
  "the-proposal-in-brief.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "07dc36d9a8": "*For a reader who wants the whole proposal before the argument. Each part names the chapte",
    "0ef629ec67": "These three are a first list, and more will probably be needed, among them the requirement",
@@ -1449,7 +1449,7 @@
   }
  },
  "the-tender-and-the-flood-of-ai-bids.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "03453adcb1": "## What cuts the number of bids",
    "041d80c8b9": "The organization theorist Jay Galbraith wrote, in the late 1960s and the 1970s, that an or",
@@ -1513,7 +1513,7 @@
   }
  },
  "the-trades.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "02236f8935": "## The jig",
    "03ca92b9d5": "In Australia, between 2006 and 2025, the number of construction managers went from about 6",
@@ -1562,7 +1562,7 @@
   }
  },
  "the-vendors.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "1a0c6ad7b2": "The big platforms hold the building model and the project record. Their bots read PDF draw",
    "220c60df12": "Their moat, kept. The vendors' real moat is data, service, habit and compatibility, and a ",
@@ -1590,7 +1590,7 @@
   }
  },
  "three-standards.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "00b828ca10": "David Lang came to standards the way Dudley did, by needing one. His open-source underwate",
    "0167c9d302": "The case separates two things this book has sometimes run together. Accuracy is the estima",
@@ -1662,7 +1662,7 @@
   }
  },
  "two-centuries-of-tendering.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "1b748aaa43": "The plan room is being hollowed out into owner portals. The bid depositories survive mostl",
    "20f4089d11": "## Where the loop is fraying",
@@ -1692,7 +1692,7 @@
   }
  },
  "what-ai-gets-right.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "094c77a189": "The strengths come with tails, the few prices a bot misses badly, and chapter 2 explained ",
    "0fc0fd7a9b": "## What the strengths do not cover",
@@ -1732,7 +1732,7 @@
   }
  },
  "where-bids-already-travel-as-data.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "047fe9982d": "Norway and Switzerland run the same idea under standards of their own, and Britain has pri",
    "1274b2e8fb": "## The next document to turn into data",
@@ -1743,6 +1743,7 @@
    "23570ec314": "If you've bid a building in Canada or the United States, you know the other way. It dates ",
    "27e64be264": "## What a bill costs, and who carries its mistakes",
    "38b5584b8b": "So should the project simply adopt GAEB? Its design is the right one, and decades of Germa",
+   "3c8583ff6c": "A bill moves the reading risk to the owner. It doesn't remove it, and bidders notice. In M",
    "3d34c1a6dc": "A highway job doesn't need a second bid file. A building still needs its first.",
    "3db04541d4": "## The bid is already a file",
    "3ff38a656c": "# Where bids already travel as data",
@@ -1757,7 +1758,6 @@
    "5a72cf70fb": "The zombie lost to a file format.",
    "5f4b8f0f50": "The stack is the right home for it. The owner's tender layer would sit on the design model",
    "64dfbaf32d": "With a bill, a bot never has to count a door. The drawings keep their engineering role, as",
-   "6cf415afc9": "A bill moves the reading risk to the owner. It doesn't remove it, and bidders notice. In M",
    "84c45f65c2": "It is also where the bill itself starts to look like a zombie. A list of items typed by ha",
    "8643dca82e": "For North American buildings, all of this starts a step further back. There is no owner's ",
    "8a6011bf5e": "The checking needn't be invented. A standards body such as ISO, ANSI or CSA could hold the",
@@ -1777,7 +1777,7 @@
   }
  },
  "who-to-talk-to-first.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "0ed66e922c": "The order matters. The first conversations are the ones that can prove the project wrong c",
    "306dcfe1c9": "## Third: the bodies that would carry the standards",
@@ -1794,7 +1794,7 @@
   }
  },
  "why-does-the-hard-bid-survive.md": {
-  "marked": "2026-12-13",
+  "marked": "2026-12-14",
   "paragraphs": {
    "082d6e01db": "The most common fix is to add a small dose of agentic responsibility to the one performing",
    "098d1cea3b": "Good news. There is a way. Partnerships entangle the Principals, giving them mutual benefi",
