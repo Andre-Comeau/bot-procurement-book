@@ -131,7 +131,7 @@ The line under each entry names the pages of this edition that use the source. A
 
 ## C
 
-- California Department of Transportation (Caltrans). Bid summaries for state highway construction contracts, bid openings 1999 to 2009, as collected by the project. (Chapter 2.)
+- California Department of Transportation (Caltrans). Bid summaries for state highway construction contracts, bid openings 1999 to 2009. From the department's old directory of bid summaries, dot.ca.gov/hq/esc/oe/awards/bidsum/, in the copies kept by the Internet Archive's Wayback Machine, downloaded in October 2026. (Chapter 2.)
   In this edition: [bp-estimate-accuracy](bp-estimate-accuracy.md).
 
 - Calm Tech Institute. "Calm Technology Workshop Report: AXIS Gallery Tokyo." 2026. https://www.calmtech.institute/post/calm-technology-workshop-report-axis-gallery-tokyo. (Amber Case's banana peel, from her talk at the AXIS Gallery, Tokyo, on 4 March 2026; chapter 13.)

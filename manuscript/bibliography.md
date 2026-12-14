@@ -58,7 +58,7 @@ buildingSMART International. *Information Delivery Specification (IDS)*, version
 
 Buterin, Vitalik. "Hard Fork Completed." Ethereum Foundation Blog, 20 July 2016. https://blog.ethereum.org/2016/07/20/hard-fork-completed. (The DAO's money moved to a recovery contract, with "roughly 85% of miners mining on the fork"; chapter 11.)
 
-California Department of Transportation (Caltrans). Bid summaries for state highway construction contracts, bid openings 1999 to 2009, as collected by the project. (Chapter 2.)
+California Department of Transportation (Caltrans). Bid summaries for state highway construction contracts, bid openings 1999 to 2009. From the department's old directory of bid summaries, dot.ca.gov/hq/esc/oe/awards/bidsum/, in the copies kept by the Internet Archive's Wayback Machine, downloaded in October 2026. (Chapter 2.)
 
 Calm Tech Institute. "Calm Technology Workshop Report: AXIS Gallery Tokyo." 2026. https://www.calmtech.institute/post/calm-technology-workshop-report-axis-gallery-tokyo. (Amber Case's banana peel, from her talk at the AXIS Gallery, Tokyo, on 4 March 2026; chapter 13.)
 
@@ -384,11 +384,11 @@ Surety Information Office. Article on why contractors fail. *Modern Contractor S
 
 Tay, Janna. "A Phenomenology of Protocols." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Lon Fuller on a protocol that changes every day, and a stable process of change; chapter 16.)
 
-Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapter 15.)
-
-Texas Department of Transportation. Bid tabulations and payment reports for state highway contracts, as collected by the project. (The quantity tendered on each line and the quantity later paid; the comparison of the two with the bids is the project's own; chapter 4.)
+Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapters 4 and 15.)
 
 Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013 to 2024. ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/bidtab/. (Chapter 2.)
+
+Texas Department of Transportation. "Monthly Estimate Reports." One report for each contract, titled "Contractor's Estimate Package", listed by district at https://www.dot.state.tx.us/business/cisreports.htm. The reports of 3,162 contracts let from September 2024 to April 2026 were downloaded on 16 October 2026. (For each line of a contract, the quantity bid and the quantity paid to date; the comparison of the two with the bids in the "Bid Tabulations" dataset above is the project's own; chapter 4.)
 
 Texas Department of Transportation, Digital Delivery Program. *Model Development Standards (MDS) Guidance.* Draft, August 2025. https://www.txdot.gov/content/dam/docs/division/des/digital-delivery/digital-delivery-model-development-standards-20250805.pdf. (A draft standard that looks ahead to the model as the legal document on select projects; chapter 4.)
 

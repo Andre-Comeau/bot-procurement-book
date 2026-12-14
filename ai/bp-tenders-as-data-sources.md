@@ -35,7 +35,7 @@ sources:
   - {title: "Institution of Civil Engineers, Civil Engineering Standard Method of Measurement (CESMM), first edition 1976, fourth edition 2012. A paid method, not read"}
   - {title: "SAS Institute Inc. v World Programming Ltd, Case C-406/10, EU:C:2012:259, Court of Justice of the European Union, Grand Chamber, judgment of 2 May 2012. Read as quoted by the High Court of England and Wales", url: "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:62010CJ0406"}
   - {title: "Anglo-American Council on Productivity, Building: Report of a Visit to the U.S.A. in 1949 of a Productivity Team Representing the Building Industry, London, 1950. Not read"}
-  - {title: "Texas Department of Transportation, bid tabulations and payment reports for state highway contracts, as collected by the project"}
+  - {title: "Texas Department of Transportation, 'Bid Tabulations', open dataset de7b-7dna, Texas Open Data Portal; full export downloaded 3 October 2026 (lettings September 2024 to October 2026)", url: "https://data.texas.gov/"}
 book: [where-bids-already-travel-as-data.md]
 terms: [Bill of quantities, Unit price, Lump sum]
 ---
@@ -147,7 +147,9 @@ terms: [Bill of quantities, Unit price, Lump sum]
 
 {{cite: asdata-hoai-tender-share}}
 
-**Texas.** The comparison of the quantities Texas tendered with the quantities it later paid is the project's own work. The book's bibliography lists the state's bid tabulations and payment reports as the project collected them, and the book prints no figures from the comparison.
+**Texas.** The comparison of the quantities Texas tendered with the quantities it later paid is the project's own work, and the book prints no figures from it. The book's bibliography names the two publications it rests on, both from the Texas Department of Transportation. The quantities come from the department's Monthly Estimate Reports, one report for each contract, which give for each line the quantity bid and the quantity paid to date. The bibliography says the reports of 3,162 contracts let from September 2024 to April 2026 were downloaded on 16 October 2026. The bids come from the department's open dataset of bid tabulations on the Texas Open Data Portal, which chapter 15 of the book describes as holding every bidder's price for every line alongside the state engineers' own estimate. The comparison has not been published, and nobody outside the project has checked it.
+
+{{cite: asdata-txdot-estimate-reports}}
 
 **The 10 percent rule.** The rule is section 2(3) of part B of the VOB, read here through the Bauprofessor construction lexicon. The unit price holds while the quantity carried out stays within 10 percent of the quantity in the contract, and beyond that a new price is set when a party asks for one. In a judgment of 8 August 2019 (VII ZR 34/18) the Federal Court of Justice held that, unless the contract says otherwise, the new price follows the costs actually needed plus reasonable markups.
 

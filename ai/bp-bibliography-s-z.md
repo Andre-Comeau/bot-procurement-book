@@ -101,14 +101,14 @@ The line under each entry names the pages of this edition that use the source. A
 - Tay, Janna. "A Phenomenology of Protocols." In *The Protocol Reader*, edited by Venkatesh Rao. Summer of Protocols, Ethereum Foundation, 2025. (Lon Fuller on a protocol that changes every day, and a stable process of change; chapter 16.)
   In this edition: [bp-tool-test](bp-tool-test.md).
 
-- Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapter 15.)
-  In this edition: [bp-estimator](bp-estimator.md).
-
-- Texas Department of Transportation. Bid tabulations and payment reports for state highway contracts, as collected by the project. (The quantity tendered on each line and the quantity later paid; the comparison of the two with the bids is the project's own; chapter 4.)
-  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md), [bp-tenders-as-data](bp-tenders-as-data.md).
+- Texas Department of Transportation. "Bid Tabulations." Open dataset de7b-7dna, Texas Open Data Portal. Full export downloaded 3 October 2026 (lettings September 2024 to October 2026). https://data.texas.gov/. (Chapters 4 and 15.)
+  In this edition: [bp-estimator](bp-estimator.md), [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md).
 
 - Texas Department of Transportation. Letting archive of bid tabulations, monthly files 2013 to 2024. ftp.dot.state.tx.us/pub/txdot-info/cmd/cserve/bidtab/. (Chapter 2.)
   In this edition: [bp-estimate-accuracy](bp-estimate-accuracy.md).
+
+- Texas Department of Transportation. "Monthly Estimate Reports." One report for each contract, titled "Contractor's Estimate Package", listed by district at https://www.dot.state.tx.us/business/cisreports.htm. The reports of 3,162 contracts let from September 2024 to April 2026 were downloaded on 16 October 2026. (For each line of a contract, the quantity bid and the quantity paid to date; the comparison of the two with the bids in the "Bid Tabulations" dataset above is the project's own; chapter 4.)
+  In this edition: [bp-tenders-as-data-sources](bp-tenders-as-data-sources.md), [bp-tenders-as-data](bp-tenders-as-data.md).
 
 - Texas Department of Transportation, Digital Delivery Program. *Model Development Standards (MDS) Guidance.* Draft, August 2025. https://www.txdot.gov/content/dam/docs/division/des/digital-delivery/digital-delivery-model-development-standards-20250805.pdf. (A draft standard that looks ahead to the model as the legal document on select projects; chapter 4.)
   In this edition: [bp-existing-standards](bp-existing-standards.md).
